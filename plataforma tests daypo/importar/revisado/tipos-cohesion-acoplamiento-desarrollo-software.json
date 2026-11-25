@@ -1,0 +1,243 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "bajo acoplamiento",
+   "alto acoplamiento",
+   "alta cohesión",
+   "baja cohesión"
+  ],
+  "o": [
+   "Dimensiones que determinan la calidad de la programación modular (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "este módulo hace una sola cosa muy bien con total dedicación (alta cohesión)\n\neste módulo hace muchas cosas distintas que no tienen mucho que ver entre ellas (baja cohesión)",
+   "cuando los módulos o clases tienen poca dependencia entre sí, es decir, pueden funcionar de manera más independiente (no conocen detalles internos unos de otros): bajo acoplamiento\n\ncuando los módulos o clases conocen demasiados detalles de los demás módulos y usan esos detalles al llamarlos: alto acoplamiento",
+   "este módulo hace una sola cosa muy bien con total dedicación (baja cohesión)\n\neste módulo hace muchas cosas distintas que no tienen mucho que ver entre ellas (alta cohesión)",
+   "cuando los módulos o clases tienen poca dependencia entre sí, es decir, pueden funcionar de manera más independiente (no conocen detalles internos unos de otros): alto acoplamiento\n\ncuando los módulos o clases conocen demasiados detalles de los demás módulos y usan esos detalles al llamarlos: bajo acoplamiento"
+  ],
+  "o": [
+   "cohesión",
+   "acoplamiento"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Tipos de cohesión:",
+  "d": [
+   "cohesión coincidental o casual",
+   "cohesión lógica",
+   "cohesión temporal",
+   "cohesión procedimental",
+   "cohesión comunicación (se basa en la procedimental)",
+   "cohesión secuencial (a veces conocida como cohesión información) [evolución de la procedimental y la comunicación]",
+   "cohesión funcional"
+  ],
+  "o": [
+   "un módulo realiza múltiples tareas sin ninguna relación entre ellas",
+   "un módulo realiza múltiples tareas relacionadas con conexión lógica (de la misma categoría, típico en menús) pero en cada llamada solo se hace una de ellas",
+   "las tareas de un módulo tienen como única relación que tienen que ser ejecutadas al mismo tiempo",
+   "las tareas de un módulo tienen como relación que son unos pasos propios para crear un \"producto\" (producto = \"algo que se hace\", renderizar una página web, rellenar un formulario, hacer un pastel, etc.). Es como hacer una receta.",
+   "las tareas de un módulo tienen como relación que son unos pasos propios para crear un producto y además las tareas afectan a los mismos datos (tienes datos comunes para todas las tareas)",
+   "las tareas de un módulo tienen su propio punto de arranque, codificación independiente, se hacen en serie (hasta que acaba una no hacemos la siguiente y además la salida de una fase es la entrada de la siguiente) y trabajan sobre los mismos datos (ejemplo: objetos)",
+   "el módulo ejecuta una y solo una tarea, con un único objetivo a cumplir (HAZME UNA SOLA COSA MUY BIEN)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "e": "la cohesión lógica es como elegir una opción en un menú, pero son opciones lo suficientemente complejas para que cada una tenga su clase y sus objetos\n\nla cohesión secuencial es por ejemplo montar un coche\n\ncohesión secuencial (a veces conocida como cohesión información) [evolución de la procedimental y la comunicación]: es como procedimental y comunicación pero hasta que acabo un paso del producto no se puede empezar el siguiente, ES SECUENCIAL, NO PUEDES HACER COSAS EN PARALELO",
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Ordena los criterios de cohesión (de cohesión menos buena a cohesión más buena):",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º"
+  ],
+  "o": [
+   "cohesión coincidental o casual",
+   "cohesión lógica",
+   "cohesión temporal",
+   "cohesión procedimental",
+   "cohesión comunicación",
+   "cohesión secuencial o información",
+   "cohesión funcional"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Ordena los criterios de cohesión (de cohesión más buena a cohesión menos buena):",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º"
+  ],
+  "o": [
+   "cohesión coincidental o casual",
+   "cohesión lógica",
+   "cohesión temporal",
+   "cohesión procedimental",
+   "cohesión comunicación",
+   "cohesión secuencial o información",
+   "cohesión funcional"
+  ],
+  "m": [
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Tipos de acoplamiento:",
+  "d": [
+   "acoplamiento normal (acoplamiento por mensajes)",
+   "acoplamiento por control",
+   "acoplamiento común o global o por datos",
+   "acoplamiento por contenido",
+   "acoplamiento marca o estampado (también se llama acoplamiento por sellado o acoplamiento por estructura (compleja) de datos)"
+  ],
+  "o": [
+   "una unidad de software usa a otra unidad de software (estilo llamada a procedimiento, paso de mensaje, invocación de método) se pasan datos perfectamente, PERO NO DATOS COMUNES GLOBALES",
+   "un módulo le envía a otro un elemento de control que determina la lógica de ejecución del segundo módulo",
+   "dos módulos acceden a y modifican una misma variable global",
+   "un módulo referencia directamente el contenido de otro módulo (muy raro en lenguajes de alto nivel)",
+   "los módulos se pasan datos con estructura de registro"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "e": "E/S = Entrada/Salida",
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "acoplamiento normal (paso de mensajes con datos) [pero tiene un subtipo no permitido]",
+   "acoplamiento janderclander",
+   "acoplamiento por control [es un tipo de acoplamiento normal PERO NO SE ADMITE PORQUE ES PATOLÓGICO]",
+   "acoplamiento de marca o estampado (pasar como parámetros registros de datos en vez de datos individuales)\n\ntambién se llama acoplamiento por sellado o acoplamiento por estructura (compleja) de datos\n\n[es un tipo de acoplamiento normal]",
+   "acoplamiento común o global o por datos (variables globales o zonas de memorias directas)",
+   "acoplamiento por contenido (conocer las intimidades del otro módulo)",
+   "acoplamiento externo (que varios módulos tengan en común el uso de elementos externos, por ejemplo escriben todos en el mismo fichero)"
+  ],
+  "o": [
+   "Tipos de acoplamientos aceptables, hay 2 correctas",
+   "Tipos de acoplamientos NO aceptables, hay 3 correctas",
+   "Tipo de acoplamiento intermedio entre aceptables y NO aceptables, hay una correcta"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   0,
+   1,
+   1,
+   2
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Cuando dos módulos no se comunican entre sí de ninguna manera, ni comparten ningún elemento y ni siquiera se conocen entre sí (uno no sabe que existe el otro), por lo tanto, si queremos que los módulos se puedan invocar entre ellos algo de acoplamiento necesitamos aunque sea poco (acoplamiento normal = acoplamiento por paso de mensajes de llamada)",
+   "Cuando dos módulos no se comunican entre sí de ninguna manera, ni comparten ningún elemento y ni siquiera se conocen entre sí (uno no sabe que existe el otro), por lo tanto, si queremos que los módulos se puedan invocar entre ellos algo de acoplamiento necesitamos aunque sea poco (acoplamiento por contenido = acoplamiento por paso de mensajes de llamada)"
+  ],
+  "o": [
+   "¿Cuál es el único caso en que el acoplamiento entre dos módulos es cero?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tipos de cohesión y acoplamiento en desarrollo de software"
+  ],
+  "id": "tipos-cohesion-acoplamiento-desarrollo-software-008"
+ }
+]

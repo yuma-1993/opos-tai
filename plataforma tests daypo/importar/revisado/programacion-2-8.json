@@ -1,0 +1,351 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sentencia",
+   "instrucción",
+   "orden",
+   "factorización",
+   "renderización",
+   "declaración",
+   "statement"
+  ],
+  "o": [
+   "Las distintas líneas que contiene un programa que hacen cosas, por ejemplo:\n\nSystem.out.println(\"holaaaaaaaaaaaaaaaaaaa\");\n\nmiVehiculo.cambiarUnaRueda();\n\nse les puede llamar \"comandos\", pero en general reciben cinco nombres..."
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   0,
+   0
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "equipo informático",
+   "equipo",
+   "dibujo",
+   "carretera"
+  ],
+  "o": [
+   "Si tenemos un hardware con un software para ejecutar programas le podemos llamar... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "PC (Personal Computer)",
+   "Teléfono móvil",
+   "Tableta",
+   "Impresora",
+   "Escultura de madera"
+  ],
+  "o": [
+   "Dime ejemplos de equipos informáticos..."
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "firmware → Es un tipo especial de software que está grabado directamente en memoria no volátil (ROM, EEPROM, Flash) de un dispositivo [NO SE ALMACENA EN RAM PORQUE SE IRÍA AL APAGAR EL EQUIPO]",
+   "firmware → Es un tipo especial de software que posee vocación de permanencia",
+   "firmware → Se ejecuta en un nivel muy cercano al hardware (casi pegado a los circuitos electrónicos) y sirve para controlar funciones básicas del dispositivo (arranque, comunicación con periféricos, manejo de sensores, etc.)",
+   "firmware → Su función es hacer de puente entre el hardware y el software de más alto nivel (como el sistema operativo o aplicaciones)",
+   "firmware → BIOS/UEFI de un PC, el firmware de un router o el microcódigo de un disco duro",
+   "firmware → Un videojuego",
+   "firmware → Cuando quitas la corriente eléctrica el proceso se va porque estaba en memoria volátil RAM",
+   "firmware → Son programas que se ejecutan en un entorno de más alto nivel, normalmente sobre un sistema operativo",
+   "firmware → Puede instalarse, actualizarse o desinstalarse de manera relativamente simple por el usuario",
+   "software típico no acoplado al hardware, el que cargas tú → Es un tipo especial de software que está grabado directamente en memoria no volátil (ROM, EEPROM, Flash) de un dispositivo [NO SE ALMACENA EN RAM PORQUE SE IRÍA AL APAGAR EL EQUIPO]",
+   "software típico no acoplado al hardware, el que cargas tú → Es un tipo especial de software que posee vocación de permanencia",
+   "software típico no acoplado al hardware, el que cargas tú → Se ejecuta en un nivel muy cercano al hardware (casi pegado a los circuitos electrónicos) y sirve para controlar funciones básicas del dispositivo (arranque, comunicación con periféricos, manejo de sensores, etc.)",
+   "software típico no acoplado al hardware, el que cargas tú → Su función es hacer de puente entre el hardware y el software de más alto nivel (como el sistema operativo o aplicaciones)",
+   "software típico no acoplado al hardware, el que cargas tú → BIOS/UEFI de un PC, el firmware de un router o el microcódigo de un disco duro",
+   "software típico no acoplado al hardware, el que cargas tú → Un videojuego",
+   "software típico no acoplado al hardware, el que cargas tú → Cuando quitas la corriente eléctrica el proceso se va porque estaba en memoria volátil RAM",
+   "software típico no acoplado al hardware, el que cargas tú → Son programas que se ejecutan en un entorno de más alto nivel, normalmente sobre un sistema operativo",
+   "software típico no acoplado al hardware, el que cargas tú → Puede instalarse, actualizarse o desinstalarse de manera relativamente simple por el usuario"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "programa",
+   "proceso"
+  ],
+  "o": [
+   "Cuando el software está en un disco duro (HDD = Hard Disk Drive) o una unidad de estado sólido (SSD = Solid State Drive), esperando a pasar a RAM para ejecutarse se llama...",
+   "Cuando el programa se carga desde memoria secundaria (HDD, SSD) a memoria principal (RAM) ahora se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hard Disk Drive",
+   "Solid State Drive",
+   "Hard Disk Dump",
+   "Solid State Disk"
+  ],
+  "o": [
+   "HDD",
+   "SSD"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Son las tecnologías que controlan el hardware de tu ordenador cuando arrancas dicho ordenador",
+   "Son videojuegos"
+  ],
+  "o": [
+   "¿Qué es ese programa al arrancar llamado BIOS (más antiguo) o UEFI (más moderno) que me permite configurar el computador?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no",
+   "sí"
+  ],
+  "o": [
+   "Cuando ejecutas BIOS o UEFI, ¿está ya el sistema operativo cargado?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Basic Input Output System",
+   "Unified Extensible Firmware Interface",
+   "Basic Input Output Streaming",
+   "Unified Extensible Field Interface"
+  ],
+  "o": [
+   "BIOS",
+   "UEFI"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Permite iniciar los componentes de hardware y lanzar el sistema operativo de un ordenador cuando lo encendemos. También carga las funciones de gestión de energía y temperatura del ordenador. Es configurable, podemos tocar ahí y cambiar parámetros",
+   "Permite iniciar los componentes de hardware y lanzar el sistema operativo de un ordenador cuando lo encendemos. También carga las funciones de gestión de energía y temperatura del ordenador. No es configurable, no podemos tocar ahí y cambiar parámetros"
+  ],
+  "o": [
+   "BIOS y/o UEFI"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "software de base",
+   "software de Rambo"
+  ],
+  "o": [
+   "Sinónimo de sistema operativo"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Windows Server Update Services",
+   "Windows Signal Update Services",
+   "Windows Server Update Sandbox"
+  ],
+  "o": [
+   "¿Qué es WSUS?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un rol de servidor de Microsoft que permite a los administradores de sistemas gestionar y distribuir actualizaciones de productos Microsoft (Windows, Office) de forma centralizada en una red, controlando qué se instala, cuándo y asegurando la seguridad de los sistemas",
+   "Es un software que permite crear, gestionar y administrar bases de datos, actuando como una interfaz entre los usuarios/aplicaciones y los datos para almacenar, modificar, consultar y proteger la información de forma organizada y eficiente, facilitando el acceso simultáneo y la seguridad."
+  ],
+  "o": [
+   "¿Para qué sirve WSUS?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Secure Boot",
+   "secure Rambo",
+   "secure windows"
+  ],
+  "o": [
+   "¿Cómo se llama la polémica funcionalidad de UEFI que es un arranque seguro que empezó a utilizarse en Windows 8 que evita que la instalación de un sistema operativo arranque si no está firmada?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "programacion 2"
+  ],
+  "id": "programacion-2-8-014"
+ }
+]

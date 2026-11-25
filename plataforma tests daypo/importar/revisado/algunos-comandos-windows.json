@@ -1,0 +1,167 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "mstsc.exe",
+   "mtssc.exe",
+   "mcsts.exe",
+   "msstc.exe"
+  ],
+  "o": [
+   "Si usted quiere acceder vía comando a escritorio remoto en windows usaría:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "MicroSoft Terminal Server Client.exe = mstsc.exe",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "lusrmgr.msc",
+   "netplwiz.exe",
+   "lursmgr.msc",
+   "lursmgra.msc",
+   "netplcwiz.exe",
+   "netdlwiz.exe",
+   "magnify.exe",
+   "giant.exe"
+  ],
+  "o": [
+   "Si usted quiere acceder a usuarios y grupos locales",
+   "cuenta de usuario",
+   "lupa de windows"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   2,
+   -1
+  ],
+  "e": "Local USeR Management GRoup.msc = lusrmgr.msc\n\nNET PLaces WIZard.exe = netplwiz.exe",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "%WINDIR%\\SYSTEM32\\RESTORE\\RSTRUI.EXE",
+   "%WINDIR%\\SYSTEM32\\RESTORE\\RSGTRUI.EXE",
+   "%WINDIR%\\SYSTEM32\\RESTORE\\RSDRUI.EXE",
+   "%WINDIR%\\SYSTEM32\\RESTORE\\RSTAUI.EXE"
+  ],
+  "o": [
+   "Abre la herramienta de restauración del sistema"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "ReSToRe User Interface = RSTRUI.EXE",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CONTROL NETCONNECTIONS",
+   "FIREWALL.CPL",
+   "FIREWALL.EXE",
+   "NCPA.CPL",
+   "CONTROL CONNECTIONS",
+   "CONTROL NETWORKCONNECTIONS"
+  ],
+  "o": [
+   "Muestra las conexiones de red",
+   "Abre el firewall de Windows"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "CPL = Control PaneL",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "telnet ip puerto",
+   "telnet ip:puerto"
+  ],
+  "o": [
+   "Dígame la sintaxis correcta de telnet"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "«telnet ip:puerto» es una burrada en una shell (intérprete de comandos)",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "telnet ip puerto",
+   "telnet 127.0.0.1:puerto",
+   "telnet localhost:puerto",
+   "telnet 0.0.0.0 puerto",
+   "telnet 127.0.0.1 puerto",
+   "telnet localhost puerto"
+  ],
+  "o": [
+   "Indica cosas que se puedan hacer"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   0,
+   0
+  ],
+  "e": "«telnet ip:puerto» es una burrada en una shell (intérprete de comandos)",
+  "f": [
+   "algunos comandos windows"
+  ],
+  "id": "algunos-comandos-windows-006"
+ }
+]

@@ -1,0 +1,542 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Simple Mail Transfer Protocol",
+   "Simple Mail Transmission Protocol",
+   "Simple Mail Transfer Printing"
+  ],
+  "o": [
+   "SMTP"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "comunicación asíncrona",
+   "comunicación síncrona (también puede ser asíncrona)"
+  ],
+  "o": [
+   "Correo electrónico",
+   "Chat"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Envías una petición para que sea contestada y esperas la respuesta para continuar (te quedas bloqueado esperando a que te contesten y no haces otra cosa mientras esperas). Ejemplo: una llamada telefónica, en la que ambos participan en ese momento",
+   "Envías una petición o mensaje y puedes continuar sin esperar la respuesta que llegará después, si corresponde (no te quedas bloqueado esperando la respuesta, sigues a tu rollo mientras te responden). Ejemplo: un correo electrónico."
+  ],
+  "o": [
+   "comunicación síncrona",
+   "comunicación asíncrona"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una petición síncrona que tarda 200 segundos sigue siendo síncrona, aunque no sea inmediata. Y un sensor puede enviar avisos asíncronos que se procesan en milisegundos, cumpliendo requisitos de tiempo real\n\nAdemás, tiempo real no significa simplemente “muy rápido”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta ya no vale para nada",
+   "Una petición síncrona debe ser muy rápida\n\nAdemás, tiempo real no significa simplemente “muy rápido”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta ya no vale para nada",
+   "Una petición síncrona que tarda 200 segundos sigue siendo síncrona, aunque no sea inmediata. Y un sensor puede enviar avisos asíncronos que se procesan en milisegundos, cumpliendo requisitos de tiempo real\n\nAdemás, tiempo real no significa simplemente “muy lento”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta todavía sirve"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Comunicación síncrona/asíncrona: cómo se coordina la comunicación; si se espera la respuesta para continuar (o se continúa haciendo otra cosa mientras se espera la respuesta)\n\ncomunicación en tiempo real: se refiere a si llega dentro del plazo necesario para que sea útil",
+   "Comunicación síncrona/asíncrona: se refiere a si llega dentro del plazo necesario para que sea útil\n\ncomunicación en tiempo real: cómo se coordina la comunicación; si se espera la respuesta para continuar (o se continúa haciendo otra cosa mientras se espera la respuesta)"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hypertext Transfer Protocol",
+   "Hypertext Transmission Protocol",
+   "Simple Mail Transfer Protocol",
+   "Simple Mail Transmission Protocol",
+   "Transmission Control Protocol",
+   "File Transfer Protocol",
+   "File Transport Protocol",
+   "Real-time Transport Protocol",
+   "Real-time Transfer Protocol",
+   "Transfer Control Protocol"
+  ],
+  "o": [
+   "HTTP",
+   "SMTP",
+   "TCP",
+   "FTP",
+   "RTP"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   3,
+   -1,
+   4,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El correo electrónico -también llamado simplemente correo- (en inglés: electronic mail, normalmente abreviado e-mail o email) es un servicio de red que permite a los usuarios enviar y recibir mensajes mediante redes de comunicación electrónica",
+   "El correo electrónico -también llamado simplemente correo- (en inglés: electronic mail, normalmente abreviado e-mail o email) es un servicio de red que permite exclusivamente a los robots software -bots- enviar y recibir mensajes mediante redes de comunicación electrónica"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Muchas veces los usuarios de correo electrónico o de otras aplicaciones no son humanos, son robots software, bots software y todo tipo de agentes automáticos",
+   "Muchas veces los usuarios de correo electrónico o de otras aplicaciones no son humanos, son robots software, bots software pero no todo tipo de agentes automáticos"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No, aparte de los humanos muchísimos usuarios de computación son procesos automáticos (lo que llamamos \"máquinas\")",
+   "Sí"
+  ],
+  "o": [
+   "¿Un usuario de correo electrónico (tanto el que envía como el que recibe) siempre es un humano? Es más, ¿los usuarios de los sistemas computacionales siempre son humanos?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Mail Transfer Agent",
+   "Mail Transformer Agent",
+   "Main Transfer Agent"
+  ],
+  "o": [
+   "MTA"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Mail User Agent",
+   "Mail Unseen Agent",
+   "Mail User Algorithm"
+  ],
+  "o": [
+   "MUA"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Mail Delivery Agent",
+   "Mail Access Agent",
+   "Mail Denying Agent",
+   "Mail Actual Agent",
+   "Mail Transfer Agent",
+   "Mail User Agent",
+   "Mail Submission Agent",
+   "Mail String Agent"
+  ],
+  "o": [
+   "MDA",
+   "MAA",
+   "MTA",
+   "MUA",
+   "MSA"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1,
+   2,
+   3,
+   4,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Vamos a suponer que enviamos un correo electrónico a otro dominio y posiblemente otra red. Cuando un usuario envía un correo electrónico a otro dominio, su MUA —Mail User Agent—, como Thunderbird u Outlook, lo entrega mediante SMTP al MSA —Mail Submission Agent— del servidor de origen. El MSA comprueba que el usuario está autorizado a enviar y pasa el mensaje al MTA —Mail Transfer Agent— para su transporte.\n\nComo el destinatario pertenece a otro dominio, el MTA de origen transmite el correo por Internet mediante SMTP al MTA de destino.\n\nEl MTA de destino se lo da al MDA —Mail Delivery Agent— para que lo guarde en el sistema de ficheros del destino o en el mecanismo de almacenamiento que utilice el servidor.\n\nFinalmente, el MUA del destinatario accede al correo almacenado mediante IMAP o POP3, a través del MAA —Mail Access Agent—. Según el protocolo y la configuración, podrá consultar, descargar o sincronizar los mensajes.",
+   "Vamos a suponer que enviamos un correo electrónico a otro dominio y posiblemente otra red. Cuando un usuario envía un correo electrónico a otro dominio, su MUA —Mail User Agent—, como Thunderbird u Outlook, lo entrega mediante SMTP al MSA —Mail Submission Agent— del servidor de origen. El MSA comprueba que el usuario está autorizado a enviar y pasa el mensaje al MTA —Mail Transfer Agent— para su transporte.\n\nComo el destinatario pertenece a otro dominio, el MTA de origen transmite el correo por Internet mediante SMTP al MTA de destino.\n\nEl MTA de destino se lo da al MAA —Mail Delivery Agent— para que lo guarde en el sistema de ficheros del destino o en el mecanismo de almacenamiento que utilice el servidor.\n\nFinalmente, el MUA del destinatario accede al correo almacenado mediante IMAP o POP3, a través del MAA —Mail Access Agent—. Según el protocolo y la configuración, podrá consultar, descargar o sincronizar los mensajes."
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cuando almacenamos un correo electrónico en el sistema de ficheros del servidor lo almacena/escribe el MDA y lo lee (para llevarlo al MUA) el MAA",
+   "Cuando almacenamos un correo electrónico en el sistema de ficheros del servidor lo almacena/escribe el MAA y lo lee (para llevarlo al MUA) el MDA"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "MDA escribe correos en el almacenamiento\n\nMAA lee correos del almacenamiento (para llevarlos al MUA)",
+   "MAA escribe correos en el almacenamiento\n\nMDA lee correos del almacenamiento (para llevarlos al MUA)"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Para poder enviar o recibir mensajes de un correo electrónico es necesario disponer de una cuenta de correo. Dicha cuenta es un buzón virtual identificado por una dirección de correo electrónico algo@algo.net",
+   "Para poder enviar o recibir mensajes de un correo electrónico no es necesario disponer de una cuenta de correo. Dicha cuenta es un buzón virtual identificado por una dirección de correo electrónico algo@algo.net"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Mail Transfer Agent",
+   "Mail Delivery Agent",
+   "Mail Access Agent",
+   "Mail User Agent",
+   "Un sistema de ficheros en almacenamiento secundario (HDD = Hard Disk Drive, SSD = Solid State Drive, etc.)",
+   "un notepad",
+   "Mail Submission Agent",
+   "Mail Stream Agent",
+   "Mail Unity Agent",
+   "una impresora"
+  ],
+  "o": [
+   "MTA",
+   "MDA",
+   "MAA",
+   "MUA",
+   "¿Qué hace falta además para guardar los correos?",
+   "MSA"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   5,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "web user agent (o simplemente \"user agent\")",
+   "circuito electrónico",
+   "printer agent (agente de impresión)"
+  ],
+  "o": [
+   "Es una aplicación de software que actúa en nombre de un usuario para acceder a recursos web. Los ejemplos más comunes son los navegadores web (como Google Chrome, Mozilla Firefox, Safari y Microsoft Edge)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sendmail, postfix, qmail, exim, cyrus, courier, zimbra",
+   "procmail, maildrop, dovecot (local delivery agent)",
+   "dovecot (imap/pop3 server), uw, qpopper",
+   "evolution, kmail, thunderbird, outlook, apple mail, sylpheed o incluso squirrelmail (los webmails, también gmail etc)",
+   "postfix, exim, sendmail, openSMTPD (muchas veces estas soluciones coinciden con las de MTA, porque es software que realiza varias funciones)"
+  ],
+  "o": [
+   "MTA",
+   "MDA",
+   "MAA",
+   "MUA",
+   "MSA"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "e": "cyrus y courier implementan también sus propios MDA\n\ncyrus y courier implementan también sus propios MAA",
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SMTP",
+   "IMAP",
+   "POP3"
+  ],
+  "o": [
+   "Generalmente, para enviar correos electrónicos usamos el protocolo",
+   "Para cargar los correos electrónicos en la bandeja de entrada con el MAA usamos los protocolos (hay dos correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "e": "Lo que hemos explicado es la arquitectura y componentes de SMTP, aparte está el protocolo SMTP que es lo que preguntamos aquí",
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "browser/hojeador [de páginas web]",
+   "navegador web",
+   "el programa con el que navegas en internet",
+   "servidor dns",
+   "módulo ARP"
+  ],
+  "o": [
+   "Si decimos \"user agent\" a secas nos referimos a un concepto que se puede decir con 3 sinónimos"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SMTP",
+   "POP",
+   "IMAP"
+  ],
+  "o": [
+   "Enviar correo",
+   "Recibir correo (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "networking 3"
+  ],
+  "id": "networking-3-022"
+ }
+]

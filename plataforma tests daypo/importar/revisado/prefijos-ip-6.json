@@ -1,0 +1,503 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "IP-6: Tipos de direcciones:",
+  "d": [
+   "Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)",
+   "ausencia de dirección = dirección indefinida (de momento) = todavía no tengo una ip-6 pero quiero tenerla",
+   "loopback"
+  ],
+  "o": [
+   "::/0",
+   "::/128",
+   "::1/128"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "e": "::/128 es todo ceros\n\nLas direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10",
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "IP-6: Tipos de direcciones:",
+  "d": [
+   "la cuarta versión de ip",
+   "la sexta versión de ip"
+  ],
+  "o": [
+   "Cuando este test diga ip-4 se refiere a...",
+   "Cuando este test diga ip-6 se refiere a..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no",
+   "sí"
+  ],
+  "o": [
+   "¿IP-4 e IP-6 son interoperables?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "FTP",
+   "NTP",
+   "HTTPS"
+  ],
+  "o": [
+   "La mayoría de los protocolos de transporte -y aplicación- necesitan pocos o ningún cambio para operar sobre IPv6; las excepciones son los protocolos de aplicación que integran direcciones de capa de red, como... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Protocol Data Unit (Unidad de Datos del Protocolo)",
+   "Printing Data Unit (Unidad de Datos de la Impresión)"
+  ],
+  "o": [
+   "PDU"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bit",
+   "trama (frame)",
+   "paquete (datagrama)",
+   "segmento"
+  ],
+  "o": [
+   "PDU (Unidad de Datos del Protocolo de la capa 1 física)",
+   "PDU (Unidad de Datos del Protocolo de la capa 2 enlace de datos)",
+   "PDU (Unidad de Datos del Protocolo de la capa 3 de la capa de red)",
+   "PDU (Unidad de Datos del Protocolo de la capa 4 de la capa de transporte)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "IP-6:",
+  "d": [
+   "toda la red 127.x.x.x menos la dirección de la red 127.0.0.0, y la dirección del broadcast difusión 127.255.255.255; 2^24 = 16.777.216 - 2 = 16.777.214 direcciones de loopback (el loopback no es una dirección, son todas las direcciones que en otras redes se asignarían a hosts de la red tipo A 127.x.x.x)",
+   "hay una sola ip de 127 ceros y un uno",
+   "toda la red 127.x.x.x, 2^24 = 16.777.216 direcciones de loopback (el loopback no es una dirección, son todas las direcciones que en otras redes serían direcciones de la red tipo A 127.x.x.x)"
+  ],
+  "o": [
+   "¿Cuántas direcciones de loopback hay en ip-4?",
+   "¿Cuántas direcciones de loopback hay en ip-6?"
+  ],
+  "m": [
+   0,
+   1,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "IP-6:",
+  "d": [
+   "210.3.2.0, 210.3.2.1, 210.3.2.2, ..... , 210.3.2.255 (en total 256 direcciones)",
+   "210.3.2.1, 210.3.2.2, ..... , 210.3.2.254 (en total 254 direcciones)"
+  ],
+  "o": [
+   "Imagínate que digo en ip-4 que tienes la dirección de red 210.3.2.0, y te pregunto: ¿cuántas direcciones tiene esa red?",
+   "Imagínate que digo en ip-4 que tienes la dirección de red 210.3.2.0, y te pregunto: ¿cuántas direcciones son asignables a hosts?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "dirección indefinida = ausencia de dirección = todavía no tengo una ip-6",
+   "Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)"
+  ],
+  "o": [
+   "::/128 es la..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ping 127.0.0.1",
+   "ping ::1",
+   "ping localhost"
+  ],
+  "o": [
+   "Hazme un ping a tu propio ordenador con ip-4",
+   "Hazme un ping a tu propio ordenador con ip-6 (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "paquete (de red)",
+   "datagrama (por lo menos para tcp)"
+  ],
+  "o": [
+   "La PDU de la capa de red según OSI se llama...",
+   "La PDU de la capa internet según la pila de protocolos TCP/IP se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "F000:0000:0000:0000:0000:0000:0000:F000",
+   "F000:0000:0000:0000:0000:0000:F000"
+  ],
+  "o": [
+   "F000::F000 corresponde a:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no",
+   "sí"
+  ],
+  "o": [
+   "Cuando usamos la simplificación del \"::\", ¿se puede usar más de una vez?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Da lugar a ambigüedad porque se corresponde con dos ips:\n\nFF00:0000:0000:BCAA:AAFB:CCAD:0000:FF00\n\nFF00:0000:BCAA:AAFB:CCAD:0000:0000:FF00",
+   "Es perfectamente válido"
+  ],
+  "o": [
+   "¿Lo siguiente es correcto o no?\n\nFF00::BCAA:AAFB:CCAD::FF00"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es correcto, y ya se pondrán los dos ceros hexadecimales por la izquierda cuando hagan falta",
+   "No es correcto"
+  ],
+  "o": [
+   ":00DA: se puede simplificar como :DA:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "IP-6: Tipos de direcciones:",
+  "d": [
+   "ruta por defecto: Cualquier tráfico de red que no coincida con rutas más específicas debe enviarse a través de esta ruta, son 128 ceros pero no tengo en cuenta ninguno (cualquier dirección, cualquier destino, cualquier ip)",
+   "ausencia de dirección, unspecified address o dirección no especificada: son 128 ceros y tengo en cuenta los 128",
+   "loopback: se refiere a la dirección de tu propio host (pc) son 127 ceros y un 1, y se tienen en cuenta todos",
+   "IPv4 compatible (no se usa)",
+   "IPv4 mapeada",
+   "link-local, enlace local interno privado: son como las direcciones privadas no enrutables por internet de ipv4 (192.168.....) [solo válida para el segmento local o una vlan, estas direcciones no pueden salir a internet]",
+   "site local (ips privadas para organizaciones, obsoletas)",
+   "dirección local única a nivel de organización de red interna [ula = unique local address] [estas se usan en vez de las site local, además al contrario que las link-local garantizan su unicidad a nivel global entre varias redes distintas; podrías tener ULA's iguales en dos redes corporativas distintas, pero esto no es recomendable]",
+   "multicast (en ipv6 no hay broadcast: enviar a todas las estaciones, sino multicast: enviar a muchas (que incluso podrían ser todas))",
+   "inicio de las direcciones globales unicast (son como las ip's públicas unicast de ipv4)"
+  ],
+  "o": [
+   "::/0",
+   "::/128",
+   "::1/128",
+   "::1.2.3.4/96",
+   "::FFFF:1.2.3.4/96",
+   "FE80::/10",
+   "FEC0::/10",
+   "FC00::/7",
+   "FF00::/8",
+   "2000::/3"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "e": "El rango 2000::/3 cubre desde 2000:: hasta 3FFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF y contiene direcciones IPv6 públicas y enrutables en Internet.\n\n::/128 es todo ceros\n\nLas direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10",
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "IP-6: Tipos de direcciones:",
+  "d": [
+   "Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)",
+   "ausencia de dirección",
+   "loopback",
+   "IPv4 compatible (no se usa o se usa muy poco)",
+   "IPv4 mapeada",
+   "link-local (solo válida en un segmento local, enlace local interno privado)",
+   "site local (para la organización local DEPRECATED)",
+   "dirección local única [ula = unique local address] (para la organización local ESTAS SÍ QUE SE USAN)",
+   "multicast",
+   "inicio de las direcciones globales unicast"
+  ],
+  "o": [
+   "::/0",
+   "::/128",
+   "::1/128",
+   "::1.2.3.4/96",
+   "::FFFF:1.2.3.4/96",
+   "FE80::/10",
+   "FEC0::/10",
+   "FC00::/7",
+   "FF00::/8",
+   "2000::/3"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "e": "El rango 2000::/3 cubre desde 2000:: hasta 3FFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF y contiene direcciones IPv6 públicas y enrutables en Internet.\n\n::/128 es todo ceros\n\nLas direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10",
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "FF01::1",
+   "FF02::1",
+   "FF02::2",
+   "FF02::FB"
+  ],
+  "o": [
+   "simulación de broadcast en ipv6 (reenviar el paquete por todas mis tarjetas de red locales, por todas mis interfaces) --> Un paquete dirigido a esta dirección se envía a todas las interfaces del host",
+   "simulación de broadcast en ipv6 (all nodes = multicast a todos los hosts) --> Un paquete dirigido a esta dirección se envía a todos los hosts del enlace local, pero no se reexpide a otras subredes locales a través de los routers internos",
+   "all routers: envía tráfico a todos los routers locales, útil para configuración automática y descubrimiento de routers",
+   "all DNS Servers: envía consultas DNS a todos los servidores DNS disponibles en la red local"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2001:DB8::/32",
+   "FC00::/7",
+   "::FFFF:192.168.1.1",
+   "2002:WWXX:YYZZ::/48",
+   "64:FF9B::WWXX:YYZZ/96 (WW, XX, YY y ZZ son los bytes de la ipv4)",
+   "2002:WWXX:YYZZ::/36",
+   "64:FF9B::WWXX:YYZZ/104 (WW, XX, YY y ZZ son los bytes de la ipv4)",
+   "2003:WWXX:YYZZ::/48",
+   "64:FFCB::WWXX:YYZZ/96 (WW, XX, YY y ZZ son los bytes de la ipv4)"
+  ],
+  "o": [
+   "¿Cuál de las siguientes direcciones IPv6 hace referencia a un túnel IPv6 sobre IPv4 utilizando el mecanismo de 6to4?",
+   "¿Cuál de las siguientes direcciones IPv6 hace referencia NAT64?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0,
+   1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "WWXX:YYZZ\n\nWW: primer octeto ipv4\n\nXX: segundo octeto ipv4\n\nYY: tercer octeto de ipv4\n\nZZ: cuarto octeto de ipv4",
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "IP-6 no implementa direcciones broadcast. El mismo efecto puede lograrse enviando un paquete al grupo de multicast de enlace-local todos los nodos (all-nodes) FF02::1. Sin embargo, no se recomienda el uso del grupo all-nodes, y la mayoría de protocolos IPv6 usa un grupo multicast de enlace-local exclusivo y específico de los interesados que sean en lugar de molestar a todas las interfaces de la red",
+   "IP-6 implementa direcciones broadcast",
+   "IP-6 no implementa direcciones broadcast. El mismo efecto puede lograrse enviando un paquete al grupo de multicast de enlace-local todos los nodos (all-nodes) FF02::1. Se recomienda totalmente el uso abusivo del grupo all-nodes"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Pero… NO se recomienda abusar de FF02::1\n\nno se recomienda el uso del grupo all-nodes\n\nPorque:\n\nMolesta a todos los equipos.\n\nConsume CPU y energía.\n\nVa contra el diseño eficiente de IPv6.\n\nIPv6 intenta que solo los nodos interesados procesen los paquetes\n\nHazte un multicast reducido con los nodos interesados",
+  "f": [
+   "prefijos ip-6"
+  ],
+  "id": "prefijos-ip-6-020"
+ }
+]

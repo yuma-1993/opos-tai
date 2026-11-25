@@ -1,0 +1,471 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "EUDCEDIT",
+   "EDUCEDIT",
+   "ECUDEDIT",
+   "EDCUEDIT"
+  ],
+  "o": [
+   "Muestra en pantalla el editor de caracteres privados de Windows, ahí podrás crear y editar tus propios caracteres customizados (personalizados)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-001"
+ },
+ {
+  "n": 2,
+  "t": "w",
+  "q": "Muestra en pantalla el editor de caracteres privados de Windows, ahí podrás crear y editar tus propios caracteres customizados (personalizados)",
+  "a": [
+   "EUDCEDIT"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-002"
+ },
+ {
+  "n": 3,
+  "t": "w",
+  "q": "En EUDCEDIT, EUDC significa en inglés...",
+  "a": [
+   "End User Defined Characters"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DIALER",
+   "MAGNIFY",
+   "TABTIP",
+   "OSK",
+   "WMPLAYER",
+   "WNPLAYER",
+   "CALC",
+   "SNIPPINGTOOL",
+   "NOTEPAD",
+   "MSPAINT"
+  ],
+  "o": [
+   "Marcador de teléfono de Windows",
+   "Lupa de Windows",
+   "Panel de escritura de Windows",
+   "Teclado en pantalla",
+   "Ejecutará Windows Media Player",
+   "Calculadora de Windows",
+   "Se abrirá la herramienta de captura de pantallas y recortes de Windows",
+   "Bloc de notas",
+   "Paint"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   5,
+   6,
+   7,
+   8
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "Teclado en pantalla",
+  "a": [
+   "OSK"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-005"
+ },
+ {
+  "n": 6,
+  "t": "w",
+  "q": "Significado de OSK en inglés",
+  "a": [
+   "On Screen Keyboard"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "Panel de escritura de Windows",
+  "a": [
+   "TabTip"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Significado de TabTip en inglés",
+  "a": [
+   "Tablet Text Input Panel"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "OSK",
+   "Teclado en pantalla",
+   "TabTip",
+   "Panel de escritura de Windows"
+  ],
+  "o": [
+   "Es un teclado virtual más básico y estático. Proporciona un teclado completo en pantalla que imita un teclado físico estándar. Es accesible desde la sección de Accesibilidad de Windows y se puede usar en cualquier versión de Windows",
+   "Es más avanzado y dinámico, diseñado específicamente para dispositivos Tablet PC. Ofrece no solo un teclado en pantalla, sino también funcionalidades para reconocimiento de escritura a mano y entrada de voz. Se adapta mejor a la interacción con un lápiz óptico y puede convertir la escritura a mano alzada en texto tipográfico"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "OSK",
+   "Teclado en pantalla",
+   "TabTip",
+   "Panel de escritura de Windows"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CHARMAP",
+   "WAB",
+   "IEXPLORE",
+   "EXPLORER"
+  ],
+  "o": [
+   "Se abrirá el mapa de caracteres de Windows",
+   "Muestra los contactos de Windows",
+   "Abrirá el navegador Internet Explorer de Windows",
+   "Activa el explorador de archivos de Windows"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "WAB abre los contactos de Windows y significa:",
+  "a": [
+   "Windows Address Book"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-012"
+ },
+ {
+  "n": 13,
+  "t": "w",
+  "q": "Muestra la versión de Windows",
+  "a": [
+   "winver"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-013"
+ },
+ {
+  "n": 14,
+  "t": "w",
+  "q": "Abre el WordPad",
+  "a": [
+   "write"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "appwiz.cpl",
+   "timedate.cpl",
+   "hdwwiz.cpl",
+   "desk.cpl",
+   "firewall.cpl",
+   "applicationwiz.cpl",
+   "time_date.cpl",
+   "hardwarewizard.cpl",
+   "monitor.cpl",
+   "launcherfirewall.cpl"
+  ],
+  "o": [
+   "Programas y características (lo que se llamaba en versiones previas de Windows agregar y quitar programas)",
+   "Configuración de fecha y hora",
+   "Administrador de dispositivos (administrador de hardware)",
+   "Configuración del monitor o monitores",
+   "Abre la interfaz (la ventana) del firewall de Windows"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "appwiz.cpl = applications wizard control panel\n\nhdw = hardware\n\ndesk.cpl se refiere al escritorio el desktop que se presenta en el monitor, lo de monitor se usa para monitorización de procesos, no va aquí",
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-015"
+ },
+ {
+  "n": 16,
+  "t": "w",
+  "q": "Programas y características (lo que se llamaba en versiones previas de Windows agregar y quitar programas)",
+  "a": [
+   "appwiz.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-016"
+ },
+ {
+  "n": 17,
+  "t": "w",
+  "q": "Configuración de fecha y hora",
+  "a": [
+   "timedate.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-017"
+ },
+ {
+  "n": 18,
+  "t": "w",
+  "q": "Administrador de dispositivos (administrador de hardware)",
+  "a": [
+   "hdwwiz.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-018"
+ },
+ {
+  "n": 19,
+  "t": "w",
+  "q": "Configuración del monitor o monitores",
+  "a": [
+   "desk.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-019"
+ },
+ {
+  "n": 20,
+  "t": "w",
+  "q": "Cortana va a ser sustituida como asistente de Windows por...",
+  "a": [
+   "Copilot"
+  ],
+  "e": "Microsoft Copilot es una evolución en la integración de IA en entornos de programación, utilizando modelos de lenguaje similares a ChatGPT",
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-020"
+ },
+ {
+  "n": 21,
+  "t": "w",
+  "q": "Abre la interfaz (la ventana) del firewall de Windows",
+  "a": [
+   "firewall.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-021"
+ },
+ {
+  "n": 22,
+  "t": "w",
+  "q": "Opciones de Internet",
+  "a": [
+   "inetcpl.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "inetcpl.cpl",
+   "joy.cpl",
+   "control keyboard",
+   "main.cpl",
+   "control input.dll",
+   "internetcpl.cpl",
+   "game.cpl",
+   "alt keyboard",
+   "java.cpl",
+   "languaje.cpl"
+  ],
+  "o": [
+   "Opciones de Internet",
+   "Manejo de los dispositivos de juego instalados en el sistema operativo",
+   "Abrir apartado del panel de control para el teclado",
+   "Abrir apartado del panel de control para el ratón",
+   "Abre el panel de control de Idioma. Añade, elimina o cambia las preferencias de idioma"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-023"
+ },
+ {
+  "n": 24,
+  "t": "w",
+  "q": "Manejo de los dispositivos de juego instalados en el sistema operativo",
+  "a": [
+   "joy.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-024"
+ },
+ {
+  "n": 25,
+  "t": "w",
+  "q": "Abrir apartado del panel de control para el teclado",
+  "a": [
+   "control keyboard"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-025"
+ },
+ {
+  "n": 26,
+  "t": "w",
+  "q": "Abrir apartado del panel de control para el ratón",
+  "a": [
+   "main.cpl"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-026"
+ },
+ {
+  "n": 27,
+  "t": "w",
+  "q": "Abre el panel de control de idioma. Añade, elimina o cambia las preferencias de idioma",
+  "a": [
+   "control input.dll"
+  ],
+  "f": [
+   "comandos windows 2"
+  ],
+  "id": "comandos-windows-2-1-027"
+ }
+]

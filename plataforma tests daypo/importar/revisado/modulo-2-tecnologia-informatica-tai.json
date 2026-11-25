@@ -1,0 +1,466 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no se pierde el contenido de este tipo de memoria al quitar la corriente",
+   "generalmente se pierde el contenido de este tipo de memoria al quitar la corriente (salvo en el caso de la ROM)"
+  ],
+  "o": [
+   "memoria secundaria",
+   "memoria primaria/principal"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "Es de público conocimiento que las memorias principales son la RAM y la ROM"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "almacena programas y datos de forma estática (no se están ejecutando)",
+   "almacena programas y datos de forma dinámica (y se están ejecutando y a los programas ahora los llama procesos)"
+  ],
+  "o": [
+   "memoria secundaria",
+   "memoria primaria/principal"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "HDD",
+   "pendrive",
+   "tarjeta de memoria SD",
+   "SSD",
+   "RAM",
+   "ROM",
+   "cinta",
+   "disquete (floppy disks)"
+  ],
+  "o": [
+   "memoria secundaria",
+   "memoria primaria/principal"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "e": "Si definimos RAM como una memoria operativa muy cercana al procesador para escribir y leer muy rápidamente, entonces ROM no es memoria principal porque no se puede borrar y escribir de forma trivial, pero vamos a decir que la ROM sí es memoria principal (por lo menos para leer datos e instrucciones en el arranque de un ordenador) porque si no la ROM estaría al mismo nivel que un disco duro o un SSD",
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hard Disk Drive",
+   "Solid State Drive",
+   "Random Access Memory",
+   "Read-Only Memory",
+   "Programmable Read-Only Memory",
+   "Erasable Programmable Read-Only Memory",
+   "Electrically Erasable Programmable Read-Only Memory"
+  ],
+  "o": [
+   "HDD",
+   "SSD",
+   "RAM",
+   "ROM",
+   "PROM",
+   "EPROM",
+   "EEPROM"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "borra el contenido con luz ultravioleta",
+   "borra el contenido con electricidad"
+  ],
+  "o": [
+   "EPROM",
+   "EEPROM"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "La que pone Erasable simplemente (EPROM = Erasable Programmable Read-Only Memory) aunque no lo dice en el acrónimo se borra con luz ultravioleta",
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "es de acceso aleatorio → RAM",
+   "es de acceso aleatorio → ROM",
+   "es de acceso aleatorio → cinta magnética",
+   "es de acceso secuencial → RAM",
+   "es de acceso secuencial → ROM",
+   "es de acceso secuencial → cinta magnética",
+   "es volátil, cuando se pierde la corriente se pierden los bits almacenados para procesos y datos → RAM",
+   "es volátil, cuando se pierde la corriente se pierden los bits almacenados para procesos y datos → ROM",
+   "es volátil, cuando se pierde la corriente se pierden los bits almacenados para procesos y datos → cinta magnética",
+   "no es volátil → RAM",
+   "no es volátil → ROM",
+   "no es volátil → cinta magnética",
+   "permite leer de forma muy simple (no hay que realizar nada especial para leer y es casi inmediato) → RAM",
+   "permite leer de forma muy simple (no hay que realizar nada especial para leer y es casi inmediato) → ROM",
+   "permite leer de forma muy simple (no hay que realizar nada especial para leer y es casi inmediato) → cinta magnética",
+   "permite borrar y escribir de forma muy simple (aunque en algunos casos muy rápidamente y en algunos casos con lentitud) → RAM",
+   "permite borrar y escribir de forma muy simple (aunque en algunos casos muy rápidamente y en algunos casos con lentitud) → ROM",
+   "permite borrar y escribir de forma muy simple (aunque en algunos casos muy rápidamente y en algunos casos con lentitud) → cinta magnética",
+   "para poder borrar y escribir se necesitan procedimientos especiales no triviales, de hecho algunas son imposibles de borrar → RAM",
+   "para poder borrar y escribir se necesitan procedimientos especiales no triviales, de hecho algunas son imposibles de borrar → ROM",
+   "para poder borrar y escribir se necesitan procedimientos especiales no triviales, de hecho algunas son imposibles de borrar → cinta magnética",
+   "tiene lentitud → RAM",
+   "tiene lentitud → ROM",
+   "tiene lentitud → cinta magnética",
+   "tiene rapidez → RAM",
+   "tiene rapidez → ROM",
+   "tiene rapidez → cinta magnética",
+   "en los medios secuenciales se lee de forma muy sencilla pero nos tenemos que posicionar en la ubicación correcta antes de poder empezar a leer → RAM",
+   "en los medios secuenciales se lee de forma muy sencilla pero nos tenemos que posicionar en la ubicación correcta antes de poder empezar a leer → ROM",
+   "en los medios secuenciales se lee de forma muy sencilla pero nos tenemos que posicionar en la ubicación correcta antes de poder empezar a leer → cinta magnética"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "precio más elevado → RAM",
+   "precio más elevado → ROM",
+   "precio más elevado → cinta magnética",
+   "precio más bajo → RAM",
+   "precio más bajo → ROM",
+   "precio más bajo → cinta magnética"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "memoria primaria o principal operativa, los datos e instrucciones de la operación normal de un ordenador se guardan aquí",
+   "memoria primaria o principal en el arranque del ordenador, los datos y las instrucciones de arranque se guardan aquí"
+  ],
+  "o": [
+   "RAM",
+   "ROM"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "International Business Machines Corporation",
+   "Institute of Molecular Biology",
+   "International Banking Management"
+  ],
+  "o": [
+   "IBM"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Virtual Tape Library",
+   "Virtual Trunk Library"
+  ],
+  "o": [
+   "VTL"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una Virtual Tape Library es un sistema de almacenamiento que simula una biblioteca de cintas magnéticas, pero realmente guarda los datos en disco u otro almacenamiento moderno (SSD). Se usa sobre todo para copias de seguridad, porque permite que el software de backup crea que está trabajando con cintas, aunque por debajo sea almacenamiento en disco (o sea, usa los muy consolidados protocolos de cintas magnéticas pero con la velocidad de HDD o SSD)",
+   "Una Virtual Tape Library es un sistema de almacenamiento que simula una biblioteca de cintas magnéticas, pero realmente guarda los datos en disco u otro almacenamiento moderno (SSD). Nunca se usa para copias de seguridad, porque no permite que el software de backup crea que está trabajando con cintas, aunque por debajo sea almacenamiento en disco (o sea, usa los muy consolidados protocolos de cintas magnéticas pero con la velocidad de HDD o SSD)"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Biblioteca Virtual de Cintas",
+   "Biblioteca Virtual de Condensadores"
+  ],
+  "o": [
+   "VTL en castellano..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "Una VTL emula una biblioteca de cintas físicas"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "Una VTL se usa normalmente en entornos de backup"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "Una VTL siempre guarda los datos en cintas físicas reales"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "Una ventaja de una VTL frente a cinta física puede ser una recuperación (y escritura) más rápida"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "El software de backup puede percibir lógicamente una VTL como si fuera una biblioteca de cintas físicas"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Al final la VTL es capa de abstracción virtualizada y los programas \"creen\" que ahí hay cintas físicas",
+  "f": [
+   "test modulo 2 tecnologia informatica tai"
+  ],
+  "id": "modulo-2-tecnologia-informatica-tai-018"
+ }
+]

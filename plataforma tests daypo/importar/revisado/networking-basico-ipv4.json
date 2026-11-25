@@ -1,0 +1,395 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "clase A",
+   "clase B",
+   "clase C",
+   "clase D",
+   "clase E"
+  ],
+  "o": [
+   "0-------.xxxxxxxx.xxxxxxxx.xxxxxxxx 7 bits de red",
+   "10------.--------.xxxxxxxx.xxxxxxxx 14 bits de red",
+   "110-----.--------.--------.xxxxxxxx 21 bits de red",
+   "1110----.--------.--------.--------",
+   "1111----.--------.--------.--------"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "IP: Bits iniciales de cada clase",
+  "d": [
+   "0",
+   "10",
+   "110",
+   "es una clase multicast: 1110",
+   "es una clase experimental: 1111",
+   "1",
+   "11",
+   "111",
+   "es una clase multicast: 1111",
+   "es una clase experimental: 1110"
+  ],
+  "o": [
+   "Clase A",
+   "Clase B",
+   "Clase C",
+   "Clase D",
+   "Clase E"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "IP: Intervalos",
+  "d": [
+   "0.0.0.0 - 127.255.255.255",
+   "128.0.0.0 - 191.255.255.255",
+   "192.0.0.0 - 223.255.255.255",
+   "224.0.0.0 - 239.255.255.255",
+   "240.0.0.0 - 255.255.255.254"
+  ],
+  "o": [
+   "Clase A",
+   "Clase B",
+   "Clase C",
+   "Clase D multicast",
+   "Clase E experimental"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "IP: Número de redes",
+  "d": [
+   "2^7 = 128 - 2 = 126",
+   "2^14 = 16384 - 2 = 16382",
+   "2^21 = 2.097.152 - 2 = 2.097.150",
+   "2^8 = 256",
+   "2^16 = 65536 - 2 = 65534",
+   "2^24 = 16.777.216 - 2 = 16.777.214"
+  ],
+  "o": [
+   "Clase A",
+   "Clase B",
+   "Clase C"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "A 0------- 7 bits de red\n\nB 10------.-------- 14 bits de red\n\nC 110-----.--------.-------- 21 bits de red",
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "IP:",
+  "d": [
+   "2^24 = 16.777.216",
+   "2^16 = 65536",
+   "2^8 = 256",
+   "2^7 = 128",
+   "2^15 = 32768",
+   "2^16 - 1 = 65535",
+   "255",
+   "16.777.214",
+   "65534",
+   "254"
+  ],
+  "o": [
+   "Número de direcciones por red para la clase A",
+   "Número de direcciones por red para la clase B",
+   "Número de direcciones por red para la clase C",
+   "Número de hosts por red para la clase A",
+   "Número de hosts por red para la clase B",
+   "Número de hosts por red para la clase C"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1,
+   -1,
+   -1,
+   -1,
+   3,
+   4,
+   5
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "IP:",
+  "d": [
+   "255.0.0.0",
+   "255.255.0.0",
+   "255.255.255.0",
+   "x.255.255.255",
+   "x.x.255.255",
+   "x.x.x.255",
+   "x.0.0.0",
+   "x.x.0.0",
+   "x.x.x.0"
+  ],
+  "o": [
+   "Máscara de red clase A",
+   "Máscara de red clase B",
+   "Máscara de red clase C",
+   "Dirección de broadcast clase A",
+   "Dirección de broadcast clase B",
+   "Dirección de broadcast clase C",
+   "Dirección de red clase A",
+   "Dirección de red clase B",
+   "Dirección de red clase C"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Direcciones privadas o estáticas en IPv4:",
+  "d": [
+   "10.0.0.0/8",
+   "172.16.0.0/12",
+   "192.168.0.0/16",
+   "169.254.0.0/16",
+   "162.16.0.0 a 162.31.255.255",
+   "138.168.0.0 a 138.168.255.255",
+   "una sola red de 16.777.214 hosts (24 bits para los hosts)",
+   "16 redes de 65534 hosts (16 bits para los hosts)",
+   "256 redes de 254 hosts (8 bits para los hosts)",
+   "una sola red de 65534 hosts (16 bits para los hosts)"
+  ],
+  "o": [
+   "Clase A",
+   "Clase B",
+   "Clase C",
+   "Clase B APIPA"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no",
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Direcciones privadas o estáticas en IPv4:",
+  "d": [
+   "10.0.0.0 a 10.255.255.255",
+   "172.16.0.0 a 172.31.255.255",
+   "192.168.0.0 a 192.168.255.255",
+   "169.254.0.1 a 169.254.255.254",
+   "162.16.0.0 a 162.31.255.255",
+   "138.168.0.0 a 138.168.255.255",
+   "una sola red de 16.777.214 hosts (24 bits para los hosts)",
+   "16 redes de 1.048.574 hosts (20 bits para los hosts)",
+   "256 redes de 254 hosts (8 bits de subred y 8 bits para los hosts)",
+   "una sola red de 65534 hosts (16 bits para los hosts)"
+  ],
+  "o": [
+   "Clase A (hay 2 correctas)",
+   "Clase B (hay 2 correctas)",
+   "Clase C (hay 2 correctas)",
+   "Clase B APIPA (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no",
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Direcciones privadas o estáticas en IPv4:",
+  "d": [
+   "una sola red de 16.777.214 hosts (24 bits para los hosts)",
+   "16 redes de 1.048.574 hosts (20 bits para los hosts)",
+   "256 redes de 254 hosts (16 bits para los hosts, pero los primeros 8 son una subred)",
+   "una sola red de 65534 hosts (16 bits para los hosts)"
+  ],
+  "o": [
+   "Clase A privada (10.0.0.0/8)",
+   "Clase B privada (172.16.0.0/12)",
+   "Clase C privada (192.168.0.0/16)",
+   "Clase B APIPA (169.254.0.0/16)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no",
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "APIPA",
+   "PEPITA",
+   "IPITA",
+   "ME LO PASO PIPA"
+  ],
+  "o": [
+   "Ese rango de donde se coge una IP cuando el servidor DHCP está apagado o no funciona, se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Automatic Private Internet Protocol Addressing",
+   "Automatic Personal Internet Protocol Addressing",
+   "Automatic Private Internet Protocol Admission"
+  ],
+  "o": [
+   "¿Qué significa APIPA?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia: Conceptos de subnetting",
+  "d": [
+   "Classless Inter-Domain Routing",
+   "Variable Length Subnet Masking",
+   "Classless Inter-Domain Random",
+   "Virtual Length Subnet Masking"
+  ],
+  "o": [
+   "CIDR",
+   "VLSM"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking basico ipv4"
+  ],
+  "id": "networking-basico-ipv4-012"
+ }
+]

@@ -1,0 +1,1263 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "almacenamiento",
+   "red de computadores"
+  ],
+  "o": [
+   "Los ordenadores/computadores tienen memoria para poder guardar los bits, bytes, etc. (los conjuntos de ceros y unos), dime un sinónimo de memoria..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "almacenamiento secundario",
+   "memoria secundaria",
+   "almacenamiento primario",
+   "memoria primaria"
+  ],
+  "o": [
+   "La memoria/almacenamiento donde quedan los programas y datos cuando el computador está apagado, que no se pierden esos programas y esos datos al quitar la corriente, que puede estar en forma de disco duro, o en forma de unidad de estado sólido (y que casi nunca alimenta al procesador, salvo quizás el caso de Intel Optane), ¿cómo se llama este tipo de almacenamiento? [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "almacenamiento secundario",
+   "memoria secundaria",
+   "almacenamiento primario",
+   "memoria primaria",
+   "memoria principal"
+  ],
+  "o": [
+   "La memoria/almacenamiento que alimenta directamente al procesador y casi siempre (salvo en el caso de la ROM) se pierde al quitar la corriente, ¿cómo se llama? [hay 3 correctas]"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   0,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia: Nos basamos en la práctica del día a día de la informática actualmente\n(Indica si cada pareja es correcta)",
+  "d": [
+   "almacenamiento primario → CD-ROM",
+   "almacenamiento primario → DVD",
+   "almacenamiento primario → Pendrive (Unidad Flash USB)",
+   "almacenamiento primario → SSD (Unidad de Estado Sólido)",
+   "almacenamiento primario → HDD (Disco Duro)",
+   "almacenamiento primario → RAM",
+   "almacenamiento primario → ROM",
+   "almacenamiento secundario → CD-ROM",
+   "almacenamiento secundario → DVD",
+   "almacenamiento secundario → Pendrive (Unidad Flash USB)",
+   "almacenamiento secundario → SSD (Unidad de Estado Sólido)",
+   "almacenamiento secundario → HDD (Disco Duro)",
+   "almacenamiento secundario → RAM",
+   "almacenamiento secundario → ROM"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "e": "SSD (Unidad de Estado Sólido): Aunque los SSD se utilizan comúnmente como almacenamiento secundario, en ciertos contextos y configuraciones (por ejemplo, como parte de la memoria virtual o en tecnologías como Intel Optane), pueden funcionar de manera similar al almacenamiento principal debido a su alta velocidad y capacidad de acceso aleatorio. Sin embargo, su uso principal sigue siendo como almacenamiento secundario.\n\nEs muy típico en muchos sistemas pequeños (como tarjetas inteligentes) leer las instrucciones de una ROM (por ejemplo, el DNI electrónico) y después tener aparte un procesador, en estos casos no se cumple aquello de que en las memorias principales al quitar la corriente se van las instrucciones y los datos (es una particularidad del sistema de memorias)\n\nLa inclusión de la ROM en la categoría de almacenamiento primario es debido a su papel en el almacenamiento de instrucciones de arranque y otros programas esenciales para el funcionamiento inicial del hardware del computador. Aunque no es utilizada para almacenamiento de datos generado por el usuario o aplicaciones como tal, es fundamental para el proceso de arranque y operación básica de los dispositivos electrónicos y computadores",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Almacenar las instrucciones que se están ejecutando ahora mismo, alimentar con datos e instrucciones al procesador",
+   "Almacenar películas; almacenar programas que en algún momento se convertirán en procesos en memoria RAM"
+  ],
+  "o": [
+   "El caso más comentado sobre la memoria principal es que es volátil, al quitar la corriente se van las instrucciones y datos, pero realmente la memoria principal su función y característica principal es otra, ¿cuál?",
+   "¿Qué capacidades tiene la memoria secundaria?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Intel Optane",
+   "Intel Octane"
+  ],
+  "o": [
+   "Es una tecnología de almacenamiento y memoria desarrollada por Intel, basada en una nueva clase de medios de almacenamiento llamados memoria 3D XPoint (pronunciada \"cross-point\")"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Memoria 3D XPoint (pronunciada 3D \"cross-point\")",
+   "Memoria 2D XPoint (pronunciada 3D \"cross-point\")",
+   "Memoria 2D TPoint (pronunciada 3D \"T-point\")"
+  ],
+  "o": [
+   "Es una tecnología de almacenamiento y memoria desarrollada por Intel, basada en una nueva clase de medios de almacenamiento llamados..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "verdadero → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?",
+   "verdadero → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?",
+   "verdadero → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane no está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?",
+   "falso → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?",
+   "falso → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?",
+   "falso → La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane no está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU: ¿verdadero o falso?"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no volátil",
+   "volátil"
+  ],
+  "o": [
+   "Intel Optane es..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Es un tipo de SSD muy rápido, casi alcanzando la velocidad de una RAM",
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hard Disk Drive",
+   "Solid State Drive",
+   "Unidad de Disco Duro",
+   "Unidad de Estado Sólido"
+  ],
+  "o": [
+   "Significado de HDD en inglés",
+   "Significado de SSD en inglés",
+   "Significado de HDD en castellano",
+   "Significado de SSD en castellano"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Read Only Memory",
+   "Memoria de solo lectura",
+   "Read Orthogonal Memory",
+   "Memoria de solo escritura"
+  ],
+  "o": [
+   "Significado de ROM en inglés",
+   "Significado de ROM en castellano"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "verdadero → ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla no es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM",
+   "verdadero → RAM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las RAM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla no es tan fácil como en una ROM que te lleva un muy pequeño instante; o sea la RAM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM",
+   "verdadero → ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM",
+   "falso → ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla no es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM",
+   "falso → RAM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las RAM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla no es tan fácil como en una ROM que te lleva un muy pequeño instante; o sea la RAM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM",
+   "falso → ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de \"solo lectura\" es que volver a escribirla es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Serial ATA",
+   "Serial Attached SCSI",
+   "Structured ATA",
+   "Serial Anchor SCSI"
+  ],
+  "o": [
+   "SATA",
+   "SAS"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "IDE",
+   "PATA",
+   "SCSI",
+   "SATA",
+   "SAS"
+  ],
+  "o": [
+   "¿Qué interfaz o conector es este? [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "IDE y PATA se refieren al mismo estándar, aunque no significan lo mismo, son sinónimos en tanto en cuanto referencian el mismo estándar",
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Integrated Drive Electronics",
+   "Integrated Device Electronics",
+   "Parallel ATA",
+   "Parallel Advanced Technologies Attachment",
+   "Printing ATA",
+   "Integrated Development Environment",
+   "Integrated Disk Electronics",
+   "Integrated DRAM Electronics",
+   "Parallel Advanced Types Attachment",
+   "Parallel Advanced Technologies Anchoring"
+  ],
+  "o": [
+   "IDE [hay 2 correctas]",
+   "PATA [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "IDE y PATA se refieren al mismo estándar, aunque no significan lo mismo, son sinónimos en tanto en cuanto referencian el mismo estándar",
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SCSI",
+   "Parallel ATA",
+   "Parallel Advanced Technology Attachment",
+   "Integrated Development Environment",
+   "Parallel Advanced Technology Anchoring",
+   "SATA",
+   "SAS",
+   "IDE"
+  ],
+  "o": [
+   "¿Qué interfaz o conector es este?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Small Computer System Interface",
+   "Structured Computer System Interface",
+   "Small Computer Standard Interface"
+  ],
+  "o": [
+   "¿Qué significa SCSI?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SATA",
+   "SAS",
+   "IDE o PATA"
+  ],
+  "o": [
+   "¿Qué interfaz o conector es este?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Serial ATA",
+   "Serial Advanced Technologies Attachment",
+   "Standard ATA",
+   "Serial Advanced Transformers Attachment",
+   "Serial Automated Transformers Attachment"
+  ],
+  "o": [
+   "¿Qué significa SATA? [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SAS",
+   "Serial Advanced Technologies Attachment",
+   "Standard ATA",
+   "Serial Attached SCSI",
+   "Serial Automated Transformers Attachment",
+   "Serial ATA",
+   "Serial Attached Small Computer System Interface"
+  ],
+  "o": [
+   "¿Qué interfaz o conector es este? (hay 3 correctas)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El SATA tiene dos formas en L y un espacio entre alimentación y datos, el SAS es plano y no tiene un hueco entre alimentación y datos (tiene otro subconector)",
+   "El SAS tiene dos formas en D y un espacio entre alimentación y datos, el SAS es plano y tiene un hueco entre alimentación y datos (tiene otro subconector)"
+  ],
+  "o": [
+   "Para diferenciar un SATA de un SAS..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una interfaz SATA con los datos y la alimentación unidos",
+   "Una interfaz SAS con los datos y la alimentación unidos"
+  ],
+  "o": [
+   "¿Qué interfaz es esa?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "offset central",
+   "renderización central"
+  ],
+  "o": [
+   "Esa parte central de ese conector SAS se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "La parte central desfasada de un conector SAS normal, también conocida como \"offset central\", tiene dos funciones principales:\n\n1. Alineación: El offset central ayuda a alinear correctamente el conector SAS con el puerto SAS. Esto es importante para garantizar una conexión eléctrica segura y confiable\n\n2. Polarización: El offset central también ayuda a prevenir la conexión incorrecta del conector SAS. Esto es importante para evitar daños al dispositivo o al puerto SAS.\n\nEl offset central se logra mediante una pequeña protuberancia en el centro del conector SAS. Esta protuberancia encaja en una ranura correspondiente en el puerto SAS\n\nNo lleva electricidad ni de alimentación ni de datos",
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no lleva electricidad ni de datos ni de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)",
+   "lleva electricidad de datos y de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)",
+   "lleva electricidad de datos pero no de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)",
+   "no lleva electricidad de datos pero sí de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)",
+   "no lleva electricidad ni de datos ni de alimentación, no sirve para estabilizar el conector pero sí para polarizarlo (que no se pueda enchufar al revés)",
+   "no lleva electricidad ni de datos ni de alimentación, sirve para estabilizar el conector pero no para polarizarlo (que no se pueda enchufar al revés)"
+  ],
+  "o": [
+   "Ese offset central"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "La parte central desfasada de un conector SAS normal, también conocida como \"offset central\", tiene dos funciones principales:\n\n1. Alineación: El offset central ayuda a alinear correctamente el conector SAS con el puerto SAS. Esto es importante para garantizar una conexión eléctrica segura y confiable\n\n2. Polarización: El offset central también ayuda a prevenir la conexión incorrecta del conector SAS. Esto es importante para evitar daños al dispositivo o al puerto SAS.\n\nEl offset central se logra mediante una pequeña protuberancia en el centro del conector SAS. Esta protuberancia encaja en una ranura correspondiente en el puerto SAS\n\nNo lleva electricidad ni de alimentación ni de datos",
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SAS",
+   "SATA"
+  ],
+  "o": [
+   "Entorno profesional, empresarial y organizativo",
+   "Entorno doméstico y particular (personas particulares)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "SAS → Rendimiento: Estos discos suelen tener velocidades de rotación más rápidas (10.000-15.000 RPM), lo que resulta en un tiempo de acceso más corto y una mayor tasa de transferencia de datos. Además, ESTOS DISCOS SON FULL-DUPLEX, lo que significa que pueden leer y escribir datos simultáneamente",
+   "SAS → Fiabilidad: Estos discos están diseñados para un uso continuo en entornos empresariales y de servidores. Tienen un mayor MTBF (Mean Time Between Failures), lo que significa que son menos propensos a fallar en comparación con el otro tipo de discos",
+   "SAS → Precio: Debido a su alto rendimiento y alta fiabilidad, estos discos son generalmente más caros que el otro tipo de discos",
+   "SAS → Rendimiento: Estos discos suelen tener velocidades de rotación más lentas (5.400-7.200 RPM), lo que resulta en un tiempo de acceso más largo y una menor tasa de transferencia de datos en comparación con los discos del otro tipo. Estos discos son half-duplex, lo que significa que solo pueden realizar una operación (leer o escribir) a la vez",
+   "SAS → Fiabilidad: Estos discos están diseñados para el uso en ordenadores de sobremesa y portátiles. Aunque son bastante fiables para estos propósitos, no están diseñados para el uso continuo en entornos empresariales o de servidores",
+   "SAS → Precio: Debido a su menor rendimiento y fiabilidad en comparación con el otro tipo de discos, estos discos suelen ser más baratos",
+   "SATA → Rendimiento: Estos discos suelen tener velocidades de rotación más rápidas (10.000-15.000 RPM), lo que resulta en un tiempo de acceso más corto y una mayor tasa de transferencia de datos. Además, ESTOS DISCOS SON FULL-DUPLEX, lo que significa que pueden leer y escribir datos simultáneamente",
+   "SATA → Fiabilidad: Estos discos están diseñados para un uso continuo en entornos empresariales y de servidores. Tienen un mayor MTBF (Mean Time Between Failures), lo que significa que son menos propensos a fallar en comparación con el otro tipo de discos",
+   "SATA → Precio: Debido a su alto rendimiento y alta fiabilidad, estos discos son generalmente más caros que el otro tipo de discos",
+   "SATA → Rendimiento: Estos discos suelen tener velocidades de rotación más lentas (5.400-7.200 RPM), lo que resulta en un tiempo de acceso más largo y una menor tasa de transferencia de datos en comparación con los discos del otro tipo. Estos discos son half-duplex, lo que significa que solo pueden realizar una operación (leer o escribir) a la vez",
+   "SATA → Fiabilidad: Estos discos están diseñados para el uso en ordenadores de sobremesa y portátiles. Aunque son bastante fiables para estos propósitos, no están diseñados para el uso continuo en entornos empresariales o de servidores",
+   "SATA → Precio: Debido a su menor rendimiento y fiabilidad en comparación con el otro tipo de discos, estos discos suelen ser más baratos"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "SAS → Manejo y tratamiento de errores de tipo avanzado y profesional, especialmente recomendado para entornos críticos empresariales. Entornos donde la tolerancia a fallos y la integridad de los datos son prioritarias",
+   "SAS → Aunque fiable para el mercado de consumo y aplicaciones de almacenamiento menos críticas, esta tecnología no ofrece el mismo nivel de manejo de errores y opciones de recuperación que la otra tecnología, haciéndolo menos adecuado para aplicaciones empresariales críticas",
+   "SAS → Conectividad y Escalabilidad: Soporta topologías (¿cómo están conectados los discos en general y entre ellos?) más complejas y una mayor cantidad de dispositivos conectados directamente a través de expansores de este tipo de tecnología, lo que permite una mayor escalabilidad y flexibilidad en entornos empresariales y de servidores. Esta tecnología admite tanto unidades propias como de la otra tecnología, ofreciendo versatilidad en la elección de unidades de almacenamiento",
+   "SAS → Conectividad y Escalabilidad: Limitado en términos de conectividad directa en comparación con la otra tecnología, generalmente soportando un menor número de dispositivos conectados a un solo controlador. Esto puede ser una limitación en sistemas que requieren una gran cantidad de unidades de almacenamiento",
+   "SATA → Manejo y tratamiento de errores de tipo avanzado y profesional, especialmente recomendado para entornos críticos empresariales. Entornos donde la tolerancia a fallos y la integridad de los datos son prioritarias",
+   "SATA → Aunque fiable para el mercado de consumo y aplicaciones de almacenamiento menos críticas, esta tecnología no ofrece el mismo nivel de manejo de errores y opciones de recuperación que la otra tecnología, haciéndolo menos adecuado para aplicaciones empresariales críticas",
+   "SATA → Conectividad y Escalabilidad: Soporta topologías (¿cómo están conectados los discos en general y entre ellos?) más complejas y una mayor cantidad de dispositivos conectados directamente a través de expansores de este tipo de tecnología, lo que permite una mayor escalabilidad y flexibilidad en entornos empresariales y de servidores. Esta tecnología admite tanto unidades propias como de la otra tecnología, ofreciendo versatilidad en la elección de unidades de almacenamiento",
+   "SATA → Conectividad y Escalabilidad: Limitado en términos de conectividad directa en comparación con la otra tecnología, generalmente soportando un menor número de dispositivos conectados a un solo controlador. Esto puede ser una limitación en sistemas que requieren una gran cantidad de unidades de almacenamiento"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "e": "expansores SAS\n\nSAS admite tanto unidades SAS como SATA, ofreciendo versatilidad en la elección de unidades de almacenamiento",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Velocidad por carril: 2,5 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 5 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 8 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 16 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 32 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 64 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 1 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 2 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 1,5 GT/s (GigaTransfers por segundo)",
+   "Velocidad por carril: 10 GT/s (GigaTransfers por segundo)"
+  ],
+  "o": [
+   "M.2 generación 1 de PCIe",
+   "M.2 generación 2 de PCIe",
+   "M.2 generación 3 de PCIe",
+   "M.2 generación 4 de PCIe",
+   "M.2 generación 5 de PCIe",
+   "M.2 generación 6 de PCIe"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Aproximadamente 250 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 500 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 1 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 2 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 4 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 8 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 16 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 550 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 750 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)",
+   "Aproximadamente 64 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)"
+  ],
+  "o": [
+   "M.2 generación 1 de PCIe.\nVelocidad por carril: 2,5 GT/s (GigaTransfers por segundo)",
+   "M.2 generación 2 de PCIe.\nVelocidad por carril: 5 GT/s (GigaTransfers por segundo)",
+   "M.2 generación 3 de PCIe.\nVelocidad por carril: 8 GT/s (GigaTransfers por segundo)",
+   "M.2 generación 4 de PCIe.\nVelocidad por carril: 16 GT/s (GigaTransfers por segundo)",
+   "M.2 generación 5 de PCIe.\nVelocidad por carril: 32 GT/s (GigaTransfers por segundo)",
+   "M.2 generación 6 de PCIe.\nVelocidad por carril: 64 GT/s (GigaTransfers por segundo)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "GigaTransfers por segundo = Gigatransferencias por segundo = miles de millones de transferencias por segundo",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 4 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 4 cada dirección tiene 2 GB/s en cada dirección, multiplicando por dos direcciones tenemos 4 GB/s, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 16 GB/s\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "8 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "8 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 3 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 3 cada dirección tiene 1 GB/s en cada dirección, multiplicando por dos direcciones tenemos 2 GB/s, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 8 GB/s\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 6 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por dos direcciones tenemos 16 GB/s, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 64 GB/s\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 5 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 5 cada dirección tiene 4 GB/s en cada dirección, multiplicando por dos direcciones tenemos 8 GB/s, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 32 GB/s\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2",
+   "una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos; la alimentación hay que proporcionarla aparte)",
+   "un conector M.2 con soporte USB externo, para conectar externamente un SSD al computador",
+   "una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador"
+  ],
+  "o": [
+   "¿Qué es eso?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-034"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2",
+   "una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos; la alimentación hay que proporcionarla aparte)",
+   "un conector M.2 con soporte USB externo, para conectar externamente un SSD al computador",
+   "una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador (en la foto podrían verse las antenas o no)"
+  ],
+  "o": [
+   "¿Qué es eso?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-037"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "x2 → carriles PCIe máximos de un M.2 clave M",
+   "x2 → carriles PCIe máximos de un M.2 clave B",
+   "x2 → carriles PCIe máximos de un M.2 clave A",
+   "x4 → carriles PCIe máximos de un M.2 clave M",
+   "x4 → carriles PCIe máximos de un M.2 clave B",
+   "x4 → carriles PCIe máximos de un M.2 clave A",
+   "x8 → carriles PCIe máximos de un M.2 clave M",
+   "x8 → carriles PCIe máximos de un M.2 clave B",
+   "x8 → carriles PCIe máximos de un M.2 clave A",
+   "x16 → carriles PCIe máximos de un M.2 clave M",
+   "x16 → carriles PCIe máximos de un M.2 clave B",
+   "x16 → carriles PCIe máximos de un M.2 clave A"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "M.2 clave M",
+   "M.2 clave B",
+   "M.2 clave A"
+  ],
+  "o": [
+   "Soporta hasta 4 carriles de PCIe (4xPCIe), se usa para SSDs de alta velocidad (este es el principal)",
+   "Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (USB)",
+   "Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (USB), también compatibilidad con wireless: datos móviles telefónicos con tarjeta SIM, wifi y bluetooth"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Soporta hasta 4 carriles de PCIe (4xPCIe), se usa para SSDs de alta velocidad (este es el principal)",
+   "Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (USB)",
+   "Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (USB), también compatibilidad con wireless: datos móviles telefónicos con tarjeta SIM, wifi y bluetooth",
+   "Soporta hasta 8 carriles de PCIe (4xPCIe), se usa para SSDs de alta velocidad (este es el principal)"
+  ],
+  "o": [
+   "M.2 clave M",
+   "M.2 clave B",
+   "M.2 clave A"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1
+  ],
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "124 Gb/s",
+   "32 Gb/s",
+   "8 GB/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 4 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en una sola dirección?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "e": "En un gen 4 cada dirección tiene 2 GB/s en cada dirección multiplicando por 4 carriles (x4) \"paralelos\" tenemos 8 GB/s",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "8 GB/s",
+   "4 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "8 Gb/s",
+   "4 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 3 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en una sola dirección?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 3 cada dirección tiene 1 GB/s en cada dirección multiplicando por 4 carriles (x4) \"paralelos\" tenemos 4 GB/s",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 6 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en una sola dirección?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 6 cada dirección tiene 8 GB/s en cada dirección multiplicando por 4 carriles (x4) \"paralelos\" tenemos 32 GB/s",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 GB/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 5 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en una sola dirección?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 5 cada dirección tiene 4 GB/s en cada dirección multiplicando por 4 carriles (x4) \"paralelos\" tenemos 16 GB/s",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "512 Gb/s",
+   "32 Gb/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "8 Gb/s",
+   "16 Gb/s",
+   "1024 Gb/s",
+   "256 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 6 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en una sola dirección?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "e": "En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 32 GB/s, multiplicando por 8 tenemos 256 Gb/s (gigabits por segundo)\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "512 Gb/s",
+   "32 GB/s",
+   "16 GB/s",
+   "64 Gb/s",
+   "32 Gb/s",
+   "16 Gb/s",
+   "1024 Gb/s",
+   "256 Gb/s"
+  ],
+  "o": [
+   "Supongamos que usamos M.2 con PCIe generación 6 de tipo por ejemplo x4 (4 carriles), ¿cuál es el ancho de banda en las dos direcciones?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por 4 carriles (x4) \"paralelos\" tenemos 32 GB/s, multiplicando por 8 tenemos 256 Gb/s (gigabits por segundo) por 2 direcciones = 512 Gb/s\n\nSi hay dos direcciones full-duplex es un protocolo bidireccional",
+  "f": [
+   "tecnologia 1 desordenado"
+  ],
+  "id": "tecnologia-1-desordenado-047"
+ }
+]

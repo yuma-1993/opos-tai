@@ -1,0 +1,376 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "reducir la redundancia, los datos repetidos generan problemas",
+   "aumentar la redundancia, los datos no repetidos generan problemas"
+  ],
+  "o": [
+   "¿Qué es normalizar una base de datos, normalizar sus tablas?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "anomalías de inserción",
+   "anomalías de actualización",
+   "anomalías de borrado",
+   "anomalías de visual basic",
+   "anomalías de renderización"
+  ],
+  "o": [
+   "La redundancia provoca 3 tipos de anomalías"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "anomalía de inserción",
+   "anomalía de actualización",
+   "anomalía de borrado"
+  ],
+  "o": [
+   "Los productos se guardan en la misma tabla que su empresa, es decir, producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces\n\nsi quiero agregar una nueva empresa de la cual no tengo ningún producto para rellenar al lado, se produce una..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "anomalía de inserción",
+   "anomalía de actualización",
+   "anomalía de borrado"
+  ],
+  "o": [
+   "Los productos se guardan en la misma tabla que su empresa, es decir, producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces\n\nsi quiero cambiar un dato de la empresa, lo tengo que hacer en todos los productos de esa empresa, se produce una..."
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "anomalía de inserción",
+   "anomalía de actualización",
+   "anomalía de borrado"
+  ],
+  "o": [
+   "Los productos se guardan en la misma tabla que su empresa, es decir, producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces\n\nsi elimino el último producto guardado de una empresa porque de momento no le voy a comprar más productos (en el futuro quizás sí), lo que hago es eliminar también los datos de esa empresa, se produce una..."
+  ],
+  "m": [
+   -1,
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "descomposición, separar los conceptos distintos en tablas distintas",
+   "agrupación, juntarlo todo"
+  ],
+  "o": [
+   "La solución a las anomalías de inserción, actualización y borrado es la..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "relación",
+   "randomización"
+  ],
+  "o": [
+   "Una tabla de una base de datos también se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "{id_producto} --> {nombre_producto; nombre_marca; stock_producto}",
+   "{nombre_marca} --> {dirección_marca; teléfono_marca}",
+   "{nombre_marca} --> {id_producto; teléfono_marca}"
+  ],
+  "o": [
+   "Separo las relaciones en base a las dependencias funcionales, aquí tengo las siguientes (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "e": "{nombre_marca} --> {id_producto; teléfono_marca}\n\nesto no vale porque si me dan el nombre de una marca no saldrá un solo producto, saldrán muchos",
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "esa dependencia funcional permite definir la tabla \"productos\"",
+   "esa dependencia funcional permite definir la tabla \"marcas\""
+  ],
+  "o": [
+   "{id_producto} --> {nombre_producto; nombre_marca; stock_producto}",
+   "{nombre_marca} --> {dirección_marca; teléfono_marca}"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "dependencias funcionales",
+   "dependencias aleatorias",
+   "gazpacho"
+  ],
+  "o": [
+   "He conseguido descomponer en dos tablas más sencillas y sin anomalías usando..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "clave primaria en la tabla de marcas",
+   "clave foránea en la tabla productos",
+   "clave foránea en la tabla de marcas",
+   "clave primaria en la tabla productos"
+  ],
+  "o": [
+   "id_marca es... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "en la tabla productos el valor de \"productos.id_marca\" debe coincidir con algún valor de \"marcas.id_marca\" en la tabla marcas o ser nulo",
+   "en la tabla marcas el valor de \"marcas.id_marca\" debe coincidir con algún valor de \"productos.id_marca\" en la tabla productos o ser nulo"
+  ],
+  "o": [
+   "Definición de integridad referencial como la regla de las claves foráneas:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 20, 100);",
+   "insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 16, 100);",
+   "insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 10, 100);",
+   "insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', null, 100);"
+  ],
+  "o": [
+   "Indique las inserciones que no cumplen la integridad referencial:",
+   "Indique las inserciones que sí cumplen la integridad referencial:"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "img": true,
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "integridad de entidad o regla de las claves primarias",
+   "integridad referencial o regla de las claves foráneas",
+   "integridad de dominio"
+  ],
+  "o": [
+   "La clave primaria no se debe repetir ni ser null",
+   "La clave foránea de la tabla referenciada debe aparecer como uno de los valores de la clave primaria de la tabla principal, o ser null",
+   "Si digo que un dato es int solo se podrá rellenar con números enteros, si digo que un dato es varchar solo se podrá rellenar con cadenas de caracteres, etc."
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "restricción de entidad",
+   "restricción de clave primaria",
+   "restricción de integridad referencial",
+   "restricción de clave foránea",
+   "restricción de referencia",
+   "restricción de dominio"
+  ],
+  "o": [
+   "Decir integridad de entidad es igual que decir... (hay 2 correctas)",
+   "Decir integridad referencial es igual que decir... (hay 3 correctas)",
+   "Decir integridad de dominio es igual que decir..."
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   2
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "el valor de una clave primaria no puede ser null",
+   "el valor de una clave foránea puede ser null",
+   "el valor de una clave foránea no puede ser null",
+   "el valor de una clave primaria puede ser null"
+  ],
+  "o": [
+   "Hay 2 correctas"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "dependencias funcionales y anomalias sql"
+  ],
+  "id": "dependencias-funcionales-anomalias-sql-016"
+ }
+]

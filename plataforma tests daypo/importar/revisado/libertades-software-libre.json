@@ -1,0 +1,436 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "La libertad de ejecutar el programa como se desee, con cualquier propósito (libertad 0)",
+   "La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee (libertad 1). El acceso al código fuente es una condición necesaria para ello",
+   "La libertad de redistribuir copias tal cual las has recibido para ayudar a otros (libertad 2)",
+   "La libertad de distribuir copias de sus versiones modificadas a terceros (libertad 3). Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello",
+   "La libertad de ejecutar el programa como se desee, con cualquier propósito salvo que sea un propósito prohibido (libertad 0)",
+   "La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee (libertad 1). El acceso al código fuente no tiene por qué ser una condición necesaria para ello",
+   "La libertad de redistribuir copias para ayudar a otros (libertad 1)",
+   "La libertad de distribuir copias de sus versiones modificadas a terceros (libertad 2). Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello"
+  ],
+  "o": [
+   "libertades del software libre"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "La libertad de ejecutar el programa como se desee, con cualquier propósito",
+   "La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee. El acceso al código fuente es una condición necesaria para ello",
+   "La libertad de redistribuir copias tal cual las has recibido para ayudar a otros",
+   "La libertad de distribuir copias de sus versiones modificadas a terceros. Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello"
+  ],
+  "o": [
+   "¿Cuáles de estas libertades del software libre necesitan tener el código fuente (que el software sea open source)?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   0
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "libertad 0",
+   "libertad 1",
+   "libertad 2",
+   "libertad 3"
+  ],
+  "o": [
+   "¿Cuáles de estas libertades del software libre necesitan tener el código fuente (que el software sea open source)?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   0
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "La FSF (Free Software Foundation)",
+   "La FSF (Free Software Firmware)",
+   "El proyecto GNU",
+   "El proyecto Opera"
+  ],
+  "o": [
+   "¿Cuál es la procedencia de las libertades del software libre? (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   -1,
+   0,
+   -1
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Richard Stallman",
+   "Linus Torvalds"
+  ],
+  "o": [
+   "El creador de:\n\nFSF (Free Software Foundation)\n\nEl proyecto GNU\n\nes...",
+   "El creador de Linux es..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "El software libre otorga cuatro libertades fundamentales (0, 1, 2 y 3) que permiten a los usuarios controlar sus dispositivos, garantizando privacidad, seguridad y transparencia, a diferencia del software privativo (como Windows), que restringe el uso y mantiene el control sobre el usuario. Estas libertades son esenciales para evitar que la tecnología imponga limitaciones o espionaje",
+   "El software privativo otorga cuatro libertades fundamentales (0, 1, 2 y 3) que permiten a los usuarios controlar sus dispositivos, garantizando privacidad, seguridad y transparencia, a diferencia del software libre (como Windows), que restringe el uso y mantiene el control sobre el usuario. Estas libertades son esenciales para evitar que la tecnología imponga limitaciones o espionaje"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "acceso al código fuente = open source",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Generalmente sí, pero no tiene por qué, en el modelo de software libre el modelo de negocio es el concepto de SUSCRIPCIÓN que te da (y es por lo que pagas):\n\n* soporte técnico profesional\n\n* mantenimiento\n\n* actualizaciones certificadas\n\n* funciones empresariales avanzadas\n\n* herramientas de gestión\n\n(en lugar de pagar por la licencia de uso, no pagas por usar el software)",
+   "Generalmente sí, pero no tiene por qué, en el modelo de software libre el modelo de negocio es el concepto de SUSCRIPCIÓN que te da (y es por lo que pagas):\n\n* soporte técnico profesional\n\n* mantenimiento\n\n* actualizaciones no certificadas\n\n* funciones empresariales avanzadas\n\n* herramientas de gestión\n\n(en lugar de pagar por la licencia de uso, no pagas por usar el software)"
+  ],
+  "o": [
+   "¿Software libre significa software gratis?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "El problema es que en inglés free significa libre y también significa gratis",
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "No, no es exactamente lo mismo: software libre y open source suelen coincidir en que el código fuente está disponible y se permite usar, estudiar, modificar y redistribuir el programa, pero se diferencian en el enfoque; el software libre pone el acento en las libertades del usuario (un planteamiento ético y de derechos), mientras que el open source se centra más en las ventajas prácticas de tener el código fuente (con el código fuente mejoras calidad, seguridad, colaboración y eficiencia), por lo que pueden solaparse mucho en licencias, pero no son términos idénticos",
+   "No, no es exactamente lo mismo: software libre y open source suelen coincidir en que el código fuente está disponible y se permite usar, estudiar, modificar y redistribuir el programa, pero se diferencian en el enfoque; el open source pone el acento en las libertades del usuario (un planteamiento ético y de derechos), mientras que el software libre se centra más en las ventajas prácticas de tener el código fuente (con el código fuente mejoras calidad, seguridad, colaboración y eficiencia), por lo que pueden solaparse mucho en licencias, pero no son términos idénticos"
+  ],
+  "o": [
+   "¿Es lo mismo software libre que software de código fuente abierto y accesible (open source)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "en contextos empresariales se paga el software profesional con funciones avanzadas y después tienes la versión de la comunidad que esa es gratuita",
+   "en contextos empresariales se paga el software de la comunidad con funciones avanzadas y después tienes la versión profesional que esa es gratuita"
+  ],
+  "o": [
+   "Aunque es cierto que no se suele pagar por el software libre también es cierto que..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "End User License Agreement",
+   "End User License Action"
+  ],
+  "o": [
+   "Significado de EULA en inglés..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Acuerdo de Licencia de Usuario Final",
+   "Acuerdo de Licencia de Usuario Inicial"
+  ],
+  "o": [
+   "Significado de EULA en español..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Un endpoint en informática es un dispositivo final (“computador final”) que está en el extremo de una red y que origina o recibe comunicaciones: por ejemplo un PC, un portátil, un móvil, una impresora, un servidor o incluso un sensor/IoT (Internet of Things). En redes suele equivaler a host o equipo terminal, el equipo donde acaba o empieza la comunicación.",
+   "Un endpoint en informática es un dispositivo final (“computador final”) que no está en el extremo de una red y que origina o recibe comunicaciones: por ejemplo un PC, un portátil, un móvil, una impresora, un servidor o incluso un sensor/IoT (Internet of Things). En redes suele equivaler a host o equipo terminal, el equipo donde acaba o empieza la comunicación."
+  ],
+  "o": [
+   "En informática, ¿qué es un endpoint?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "La comunicación endpoint-to-endpoint (extremo a extremo) es cuando dos dispositivos finales de la red (por ejemplo, tu PC y un servidor, o dos móviles) intercambian datos entre sí, y los equipos intermedios (switches, routers, NAT, etc.) solo transportan los paquetes sin ser los participantes reales de la conversación (los elementos de red intermedios son meros intermediarios).",
+   "La comunicación endpoint-to-endpoint (extremo a extremo) es cuando dos dispositivos finales de la red (por ejemplo, tu PC y un servidor, o dos móviles) intercambian datos entre sí, y los equipos intermedios (switches, routers, NAT, etc.) transportan los paquetes y también son participantes reales de la conversación (los elementos de red intermedios no son meros intermediarios)."
+  ],
+  "o": [
+   "En informática, ¿qué es una comunicación endpoint to endpoint (o extremo a extremo)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "El cifrado extremo a extremo (E2EE) significa que solo los endpoints (tu móvil/PC y el del destinatario) pueden leer el contenido del mensaje: se cifra en tu dispositivo y solo se descifra en el dispositivo del receptor. Los servidores intermedios (la propia app, la nube, el proveedor de Internet, routers…) pueden transportar los datos y ver metadatos (p. ej., quién habla con quién, cuándo, tamaño aproximado), pero no pueden descifrar los datos en claro porque no tienen las claves de descifrado. Esto es distinto de “cifrado en tránsito” (TLS), donde el servidor sí podría ver el contenido una vez le llega.",
+   "El cifrado extremo a extremo (E2EE) significa que solo los endpoints (tu móvil/PC y el del destinatario) pueden leer el contenido del mensaje: se cifra en tu dispositivo y solo se descifra en el dispositivo del receptor. Los servidores intermedios (la propia app, la nube, el proveedor de Internet, routers…) pueden transportar los datos y ver metadatos (p. ej., quién habla con quién, cuándo, tamaño aproximado), pero no pueden descifrar los datos en claro porque no tienen las claves de descifrado. Esto es igual que el “cifrado en tránsito” (TLS), donde el servidor sí podría ver el contenido una vez le llega."
+  ],
+  "o": [
+   "En informática, ¿qué es una comunicación con cifrado endpoint to endpoint (o extremo a extremo)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "“End-to-End Encryption”, es decir, “cifrado de extremo a extremo”.",
+   "“End-to-End Enhancement”, es decir, “mejora de extremo a extremo”."
+  ],
+  "o": [
+   "E2EE significa..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "algoritmo Diffie-Hellman",
+   "algoritmo AES"
+  ],
+  "o": [
+   "¿Cuál es el protocolo asimétrico típico para compartir una clave de extremo a extremo?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "Pues que viene como es, te lo comes como es y básicamente no puedes modificar nada:\n\nte lo dan “tal cual”, sin garantías: el proveedor no promete que funcione, que sirva para un propósito concreto, ni que esté libre de errores, y normalmente limita su responsabilidad si hay fallos o daños. Es la típica cláusula de licencias (muy común en software comercial)",
+   "Pues que viene como es, te lo comes como es y básicamente no puedes modificar nada:\n\nte lo dan “tal cual”, pero con algunas garantías básicas: el proveedor no promete que funcione, que sirva para un propósito concreto, ni que esté libre de errores, y normalmente limita su responsabilidad si hay fallos o daños. Es la típica cláusula de licencias (muy común en software comercial)"
+  ],
+  "o": [
+   "Principio de un EULA de Windows:\n\nMICROSOFT SOFTWARE LICENSE TERMS\nWindows [Version]\n\nPLEASE READ CAREFULLY.\n\nThis agreement is between you and Microsoft and governs your use of the software\n\nBy installing or using the software, you agree to these terms. If you do not agree, do not install or use the software.\n\nTHE SOFTWARE IS LICENSED, NOT SOLD.\n\nThe software is provided “AS IS” and “WITH ALL FAULTS”, without warranty of any kind, to the maximum extent permitted by applicable law.\n\n¿a qué se refiere con que este software es AS IS?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "licencia GPL",
+   "licencia LPGL",
+   "licencia MIT"
+  ],
+  "o": [
+   "La licencia más libre que existe es..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "General Public License",
+   "General Private License"
+  ],
+  "o": [
+   "GPL"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Haz las asociaciones correctas:",
+  "d": [
+   "La GPL (GNU General Public License) es una licencia de software libre de la FSF de tipo copyleft fuerte: te permite usar, estudiar, modificar y redistribuir el programa, incluso comercialmente, pero si distribuyes el software (o una obra derivada) debes entregar también el código fuente (o una forma válida de obtenerlo), mantener los avisos de copyright/licencia y licenciar tu versión bajo la misma GPL (no puedes “cerrarla” ni añadir restricciones incompatibles)",
+   "La GPL (GNU General Public License) es una licencia de software libre de la FSF de tipo copyleft fuerte: te permite usar, estudiar, modificar y redistribuir el programa, pero no comercialmente, pero si distribuyes el software (o una obra derivada) debes entregar también el código fuente (o una forma válida de obtenerlo), mantener los avisos de copyright/licencia y licenciar tu versión bajo la misma GPL (no puedes “cerrarla” ni añadir restricciones incompatibles)"
+  ],
+  "o": [
+   "GPL"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "libertades del software libre"
+  ],
+  "id": "libertades-software-libre-020"
+ }
+]

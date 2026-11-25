@@ -1,0 +1,20 @@
+[
+ {"n": 0, "de": "windows media player", "a": "Windows Media Player"},
+ {"n": 0, "de": "internet explorer", "a": "Internet Explorer"},
+ {"n": 0, "de": "windows", "a": "Windows"},
+ {"n": 4, "de": "marcador de teléfono", "a": "Marcador de teléfono"},
+ {"n": 4, "de": "lupa de Windows", "a": "Lupa de Windows"},
+ {"n": 4, "de": "panel de escritura", "a": "Panel de escritura"},
+ {"n": 4, "de": "teclado en pantalla", "a": "Teclado en pantalla"},
+ {"n": 4, "de": "ejecutara Windows Media Player", "a": "Ejecutará Windows Media Player"},
+ {"n": 4, "de": "calculadora de Windows", "a": "Calculadora de Windows"},
+ {"n": 4, "de": "se abrirá la herramienta", "a": "Se abrirá la herramienta"},
+ {"n": 4, "de": "bloc de notas", "a": "Bloc de notas"},
+ {"n": 4, "de": "paint", "a": "Paint"},
+ {"n": 14, "de": "Abre el wordpad", "a": "Abre el WordPad"},
+ {"n": 20, "de": "copilot", "a": "Copilot"},
+ {"n": 15, "de": "monitorizacion", "a": "monitorización"},
+ {"n": 23, "quitar": "e"},
+ {"n": 23, "aviso": "Se quita la explicación (era la de appwiz/hdwwiz/desk, copiada de la 15)."},
+ {"n": 20, "aviso": "La explicación describe Copilot como IA para programar (eso es GitHub Copilot); la pregunta va del asistente de Windows. Se deja."}
+]

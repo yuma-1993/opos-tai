@@ -5,7 +5,11 @@
   "titulo": "Test wifi específico",
   "preguntas": 55,
   "xml": "xml/wifi-especifico.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "test wifi específico",
+  "convertidas": 55,
+  "erratas": 94
  },
  "chicas-ccn-cert": {
   "url": "https://www.daypo.com/chicas-ccn-cert.html",
@@ -13,7 +17,11 @@
   "titulo": "Test chicas del ccn-cert",
   "preguntas": 37,
   "xml": "xml/chicas-ccn-cert.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "chicas del CCN-CERT",
+  "convertidas": 37,
+  "erratas": 26
  },
  "networking-0": {
   "url": "https://www.daypo.com/networking-0.html",
@@ -21,7 +29,11 @@
   "titulo": "Test networking 0",
   "preguntas": 51,
   "xml": "xml/networking-0.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 0",
+  "convertidas": 51,
+  "erratas": 49
  },
  "networking-1-1": {
   "url": "https://www.daypo.com/networking-1-1.html",
@@ -29,7 +41,11 @@
   "titulo": "Test networking 1 1",
   "preguntas": 9,
   "xml": "xml/networking-1-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 1",
+  "convertidas": 9,
+  "erratas": 10
  },
  "networking-2-1": {
   "url": "https://www.daypo.com/networking-2-1.html",
@@ -37,7 +53,11 @@
   "titulo": "Test networking 2 1",
   "preguntas": 45,
   "xml": "xml/networking-2-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 2",
+  "convertidas": 45,
+  "erratas": 23
  },
  "tecnologia-1-4": {
   "url": "https://www.daypo.com/tecnologia-1-4.html",
@@ -45,7 +65,11 @@
   "titulo": "Test tecnologia 1 4",
   "preguntas": 49,
   "xml": "xml/tecnologia-1-4.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tecnologia 1",
+  "convertidas": 49,
+  "erratas": 58
  },
  "virtualizacion-hipervisor-tipo-1-tipo-2": {
   "url": "https://www.daypo.com/virtualizacion-hipervisor-tipo-1-tipo-2.html",
@@ -53,7 +77,11 @@
   "titulo": "Test virtualizacion, hipervisor, tipo 1, tipo 2",
   "preguntas": 91,
   "xml": "xml/virtualizacion-hipervisor-tipo-1-tipo-2.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "Virtualización, hipervisor, tipo 1, tipo 2",
+  "convertidas": 91,
+  "erratas": 167
  },
  "usb-firewire": {
   "url": "https://www.daypo.com/usb-firewire.html",
@@ -61,7 +89,11 @@
   "titulo": "Test usb y firewire",
   "preguntas": 6,
   "xml": "xml/usb-firewire.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "usb y firewire",
+  "convertidas": 6,
+  "erratas": 5
  },
  "prefijos-ip-6": {
   "url": "https://www.daypo.com/prefijos-ip-6.html",
@@ -69,7 +101,11 @@
   "titulo": "Test prefijos ip-6",
   "preguntas": 20,
   "xml": "xml/prefijos-ip-6.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "prefijos ip-6",
+  "convertidas": 20,
+  "erratas": 19
  },
  "preparacion-tai-bloque-3-numero-2": {
   "url": "https://www.daypo.com/preparacion-tai-bloque-3-numero-2.html",
@@ -77,7 +113,11 @@
   "titulo": "Test preparacion tai bloque 3 numero 2",
   "preguntas": 22,
   "xml": "xml/preparacion-tai-bloque-3-numero-2.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "preparacion tai bloque 3 numero 2",
+  "convertidas": 22,
+  "erratas": 13
  },
  "libertades-software-libre": {
   "url": "https://www.daypo.com/libertades-software-libre.html",
@@ -85,7 +125,11 @@
   "titulo": "Test libertades del software libre",
   "preguntas": 20,
   "xml": "xml/libertades-software-libre.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "libertades del software libre",
+  "convertidas": 20,
+  "erratas": 23
  },
  "networking-basico-ipv4": {
   "url": "https://www.daypo.com/networking-basico-ipv4.html",
@@ -93,7 +137,11 @@
   "titulo": "Test networking basico ipv4",
   "preguntas": 12,
   "xml": "xml/networking-basico-ipv4.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking basico ipv4",
+  "convertidas": 12,
+  "erratas": 4
  },
  "comandos-net-1": {
   "url": "https://www.daypo.com/comandos-net-1.html",
@@ -101,7 +149,11 @@
   "titulo": "Test comandos net 1",
   "preguntas": 8,
   "xml": "xml/comandos-net-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos net",
+  "convertidas": 8,
+  "erratas": 16
  },
  "programacion-2-8": {
   "url": "https://www.daypo.com/programacion-2-8.html",
@@ -109,7 +161,11 @@
   "titulo": "Test programacion 2 8",
   "preguntas": 14,
   "xml": "xml/programacion-2-8.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "programacion 2",
+  "convertidas": 14,
+  "erratas": 14
  },
  "networking-7": {
   "url": "https://www.daypo.com/networking-7.html",
@@ -117,7 +173,11 @@
   "titulo": "Test networking 7",
   "preguntas": 25,
   "xml": "xml/networking-7.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 7",
+  "convertidas": 25,
+  "erratas": 21
  },
  "bases-datos-sql-2": {
   "url": "https://www.daypo.com/bases-datos-sql-2.html",
@@ -125,7 +185,11 @@
   "titulo": "Test bases de datos y sql 2",
   "preguntas": 35,
   "xml": "xml/bases-datos-sql-2.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "bases de datos y sql 2",
+  "convertidas": 35,
+  "erratas": 49
  },
  "tipos-joins": {
   "url": "https://www.daypo.com/tipos-joins.html",
@@ -133,7 +197,11 @@
   "titulo": "Test tipos de joins",
   "preguntas": 12,
   "xml": "xml/tipos-joins.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tipos de joins",
+  "convertidas": 12,
+  "erratas": 6
  },
  "supuesto-practico-tai-bloque-3": {
   "url": "https://www.daypo.com/supuesto-practico-tai-bloque-3.html",
@@ -141,7 +209,11 @@
   "titulo": "Test supuesto practico tai bloque 3",
   "preguntas": 25,
   "xml": "xml/supuesto-practico-tai-bloque-3.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "supuesto practico tai bloque 3",
+  "convertidas": 25,
+  "erratas": 17
  },
  "networking-6": {
   "url": "https://www.daypo.com/networking-6.html",
@@ -149,7 +221,11 @@
   "titulo": "networking 6",
   "preguntas": 86,
   "xml": "xml/networking-6.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 6",
+  "convertidas": 86,
+  "erratas": 112
  },
  "networking-3": {
   "url": "https://www.daypo.com/networking-3.html",
@@ -157,7 +233,11 @@
   "titulo": "Test networking 3",
   "preguntas": 22,
   "xml": "xml/networking-3.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 3",
+  "convertidas": 22,
+  "erratas": 16
  },
  "networking-4": {
   "url": "https://www.daypo.com/networking-4.html",
@@ -165,7 +245,11 @@
   "titulo": "Test networking 4",
   "preguntas": 43,
   "xml": "xml/networking-4.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 4",
+  "convertidas": 43,
+  "erratas": 61
  },
  "networking-5": {
   "url": "https://www.daypo.com/networking-5.html",
@@ -173,7 +257,11 @@
   "titulo": "networking 5",
   "preguntas": 43,
   "xml": "xml/networking-5.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "networking 5",
+  "convertidas": 43,
+  "erratas": 47
  },
  "kubernetes": {
   "url": "https://www.daypo.com/kubernetes.html",
@@ -181,7 +269,11 @@
   "titulo": "Test kubernetes",
   "preguntas": 11,
   "xml": "xml/kubernetes.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "kubernetes",
+  "convertidas": 11,
+  "erratas": 0
  },
  "dependencias-funcionales-anomalias-sql": {
   "url": "https://www.daypo.com/dependencias-funcionales-anomalias-sql.html",
@@ -189,7 +281,11 @@
   "titulo": "Test dependencias funcionales y anomalias sql",
   "preguntas": 16,
   "xml": "xml/dependencias-funcionales-anomalias-sql.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "dependencias funcionales y anomalias sql",
+  "convertidas": 16,
+  "erratas": 23
  },
  "modulo-2-tecnologia-informatica-tai": {
   "url": "https://www.daypo.com/modulo-2-tecnologia-informatica-tai.html",
@@ -197,7 +293,11 @@
   "titulo": "Test modulo 2 tecnologia informatica tai",
   "preguntas": 18,
   "xml": "xml/modulo-2-tecnologia-informatica-tai.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "test modulo 2 tecnologia informatica tai",
+  "convertidas": 18,
+  "erratas": 9
  },
  "tecnologia-1-desordenado": {
   "url": "https://www.daypo.com/tecnologia-1-desordenado.html",
@@ -205,7 +305,11 @@
   "titulo": "Test tecnologia 1 desordenado",
   "preguntas": 47,
   "xml": "xml/tecnologia-1-desordenado.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tecnologia 1 desordenado",
+  "convertidas": 44,
+  "erratas": 61
  },
  "simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3": {
   "url": "https://www.daypo.com/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3.html",
@@ -213,7 +317,11 @@
   "titulo": "Test simulacro parte teorica tai 80 preguntas b1 b2 b3 b4 3",
   "preguntas": 80,
   "xml": "xml/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "Simulacro parte teórica TAI, 80 preguntas, B1 B2 B3 B4 (3)",
+  "convertidas": 80,
+  "erratas": 98
  },
  "simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1": {
   "url": "https://www.daypo.com/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1.html",
@@ -221,7 +329,11 @@
   "titulo": "Test simulacro parte teorica tai 80 preguntas, b1 b2 b3 b4 1",
   "preguntas": 80,
   "xml": "xml/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "Simulacro parte teórica TAI, 80 preguntas, B1 B2 B3 B4 (1)",
+  "convertidas": 80,
+  "erratas": 55
  },
  "simulacro-b3-1": {
   "url": "https://www.daypo.com/simulacro-b3-1.html",
@@ -229,7 +341,11 @@
   "titulo": "Test simulacro b3 1",
   "preguntas": 20,
   "xml": "xml/simulacro-b3-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "simulacro b3",
+  "convertidas": 20,
+  "erratas": 14
  },
  "examen-1-151": {
   "url": "https://www.daypo.com/examen-1-151.html",
@@ -237,7 +353,11 @@
   "titulo": "Test examen 1 151",
   "preguntas": 129,
   "xml": "xml/examen-1-151.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "Examen 1",
+  "convertidas": 129,
+  "erratas": 35
  },
  "dnie-certificados-firmas": {
   "url": "https://www.daypo.com/dnie-certificados-firmas.html",
@@ -245,7 +365,11 @@
   "titulo": "Test dnie certificados y firmas",
   "preguntas": 28,
   "xml": "xml/dnie-certificados-firmas.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "dnie certificados y firmas",
+  "convertidas": 28,
+  "erratas": 48
  },
  "tipos-cohesion-acoplamiento-desarrollo-software": {
   "url": "https://www.daypo.com/tipos-cohesion-acoplamiento-desarrollo-software.html",
@@ -253,7 +377,11 @@
   "titulo": "Test tipos de cohesión y acoplamiento en desarrollo de software",
   "preguntas": 8,
   "xml": "xml/tipos-cohesion-acoplamiento-desarrollo-software.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tipos de cohesión y acoplamiento en desarrollo de software",
+  "convertidas": 8,
+  "erratas": 17
  },
  "tai-362": {
   "url": "https://www.daypo.com/tai-362.html",
@@ -261,7 +389,11 @@
   "titulo": "Test tai 362",
   "preguntas": 16,
   "xml": "xml/tai-362.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tai 362",
+  "convertidas": 16,
+  "erratas": 10
  },
  "niveles-tier-para-cpd-s": {
   "url": "https://www.daypo.com/niveles-tier-para-cpd-s.html",
@@ -269,7 +401,11 @@
   "titulo": "Test niveles tier para cpd's",
   "preguntas": 10,
   "xml": "xml/niveles-tier-para-cpd-s.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "niveles TIER para CPD's",
+  "convertidas": 10,
+  "erratas": 15
  },
  "raid-especifico-1": {
   "url": "https://www.daypo.com/raid-especifico-1.html",
@@ -277,7 +413,11 @@
   "titulo": "Test raid especifico 1",
   "preguntas": 33,
   "xml": "xml/raid-especifico-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "raid especifico 1",
+  "convertidas": 33,
+  "erratas": 11
  },
  "codigos-estado-http-https-ftp-smtp": {
   "url": "https://www.daypo.com/codigos-estado-http-https-ftp-smtp.html",
@@ -285,7 +425,11 @@
   "titulo": "Test codigos de estado http https ftp smtp",
   "preguntas": 6,
   "xml": "xml/codigos-estado-http-https-ftp-smtp.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "codigos de estado HTTP HTTPS FTP SMTP",
+  "convertidas": 6,
+  "erratas": 0
  },
  "tipos-redes-16": {
   "url": "https://www.daypo.com/tipos-redes-16.html",
@@ -293,7 +437,11 @@
   "titulo": "de tipos de redes 16",
   "preguntas": 49,
   "xml": "xml/tipos-redes-16.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "test de tipos de redes",
+  "convertidas": 49,
+  "erratas": 45
  },
  "topologia-red-4": {
   "url": "https://www.daypo.com/topologia-red-4.html",
@@ -301,7 +449,11 @@
   "titulo": "Test topologia en red 4",
   "preguntas": 1,
   "xml": "xml/topologia-red-4.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "topologia en red",
+  "convertidas": 1,
+  "erratas": 0
  },
  "ram-otros-tipos-memorias-almacenamiento": {
   "url": "https://www.daypo.com/ram-otros-tipos-memorias-almacenamiento.html",
@@ -309,7 +461,11 @@
   "titulo": "Test ram y otros tipos de memorias y almacenamiento",
   "preguntas": 22,
   "xml": "xml/ram-otros-tipos-memorias-almacenamiento.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "ram y otros tipos de memorias y almacenamiento",
+  "convertidas": 22,
+  "erratas": 21
  },
  "tai-22": {
   "url": "https://www.daypo.com/tai-22.html",
@@ -317,7 +473,11 @@
   "titulo": "Test tai 22",
   "preguntas": 54,
   "xml": "xml/tai-22.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "tai 22",
+  "convertidas": 54,
+  "erratas": 107
  },
  "oracle-1": {
   "url": "https://www.daypo.com/oracle-1.html",
@@ -325,7 +485,11 @@
   "titulo": "Test de oracle 1",
   "preguntas": 4,
   "xml": "xml/oracle-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "test de oracle",
+  "convertidas": 4,
+  "erratas": 3
  },
  "algunos-comandos-windows": {
   "url": "https://www.daypo.com/algunos-comandos-windows.html",
@@ -333,7 +497,11 @@
   "titulo": "Test algunos comandos windows",
   "preguntas": 6,
   "xml": "xml/algunos-comandos-windows.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "algunos comandos windows",
+  "convertidas": 6,
+  "erratas": 10
  },
  "comandos-powershell": {
   "url": "https://www.daypo.com/comandos-powershell.html",
@@ -341,7 +509,11 @@
   "titulo": "Test comandos powershell",
   "preguntas": 31,
   "xml": "xml/comandos-powershell.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos powershell",
+  "convertidas": 31,
+  "erratas": 27
  },
  "comandos-windows-2-1": {
   "url": "https://www.daypo.com/comandos-windows-2-1.html",
@@ -349,7 +521,11 @@
   "titulo": "Test comandos windows 2 1",
   "preguntas": 27,
   "xml": "xml/comandos-windows-2-1.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos windows 2",
+  "convertidas": 27,
+  "erratas": 16
  },
  "comandos-windows-3": {
   "url": "https://www.daypo.com/comandos-windows-3.html",
@@ -357,7 +533,11 @@
   "titulo": "Test comandos windows 3",
   "preguntas": 17,
   "xml": "xml/comandos-windows-3.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos windows 3",
+  "convertidas": 17,
+  "erratas": 9
  },
  "comandos-windows-4": {
   "url": "https://www.daypo.com/comandos-windows-4.html",
@@ -365,7 +545,11 @@
   "titulo": "Test comandos windows 4",
   "preguntas": 22,
   "xml": "xml/comandos-windows-4.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos windows 4",
+  "convertidas": 22,
+  "erratas": 7
  },
  "comandos-windows-5": {
   "url": "https://www.daypo.com/comandos-windows-5.html",
@@ -373,6 +557,10 @@
   "titulo": "Test comandos windows 5",
   "preguntas": 8,
   "xml": "xml/comandos-windows-5.xml",
-  "estado": "descargado"
+  "estado": "descargado",
+  "revisado": "2026-11-25",
+  "titulo_daypo": "comandos windows 5",
+  "convertidas": 8,
+  "erratas": 2
  }
 }

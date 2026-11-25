@@ -1,0 +1,810 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Lightweight Directory Access Protocol",
+   "Lightweight Data Access Protocol",
+   "Secure Sockets Layer",
+   "Secure String Layer",
+   "Transport Layer Security",
+   "Transport Link Security",
+   "User Datagram Protocol",
+   "Transmission Control Protocol",
+   "Internet Protocol",
+   "Intranet Protocol"
+  ],
+  "o": [
+   "LDAP",
+   "SSL (ya no se debería usar)",
+   "TLS",
+   "UDP",
+   "TCP",
+   "IP"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3,
+   4,
+   5,
+   -1
+  ],
+  "e": "Transport Layer Security (TLS) parece que es un protocolo de la capa de transporte exclusivamente por el nombre, pero no, cruza como SSL varias capas: transporte, sesión, presentación y aplicación",
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un servicio de directorio donde almacenamos las características, nombres y propiedades de todos los computadores, usuarios, impresoras, etc. de nuestra red",
+   "Un servicio de formateo donde almacenamos las características, nombres y propiedades de todos los computadores, usuarios, impresoras, etc. de nuestra red"
+  ],
+  "o": [
+   "Un LDAP es..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Directorio Activo (Active Directory) de Microsoft que es software propietario",
+   "OpenLDAP que es software libre",
+   "Directorio Reactivo (Reactive Directory) de Microsoft que es software libre",
+   "OpenLDAP que es software propietario"
+  ],
+  "o": [
+   "¿Cuáles son los dos LDAP más famosos?"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-003"
+ },
+ {
+  "n": 4,
+  "t": "w",
+  "q": "LDAP",
+  "a": [
+   "Lightweight Directory Access Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "SSL",
+  "a": [
+   "Secure Sockets Layer",
+   "Secure Socket Layer"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-005"
+ },
+ {
+  "n": 6,
+  "t": "w",
+  "q": "TLS",
+  "a": [
+   "Transport Layer Security"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "UDP",
+  "a": [
+   "User Datagram Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "TCP",
+  "a": [
+   "Transmission Control Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-008"
+ },
+ {
+  "n": 9,
+  "t": "w",
+  "q": "IP",
+  "a": [
+   "Internet Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Internet Protocol security",
+   "Internet Prompt Security",
+   "File Transfer Protocol",
+   "File Transmission Protocol",
+   "Trivial File Transfer Protocol",
+   "Trunk File Transfer Protocol",
+   "Hypertext Transfer Protocol",
+   "Hypertext Transfer Protocol over SSL o Hypertext Transfer Protocol over TLS",
+   "Secure Hypertext Transfer Protocol",
+   "Stream Hypertext Transfer Protocol"
+  ],
+  "o": [
+   "IPsec",
+   "FTP",
+   "TFTP",
+   "HTTP",
+   "HTTPS",
+   "SHTTP (S-HTTP)"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3,
+   4,
+   5,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-010"
+ },
+ {
+  "n": 11,
+  "t": "w",
+  "q": "IPsec",
+  "a": [
+   "Internet Protocol security"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "FTP",
+  "a": [
+   "File Transfer Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-012"
+ },
+ {
+  "n": 13,
+  "t": "w",
+  "q": "TFTP",
+  "a": [
+   "Trivial File Transfer Protocol",
+   "Trivial FTP"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-013"
+ },
+ {
+  "n": 14,
+  "t": "w",
+  "q": "HTTP",
+  "a": [
+   "Hypertext Transfer Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-014"
+ },
+ {
+  "n": 15,
+  "t": "w",
+  "q": "HTTPS",
+  "a": [
+   "Hypertext Transfer Protocol over SSL",
+   "Hypertext Transfer Protocol over TLS",
+   "Hypertext Transfer Protocol Secure",
+   "HTTP over SSL",
+   "HTTP over TLS",
+   "HTTP Secure"
+  ],
+  "e": "El nombre oficial es HTTP over TLS",
+  "img": true,
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-015"
+ },
+ {
+  "n": 16,
+  "t": "w",
+  "q": "SHTTP (S-HTTP)",
+  "a": [
+   "Secure Hypertext Transfer Protocol",
+   "Secure HTTP"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "puerto 80",
+   "puerto 443"
+  ],
+  "o": [
+   "HTTP",
+   "HTTPS"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "puerto software (un número con el que poder saber qué protocolo estamos usando)",
+   "puerto hardware (una boca donde enchufas un conector)",
+   "un tipo de pizza",
+   "un tipo de computador de la NASA",
+   "puerto software (una boca donde enchufas un conector)",
+   "puerto hardware (un número con el que poder saber qué protocolo estamos usando)"
+  ],
+  "o": [
+   "Puerto puede referirse a... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Simple Mail Transfer Protocol",
+   "Simple Main Transfer Protocol",
+   "Post Office Protocol",
+   "Post Online Protocol",
+   "Internet Message Access Protocol",
+   "Internet Message Account Protocol",
+   "Simple Network Management Protocol",
+   "Simple Network Massive Protocol",
+   "Domain Name System",
+   "Domain Name Server"
+  ],
+  "o": [
+   "SMTP",
+   "POP",
+   "IMAP",
+   "SNMP",
+   "DNS"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3,
+   -1,
+   4,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-019"
+ },
+ {
+  "n": 20,
+  "t": "w",
+  "q": "SMTP",
+  "a": [
+   "Simple Mail Transfer Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-020"
+ },
+ {
+  "n": 21,
+  "t": "w",
+  "q": "POP",
+  "a": [
+   "Post Office Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-021"
+ },
+ {
+  "n": 22,
+  "t": "w",
+  "q": "IMAP",
+  "a": [
+   "Internet Message Access Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-022"
+ },
+ {
+  "n": 23,
+  "t": "w",
+  "q": "SNMP",
+  "a": [
+   "Simple Network Management Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-023"
+ },
+ {
+  "n": 24,
+  "t": "w",
+  "q": "DNS",
+  "a": [
+   "Domain Name System"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Internet Control Message Protocol",
+   "Internet Casting Message Protocol",
+   "Address Resolution Protocol",
+   "Appointment Resolution Protocol",
+   "TELecommunications NETwork y TELetype NETwork",
+   "TELecommunications NET",
+   "Secure SHell",
+   "Dynamic Host Configuration Protocol",
+   "Dynamic Hardness Configuration Protocol",
+   "Secure SHadow"
+  ],
+  "o": [
+   "ICMP",
+   "ARP",
+   "TELNET",
+   "SSH",
+   "DHCP"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3,
+   4,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-025"
+ },
+ {
+  "n": 26,
+  "t": "w",
+  "q": "ICMP",
+  "a": [
+   "Internet Control Message Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-026"
+ },
+ {
+  "n": 27,
+  "t": "w",
+  "q": "ARP",
+  "a": [
+   "Address Resolution Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-027"
+ },
+ {
+  "n": 28,
+  "t": "w",
+  "q": "TELNET",
+  "a": [
+   "TELecommunications NETwork",
+   "TELetype NETwork"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-028"
+ },
+ {
+  "n": 29,
+  "t": "w",
+  "q": "SSH",
+  "a": [
+   "Secure SHell"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-029"
+ },
+ {
+  "n": 30,
+  "t": "w",
+  "q": "DHCP",
+  "a": [
+   "Dynamic Host Configuration Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SNMPv1",
+   "SNMPv2",
+   "SNMPv2c",
+   "SNMPv2p",
+   "SNMPv2u",
+   "SNMPv3"
+  ],
+  "o": [
+   "La versión más segura del Protocolo Simple de Administración de Redes (SNMP = Simple Network Management Protocol), ha sido adoptada gradualmente, pero aún enfrenta ciertos desafíos. Aunque esta versión de SNMP ofrece funciones avanzadas de seguridad, como autenticación y cifrado, su configuración y manejo son más complejos en comparación con otras versiones de SNMP. ¿De qué versión de SNMP estamos hablando?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SNMPv1",
+   "SNMPv2",
+   "SNMPv2c",
+   "SNMPv2p",
+   "SNMPv2u",
+   "SNMPv3"
+  ],
+  "o": [
+   "Es una variante de la versión 2 del Protocolo Simple de Administración de Redes (SNMP = Simple Network Management Protocol), que es ampliamente utilizada en la gestión de redes. Fue introducida como una mejora sobre la versión original de SNMP (SNMPv1) y antes de la introducción de SNMPv3. ¿De qué versión estamos hablando?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Se puede decir que muchísimas organizaciones usan antes SNMPv2c que SNMPv3, por la simplicidad del primero (pero posee inseguridad)",
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Address Resolution Protocol",
+   "Accurate Resolution Protocol",
+   "Routing Information Protocol",
+   "Routing Internet Protocol",
+   "Open Shortest Path First",
+   "Open Standby Path First",
+   "Internet Group Management Protocol",
+   "Internet Group Mainframe Protocol",
+   "Intermediate System to Intermediate System",
+   "Information System to Information System"
+  ],
+  "o": [
+   "ARP",
+   "RIP",
+   "OSPF",
+   "IGMP",
+   "IS-IS"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1,
+   2,
+   -1,
+   3,
+   -1,
+   4,
+   -1
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Border Gateway Protocol",
+   "Band Gateway Protocol",
+   "Reverse Address Resolution Protocol",
+   "Rimbombant Address Resolution Protocol"
+  ],
+  "o": [
+   "BGP",
+   "RARP"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "e": "Gateway = pasarela",
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ARP",
+   "RARP"
+  ],
+  "o": [
+   "Protocolo que si le pasas la dirección IP de un PC te devuelve la dirección MAC de su tarjeta de red (para poder trabajar con la red local, por ejemplo el switch)",
+   "Protocolo que si le pasas la dirección MAC (dirección física) de una tarjeta de red de un PC te devuelve la dirección IP (dirección lógica)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Un switch no sabe lo que es una dirección IP (la dirección lógica) ni puede trabajar con ella, por eso antes de poder enviar tramas necesitas la dirección MAC (la dirección física) de la tarjeta de red del PC que corresponda",
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2 (enlace de datos)",
+   "3",
+   "entre la capa 2 y la 3"
+  ],
+  "o": [
+   "Según la Wikipedia ARP es de capa OSI...",
+   "Según el INAP ARP es de capa OSI...",
+   "Según algunos autores lo más correcto sería poner a ARP..."
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-036"
+ },
+ {
+  "n": 37,
+  "t": "w",
+  "q": "RARP",
+  "a": [
+   "Reverse Address Resolution Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-037"
+ },
+ {
+  "n": 38,
+  "t": "w",
+  "q": "RIP",
+  "a": [
+   "Routing Information Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-038"
+ },
+ {
+  "n": 39,
+  "t": "w",
+  "q": "OSPF",
+  "a": [
+   "Open Shortest Path First"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-039"
+ },
+ {
+  "n": 40,
+  "t": "w",
+  "q": "IGMP",
+  "a": [
+   "Internet Group Management Protocol"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-040"
+ },
+ {
+  "n": 41,
+  "t": "w",
+  "q": "IS-IS",
+  "a": [
+   "Intermediate System to Intermediate System"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-041"
+ },
+ {
+  "n": 42,
+  "t": "w",
+  "q": "El protocolo LDAP fue creado como una versión liviana de ?.??? y terminó por reemplazarlo. Por esta razón algunos de los conceptos y estándares que utiliza LDAP provienen de esa serie de protocolos\n\nLos protocolos definidos por X.500 incluyen: protocolo de acceso al directorio (DAP); el protocolo de sistema de directorio; el protocolo de ocultación de información de directorio; y el protocolo de gestión de enlaces operativos de directorio.",
+  "a": [
+   "X.500"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-042"
+ },
+ {
+  "n": 43,
+  "t": "w",
+  "q": "El protocolo LDAP fue creado como una versión liviana de X.500 y terminó por reemplazarlo. Por esta razón algunos de los conceptos y estándares que utiliza LDAP provienen de la serie de protocolos X.500.\n\nLos protocolos definidos por X.500 incluyen: protocolo de acceso al directorio (???); el protocolo de sistema de directorio; el protocolo de ocultación de información de directorio; y el protocolo de gestión de enlaces operativos de directorio.",
+  "a": [
+   "DAP"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-043"
+ },
+ {
+  "n": 44,
+  "t": "w",
+  "q": "??? significa \"Common Vulnerabilities and Exposures\" (Vulnerabilidades y Exposiciones Comunes).\n\nEs un sistema de identificación y catalogación pública de vulnerabilidades de seguridad en software y hardware, mantenido por MITRE Corporation, con apoyo del gobierno de EE.UU.",
+  "a": [
+   "CVE"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-044"
+ },
+ {
+  "n": 45,
+  "t": "w",
+  "q": "CVE significa \"Com..n Vulnerab..ies and Exposur..s\" (Vulnerabilidades y Exposiciones Comunes).\n\nEs un sistema de identificación y catalogación pública de vulnerabilidades de seguridad en software y hardware, mantenido por MITRE Corporation, con apoyo del gobierno de EE.UU.",
+  "a": [
+   "Common Vulnerabilities and Exposures"
+  ],
+  "f": [
+   "networking 2"
+  ],
+  "id": "networking-2-1-045"
+ }
+]

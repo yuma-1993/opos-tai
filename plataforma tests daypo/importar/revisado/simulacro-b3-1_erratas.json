@@ -1,0 +1,19 @@
+[
+ {"n": 1, "de": "Qué relación o relaciones", "a": "¿Qué relación o relaciones"},
+ {"n": 1, "de": "lógido", "a": "lógico"},
+ {"n": 1, "de": "entdidad", "a": "entidad"},
+ {"n": 2, "de": "asociado ¿cuál", "a": "asociado, ¿cuál"},
+ {"n": 3, "de": "2015, cómo habría", "a": "2015, ¿cómo habría"},
+ {"n": 6, "de": "\na = {1, 2, 3, 4, 5, 6}", "a": "\nconjunto_a = {1, 2, 3, 4, 5, 6}"},
+ {"n": 6, "de": "\nb = {4, 5, 6, 7, 8, 9}", "a": "\nconjunto_b = {4, 5, 6, 7, 8, 9}"},
+ {"n": 6, "de": "Que se representaría en el display?", "a": "¿Qué se representaría en el display?"},
+ {"n": 8, "de": "aqui", "a": "aquí"},
+ {"n": 11, "quitar": "e"},
+ {"n": 13, "de": "Herramientaa", "a": "Herramientas"},
+ {"n": 16, "de": "Java Standard Edición 8", "a": "Java Standard Edition 8"},
+ {"n": 19, "de": "word 2007", "a": "Word 2007"},
+ {"n": 19, "de": "es form-data", "a": "Es multipart/form-data"},
+ {"n": 6, "aviso": "El código definía «a» y «b» pero usaba conjunto_a y conjunto_b (daría NameError); se renombran a conjunto_a y conjunto_b."},
+ {"n": 11, "aviso": "Se quita la explicación (era la de getElementById, de la 10)."},
+ {"n": 3, "aviso": "Da por buena «having count(*) > 1» y no «count(distinct Deuda.IdAcreedor) > 1» (convocatoria interna 2015). Se deja como en Daypo."}
+]

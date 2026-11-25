@@ -1,0 +1,132 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "regedit",
+   "credwiz",
+   "lpksetup",
+   "rekeywiz"
+  ],
+  "o": [
+   "Abre el editor de registro de Windows",
+   "Se exportarán o importarán los nombres de usuario y contraseñas almacenados en Windows",
+   "Se ejecuta el instalador y desinstalador de idiomas para mostrar en Windows",
+   "Se abrirá el sistema de cifrado de archivos en Windows Pro o superior"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-001"
+ },
+ {
+  "n": 2,
+  "t": "w",
+  "q": "Abre el editor de registro de Windows",
+  "a": [
+   "regedit"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-002"
+ },
+ {
+  "n": 3,
+  "t": "w",
+  "q": "Se exportarán o importarán los nombres de usuario y contraseñas almacenados en Windows",
+  "a": [
+   "credwiz"
+  ],
+  "e": "credentials wizard",
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-003"
+ },
+ {
+  "n": 4,
+  "t": "w",
+  "q": "Se ejecuta el instalador y desinstalador de idiomas para mostrar en Windows",
+  "a": [
+   "lpksetup"
+  ],
+  "e": "language package setup",
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "Se abrirá el sistema de cifrado de archivos en Windows Pro o superior",
+  "a": [
+   "rekeywiz"
+  ],
+  "e": "re -otra vez- clave wizard",
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "slui",
+   "msconfig"
+  ],
+  "o": [
+   "Muestra en pantalla el comprobador de activación de Windows",
+   "Sale en pantalla la Configuración del sistema en Windows"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "Muestra en pantalla el comprobador de activación de Windows",
+  "a": [
+   "slui"
+  ],
+  "e": "serial user interface",
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Sale en pantalla la Configuración del sistema en Windows",
+  "a": [
+   "msconfig"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 5"
+  ],
+  "id": "comandos-windows-5-008"
+ }
+]

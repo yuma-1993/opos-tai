@@ -1,0 +1,844 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un paquete de software libre para aplicaciones web que agrupa a varias soluciones software libres, consiste principalmente en el servidor web Apache, el sistema de gestión de bases de datos MySQL y los intérpretes para lenguajes de script PHP y Perl",
+   "Es un paquete de software libre para aplicaciones web que agrupa a varias soluciones software libres, consiste principalmente en el servidor web Apache, el sistema de gestión de bases de datos MySQL y los intérpretes para lenguajes de script PHP y Java"
+  ],
+  "o": [
+   "XAMPP"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "PHP y Perl, lo de Java es un invento en XAMPP",
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El nombre es en realidad un acrónimo: X (para cualquiera de los diferentes sistemas operativos: la X de XAMPP significa Cross-platform, multiplataforma), Apache, MariaDB/MySQL, PHP, Perl.\n\nA partir de la versión 5.6.15, XAMPP cambió la base de datos MySQL por MariaDB, un fork de MySQL con licencia GPL",
+   "El nombre es en realidad un acrónimo: X (para cualquiera de los diferentes sistemas operativos: la X de XAMPP significa Cross-platform, multiplataforma), Apache, MariaDB/MySQL, PHP, Perl.\n\nA partir de la versión 5.6.15, XAMPP cambió la base de datos MySQL por MariaDB, un fork de MySQL con licencia LGPL"
+  ],
+  "o": [
+   "XAMPP"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "GPL y en algunos casos LGPL",
+   "GPL y Licencia de uso comercial (tiene dos tipos de licencias)"
+  ],
+  "o": [
+   "¿Qué licencia tiene MariaDB?",
+   "¿Qué licencia tiene MySQL?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "LAMP es el acrónimo usado para describir un sistema de infraestructura de internet para crear aplicaciones web que usa las siguientes herramientas:\n\nLinux, el sistema operativo (en realidad GNU/Linux)\n\nApache, el servidor web.\n\nMySQL/MariaDB, el gestor de bases de datos.\n\nPHP, el lenguaje de programación (y en algunos casos Perl y Python)",
+   "LAMP es el acrónimo usado para describir un sistema de infraestructura de internet para crear aplicaciones web que usa las siguientes herramientas:\n\nLinux, el sistema operativo (en realidad GNU/Linux)\n\nApache, el servidor web.\n\nOracle, el gestor de bases de datos.\n\nPHP, el lenguaje de programación (y en algunos casos Perl y Python)"
+  ],
+  "o": [
+   "LAMP"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "WAMP es el acrónimo usado para describir un sistema de infraestructura de Internet para crear aplicaciones web que usa las siguientes herramientas:\n\nWindows como sistema operativo;\n\nApache, como servidor web;\n\nMySQL, como gestor de bases de datos;\n\nPHP (generalmente), Perl, o Python, como lenguajes de programación.",
+   "WAMP es el acrónimo usado para describir un sistema de infraestructura de Internet para crear aplicaciones web que usa las siguientes herramientas:\n\nWindows como sistema operativo;\n\nApache, como servidor web;\n\nMySQL, como gestor de bases de datos;\n\nJavaScript (generalmente), Perl, o Python, como lenguajes de programación."
+  ],
+  "o": [
+   "WAMP"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Python puede ser utilizado como un lenguaje de scripting ejecutando scripts directamente\n\nEs ideal para automatización y tareas rápidas gracias a su simplicidad y versatilidad\n\nAunque es un lenguaje de propósito general, se adapta perfectamente al uso como script",
+   "Python no puede ser utilizado como un lenguaje de scripting ejecutando scripts directamente\n\nEs ideal para automatización y tareas rápidas gracias a su simplicidad y versatilidad\n\nAunque es un lenguaje de propósito general, se adapta perfectamente al uso como script",
+   "Java es estrictamente un lenguaje de propósito general",
+   "Java es estrictamente un lenguaje de propósito general aunque al igual que Python es habitual usarlo como lenguaje de scripting al igual que JavaScript"
+  ],
+  "o": [
+   "Háblame de Python",
+   "Háblame de Java"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "e": "Java es estrictamente un lenguaje de propósito general aunque al igual que Python es habitual usarlo como lenguaje de scripting al igual que JavaScript = esto es una trola",
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Interpretado: Se ejecuta directamente sin necesidad de compilación previa",
+   "Dinámico: Menos énfasis en el tipado de variables y estructuras rígidas (una variable puede ser un char ahora y un entero después y no pasa nada)",
+   "Uso: Ideal para automatización, manipulación de archivos, y tareas rápidas (muy útil en \"tareas sencillas\")",
+   "Compilado y/o Interpretado: Puede requerir compilación y/o ejecución a través de una máquina virtual (el ejemplo más paradigmático es Java)",
+   "Estructurado, Rígido y Tipado: Enfocado en la robustez y escalabilidad, con tipado más estricto, no se permiten muchas ligerezas que se permiten en los lenguajes ligeros de scripting",
+   "Uso: Adecuado para desarrollar aplicaciones completas y complejas, desde sistemas informáticos y sistemas de información completos, hasta software empresarial"
+  ],
+  "o": [
+   "Lenguaje de Scripting: (hay 3 correctas)",
+   "Lenguaje de Propósito General: (hay 3 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "drop table clientes2;",
+   "drop clientes2;"
+  ],
+  "o": [
+   "¿Cómo borro una tabla completa de una base de datos llamada \"asaltooposicion\", la tabla es de prueba y se llama \"clientes2\"?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "drop table clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "drop table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "drop table clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "drop table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)",
+   "drop clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "drop clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "drop clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "drop clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)",
+   "delete from clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "delete from clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "delete from clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "delete from clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)",
+   "delete from table clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "delete from table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "delete from table clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "delete from table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)",
+   "truncate clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "truncate clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "truncate clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "truncate clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)",
+   "truncate table clientes2; → ¿Cómo hago desaparecer una tabla del todo, borrarla del todo?",
+   "truncate table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)",
+   "truncate table clientes2; → ¿Cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas)",
+   "truncate table clientes2; → ¿Cómo vacío todo el contenido de una tabla con SQL Server y Oracle? (hay 2 correctas)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "e": "El delete no lleva \"table\", el drop sí que lleva \"table\"\n\nTruncate puede llevar el elemento sintáctico \"table\" o no llevarlo dependiendo del motor SGBDR",
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia: ESTO ES EL FUNCIONAMIENTO EN MySQL y MariaDB",
+  "d": [
+   "DELETE FROM (SIN EL WHERE): Elimina filas individuales una a una (AL NO HABER UN WHERE LAS ELIMINA TODAS)\n\nTRUNCATE: HACE UN DROP TABLE + CREATE TABLE (o sea borra la tabla y la vuelve a crear)",
+   "DELETE FROM (SIN EL WHERE): HACE UN DROP TABLE + CREATE TABLE (o sea borra la tabla y la vuelve a crear)\n\nTRUNCATE: Elimina filas individuales una a una (AL NO HABER UN WHERE LAS ELIMINA TODAS)"
+  ],
+  "o": [
+   "Tanto DELETE FROM sin el WHERE, como TRUNCATE BORRAN TODOS LOS REGISTROS DE UNA TABLA\n\nPERO NO FUNCIONAN INTERNAMENTE DE LA MISMA MANERA (AL MENOS NO EN MYSQL Y MARIADB), AUNQUE CONSIGAN EL MISMO RESULTADO = BORRAR TODAS LAS TUPLAS/REGISTROS DE LA TABLA/RELACIÓN"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "drop database asaltooposicion;",
+   "drop asaltooposicion;"
+  ],
+  "o": [
+   "¿Cómo borrarías la base de datos \"asaltooposicion\" por completo?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DDL",
+   "DML"
+  ],
+  "o": [
+   "TRUNCATE",
+   "DELETE SIN WHERE"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "mysqldump -u tu_usuario -p asaltooposicion > /ruta/archivo_respaldo_asaltooposicion.sql;",
+   "mysqldump -u root -p --all-databases > /ruta/archivo_respaldo_todas_las_basesdedatos.sql;",
+   "mysql -u tu_usuario -p asaltooposicion < /ruta/archivo_respaldo_asaltooposicion.sql;",
+   "mysql -u root -p < /ruta/archivo_respaldo_todas_las_basesdedatos.sql;"
+  ],
+  "o": [
+   "¿Cómo harías una copia de seguridad de la base de datos \"asaltooposicion\"?",
+   "¿Cómo harías una copia de seguridad de todas las bases de datos de MariaDB?",
+   "¿Cómo recuperarías la copia de seguridad de la base de datos \"asaltooposicion\"?",
+   "¿Cómo recuperarías la copia de seguridad de todas las bases de datos de MariaDB?"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "CUIDADO mysqldump y mysql SON COMANDOS DEL SÍMBOLO DEL SISTEMA, NO SE USAN DENTRO DE MYSQL Y/O MARIADB\n\ntu_usuario puede ser el root\n\n-p es para la password pero para pruebas la dejamos vacía (pulsamos intro y eso es la password)",
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No es necesario especificar el nombre de una base de datos (o de cada base de datos) cuando restauras un respaldo hecho con --all-databases, ya que el fichero respaldo incluye instrucciones para recrear todas las bases de datos y restaurar sus contenidos (y además el mysql/mariadb saben que esa copia es de todas las bases de datos sin que tengas que decirlo tú)",
+   "Es necesario especificar el nombre de una base de datos (o de cada base de datos) cuando restauras un respaldo hecho con --all-databases, ya que el fichero respaldo incluye instrucciones para recrear todas las bases de datos y restaurar sus contenidos (y además el mysql/mariadb saben que esa copia es de todas las bases de datos sin que tengas que decirlo tú)"
+  ],
+  "o": [
+   "Cuando restauras todas las bases de datos salvadas en copia de seguridad, ¿qué es lo que ocurre?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sí",
+   "no"
+  ],
+  "o": [
+   "Cuando salvas una base de datos (le haces un backup), ¿es necesario dar una ruta y nombre de archivo de backup?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sí",
+   "no"
+  ],
+  "o": [
+   "Cuando salvas una base de datos (le haces un backup) es necesario dar una ruta y nombre de archivo de backup, pero ¿hace falta ponerle una extensión específica?"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Crear una base de datos vacía que se llame asaltooposicion; si no, te va a decir:\n\nERROR 1049 (42000): Unknown database 'asaltooposicion'",
+   "No hace falta crear una base de datos vacía con igual nombre para recuperar el contenido"
+  ],
+  "o": [
+   "Si quieres recuperar el backup de \"asaltooposicion\" con todo su contenido necesitas (suponiendo que te has cargado esa base de datos completamente)..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Para recuperar una base de datos que te has cargado completamente con un backup, tienes que crearla vacía primero",
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Las tablas que ya existiesen no se tocan a menos que tengan el mismo nombre que las tablas del backup, en ese caso la nueva tabla del backup pisa a la tabla que tuviese el mismo nombre",
+   "Las tablas que ya existiesen no se tocan a menos que tengan el mismo nombre que tablas del backup, en ese caso la nueva tabla del backup no pisa a la tabla que tuviese el mismo nombre, se nombran con números:\n\nclientes1\n\nclientes2\n\n..."
+  ],
+  "o": [
+   "Si recuperas el backup de la base de datos \"asaltooposicion\" con todo su contenido y resulta que ya tienes una base de datos llamada \"asaltooposicion\", ¿cuál es el comportamiento?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "zona de proyección",
+   "zona de selección"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "zona de proyección",
+   "zona de selección"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La operación de selección se utiliza para obtener un subconjunto de tuplas de una relación (de una tabla) que cumplen con una condición específica que en SQL se pone después del WHERE. Es decir, coge las filas que cumplen con una condición determinada. La letra griega en el álgebra relacional para la selección es sigma",
+   "La operación de proyección se utiliza para obtener un subconjunto de los atributos (campos o columnas) de una relación, es decir, selecciona las columnas específicas cuyos valores se van a mostrar. En SQL cuando pones * se muestran los valores de todas las columnas. La letra griega en el álgebra relacional para la proyección es pi",
+   "La operación de selección se utiliza para obtener un subconjunto de los atributos (campos o columnas) de una relación, es decir, selecciona las columnas específicas cuyos valores se van a mostrar. En SQL cuando pones * se muestran los valores de todas las columnas. La letra griega en el álgebra relacional para la selección es pi",
+   "La operación de proyección se utiliza para obtener un subconjunto de tuplas de una relación (de una tabla) que cumplen con una condición específica que en SQL se pone después del WHERE. Es decir, coge las filas que cumplen con una condición determinada. La letra griega en el álgebra relacional para la proyección es sigma"
+  ],
+  "o": [
+   "¿Qué es la selección y qué letra griega la representa?",
+   "¿Qué es la proyección y qué letra griega la representa?"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "proyecta id y hint donde hint sea 1 o sea 300 → select id, hint from demo where hint='1' OR hint = '300';",
+   "proyecta id y hint donde hint sea 1 o sea 300 → select id, hint from demo where hint in (1,300);",
+   "proyecta id y hint donde hint sea 1 o sea 300 → select id, hint from demo where hint='1' OR hint = '500';",
+   "proyecta id y hint donde hint sea 1 o sea 300 → select id, hint from demo where hint in (1,500);",
+   "proyecta id y hint donde hint sea 1 y sea 300 → select id, hint from demo where hint='1' OR hint = '300';",
+   "proyecta id y hint donde hint sea 1 y sea 300 → select id, hint from demo where hint in (1,300);",
+   "proyecta id y hint donde hint sea 1 y sea 300 → select id, hint from demo where hint='1' OR hint = '500';",
+   "proyecta id y hint donde hint sea 1 y sea 300 → select id, hint from demo where hint in (1,500);",
+   "proyecta id y hint donde hint sea 1 o sea 500 → select id, hint from demo where hint='1' OR hint = '300';",
+   "proyecta id y hint donde hint sea 1 o sea 500 → select id, hint from demo where hint in (1,300);",
+   "proyecta id y hint donde hint sea 1 o sea 500 → select id, hint from demo where hint='1' OR hint = '500';",
+   "proyecta id y hint donde hint sea 1 o sea 500 → select id, hint from demo where hint in (1,500);",
+   "proyecta id y hint donde hint sea 1 y sea 500 → select id, hint from demo where hint='1' OR hint = '300';",
+   "proyecta id y hint donde hint sea 1 y sea 500 → select id, hint from demo where hint in (1,300);",
+   "proyecta id y hint donde hint sea 1 y sea 500 → select id, hint from demo where hint='1' OR hint = '500';",
+   "proyecta id y hint donde hint sea 1 y sea 500 → select id, hint from demo where hint in (1,500);"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "select id as \"algo\", hint as \"otra cosa\" from demo where hint='1' OR hint = '300';",
+   "select id alias \"algo\", hint alias \"otra cosa\" from demo where hint='1' OR hint = '300';"
+  ],
+  "o": [
+   "select id, hint from demo where hint='1' OR hint = '300';\n\nQueremos ofuscar con alias los nombres de las columnas (atributos o campos)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Selecciona filas cuyo dni_cliente tenga un 34 en algún sitio: al principio, por el medio, al final",
+   "Selecciona filas cuyo dni_cliente tenga un 34 al final",
+   "Selecciona filas cuyo dni_cliente tenga un 34 al principio",
+   "Selecciona filas cuyo dni_cliente sea exactamente un 34"
+  ],
+  "o": [
+   "SELECT * FROM clientes WHERE dni_cliente LIKE '%34%'",
+   "SELECT * FROM clientes WHERE dni_cliente LIKE '%34'",
+   "SELECT * FROM clientes WHERE dni_cliente LIKE '34%'",
+   "SELECT * FROM clientes WHERE dni_cliente LIKE '34'"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "update clientes set nombre_cliente = \"Felix\" where telefono = \"644334543\";",
+   "update clientes update nombre_cliente = \"Felix\" where telefono = \"644334543\";",
+   "update clientes set nombre_cliente = \"Felix\" set telefono = \"644334543\";",
+   "translate clientes set nombre_cliente = \"Felix\" set telefono = \"644334543\";"
+  ],
+  "o": [
+   "Sintaxis correcta de UPDATE"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Entonces no pongo el where",
+   "Entonces uso la partícula *"
+  ],
+  "o": [
+   "Si quiero seleccionar todas las filas de una tabla...",
+   "Si quiero proyectar (mostrar) todos los campos del conjunto seleccionado..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CREATE TABLE nombre_nueva_tabla LIKE nombre_tabla_original;",
+   "CREATE TABLE nombre_nueva_tabla AS SELECT * FROM nombre_tabla_original;",
+   "CREATE TABLE nombre_nueva_tabla CLONEJ nombre_tabla_original;",
+   "CREATE TABLE nombre_nueva_tabla COPY SELECT * FROM nombre_tabla_original;"
+  ],
+  "o": [
+   "Clonar solo la estructura completa, también la estructura relacional de la tabla (se creará vacía)",
+   "Clonar la tabla con la estructura base de los campos (la estructura relacional no se clona) y todas las tuplas también se copian en el clon"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ALTER TABLE clientes\nADD COLUMN direccion varchar (100);",
+   "MODIFY TABLE clientes\nADD COLUMN direccion varchar (100);",
+   "ALTER TABLE clientes\nAGGREGATE COLUMN direccion varchar (100);"
+  ],
+  "o": [
+   "¿Cómo añadimos una columna (o sea, un campo, un dato, un atributo) a una tabla?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia: ESAS DOS INSTRUCCIONES SON COMPLETAMENTE IGUALES PERO NO SON OPERATIVAMENTE IGUALES, NI TIENEN LA MISMA EFICIENCIA EN TODOS LOS ESCENARIOS",
+  "d": [
+   "Es una selección con operadores de igualdad encadenados [ dni_cliente = \"34\" or dni_cliente = \"44\" or dni_cliente = \"443\" ]\n\nES EFICIENTE CUANDO NO HAY MUCHOS VALORES A COMPARAR Y PUEDE QUE NECESITEMOS COMPARAR DISTINTOS CAMPOS",
+   "Es una selección por comparación por pertenencia a conjunto [ dni_cliente in (\"34\",\"44\",\"443\") ]\n\nES EFICIENTE CUANDO HAY MUCHOS VALORES A COMPARAR SOBRE EL MISMO CAMPO/ATRIBUTO/COLUMNA/DATO",
+   "Es una selección con operadores de igualdad encadenados [ dni_cliente = \"34\" or dni_cliente = \"44\" or dni_cliente = \"443\" ]\n\nES EFICIENTE CUANDO HAY MUCHOS VALORES A COMPARAR SOBRE EL MISMO CAMPO/ATRIBUTO/COLUMNA/DATO",
+   "Es una selección por comparación por pertenencia a conjunto [ dni_cliente in (\"34\",\"44\",\"443\") ]\n\nES EFICIENTE CUANDO NO HAY MUCHOS VALORES A COMPARAR Y PUEDE QUE NECESITEMOS COMPARAR DISTINTOS CAMPOS"
+  ],
+  "o": [
+   "select * from pruebas where dni_cliente = \"34\" or dni_cliente = \"44\" or dni_cliente = \"443\";",
+   "select * from pruebas where dni_cliente in (\"34\",\"44\",\"443\");"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion DATE;",
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion CALENDAR;"
+  ],
+  "o": [
+   "Sintaxis correcta para añadir un campo fecha a una tabla"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion DATE;",
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion CALENDAR;",
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion DATETIME;",
+   "ALTER TABLE eventos\nADD COLUMN fecha_creacion CALENDARTIME;"
+  ],
+  "o": [
+   "Sintaxis correcta para añadir un campo fecha (solo la fecha) a una tabla",
+   "Sintaxis correcta para añadir un campo fecha con hora a una tabla"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sí",
+   "no"
+  ],
+  "o": [
+   "¿Es correcto comparar fechas directamente con el operador de igualdad?\n\nSELECT *\nFROM eventos\nWHERE fecha_evento = '2000-01-01';"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SELECT *\nFROM eventos\nWHERE fecha_evento BETWEEN '2020-01-01' AND '2020-01-31';",
+   "SELECT *\nFROM eventos\nWHERE fecha_evento INTO '2020-01-01' AND '2020-01-31';"
+  ],
+  "o": [
+   "¿Cómo seleccionamos tuplas que estén entre dos fechas?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SELECT *\nFROM productos\nWHERE precio BETWEEN 10 AND 20;",
+   "SELECT *\nFROM productos\nWHERE precio INTO 10 AND 20;"
+  ],
+  "o": [
+   "¿Cómo seleccionamos tuplas que estén entre dos valores en su campo precio?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "MySQL y MariaDB no tienen full join nativo pero se puede simular (se hace con UNION) primero Left Join y después Right Join",
+   "MySQL y MariaDB tienen full join nativo"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "bases de datos y sql 2"
+  ],
+  "id": "bases-datos-sql-2-035"
+ }
+]

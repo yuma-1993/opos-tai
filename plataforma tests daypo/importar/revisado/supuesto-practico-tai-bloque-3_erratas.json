@@ -1,0 +1,19 @@
+[
+ {"n": 2, "de": "ni nada, qué modificador usamos?", "a": "ni nada, ¿qué modificador usamos?"},
+ {"n": 3, "de": "¿cuales de los siguientes tipos de colección admite duplicados?", "a": "¿cuáles de los siguientes tipos de colección admiten duplicados?"},
+ {"n": 3, "de": "el Collection podría", "a": "El Collection podría"},
+ {"n": 0, "de": "lo ultimo en entrar", "a": "Lo último en entrar"},
+ {"n": 0, "de": "lo primero en entrar", "a": "Lo primero en entrar"},
+ {"n": 9, "de": "cómo se llama el gestor", "a": "¿Cómo se llama el gestor"},
+ {"n": 10, "de": "los certificados digitales tienen", "a": "Los certificados digitales tienen"},
+ {"n": 10, "de": "los certificados digitales del dnie", "a": "Los certificados digitales del DNIe"},
+ {"n": 12, "de": "asimetrico", "a": "asimétrico"},
+ {"n": 12, "de": "simetrico", "a": "simétrico"},
+ {"n": 14, "de": "de tipo matemático), qué significa FORTRAN?", "a": "de tipo matemático): ¿qué significa FORTRAN?"},
+ {"n": 17, "de": "SQL es un..", "a": "SQL es un..."},
+ {"n": 18, "de": "el lenguaje de propósito", "a": "El lenguaje de propósito"},
+ {"n": 19, "de": "(es decir incorporamos", "a": "(es decir, incorporamos"},
+ {"n": 20, "de": "(son como programitas), cómo se llaman estos programitas?", "a": "(son como programitas). ¿Cómo se llaman estos programitas?"},
+ {"n": 21, "de": "las unidades de programa, los programitas pl/sql, están compuestos", "a": "Las unidades de programa, los programitas PL/SQL, están compuestas"},
+ {"n": 22, "de": "pl/sql", "a": "PL/SQL"}
+]

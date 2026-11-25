@@ -1,0 +1,574 @@
+[
+ {
+  "n": 1,
+  "t": "w",
+  "q": "Es una solución desarrollada por el CCN para la gobernanza de la ciberseguridad, que permite la implantación (GOBERNANZA INICIAL DE SEGURIDAD) y gestión de la seguridad en entidades y organismos (según el ENS = Esquema Nacional de Seguridad). Incorpora diversas funcionalidades para facilitar estos procesos sirviendo de asistente para los mismos, evaluando automáticamente la conformidad del sistema y orientando al usuario en las fases de certificación y gestión continua de la seguridad",
+  "a": [
+   "AMPARO"
+  ],
+  "e": "AMPARO es un starter, permite empezar; para el seguimiento continuo está INES",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-001"
+ },
+ {
+  "n": 2,
+  "t": "w",
+  "q": "Es un sistema de auditoría continua desarrollado por el CCN-CERT que tiene por objetivo incrementar la capacidad de vigilancia y conocer la superficie de exposición. Con esta herramienta se pretende reducir los tiempos en la gestión de la seguridad, mediante una gestión eficiente de la detección de vulnerabilidades y de la notificación de alertas, así como ofreciendo recomendaciones para un tratamiento oportuno de las mismas.",
+  "a": [
+   "ANA"
+  ],
+  "e": "ANA = Automatización y Normalización de Auditorías",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-002"
+ },
+ {
+  "n": 3,
+  "t": "w",
+  "q": "Plataforma del CCN-CERT en la que podrás demostrar tu conocimiento y destreza ante diferentes desafíos de seguridad. Aquí encontrarás retos de distinta dificultad y de muy diversas temáticas: Criptografía y Esteganografía; Exploiting, Forense, Análisis de tráfico, Reversing, etc.",
+  "a": [
+   "ATENEA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-003"
+ },
+ {
+  "n": 4,
+  "t": "w",
+  "q": "Simulador de Técnicas de Cibervigilancia. Simulación de entornos autocontenidos para practicar de forma segura el trabajo desempeñado por un analista o investigador. Es un simulador que permite a los usuarios tomar el rol del analista en un entorno simulado de investigación basado en situaciones reales, que posibilita desarrollar y poner en práctica las técnicas, tácticas y procedimientos necesarios para realizar labores de ciberinvestigación",
+  "a": [
+   "ELENA"
+  ],
+  "e": "autocontenido = sandbox",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "Solución desarrollada con el objetivo de identificar el compromiso de la red de una organización por parte de amenazas persistentes avanzadas (APT = Advanced Persistent Threat). En este sentido, constituye la primera capacidad española, basada en conocimiento y tecnología nacionales.",
+  "a": [
+   "CARMEN"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-005"
+ },
+ {
+  "n": 6,
+  "t": "w",
+  "q": "Es una solución de endpoint integrada con la herramienta Carmen que permite tener una visión más completa de lo que ocurre dentro de una red, siendo su objetivo principal la detección de malware complejo y movimiento lateral relacionado con APT.\n\nLa flexibilidad de los denominados “sensores” permite tener un control total de la red, aumentando de manera considerable la rapidez y eficiencia en la resolución de un incidente de seguridad.",
+  "a": [
+   "CLAUDIA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "Protección contra código dañino de tipo ransomware a los equipos de un organismo. Para ello, hace uso de un agente ligero para sistemas Windows que se encarga del despliegue y ejecución de vacunas.",
+  "a": [
+   "microCLAUDIA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Almacenamiento de archivos en la nube (algo parecido a un Google Drive)",
+  "a": [
+   "LORETO"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-008"
+ },
+ {
+  "n": 9,
+  "t": "w",
+  "q": "Borrado seguro de datos (a nivel de ficheros, de discos, de clusters, etc, etc, etc) (solo para Windows)",
+  "a": [
+   "OLVIDO"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-009"
+ },
+ {
+  "n": 10,
+  "t": "w",
+  "q": "Portal web de formación y cultura de ciberseguridad (no es una solución de ciberseguridad)",
+  "a": [
+   "ANGELES"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-010"
+ },
+ {
+  "n": 11,
+  "t": "w",
+  "q": "Análisis y gestión de riesgos en base a la metodología Magerit",
+  "a": [
+   "PILAR"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "Versión de PILAR para PYMES y Administración Local",
+  "a": [
+   "PILAR BASIC",
+   "BASIC"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-012"
+ },
+ {
+  "n": 13,
+  "t": "w",
+  "q": "Versión mínima de PILAR",
+  "a": [
+   "MICRO PILAR",
+   "MICROPILAR",
+   "MICRO"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-013"
+ },
+ {
+  "n": 14,
+  "t": "w",
+  "q": "Dentro del Portal de Gobernanza, se permite la elaboración de la Documentación de Seguridad necesaria para la solicitud de la Acreditación de Seguridad de los sistemas que manejan información clasificada. Dime el nombre de esta solución de seguridad.",
+  "a": [
+   "MARGA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-014"
+ },
+ {
+  "n": 15,
+  "t": "w",
+  "q": "Permite aplicar políticas de seguridad corporativas de prevención de fugas de información, limpiando los metadatos e información sensible oculta en los ficheros ofimáticos generados en una organización, reduciendo así los riesgos derivados del uso malintencionado de los metadatos (limpiar, olvidar metadatos), también gestión de metadatos",
+  "a": [
+   "METAOLVIDO"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-015"
+ },
+ {
+  "n": 16,
+  "t": "w",
+  "q": "Gestión de Ciberincidentes en las entidades del ámbito de aplicación del Esquema Nacional de Seguridad. Con ella se pretende mejorar la coordinación entre el CERT Gubernamental Nacional y los distintos organismos y organizaciones con las que colabora, gestión de tickets hacia el CCN-CERT",
+  "a": [
+   "LUCIA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-016"
+ },
+ {
+  "n": 17,
+  "t": "w",
+  "q": "Plataforma de retransmisión de sesiones formativas en directo y en diferido (algo parecido a Zoom)",
+  "a": [
+   "VANESA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-017"
+ },
+ {
+  "n": 18,
+  "t": "w",
+  "q": "Informe de Estado de Seguridad en el ENS a partir de los datos que le cargas. ¿Cumple tu entidad con el ENS?\n\nPermite evaluar regularmente el estado de la seguridad de los sistemas TIC de las entidades y su adecuación al Esquema Nacional de Seguridad (ENS) adaptándose a otros estándares o normas reguladoras en caso necesario; ¿somos seguros, soy el responsable de seguridad, el data center que yo gestiono es seguro? GOBERNANZA Y SEGUIMIENTO DE SEGURIDAD (DEL ENS) EN EL DÍA A DÍA\n\nEs otra solución desarrollada por el CCN para la gobernanza de la ciberseguridad, que permite evaluar regularmente el estado de la seguridad de los sistemas TIC de las entidades, organismos y organizaciones, además de su adecuación e implantación al Esquema Nacional de Seguridad (ENS) adaptándose a otros estándares o normas reguladoras en caso necesario.\n\nLa plataforma permite la recogida de información organizada, delegada y supervisada de forma continua a lo largo de todo el año. De tal manera, que cada organización puede acceder, completar o consultar sus datos, en cualquier momento y ver su evolución.",
+  "a": [
+   "INES"
+  ],
+  "e": "AMPARO es un starter, permite empezar; para el seguimiento continuo está INES",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-018"
+ },
+ {
+  "n": 19,
+  "t": "w",
+  "q": "Es una plataforma de análisis avanzado de malware, capaz de conseguir un análisis en profundidad similar al resultante de un proceso de investigación en detalle. Evolución natural de las capacidades de análisis dinámico (MARTA) y las capacidades de análisis estático (MARÍA), incluye capacidades adicionales orientadas al enriquecimiento de los resultados obtenidos. De esta forma, la solución permite controlar, gestionar y acceder a los resultados de todas las tecnologías de análisis que integra desde una sola interfaz unificado. ANTIMALWARE ESTÁTICO Y DINÁMICO",
+  "a": [
+   "ADA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-019"
+ },
+ {
+  "n": 20,
+  "t": "w",
+  "q": "Conocer en tiempo real el estado de la ciberseguridad del sector público en España, sale un mapa con las ciberincidencias y más información",
+  "a": [
+   "IRIS"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-020"
+ },
+ {
+  "n": 21,
+  "t": "w",
+  "q": "Portal centralizado que facilita la labor de análisis de ciberincidentes y compartir información de ciberamenazas, investigaciones + informes",
+  "a": [
+   "REYES"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-021"
+ },
+ {
+  "n": 22,
+  "t": "w",
+  "q": "Herramienta para analizar las características de seguridad técnicas definidas en el Esquema Nacional de Seguridad en el ámbito de la Administración Electrónica. El análisis del cumplimiento SOLO PARA CATEGORÍA BÁSICA está basado en normas proporcionadas a través de plantillas de seguridad. Las plantillas de cumplimiento son para endpoints, equipos finales Windows o GNU/Linux, da una pista sobre la seguridad pero no es una auditoría como tal (como sabemos las auditorías externas solo se hacen en categoría media y alta, esta solución es para hacer la autoauditoría de categoría básica)",
+  "a": [
+   "CLARA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-022"
+ },
+ {
+  "n": 23,
+  "t": "w",
+  "q": "Antes esto era un SIEM (Security Information and Event Management) [una centralita de seguridad], pero después fue sustituido como SIEM por MONICA, por lo tanto ahora mismo solo es un gestor de logs para responder ante incidentes y amenazas",
+  "a": [
+   "GLORIA"
+  ],
+  "e": "Es el SIEM más antiguo\n\nSIEM (Security Information and Event Management)",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-023"
+ },
+ {
+  "n": 24,
+  "t": "w",
+  "q": "Sistema automatizado de gestión de información y eventos de seguridad (SIEM: Security Information and Event Management) que recoge en una única plataforma toda la información existente sobre amenazas potenciales, permitiendo no solo reaccionar ante los ataques, sino adelantarse a ellos para remediarlos antes de que sucedan.",
+  "a": [
+   "MONICA"
+  ],
+  "e": "Es el SIEM de próxima generación (Next Generation SIEM, NG SIEM)\n\nSIEM (Security Information and Event Management)",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-024"
+ },
+ {
+  "n": 25,
+  "t": "w",
+  "q": "Plataforma avanzada de multi-sandboxing dedicada al análisis dinámico automatizado de múltiples tipos de ficheros que pudieran tener un comportamiento malicioso. A partir de esta información recogida un analista podrá determinar qué tipo de funcionalidad y qué implicaciones tiene para su organización. Mete el programa en una sandbox (una máquina virtual) y lo ejecuta buscando comportamientos de ataque, o cualquier comportamiento no esperado",
+  "a": [
+   "MARTA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-025"
+ },
+ {
+  "n": 26,
+  "t": "w",
+  "q": "Es la solución de análisis de exposición desarrollada por el CCN-CERT que permite la monitorización a nivel nacional de todos los activos conectados a Internet para detectar posibles vectores de ataque y vulnerabilidades de todo organismo o entidad de la administración pública, con el objetivo de mejorar la capacidad de respuesta ante incidentes gubernamental.\n\nEsta solución de seguridad se usa para ayudar a las entidades públicas a conocer su superficie de exposición y ataque en los entornos dinámicos, distribuidos y compartidos de hoy en día.",
+  "a": [
+   "ELSA"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-026"
+ },
+ {
+  "n": 27,
+  "t": "w",
+  "q": "Es la solución de análisis de exposición desarrollada por el CCN-CERT que permite la monitorización a nivel nacional de todos los activos conectados a Internet para detectar posibles vectores de ataque y vulnerabilidades de todo organismo o entidad de la administración pública, con el objetivo de mejorar la capacidad de respuesta ante incidentes gubernamental.\n\nLa misión de ELSA es ayudar a las entidades públicas a conocer su superficie de exposición y ataque en los entornos dinámicos, distribuidos y compartidos de hoy en día.\n\nSignifica:",
+  "a": [
+   "Exposición Local y Superficie de Ataque"
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA o se van a integrar:",
+  "d": [
+   "Análisis estático",
+   "Análisis dinámico",
+   "EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)",
+   "el multisandboxing de esta solución forma parte de los EDR (Endpoint Detection and Response = Detección y Respuesta de Equipo final)"
+  ],
+  "o": [
+   "María (que ahora está dentro de ADA) [hay 2 correctas]",
+   "Marta (que ahora está dentro de ADA pero también sigue autónoma) [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "e": "Análisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)\n\nAnálisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA:",
+  "d": [
+   "XDR (eXtended Detection and Response)",
+   "Se llama antivirus",
+   "En realidad se trata de un firewall que realiza seguridad perimetral filtrando paquetes y aplicaciones"
+  ],
+  "o": [
+   "Cuando un EDR tiene funcionalidades extendidas se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Mientras que el EDR recopila y correlaciona las actividades que se suceden en varios endpoints, el XDR amplía el alcance de la detección con el fin de proporcionar detección, análisis y respuesta no solo en los endpoints, sino también en las redes, servidores, cargas de trabajo en la nube, SIEM y mucho más\n\nAnálisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)\n\nAnálisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA o se van a integrar:",
+  "d": [
+   "Endpoint Protection Platform [Plataforma de Protección de Equipo final (del extremo)]",
+   "Endpoint Detection and Response [Detección y Respuesta de Equipo final]",
+   "Endpoint Planning Platform [Plataforma de Planificación de Equipo final (del extremo)]",
+   "Endpoint Delete and Response [Borrado y Respuesta de Equipo final]"
+  ],
+  "o": [
+   "EPP",
+   "EDR"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "extremo a extremo = end to end\n\nAnálisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)\n\nAnálisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))",
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "EMMA-VAR (Vigilancia en los Accesos Remotos)",
+   "EMMA-VAR (Validación en los Accesos Remotos)",
+   "EMMA-ZIP (Zero Intense Protection)",
+   "EMMA-INT (Interaction Natural Trust)"
+  ],
+  "o": [
+   "Es un módulo relacionado con la solución EMMA (la propia solución EMMA está discontinuada)\n\nEstablece una conexión segura y verificada de manera robusta, entre el usuario remoto y los sistemas corporativos, monitorizando de manera continua el comportamiento de la conexión (es decir, chequea la postura de seguridad de los hosts cliente que se conectan a nuestra red por VPN, si esta solución no concluye que el host es seguro no dejamos que se conecte a la red)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Computer Security Incident Response Team",
+   "Computer Security Incident Reaction Team",
+   "Computer Emergency Response Team",
+   "Computer Emergency Reaction Team",
+   "Center Security Incident Response Team",
+   "Computer Emergency Response Transport"
+  ],
+  "o": [
+   "CSIRT (hay 2 correctas)",
+   "CERT (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es el extintor, el equipo humano de gestión de ciberincidentes de dentro de tu ministerio u organismo",
+   "Cuando el extintor no es suficiente llamamos a los bomberos, al equipo estatal de ciberseguridad"
+  ],
+  "o": [
+   "CSIRT",
+   "CERT"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un equipo especializado que gestiona y responde a incidentes de seguridad informática dentro de una organización (ministerio u organismo)",
+   "Es un equipo a nivel de país centrado en la respuesta a emergencias informáticas, normalmente con alcance nacional, gubernamental o sectorial (les llamamos cuando el otro tipo local no da abasto, cuando el otro tipo es sobrepasado)"
+  ],
+  "o": [
+   "CSIRT",
+   "CERT"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CCN - CERT (Centro Criptológico Nacional - Computer Emergency Response Team)",
+   "INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team)",
+   "CCN - CERT (Centro Criptológico Nacional - Center Emergency Response Team)",
+   "INCIBE - CERT (Intensidad de Ciberseguridad Español - Computer Emergency Response Team)"
+  ],
+  "o": [
+   "Dime dos CERT de este país:"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Atiende ciberincidentes del sector público y las administraciones públicas",
+   "Atiende ciberincidentes de ciudadanos privados y empresas privadas"
+  ],
+  "o": [
+   "CCN - CERT (Centro Criptológico Nacional - Computer Emergency Response Team)",
+   "INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "016",
+   "017",
+   "018",
+   "019"
+  ],
+  "o": [
+   "INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team), posee un teléfono para atender ciberincidencias de ciudadanos y empresas"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "chicas del CCN-CERT"
+  ],
+  "id": "chicas-ccn-cert-037"
+ }
+]

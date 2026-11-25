@@ -1,0 +1,1030 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Bridging (puentear, conectar punto a punto)",
+   "Scraping (puentear, conectar punto a punto)"
+  ],
+  "o": [
+   "La tecnología de los bridges y los switches, su forma de funcionar, se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es la técnica de extraer información de una página web o de un documento de forma automática",
+   "Es renderizar un vídeo"
+  ],
+  "o": [
+   "¿Qué es scraping (raspar, recopilar información)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bridge",
+   "switch",
+   "router"
+  ],
+  "o": [
+   "1",
+   "2",
+   "3"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "img": true,
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Appliance (dispositivo)",
+   "Computador de propósito general"
+  ],
+  "o": [
+   "Cuando tenemos un cacharro hardware que hace una cosa muy específica, un dispositivo específico, esto se llama...",
+   "Cuando tengo un hardware que hace de todo, se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Address Resolution Protocol",
+   "Address Random Protocol"
+  ],
+  "o": [
+   "ARP significa..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un protocolo de la capa de enlace de datos (capa 2) utilizado para encontrar la dirección MAC (Media Access Control) que corresponde a una dirección IP (Internet Protocol) específica dentro de una red LAN (Local Area Network). Su función principal es mapear (asociar) direcciones IP a direcciones MAC, permitiendo la comunicación entre dispositivos en una red local (un switch de red local necesita saber las direcciones MAC, y las aplicaciones trabajan con direcciones IP)",
+   "Es un protocolo de la capa de enlace de datos (capa 2) utilizado para encontrar la dirección MAC (Media Access Control) que corresponde a una dirección IP (Internet Protocol) específica dentro de una red LAN (Local Area Network). Su función principal es mapear (asociar) direcciones IP a direcciones MAC, permitiendo la comunicación entre dispositivos en una red de área amplia -por ejemplo la red de un país- (un switch de red local necesita saber las direcciones MAC, y las aplicaciones trabajan con direcciones IP)",
+   "Es un protocolo de la capa de enlace de datos (capa 2) utilizado para encontrar la dirección MAC (Media Access Control) que corresponde a una dirección IP (Internet Protocol) específica dentro de una red LAN (Local Area Network). Su función principal es mapear (asociar) direcciones IP a direcciones MAC, permitiendo la comunicación entre dispositivos en una red local (un switch de red local necesita saber las direcciones IP, y las aplicaciones trabajan con direcciones MAC)"
+  ],
+  "o": [
+   "ARP"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Media Access Control",
+   "Internet Protocol",
+   "Local Area Network",
+   "Campus Area Network",
+   "Metropolitan Area Network",
+   "Internet Path",
+   "Coworking Area Network",
+   "Land Area Network",
+   "Network Interface Card (tarjeta de red)",
+   "Middleman/Middlewoman Area Network"
+  ],
+  "o": [
+   "MAC",
+   "IP",
+   "LAN",
+   "CAN",
+   "MAN",
+   "NIC"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   -1,
+   -1,
+   5,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Si una empresa tiene varios edificios, entre los edificios no hay una red LAN de área local, hay una red CAN (campus area network); y en cada edificio hay una red LAN (local area network), por eso una red de campus es una colección de redes LAN",
+   "Si una empresa tiene varios edificios, entre los edificios sigue habiendo una red LAN"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Le llamamos red de campus, pero quizás conecte las redes LAN de varios edificios de una empresa\n\nSi queremos conectar los computadores de un barrio o varios barrios hablamos de MAN (metropolitan area network)",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En redes de cómputo, el protocolo de resolución de direcciones (ARP, del inglés Address Resolution Protocol) es un protocolo de comunicaciones de la capa de enlace de datos,​ responsable de encontrar la dirección de hardware o física (Ethernet MAC) que corresponde a una determinada dirección IP",
+   "En redes de cómputo, el protocolo de resolución de direcciones (ARP, del inglés Address Resolution Protocol) es un protocolo de comunicaciones de la capa de enlace de datos,​ responsable de encontrar la dirección lógica (IP) que corresponde a una determinada dirección física (MAC)"
+  ],
+  "o": [
+   "ARP (definición actual de la Wikipedia)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RARP (Reverse ARP)",
+   "IARP (Inverse ARP)"
+  ],
+  "o": [
+   "Hay un protocolo que te da la IP asociada a una MAC en redes LAN, por si te hiciese falta, es justo lo contrario que el protocolo ARP, se llama...",
+   "Es un protocolo que busca una dirección de red (como una dirección IP) a partir de una dirección de una red de área amplia (WAN) [como un identificador de conexión de Frame Relay], se parece a ARP en el mapeo entre tipos de direcciones pero esta vez no trabaja en una LAN sino en una WAN. Se utiliza principalmente en redes WAN para asociar automáticamente las direcciones IP con las conexiones específicas de la red WAN (cuidado la tecnología Frame Relay (FR) usa estructuras de capa 2 aunque esté trabajando en redes de capa 3, es una particularidad de esta tecnología)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CAM (Content Addressable Memory)",
+   "CAM (Content Addressable Mainframe)",
+   "CEM (Content Erasable Memory)",
+   "CEM (Content Erasable Mainframe)"
+  ],
+  "o": [
+   "¿Cómo se llama la memoria especializada que llevan los switches que permite buscar por contenido direcciones MAC a gran velocidad?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El host/equipo que necesita saber la MAC de otro equipo para hablar con él envía una trama (ARP request) a la dirección de difusión de la red local (broadcast, MAC = FF FF FF FF FF FF) que contiene la dirección IP por la que se pregunta, y se espera a que esa máquina (u otra) responda (ARP reply) con la dirección Ethernet que le corresponde",
+   "El host/equipo que necesita saber la MAC de otro equipo para hablar con él envía una trama (ARP request) a la dirección de difusión de la red local (broadcast, MAC = EE EE EE EE EE EE) que contiene la dirección IP por la que se pregunta, y se espera a que esa máquina (u otra) responda (ARP reply) con la dirección Ethernet que le corresponde",
+   "El host/equipo que necesita saber la MAC de otro equipo para hablar con él envía una trama (ARP request) a la dirección de difusión de la red local (broadcast, MAC = FF FF FF FF FF FF) que contiene la dirección Ethernet o IEEE 802.3 por la que se pregunta, y se espera a que esa máquina (u otra) responda (ARP reply) con la dirección IP que le corresponde"
+  ],
+  "o": [
+   "¿Cómo funciona ARP?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una dirección que si envías ahí una trama llega a todos los hosts de la red",
+   "Una dirección que si envías ahí una trama llega a algunos de los hosts de la red"
+  ],
+  "o": [
+   "¿Qué es una dirección de difusión (broadcast)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "capa 2 enlace de datos",
+   "capa 3 red, e incluso alguna vez que está entre capa 3 y capa 2"
+  ],
+  "o": [
+   "Según ChatGPT con análisis profundo de información y búsqueda en la web y Wikipedia ARP es de...",
+   "Alguna vez el INAP ha dicho que ARP es de..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "capa 2 enlace de datos",
+   "capa 3 red, e incluso alguna vez que está entre capa 3 y capa 2 (que es de las dos capas)"
+  ],
+  "o": [
+   "Según ChatGPT con análisis profundo de información y búsqueda en la web y Wikipedia ARP es de...",
+   "El INAP actualmente cree que ARP es de..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "examen tai de promoción interna convocatoria 2022",
+  "img": true,
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cada máquina (cada host) mantiene una caché con las direcciones MAC correspondientes a direcciones IP (tabla ARP) para reducir el retardo y la carga, y que ya tengamos la dirección MAC a mano",
+   "Cada máquina de hardware de red, cada elemento de hardware de red (router, switch, firewall) mantiene una caché con las direcciones MAC correspondientes a direcciones IP (tabla ARP) para reducir el retardo y la carga, y que ya tengamos la dirección MAC a mano"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Los equipos de los usuarios guardan las tablas caché ARP, en ningún caso la electrónica de red guarda esas tablas",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "De manera sencilla de explicar, el objetivo del protocolo ARP es permitir a un dispositivo conectado a una red LAN obtener la dirección MAC de otro dispositivo conectado a la misma red LAN cuya dirección IP es conocida",
+   "De manera sencilla de explicar, el objetivo del protocolo ARP es permitir a un dispositivo conectado a una red WAN obtener la dirección MAC de otro dispositivo conectado a la misma red LAN cuya dirección IP es conocida"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "WAN = Wide Area Network, por ejemplo la red de un país, no tiene sentido usar ARP en una red de área amplia, ARP es siempre para redes LAN dentro de un edificio o de un piso",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Según todo el mundo es de capa 2 (según el INAP sería de capa 3, incluso se podría decir que opera entre capa 2 y capa 3)",
+   "Capa 2, es una particularidad: tecnologías como Frame Relay usan tramas (capa 2) para llevar paquetes (capa 3), si se dijese que este protocolo trabaja entre capa 2 y capa 3 también podría justificarse"
+  ],
+  "o": [
+   "RARP (Reverse ARP)",
+   "IARP (Inverse ARP)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Inverse ARP: Funciona de manera similar a ARP y RARP en el sentido de que ayuda a resolver direcciones, pero específicamente en entornos de WAN. Inverse ARP se utiliza para mapear un identificador de conexión de la red de área amplia (como un DLCI en Frame Relay) a una dirección de red de Capa 3 (como una dirección IP). Aunque su propósito es la resolución de direcciones de Capa 3, opera en la Capa 2, ya que actúa sobre las conexiones y direcciones específicas de las tecnologías de enlace de datos WAN.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ARP Proxy",
+   "ARP Interceptor"
+  ],
+  "o": [
+   "Técnica que consiste en que un host, generalmente un router, responde a peticiones ARP destinadas a un host que se encuentra FUERA DE LA RED LOCAL (se usa para pasar tramas entre redes, para que dos redes lejanas se comporten como si fuesen la misma red local, muy típico en VPN MPLS de capa 2 [vpls]). Esta técnica permite a los hosts de una subred alcanzar subredes remotas sin la necesidad de configurar el enrutamiento o la puerta de enlace predeterminada (gateway); es decir, estamos ampliando las redes locales a través de redes enrutadas, las redes locales piensan que todos los equipos están en la misma red local, pero realmente hay una WAN por el medio"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La MAC del equipo destinatario",
+   "La MAC de un servidor DNS",
+   "La IP pública del router",
+   "El puerto TCP del switch"
+  ],
+  "o": [
+   "Un equipo necesita enviar datos a otro de su misma subred IPv4 sobre Ethernet. Si no tiene una entrada ARP válida, ¿qué debe averiguar?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Para la entrega local necesita la dirección de enlace del destinatario.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La MAC del servidor DNS remoto",
+   "La MAC de la interfaz local de la puerta de enlace (en casa típicamente el router doméstico)",
+   "La MAC del servidor remoto",
+   "La MAC de todos los routers del recorrido"
+  ],
+  "o": [
+   "Un equipo envía un paquete a una red remota que no es la LAN actual mediante su puerta de enlace predeterminada (usualmente el equipo que sale a Internet). ¿Qué MAC debe resolver en su LAN?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Por multicast a todos los routers",
+   "Por unicast al servidor DHCP",
+   "Por unicast al solicitante (se le envía directamente, toma la mac que pediste de la ip por la que preguntaste)",
+   "Por broadcast a todas las redes de Internet (se le envía directamente a todas las redes de internet, tomad la mac que pidió el otro compi de la ip por la que preguntó)"
+  ],
+  "o": [
+   "En una respuesta ARP ordinaria/normal a una solicitud recibida, ¿cómo se envía normalmente la trama de respuesta?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "El solicitante ha incluido su MAC en la petición, para que le contesten con la mac de la ip por la que preguntó",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El nombre de usuario del destinatario",
+   "El puerto de la aplicación de destino",
+   "La contraseña del router",
+   "La dirección IPv4 cuya MAC se quiere resolver"
+  ],
+  "o": [
+   "¿Qué dato conocido identifica al objetivo (la mac) de una petición ARP para IPv4?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "e": "La petición pregunta por la dirección de hardware (mac) asociada a esa IPv4.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "48 bits, equivalentes a 6 bytes",
+   "32 bits, equivalentes a 4 bytes",
+   "64 bits, equivalentes a 8 bytes",
+   "128 bits, equivalentes a 16 bytes"
+  ],
+  "o": [
+   "¿Cuál es el tamaño habitual de una dirección MAC Ethernet?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Las direcciones Ethernet del formato habitual tienen seis octetos.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "128 bits",
+   "32 bits",
+   "48 bits",
+   "64 bits"
+  ],
+  "o": [
+   "¿Cuál es el tamaño de una dirección IPv4?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "Una dirección IPv4 contiene cuatro octetos.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "255.255.255.0",
+   "192.168.1.20:443",
+   "02:1A:2B:3C:4D:5E",
+   "192.168.1.20"
+  ],
+  "o": [
+   "¿Cuál de estas cadenas representa una dirección MAC Ethernet en notación hexadecimal habitual?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "La MAC se expresa aquí mediante seis pares de dígitos hexadecimales.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ARP relaciona nombres con IP; la tabla MAC relaciona IP con rutas",
+   "Ambas relacionan únicamente IP con puertos TCP",
+   "Ambas almacenan únicamente nombres de equipos",
+   "ARP relaciona IPv4 con MAC; la tabla MAC del switch con memoria CAM relaciona MAC con puertos e incluso VLAN's (Virtual LAN's) [en plan, para ir a AA:AB:AC:BA:BC:BD sal por la boca 5]",
+   "La tabla MAC del switch con memoria CAM relaciona IPv4 con MAC; ARP relaciona MAC con puertos e incluso VLAN's (Virtual LAN's) [en plan, para ir a AA:AB:AC:BA:BC:BD sal por la boca 5]"
+  ],
+  "o": [
+   "¿Cuál es la diferencia entre la tabla/caché ARP de los computadores y la tabla MAC de un switch?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "Cada tabla resuelve una necesidad distinta: resolución de direcciones o conmutación.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La MAC de origen de las tramas recibidas",
+   "La MAC de destino de las tramas recibidas",
+   "La IP de un servidor DNS",
+   "La dirección de broadcast de Internet"
+  ],
+  "o": [
+   "¿Qué dirección examina un switch para aprender dinámicamente dónde está un dispositivo?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "El puerto de entrada indica por dónde se alcanza a la MAC emisora",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El puerto UDP de destino",
+   "La MAC de destino",
+   "La IP de destino",
+   "La MAC de origen exclusivamente"
+  ],
+  "o": [
+   "¿Qué dirección utiliza un switch de capa 2 enlace datos para buscar el puerto de salida de una trama unicast (vas a un solo host)?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "La búsqueda de conmutación se realiza en la tabla MAC dentro de la VLAN correspondiente",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Solicita siempre al DNS la MAC de destino",
+   "La convierte en un paquete RARP",
+   "La inunda por los demás puertos hardware habilitados, es decir coge todas las bocas hardware menos la de origen y pregunta si ahí es esa mac, cuando la encuentra apunta que a esa mac se llega por esa boca",
+   "La envía por todas las VLAN sin distinción, es decir coge todas las bocas hardware menos la de origen y pregunta si ahí es esa mac, cuando la encuentra apunta que a esa mac se llega por esa boca"
+  ],
+  "o": [
+   "En una conmutación Ethernet normal, ¿qué hace un switch con una trama unicast cuyo destino no está en su tabla MAC?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "La inundación de unicast desconocido excluye el puerto de entrada.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La envía por el puerto asociado al destino",
+   "La envía siempre por todos los puertos",
+   "La descarta por conocer el destino",
+   "La devuelve únicamente al emisor"
+  ],
+  "o": [
+   "Un switch ya conoce el puerto hardware (la boca) de la MAC de destino y casi siempre es distinto del de entrada. ¿Cómo trata normalmente la trama unicast que va a un solo destino?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "La tabla MAC permite seleccionar el puerto de salida.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Para convertir las direcciones MAC en nombres DNS",
+   "Para retirar asociaciones antiguas si dejan de observarse tramas de ese origen",
+   "Para cambiar automáticamente la IP de cada equipo",
+   "Para asignar una nueva VLAN en cada segundo"
+  ],
+  "o": [
+   "¿Por qué pueden caducar las entradas dinámicas de una tabla MAC?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Enviar todos los paquetes por broadcast",
+   "Evitar cualquier consulta a la tabla de rutas",
+   "Poder usar la MAC guardada sin hacer una nueva resolución (sin volver a lanzar ARP) para cada paquete",
+   "No necesitar nunca más una dirección IP"
+  ],
+  "o": [
+   "¿Qué supone disponer de una entrada ARP válida (donde pone qué MAC está asociada a esa IP) para la siguiente comunicación?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "La caché reduce las resoluciones repetidas, una vez guardas en la caché ARP la asociación IP-MAC ya está, ya la usas; ya no hace falta volver a consultar qué MAC tiene esa ip",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Que el nombre DNS ya está resuelto",
+   "Que la MAC tiene más de 48 bits",
+   "Que la IP se ha convertido en IPv6",
+   "Que todavía no se ha obtenido la MAC correspondiente"
+  ],
+  "o": [
+   "¿Qué significa que una resolución ARP figure como incompleta (hemos preguntado qué MAC tenía esa IP y todavía no nos han contestado)?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "e": "Una entrada incompleta no proporciona aún una asociación ip-mac utilizable",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Que se sigan enviando tramas a la MAC anterior",
+   "Que cambie necesariamente su nombre DNS",
+   "Que se duplique el tamaño de los paquetes IP",
+   "Que todos los switches pasen a ser routers"
+  ],
+  "o": [
+   "Si un equipo cambia de tarjeta de red y de MAC conservando su IPv4, ¿qué problema puede causar una entrada ARP antigua?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "La asociación antigua debe actualizarse para reflejar la nueva MAC",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "127.0.0.1",
+   "192.168.10.80",
+   "192.168.10.255",
+   "255.255.255.0"
+  ],
+  "o": [
+   "Un PC con la siguiente configuración IP 192.168.10.20/24 quiere comunicarse con 192.168.10.80/24 en la misma LAN, sin configuraciones especiales. ¿Qué dirección resuelve por ARP si no está en caché? [tenemos que sacar la mac del destino]"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "Ambos equipos pertenecen a la subred 192.168.10.0/24.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "192.168.20.255",
+   "255.255.255.0",
+   "192.168.10.1",
+   "192.168.20.80"
+  ],
+  "o": [
+   "Un PC 192.168.10.20/24 tiene como única salida a otras redes la puerta de enlace predeterminada 192.168.10.1. Para llegar a 192.168.20.80 (va a saltar a otra red local, cuando saltas a otra red local preguntas por la mac de la puerta de enlace que te sale normalmente a internet), ¿por qué IP pregunta mediante ARP?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "El destino está fuera de su /24, por lo que utiliza la puerta de enlace.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Obtener su dirección de protocolo ip a partir de su dirección de hardware mac",
+   "Obtener el nombre de un sitio web a partir de su IP",
+   "Aprender el puerto de salida de cada switch",
+   "Calcular la ruta más corta entre routers"
+  ],
+  "o": [
+   "¿Cuál es el propósito original de RARP para una máquina que arranca sin conocer su dirección de protocolo ip?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "RARP permite que un servidor informe al cliente de su dirección de protocolo ip",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un servidor de correo con su contraseña",
+   "Un servidor RARP que conozca la asociación correspondiente para a partir de su mac decirle la última IP registrada",
+   "Un navegador con una sesión iniciada",
+   "Un switch que traduzca páginas web"
+  ],
+  "o": [
+   "¿Qué necesita un cliente RARP para recibir una respuesta útil?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "El servidor mantiene las asociaciones necesarias para responder al cliente",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Puerto TCP",
+   "Nombre DNS",
+   "Número de proceso del navegador",
+   "DLCI (Data Link Connection Identifier)",
+   "DLCI (Data Link Connection Impact)"
+  ],
+  "o": [
+   "En Frame Relay, ¿qué identificador se asocia a un circuito virtual y puede servir como referencia de enlace para Inverse ARP?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Porque sustituye todos los protocolos de Internet",
+   "Porque conecta exclusivamente dos redes mediante DNS",
+   "Porque aplica funciones de puente y conmutación de tramas a varios puertos (es decir hace bridging con más puertos)",
+   "Porque asigna una dirección IP pública a cada aplicación"
+  ],
+  "o": [
+   "¿Por qué suele describirse un switch Ethernet de capa 2 como un bridge multipuerto, es como un bridge pero con muchas bocas?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "e": "La conmutación Ethernet extiende la función de puente a múltiples interfaces.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Unicast se dirige a un destino individual (a una estación o host concreta) y broadcast se dirige a todo el dominio de difusión, a todas las estaciones habilitadas (es decir que esas estaciones estén conectadas a bocas encendidas del switch)",
+   "Unicast siempre atraviesa Internet y broadcast siempre usa TCP",
+   "Unicast utiliza nombres DNS y broadcast contraseñas",
+   "Unicast solo funciona entre routers y broadcast solo entre servidores",
+   "Broadcast se dirige a un destino individual (a una estación o host concreta) y unicast se dirige a todo el dominio de difusión, a todas las estaciones habilitadas (es decir que esas estaciones estén conectadas a bocas encendidas del switch)"
+  ],
+  "o": [
+   "¿Qué diferencia existe entre unicast y broadcast en Ethernet?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "La diferencia se refiere al conjunto de destinatarios de la trama.",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El tamaño estándar de las direcciones MAC",
+   "La asociación de esa MAC para señalar el nuevo puerto",
+   "La dirección IPv4 de todos los dispositivos",
+   "El contenido de todas las tablas DNS de Internet"
+  ],
+  "o": [
+   "Un switch aprende la misma MAC de origen por un puerto nuevo dentro de la misma LAN. En condiciones normales, ¿qué actualiza?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "e": "El aprendizaje dinámico permite reflejar que el dispositivo es alcanzable por otro puerto",
+  "f": [
+   "networking 5"
+  ],
+  "id": "networking-5-043"
+ }
+]

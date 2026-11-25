@@ -1,0 +1,730 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Di para cada algoritmo si es simétrico o asimétrico:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "simétrico → DES",
+   "simétrico → AES",
+   "simétrico → RSA",
+   "simétrico → DSA",
+   "simétrico → ElGamal",
+   "simétrico → IDEA",
+   "asimétrico → DES",
+   "asimétrico → AES",
+   "asimétrico → RSA",
+   "asimétrico → DSA",
+   "asimétrico → ElGamal",
+   "asimétrico → IDEA"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Data Encryption Standard",
+   "Advanced Encryption Standard",
+   "Rivest, Shamir y Adleman",
+   "Digital Signature Algorithm",
+   "International Data Encryption Algorithm",
+   "Datastream Encryption Standard",
+   "Advanced Enhanced Standard",
+   "Randomize, Shannon y Anchor",
+   "Digital Stream Algorithm",
+   "International Data Environment Algorithm"
+  ],
+  "o": [
+   "DES",
+   "AES",
+   "RSA",
+   "DSA",
+   "IDEA"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Rijndael",
+   "RambRijn",
+   "Rambdael"
+  ],
+  "o": [
+   "AES es una versión simplificada del algoritmo de cifrado que ganó el concurso AES que se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "El cifrado AES fue desarrollado por dos criptólogos belgas, Joan Daemen y Vincent Rijmen, ambos estudiantes de la Katholieke Universiteit Leuven, y fue enviado al proceso de selección AES bajo el nombre \"Rijndael\", como parte de un concurso.",
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "estudio científico de los códigos y cifrados",
+   "estudio científico de la información y la entropía"
+  ],
+  "o": [
+   "La criptología se refiere al..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "criptografía",
+   "criptoanálisis",
+   "criptostreaming"
+  ],
+  "o": [
+   "La criptología se compone de dos subramas..."
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "estudio y aplicación de técnicas para asegurar la comunicación en la presencia de terceros (adversarios). El objetivo principal de la criptografía es proteger la información, asegurando su confidencialidad, integridad, autenticidad y, en algunos casos, el anonimato",
+   "creación de códigos y cifrados para asegurar la información",
+   "el estudio y la práctica de descifrar información sin conocer la clave o claves utilizada/s en el cifrado"
+  ],
+  "o": [
+   "criptografía (hay 2 correctas)",
+   "criptoanálisis"
+  ],
+  "m": [
+   0,
+   0,
+   1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia: En cifrado:",
+  "d": [
+   "se refiere a la cantidad de bits que el algoritmo de cifrado procesa en un solo ciclo de su operación (los bits que se cifran de un solo golpe)",
+   "es la longitud en bits de la clave utilizada para cifrar los datos"
+  ],
+  "o": [
+   "tamaño del bloque",
+   "tamaño de la clave"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cuanto mayor es el tamaño de la clave, mayor es la seguridad teórica del cifrado, ya que hay más combinaciones posibles de claves, haciendo que sea más difícil descifrar el mensaje sin la clave correcta",
+   "Cuanto menor es el tamaño de la clave, mayor es la seguridad teórica del cifrado, ya que hay más combinaciones posibles de claves, haciendo que sea más difícil descifrar el mensaje sin la clave correcta"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "64 bits teóricos (pero solo tiene 56 bits de clave reales, los otros 8 son para paridad)",
+   "128 bits teóricos (pero solo tiene 120 bits de clave reales, los otros 8 son para paridad)",
+   "64 bits",
+   "128 bits"
+  ],
+  "o": [
+   "Tamaño de clave de DES",
+   "Tamaño de bloque de DES"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "esquema Feistel",
+   "esquema Xades"
+  ],
+  "o": [
+   "En DES hay 16 fases idénticas de proceso, denominadas rondas. También hay permutaciones. Antes de las rondas, el bloque de 64 bits es dividido en dos mitades de 32 bits y procesadas alternativamente. Este entrecruzamiento se conoce como..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "S-cajas, o cajas de sustitución, de 6 bits",
+   "S-cajas, o cajas de sustitución, de 10 bits",
+   "S-cajas, o cajas de trituración, de 6 bits",
+   "S-cajas, o cajas de trituración, de 10 bits"
+  ],
+  "o": [
+   "Internamente el bloque DES se divide en... (hacemos grupitos de bits)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cada una de las ocho S-cajas reemplaza sus seis bits de entrada con cuatro bits de salida, de acuerdo con una transformación no lineal, especificada por una tabla de búsqueda. Las S-cajas constituyen el núcleo de la seguridad de DES — sin ellas, el cifrado sería lineal, y fácil de romper",
+   "Cada una de las diez S-cajas reemplaza sus seis bits de entrada con cuatro bits de salida, de acuerdo con una transformación no lineal, especificada por una tabla de búsqueda. Las S-cajas constituyen el núcleo de la seguridad de DES — sin ellas, el cifrado sería lineal, y fácil de romper"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "8 x 6 = 48 bits, porque el bloque de 64 bits se había dividido en dos subbloques de 32 bits y cada uno expandido a 48 bits",
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DEA (Data Encryption Algorithm)",
+   "DEO (Data Encryption Organization)",
+   "DSA (Digital Signature Algorithm)"
+  ],
+  "o": [
+   "DES tiene un sinónimo..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se cree que el algoritmo es seguro en la práctica en su variante de Triple DES, aunque existan ataques teóricos (y en la práctica se usa Triple DES)",
+   "Se cree que el algoritmo es seguro en la práctica en su variante de Triple DES, aunque existan ataques teóricos (y en la práctica no se usa Triple DES)"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "criptoanálisis diferencial",
+   "criptoanálisis cuadrático lineal"
+  ],
+  "o": [
+   "Un método general para romper cifrados de bloque (y por lo tanto DES) se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "criptoanálisis lineal",
+   "criptoanálisis exponencial lineal"
+  ],
+  "o": [
+   "Otro ataque teórico contra DES se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ataque boomerang",
+   "ataque John Rambo"
+  ],
+  "o": [
+   "Di un método para reforzar el criptoanálisis de cifrados de bloque basado en el criptoanálisis diferencial"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ataque mejorado de Davies",
+   "ataque mejorado de Smith"
+  ],
+  "o": [
+   "Otro ataque teórico contra DES se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "claves débiles",
+   "claves crackeables lineales"
+  ],
+  "o": [
+   "Las claves criptográficas que facilitan el criptoanálisis o directamente dejan el texto cifrado igual que el texto en claro inicial se llaman..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "Sabemos que AES es una simplificación de Rijndael: ¿verdadero o falso?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "128 bits → tamaño/s de clave AES",
+   "128 bits → tamaño/s de clave Rijndael",
+   "128 bits → tamaño/s de bloque AES",
+   "128 bits → tamaño/s de bloque Rijndael",
+   "160 bits → tamaño/s de clave AES",
+   "160 bits → tamaño/s de clave Rijndael",
+   "160 bits → tamaño/s de bloque AES",
+   "160 bits → tamaño/s de bloque Rijndael",
+   "192 bits → tamaño/s de clave AES",
+   "192 bits → tamaño/s de clave Rijndael",
+   "192 bits → tamaño/s de bloque AES",
+   "192 bits → tamaño/s de bloque Rijndael",
+   "224 bits → tamaño/s de clave AES",
+   "224 bits → tamaño/s de clave Rijndael",
+   "224 bits → tamaño/s de bloque AES",
+   "224 bits → tamaño/s de bloque Rijndael",
+   "256 bits → tamaño/s de clave AES",
+   "256 bits → tamaño/s de clave Rijndael",
+   "256 bits → tamaño/s de bloque AES",
+   "256 bits → tamaño/s de bloque Rijndael",
+   "64 bits → tamaño/s de clave AES",
+   "64 bits → tamaño/s de clave Rijndael",
+   "64 bits → tamaño/s de bloque AES",
+   "64 bits → tamaño/s de bloque Rijndael",
+   "96 bits → tamaño/s de clave AES",
+   "96 bits → tamaño/s de clave Rijndael",
+   "96 bits → tamaño/s de bloque AES",
+   "96 bits → tamaño/s de bloque Rijndael",
+   "288 bits → tamaño/s de clave AES",
+   "288 bits → tamaño/s de clave Rijndael",
+   "288 bits → tamaño/s de bloque AES",
+   "288 bits → tamaño/s de bloque Rijndael",
+   "300 bits → tamaño/s de clave AES",
+   "300 bits → tamaño/s de clave Rijndael",
+   "300 bits → tamaño/s de bloque AES",
+   "300 bits → tamaño/s de bloque Rijndael"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia: Rondas para AES (Rijndael es muy flexible en combinaciones de bits de clave y rondas, no lo especificamos)",
+  "d": [
+   "10 rondas",
+   "12 rondas",
+   "14 rondas",
+   "8 rondas",
+   "16 rondas",
+   "18 rondas"
+  ],
+  "o": [
+   "AES con 128 bits de clave",
+   "AES con 192 bits de clave",
+   "AES con 256 bits de clave",
+   "AES con 224 bits de clave",
+   "AES con 160 bits de clave"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "sí → ¿AES se considera seguro a día de hoy?",
+   "sí → ¿DES se considera seguro a día de hoy?",
+   "sí → ¿Triple DES se considera seguro a día de hoy?",
+   "no → ¿AES se considera seguro a día de hoy?",
+   "no → ¿DES se considera seguro a día de hoy?",
+   "no → ¿Triple DES se considera seguro a día de hoy?"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "simétrico → RC-5",
+   "simétrico → CAST",
+   "simétrico → Serpent",
+   "simétrico → Kasumi",
+   "simétrico → Blowfish",
+   "simétrico → Camellia",
+   "simétrico → Twofish",
+   "simétrico → Merkle-Hellman",
+   "simétrico → Criptografía de curva elíptica",
+   "simétrico → Goldwasser-Micali-Rivest",
+   "asimétrico → RC-5",
+   "asimétrico → CAST",
+   "asimétrico → Serpent",
+   "asimétrico → Kasumi",
+   "asimétrico → Blowfish",
+   "asimétrico → Camellia",
+   "asimétrico → Twofish",
+   "asimétrico → Merkle-Hellman",
+   "asimétrico → Criptografía de curva elíptica",
+   "asimétrico → Goldwasser-Micali-Rivest"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "e": "Los que son RCx son simétricos",
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "simétrico → RC-5",
+   "simétrico → CAST",
+   "simétrico → Serpent",
+   "simétrico → Kasumi",
+   "simétrico → Cramer–Shoup",
+   "simétrico → YAK",
+   "simétrico → Diffie-Hellman",
+   "simétrico → Merkle-Hellman",
+   "simétrico → criptosistema Paillier",
+   "simétrico → Goldwasser-Micali-Rivest",
+   "asimétrico → RC-5",
+   "asimétrico → CAST",
+   "asimétrico → Serpent",
+   "asimétrico → Kasumi",
+   "asimétrico → Cramer–Shoup",
+   "asimétrico → YAK",
+   "asimétrico → Diffie-Hellman",
+   "asimétrico → Merkle-Hellman",
+   "asimétrico → criptosistema Paillier",
+   "asimétrico → Goldwasser-Micali-Rivest"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "e": "Los que son RCx son simétricos",
+  "f": [
+   "networking 7"
+  ],
+  "id": "networking-7-025"
+ }
+]

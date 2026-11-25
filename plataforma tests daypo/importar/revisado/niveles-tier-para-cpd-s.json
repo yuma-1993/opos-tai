@@ -1,0 +1,405 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia: Disponibilidad garantizada anual, dime qué porcentajes exactos son los TIER (son tantos por ciento de tiempo anuales)",
+  "d": [
+   "99,671%",
+   "99,741%",
+   "99,982%",
+   "99,995%",
+   "99,771%",
+   "99,751%",
+   "99,691%",
+   "99,992%",
+   "99,975%",
+   "99,782%"
+  ],
+  "o": [
+   "TIER I",
+   "TIER II",
+   "TIER III",
+   "TIER IV"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Uptime Institute (tier 1, tier 2, tier 3 y tier 4)",
+   "la norma ANSI/TIA 942 (aquí en vez de niveles TIER les llama niveles rated: rated 1, rated 2, rated 3 y rated 4)",
+   "el CCN (tier 1, tier 2, tier 3 y tier 4)",
+   "el Real Observatorio de la Armada (tier 1, tier 2, tier 3 y tier 4)",
+   "la norma ANSI/TIA 952 (tier 1, tier 2, tier 3 y tier 4)",
+   "la norma ANSI/TIA 932 (tier 1, tier 2, tier 3 y tier 4)",
+   "la norma ANSI/TIA 962 (tier 1, tier 2, tier 3 y tier 4)",
+   "Downtime Institute (tier 1, tier 2, tier 3 y tier 4)"
+  ],
+  "o": [
+   "¿Quién nos da los niveles TIER, quién los ha estandarizado? (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia: Horas de parada máximas anuales (valores aproximados)",
+  "d": [
+   "28,82 horas",
+   "28 horas y 48 minutos",
+   "22,68 horas",
+   "22 horas y 41 minutos",
+   "1,57 horas",
+   "1 hora y 35 minutos",
+   "0,438 horas",
+   "26,28 minutos"
+  ],
+  "o": [
+   "TIER I",
+   "TIER II",
+   "TIER III",
+   "TIER IV"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sin redundancia",
+   "redundancia parcial",
+   "N+1",
+   "2·(N+1)",
+   "3·(N+1)",
+   "N+5",
+   "N+8"
+  ],
+  "o": [
+   "TIER I",
+   "TIER II",
+   "TIER III",
+   "TIER IV"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia: ¿Con estos % qué nivel TIER necesitamos como mínimo (o sea, poder llegar a ese nivel de uptime aunque sobre un poco de servicio pero que sobre lo mínimo)?\n\nExplicación adicional: quieres garantizar una disponibilidad del 99,672%, pero TIER I solo llega hasta el 99,671%, por lo tanto tienes que coger el siguiente nivel aunque esté lejos, es decir, TIER II 99,741%\n(Indica si cada pareja es correcta)",
+  "d": [
+   "TIER I → 99,672",
+   "TIER I → 99,742",
+   "TIER I → 99,680",
+   "TIER I → 99,990",
+   "TIER I → 99,99999",
+   "TIER I → 99,981",
+   "TIER I → 99,740",
+   "TIER I → 99,996",
+   "TIER I → 99,670",
+   "TIER I → 99,992",
+   "TIER II → 99,672",
+   "TIER II → 99,742",
+   "TIER II → 99,680",
+   "TIER II → 99,990",
+   "TIER II → 99,99999",
+   "TIER II → 99,981",
+   "TIER II → 99,740",
+   "TIER II → 99,996",
+   "TIER II → 99,670",
+   "TIER II → 99,992",
+   "TIER III → 99,672",
+   "TIER III → 99,742",
+   "TIER III → 99,680",
+   "TIER III → 99,990",
+   "TIER III → 99,99999",
+   "TIER III → 99,981",
+   "TIER III → 99,740",
+   "TIER III → 99,996",
+   "TIER III → 99,670",
+   "TIER III → 99,992",
+   "TIER IV → 99,672",
+   "TIER IV → 99,742",
+   "TIER IV → 99,680",
+   "TIER IV → 99,990",
+   "TIER IV → 99,99999",
+   "TIER IV → 99,981",
+   "TIER IV → 99,740",
+   "TIER IV → 99,996",
+   "TIER IV → 99,670",
+   "TIER IV → 99,992",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,672",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,742",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,680",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,990",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,99999",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,981",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,740",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,996",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,670",
+   "no existe un nivel TIER que cubra ese porcentaje de CPD en activo (en uptime) → 99,992"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "e": "nota sobre niveles TIER: si por ejemplo me piden que mi disponibilidad sea del 99,983% del tiempo de un año, no me vale TIER III, porque TIER III da como máximo un 99,982%, hay que coger TIER IV",
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Centro de datos Básico",
+   "Centro de datos Redundante (con componentes redundantes)",
+   "Centro de datos Concurrentemente Mantenible (mantenimiento concurrente)",
+   "Centro de datos Tolerante a fallos"
+  ],
+  "o": [
+   "TIER I",
+   "TIER II",
+   "TIER III",
+   "TIER IV"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia: Dime los porcentajes exactos donde empiezan los niveles TIER",
+  "d": [
+   "99,671%",
+   "99,741%",
+   "99,982%",
+   "99,995%",
+   "99,672%",
+   "99,981%",
+   "99,740%",
+   "99,998%"
+  ],
+  "o": [
+   "TIER I",
+   "TIER II",
+   "TIER III",
+   "TIER IV"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "PUE",
+   "DCIE",
+   "PUG",
+   "PAE",
+   "PAL",
+   "DCIM",
+   "DBG",
+   "DCT"
+  ],
+  "o": [
+   "¿Cómo se llaman las dos medidas de eficiencia de un CPD (centro de datos)?"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "DCIM es otra cosa\n\nDCIM (Data Center Infrastructure Management): DCIM se refiere a un conjunto de herramientas y soluciones de software que ayudan en la gestión integral de los CPD. Estas soluciones permiten monitorizar, controlar y optimizar diversos aspectos de un CPD, como el consumo de energía, la temperatura, la capacidad de los equipos, el flujo de aire, la gestión de activos, la administración de cambios, entre otros. El DCIM proporciona una visibilidad completa de la infraestructura del CPD y ayuda a tomar decisiones informadas para mejorar la eficiencia y el rendimiento del centro de datos.",
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Power Usage Effectiveness",
+   "Data Center Infrastructure Efficiency",
+   "Power Ultimate Effectiveness",
+   "Data Center Infrastructure Exportation"
+  ],
+  "o": [
+   "PUE",
+   "DCIE"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "DCIM es otra cosa\n\nDCIM (Data Center Infrastructure Management): DCIM se refiere a un conjunto de herramientas y soluciones de software que ayudan en la gestión integral de los CPD. Estas soluciones permiten monitorizar, controlar y optimizar diversos aspectos de un CPD, como el consumo de energía, la temperatura, la capacidad de los equipos, el flujo de aire, la gestión de activos, la administración de cambios, entre otros. El DCIM proporciona una visibilidad completa de la infraestructura del CPD y ayuda a tomar decisiones informadas para mejorar la eficiencia y el rendimiento del centro de datos.",
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "se acerca a 1 \"desde arriba\"",
+   "se acerca a 1 \"desde abajo\"",
+   "potencia total consumida por el CPD / potencia total consumida por los equipos TIC",
+   "potencia total consumida por los equipos TIC / potencia total consumida por el CPD"
+  ],
+  "o": [
+   "PUE",
+   "DCIE"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "f": [
+   "niveles TIER para CPD's"
+  ],
+  "id": "niveles-tier-para-cpd-s-010"
+ }
+]

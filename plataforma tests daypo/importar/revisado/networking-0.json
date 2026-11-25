@@ -1,0 +1,1287 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Sistema de Alimentación Ininterrumpida",
+   "Sistema de Alimentación Interminable",
+   "Sistema de Ambientación Ininterrumpida",
+   "Seguro de Alimentación Ininterrumpida"
+  ],
+  "o": [
+   "En español SAI significa..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Uninterruptible Power Supply",
+   "Unbereable Power Supply",
+   "Uninterruptible Pattern Supply",
+   "Uninterruptible Power Surface"
+  ],
+  "o": [
+   "SAI en inglés se dice UPS que significa..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una red de computadores, también conocida como red de ordenadores o red informática, es un conjunto de equipos (computadores, servidores, dispositivos de almacenamiento, impresoras, etc. o sea hosts [anfitriones]) interconectados por medio de otros dispositivos físicos de conexión de red [hardware de red o electrónica de red] (cableados o aéreos/en_el_vacío [sin hilos]) y software que permiten compartir recursos e información entre esos equipos. Este sistema de interconexión puede ser simple, como una red local en una oficina o en una casa (LAN = Local Area Network), o muy complejo, abarcando conexiones internacionales con muchísimos nodos (WAN = Wide Area Network) (Internet es una WAN de WANs, o superWAN, o GAN = Global Area Network)",
+   "Una red de computadores, también conocida como red de ordenadores o red informática, es un conjunto de equipos (computadores, servidores, dispositivos de almacenamiento, impresoras, etc. o sea hosts [anfitriones]) interconectados por medio de otros dispositivos físicos de conexión de red [hardware de red o electrónica de red] (cableados o aéreos [sin hilos]) y software que permiten compartir recursos e información entre esos equipos. Este sistema de interconexión puede ser simple, como una red local en una oficina o en una casa (WAN = Wide Area Network), o muy complejo, abarcando conexiones internacionales con muchísimos nodos (LAN = Local Area Network) (Internet es una LAN de LANs, o superLAN, o GLAN = Global LAN Area Network)"
+  ],
+  "o": [
+   "¿Qué es una red de computadores (qué es el networking)? ¿Por qué ahora tenemos redes de computadores que se conectan a las casas y al trabajo y antes no?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "host",
+   "anfitrión",
+   "hardware de red",
+   "electrónica de red",
+   "equipos de comunicaciones"
+  ],
+  "o": [
+   "Un equipo en una red que hace trabajo útil para el usuario se llama... [hay 2 correctas]",
+   "Un equipo en una red que no hace trabajo útil para el usuario, pero que lo necesitamos para tener conectividad se llama... [hay 3 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "e": "Anfitrión es realmente \"equipo anfitrión\", y host es realmente \"host equipment\"",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "host → computador normal",
+   "host → computador de altas prestaciones (servidor)",
+   "host → teléfono IP (teléfono fijo inteligente) [terminal fijo IP]",
+   "host → teléfono móvil (teléfono móvil inteligente, terminal móvil inteligente)",
+   "host → tableta",
+   "host → phablet (phone + tablet)",
+   "host → impresora de red (o realmente cualquier impresora)",
+   "host → router",
+   "host → switch",
+   "host → Punto de acceso inalámbrico (AP = Access Point)",
+   "hardware de red → computador normal",
+   "hardware de red → computador de altas prestaciones (servidor)",
+   "hardware de red → teléfono IP (teléfono fijo inteligente) [terminal fijo IP]",
+   "hardware de red → teléfono móvil (teléfono móvil inteligente, terminal móvil inteligente)",
+   "hardware de red → tableta",
+   "hardware de red → phablet (phone + tablet)",
+   "hardware de red → impresora de red (o realmente cualquier impresora)",
+   "hardware de red → router",
+   "hardware de red → switch",
+   "hardware de red → Punto de acceso inalámbrico (AP = Access Point)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "e": "Los teléfonos IP pueden ser hosts o hardware de comunicaciones, ahora bien, facilitan la comunicación del usuario con otros usuarios, el usuario sabe que existe, lo utiliza para trabajo de alto nivel",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia: En la foto hay almacenamiento conectado directamente a la red (Network Attached Storage = NAS)\n(Indica si cada pareja es correcta)",
+  "d": [
+   "host → NAS (Network Attached Storage = Almacenamiento directamente unido a la red, por ejemplo discos duros o unidades de estado sólido)",
+   "host → Dispositivos IoT (Internet of Things = Internet de las Cosas), por ejemplo una nevera con internet",
+   "host → Reloj inteligente, camiseta inteligente, mochila inteligente (smart wearables clothes or devices)",
+   "host → Consolas de videojuegos y todo tipo de dispositivos de juego de gaming",
+   "host → switch",
+   "host → repetidor",
+   "host → puente (bridge)",
+   "host → router",
+   "host → firewall",
+   "host → hub (concentrador)",
+   "hardware de red → NAS (Network Attached Storage = Almacenamiento directamente unido a la red, por ejemplo discos duros o unidades de estado sólido)",
+   "hardware de red → Dispositivos IoT (Internet of Things = Internet de las Cosas), por ejemplo una nevera con internet",
+   "hardware de red → Reloj inteligente, camiseta inteligente, mochila inteligente (smart wearables clothes or devices)",
+   "hardware de red → Consolas de videojuegos y todo tipo de dispositivos de juego de gaming",
+   "hardware de red → switch",
+   "hardware de red → repetidor",
+   "hardware de red → puente (bridge)",
+   "hardware de red → router",
+   "hardware de red → firewall",
+   "hardware de red → hub (concentrador)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "hosts o anfitriones",
+   "hardware de red o electrónica de red",
+   "software (está tanto en los hosts como en la electrónica de red)",
+   "humanos (componente humano)",
+   "datos o información",
+   "software de inteligencia artificial",
+   "software ofimático",
+   "hardware de puntero (ratón o touch pad)",
+   "un pastel de vainilla",
+   "periféricos generales"
+  ],
+  "o": [
+   "Componentes básicos e imprescindibles de una red informática (red de computadores) (hay 5 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Los periféricos de las redes son muy específicos, por eso la respuesta periféricos generales no es correcta para esta pregunta",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Internet of Things",
+   "Internet de las Cosas",
+   "Internet of Takeover",
+   "Internet de los Ataques Telemáticos"
+  ],
+  "o": [
+   "IoT [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Conjunto o grupos de objetos (dispositivos) con sensores, capacidad de procesamiento (objetos con procesadores) y software que se conectan entre sí pero no pueden intercambiar datos con otros dispositivos y sistemas a través de internet u otras redes de comunicación como una red local. Los dispositivos, las \"cosas\" pueden ser electrodomésticos, webcams, cámaras de seguridad, cerraduras inteligentes, ropa, mochilas, dispositivos móviles, etc.",
+   "Conjunto o grupos de objetos (dispositivos) con sensores, capacidad de procesamiento (objetos con procesadores) y software que se conectan entre sí y además intercambian datos con otros dispositivos y sistemas a través de internet u otras redes de comunicación como una red local. Los dispositivos, las \"cosas\" pueden ser electrodomésticos, webcams, cámaras de seguridad, cerraduras inteligentes, ropa, mochilas, dispositivos móviles, etc."
+  ],
+  "o": [
+   "IoT (Internet de las Cosas)"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "e": "El internet de las cosas es ponerle una tarjeta de red a todo el mundo, conectar todo a la red (a la red local o incluso también a internet), un dispositivo móvil puede realizar la gestión central de una zona IoT, como una casa o una oficina",
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "El Internet de las cosas se ha considerado un término erróneo porque los dispositivos no necesitan estar conectados a la Internet pública. Solo necesitan estar conectados a una red que puede ser una red de área local (LAN) y ser direccionables individualmente (cada uno tiene su propia IP distinta de las demás)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Que tiene direcciones únicas, como una dirección MAC y una dirección IP",
+   "Que varios dispositivos pueden tener las mismas direcciones no únicas, como direcciones MAC y direcciones IP, así confundimos los dispositivos y la red tiene un malfuncionamiento"
+  ],
+  "o": [
+   "El Internet de las cosas se ha considerado un término erróneo porque los dispositivos no necesitan estar conectados a la Internet pública. Solo necesitan estar conectadas a una red y ser direccionables individualmente. ¿Qué significa que una \"cosa\" sea direccionable individualmente?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Que cada dispositivo conectado a la red debe poder diferenciarse de los demás, porque tiene una dirección MAC y una dirección IP únicas, que no comparten más dispositivos",
+   "Que cada dispositivo conectado a la red no necesita diferenciarse de los demás, y pueden todos compartir direcciones MAC y direcciones IP"
+  ],
+  "o": [
+   "¿Cuál es una de las características más básicas de una red?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Porque estamos en una red LAN pequeña y tenemos un pequeño router doméstico de un ISP (Internet Service Provider)",
+   "Porque estamos en una red LAN grande y tenemos un pequeño router doméstico de un ISP (Internet Service Provider)"
+  ],
+  "o": [
+   "¿Cómo sabemos que estamos en un entorno SOHO (Small Office Home Office)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Interfaz WAN (Wide Area Network): Puerto Ethernet diseñado para conectar el router a un módem de Internet (en fibra óptica este módem se llama ONT [Optical Network Terminal])",
+   "Puertos ethernet de un switch pequeño",
+   "Antena de punto de acceso wifi",
+   "Un firewall"
+  ],
+  "o": [
+   "1",
+   "2",
+   "3",
+   "No se ve a simple vista, pero un router doméstico también posee"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "Nota: los sistemas operativos que son software de base también tienen su propio firewall software",
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Optical Network Terminal",
+   "Optical Network Tranmission"
+  ],
+  "o": [
+   "ONT"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Punto final en la red de fibra óptica antes de entrar en el router doméstico de la casa u oficina, hace conversión de medios y convierte los bits de luz en bits eléctricos (Ethernet), además tiene gestión de red y capacidad para soportar múltiples servicios",
+   "Punto intermedio en la red de fibra óptica, por debajo de las calles hay un ONT cada metro"
+  ],
+  "o": [
+   "ONT (Optical Network Terminal)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "PTO (Punto de Terminación Óptica)",
+   "PTO (Pasarela de Terminación Óptica)",
+   "CTO (Conexión de Terminación Óptica)",
+   "CTO (Conexión de Transferencia Óptica)"
+  ],
+  "o": [
+   "En castellano ONT es..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "pedacito",
+   "mordisquito",
+   "mordisco"
+  ],
+  "o": [
+   "bit",
+   "nibble",
+   "byte"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 bit",
+   "4 bits",
+   "8 bits"
+  ],
+  "o": [
+   "bit",
+   "nibble",
+   "byte"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "48 bits",
+   "6 grupos de dos dígitos hexadecimales",
+   "32 bits",
+   "4 grupos de 1 byte",
+   "128 bits",
+   "8 grupos de 4 dígitos hexadecimales",
+   "5 grupos de 2 bytes",
+   "256 bits"
+  ],
+  "o": [
+   "Una dirección MAC posee... (hay 2 correctas)",
+   "Una dirección IPv4 posee... (hay 2 correctas)",
+   "Una dirección IPv6 posee... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   ". → las partes de una IPv4 se separan con...",
+   ". → las partes de una IPv6 se separan con...",
+   ". → las partes de una dirección MAC se separan con... (hay 2 correctas)",
+   ": → las partes de una IPv4 se separan con...",
+   ": → las partes de una IPv6 se separan con...",
+   ": → las partes de una dirección MAC se separan con... (hay 2 correctas)",
+   "- → las partes de una IPv4 se separan con...",
+   "- → las partes de una IPv6 se separan con...",
+   "- → las partes de una dirección MAC se separan con... (hay 2 correctas)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "punto → las partes de una IPv4 se separan con...",
+   "punto → las partes de una IPv6 se separan con...",
+   "punto → las partes de una dirección MAC se separan con... (hay 2 correctas)",
+   "dos puntos → las partes de una IPv4 se separan con...",
+   "dos puntos → las partes de una IPv6 se separan con...",
+   "dos puntos → las partes de una dirección MAC se separan con... (hay 2 correctas)",
+   "guion → las partes de una IPv4 se separan con...",
+   "guion → las partes de una IPv6 se separan con...",
+   "guion → las partes de una dirección MAC se separan con... (hay 2 correctas)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "GAN",
+   "WAN"
+  ],
+  "o": [
+   "Internet es una red..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Wide Area Network",
+   "Global Area Network",
+   "World Area Network",
+   "Giant Area Network"
+  ],
+  "o": [
+   "WAN",
+   "GAN"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Small Office Home Office, es un entorno con una pequeña red LAN, tal como la que puede haber en una casa o en un pequeño negocio",
+   "Standard Office Hard Office, es un entorno con una pequeña red LAN, tal como la que puede haber en una casa o en un pequeño negocio"
+  ],
+  "o": [
+   "¿Qué es SOHO?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Local Area Network, puede abarcar una casa o un edificio",
+   "Campus Area Network (abarca varios edificios de un campus universitario o de una base militar)",
+   "Personal Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc., todo lo que está a un metro como máximo del usuario)",
+   "Land Area Network, puede abarcar una casa o un edificio",
+   "Campus Area Network (abarca un solo edificio de un campus universitario o de una base militar)",
+   "Personal Area Network (abarca usualmente por wifi, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc., todo lo que está a un metro como máximo del usuario)"
+  ],
+  "o": [
+   "LAN",
+   "CAN",
+   "PAN"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "La tecnología ponible o vestible (del inglés wearable technology), tecnología corporal, ropa tecnológica,​ ropa inteligente,​ o electrónica textil, son dispositivos electrónicos inteligentes incorporados a la vestimenta o usados corporalmente como implantes o accesorios que pueden actuar como extensión del cuerpo o mente del usuario",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "wearable technology",
+   "framework technology"
+  ],
+  "o": [
+   "La tecnología ponible o vestible, tecnología corporal, ropa tecnológica,​ ropa inteligente,​ o electrónica textil, son dispositivos electrónicos inteligentes incorporados a la vestimenta o usados corporalmente como implantes o accesorios que pueden actuar como extensión del cuerpo o mente del usuario. En inglés se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sustituto sin hilos de los cables de los dispositivos",
+   "red lan de alta velocidad sin hilos"
+  ],
+  "o": [
+   "bluetooth",
+   "wifi"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Storage Area Network (una red o subred dedicada a almacenamiento secundario, discos duros (HDD: Hard Disk Drive) o unidades de estado sólido (SSD: Solid State Drive))",
+   "Wireless Local Area Network (es la implementación de una red wifi)",
+   "Personal Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc., todo lo que está a un metro como máximo del usuario [esta distancia ha aumentado en las últimas versiones de bluetooth])",
+   "Virtual Private Network (es una tecnología que crea una conexión cifrada sobre una red menos segura, como la internet. Permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus dispositivos computacionales estuvieran directamente conectados a una red privada (por eso es privada y virtual))",
+   "Sandbox Area Network (una red o subred dedicada a almacenamiento secundario, discos duros (HDD: Hard Disk Drive) o unidades de estado sólido (SSD: Solid State Drive))",
+   "Wireless Local Area Network (es la implementación de una red bluetooth)",
+   "Printing Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc., todo lo que está a un metro como máximo del usuario)",
+   "Virtual Private Network (es una tecnología que crea una conexión no cifrada sobre una red menos segura, como la internet. Permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus dispositivos computacionales estuvieran directamente conectados a una red privada (por eso es privada y virtual))"
+  ],
+  "o": [
+   "SAN",
+   "WLAN",
+   "PAN",
+   "VPN"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bluetooth",
+   "wifi"
+  ],
+  "o": [
+   "PAN",
+   "WLAN"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Metropolitan Area Network: Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio o incluso la de una ciudad entera",
+   "Metropolitan Area Network: Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio pero no la de una ciudad entera"
+  ],
+  "o": [
+   "MAN"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SAN",
+   "NAS"
+  ],
+  "o": [
+   "Una red profesional de almacenamiento (que no podría estar en una casa debido a su coste) se llama...",
+   "Un dispositivo con discos duros para almacenar ficheros en red (que también podría estar en una casa) se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Storage Area Network",
+   "Network Attached Storage",
+   "Streaming Area Network",
+   "NIC Attached Storage",
+   "Network Interface Card = Tarjeta de Interfaz de Red (una tarjeta de red para conectarse a red cableada o wireless)"
+  ],
+  "o": [
+   "SAN",
+   "NAS",
+   "NIC"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1,
+   2
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "wired nic (tarjeta de red para conexión con cable)",
+   "wireless nic (tarjeta de red para conexión por el aire o por el vacío, aquí no se usan cables)"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "Las ondas electromagnéticas, por ejemplo las microondas de una wifi, también se pueden propagar por el vacío. ¿Verdadero o falso?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bluetooth",
+   "wifi"
+  ],
+  "o": [
+   "Llega menos lejos (tiene menos alcance), consume menos potencia y tiene menos ancho de banda",
+   "Llega más lejos (tiene más alcance), consume más potencia y tiene más ancho de banda"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "100 metros de alcance y 100 milivatios (100 mW) de consumo medio de potencia",
+   "10 metros de alcance y 2,5 milivatios (2,5 mW) de consumo medio de potencia",
+   "Algunas fuentes indican 20 metros de alcance y 2,5 milivatios (2,5 mW) de consumo medio de potencia",
+   "1 metro de alcance y tienen una potencia de 1 milivatio (1 mW) de consumo medio de potencia",
+   "0,5 metros de alcance y una potencia de 0,5 milivatios (0,5 mW) de consumo medio de potencia",
+   "Bluetooth 5.0, 5.1, 5.2, 5.3 y 5.4"
+  ],
+  "o": [
+   "Bluetooth clase 1",
+   "Bluetooth clase 2 (tiene dos correctas)",
+   "Bluetooth clase 3",
+   "Bluetooth clase 4",
+   "Todas estas clases pertenecen a un estándar Bluetooth, los últimos estándares Bluetooth son:"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bandas de radio industriales, científicas y médicas (industrial, scientific and medical)",
+   "bandas de radio industriales, para streaming y manipulativas (se usan en inteligencia artificial: industrial, streaming and intelligent manipulation)"
+  ],
+  "o": [
+   "ISM"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Las bandas de radio industriales, científicas y médicas (ISM) son bandas de radio (partes del espectro de radio) reservadas internacionalmente para el uso de energía de radiofrecuencia (RF) para fines industriales, científicos y médicos distintos de las telecomunicaciones. Los ejemplos de aplicaciones en estas bandas incluyen el proceso de calentamiento por radiofrecuencia, hornos de microondas y máquinas de diatermia médica. Las potentes emisiones de estos dispositivos pueden crear interferencias electromagnéticas e interrumpir las comunicaciones de radio utilizando la misma frecuencia, por lo que estos dispositivos se limitaron a ciertas bandas de frecuencias. En general, los equipos de comunicaciones que operan en estas bandas deben tolerar cualquier interferencia generada por las aplicaciones ISM, y los usuarios no tienen protección regulatoria contra la operación del dispositivo ISM.",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2,402 GHz a 2,480 GHz",
+   "2,405 GHz a 2,481 GHz",
+   "2,305 GHz a 2,481 GHz",
+   "2,802 GHz a 2,480 GHz",
+   "2,802 GHz a 2,120 GHz"
+  ],
+  "o": [
+   "Dime el rango de frecuencias de bluetooth"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "appliance (aparato)",
+   "computador de propósito general",
+   "servidor"
+  ],
+  "o": [
+   "¿Cómo se llama un aparato hardware (con software interno llamado firmware) dedicado a un propósito específico",
+   "¿Cómo se llama un aparato hardware + software de propósito general con características de capacidad y rendimiento estándar",
+   "¿Cómo se llama un aparato hardware + software de propósito general con características de capacidad y rendimiento de alto nivel (alta capacidad + alto rendimiento)"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "centro de procesamiento de datos (CPD)",
+   "data center (centro de datos)",
+   "centro de procesamiento de dimensiones (CPD)",
+   "data core (núcleo de datos)"
+  ],
+  "o": [
+   "¿Cómo se llama el lugar donde tenemos los equipos de procesamiento de datos [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ataque contra la disponibilidad de los datos (ransomware)",
+   "ataque contra la disponibilidad de los datos (steelware)",
+   "ataque contra la disponibilidad del hardware (disphardware)"
+  ],
+  "o": [
+   "¿Cuál es el ataque más grave contra un centro de datos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "software específico de aplicación (o simplemente software de aplicación)",
+   "software de agricultura"
+  ],
+  "o": [
+   "Si decimos que el sistema operativo es el software de base del computador, ¿existe algún tipo de software más?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "lenguaje de programación de propósito general",
+   "lenguaje de programación de propósito/dominio específico (DSL = Domain Specific Language)"
+  ],
+  "o": [
+   "Si tenemos un software de propósito general para crear programas de computador, ¿cómo le llamamos?",
+   "Si tenemos un software que solo se usa para un ámbito muy específico, ¿cómo le llamamos?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Domain Specific Language",
+   "General-Purpose Language",
+   "Driving Specific Language",
+   "General-Printing Language"
+  ],
+  "o": [
+   "DSL",
+   "GPL"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DSL (Domain Specific Language)",
+   "GPL (General-Purpose Language)"
+  ],
+  "o": [
+   "SQL (Structured Query Language)",
+   "Java"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Visual Basic for Applications (VBA)",
+   "Java"
+  ],
+  "o": [
+   "Excel en sí mismo no es un lenguaje de programación; es una aplicación de hoja de cálculo desarrollada por Microsoft. Sin embargo, dentro de Excel, se puede utilizar un lenguaje de programación llamado ... para automatizar tareas, manipular datos y crear funciones y procedimientos personalizados. Es un ejemplo de un lenguaje de programación integrado en una aplicación de software que permite a los usuarios desarrollar pequeños programas (macros) que pueden realizar operaciones complejas dentro de documentos de Excel"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-047"
+ },
+ {
+  "n": 48,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "macros",
+   "micros"
+  ],
+  "o": [
+   "Excel en sí mismo no es un lenguaje de programación; es una aplicación de hoja de cálculo desarrollada por Microsoft. Sin embargo, dentro de Excel, se puede utilizar un lenguaje de programación llamado Visual Basic for Applications (VBA) para automatizar tareas, manipular datos y crear funciones y procedimientos personalizados. Es un ejemplo de un lenguaje de programación integrado en una aplicación de software que permite a los usuarios desarrollar pequeños programas llamados ... que pueden realizar operaciones complejas dentro de documentos de Excel"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-048"
+ },
+ {
+  "n": 49,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "script",
+   "bundle"
+  ],
+  "o": [
+   "Un ... es un tipo de programa o secuencia de instrucciones que se ejecuta en un entorno de runtime (entorno de ejecución) específico, generalmente sin la necesidad de ser compilado previamente. Son escritos en lenguajes ligeros como Python, JavaScript, Bash (para shell scripting), y VBA (Visual Basic for Applications) en el contexto de aplicaciones de Microsoft Office como Excel. Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un usuario, manipular datos, o controlar el comportamiento de programas y sistemas."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Un bundle es un conjunto de programas en un solo ejecutable para instalar, no tiene nada que ver con script",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-049"
+ },
+ {
+  "n": 50,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un usuario, manipular datos, o controlar el comportamiento de programas y sistemas",
+   "Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un proceso automático, manipular datos, o controlar el comportamiento de programas y sistemas"
+  ],
+  "o": [
+   "Un script es un tipo de programa o secuencia de instrucciones que se ejecuta en un entorno de runtime (entorno de ejecución) específico, generalmente sin la necesidad de ser compilado previamente. Son escritos en lenguajes ligeros como Python, JavaScript, Bash (para shell scripting), y VBA (Visual Basic for Applications) en el contexto de aplicaciones de Microsoft Office como Excel. Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Solo los humanos realizan tareas manuales, los bots (procesos automáticos) no hacen tareas manuales sino automáticas",
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-050"
+ },
+ {
+  "n": 51,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "macroinstrucción",
+   "microinstrucción"
+  ],
+  "o": [
+   "Los macros en VBA (Visual Basic for Applications) se llaman \"macros\" porque el término \"macro\" se refiere históricamente a una secuencia de comandos o instrucciones que automatizan tareas repetitivas. El concepto de macro proviene de la idea de ... , que significa una instrucción (o por ejemplo la pulsación de un botón) que se expande en varias instrucciones de bajo nivel en el contexto de la programación de computadores"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 0"
+  ],
+  "id": "networking-0-051"
+ }
+]

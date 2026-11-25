@@ -1,0 +1,23 @@
+[
+ {"n": 8, "de": "indica la correcta", "a": "Indica la correcta"},
+ {"n": 8, "de": "cuanto mayor es el tamaño", "a": "Cuanto mayor es el tamaño"}, {"n": 8, "de": "cuanto menor es el tamaño", "a": "Cuanto menor es el tamaño"},
+ {"n": 9, "de": "tamaño de clave de DES", "a": "Tamaño de clave de DES"},
+ {"n": 9, "de": "tamaño de bloque de DES", "a": "Tamaño de bloque de DES"},
+ {"n": 10, "de": "en DES hay 16", "a": "En DES hay 16"},
+ {"n": 11, "de": "internamente el bloque", "a": "Internamente el bloque"},
+ {"n": 12, "de": "trasformación", "a": "transformación"},
+ {"n": 12, "de": "se habia dividido", "a": "se había dividido"},
+ {"n": 15, "de": "un método general", "a": "Un método general"},
+ {"n": 16, "de": "otro ataque teórico contra DES se llama", "a": "Otro ataque teórico contra DES se llama..."},
+ {"n": 18, "de": "otro ataque teórico contra DES se llama", "a": "Otro ataque teórico contra DES se llama..."},
+ {"n": 17, "de": "di un método", "a": "Di un método"},
+ {"n": 19, "de": "las claves criptográficas", "a": "Las claves criptográficas"},
+ {"n": 20, "de": "sabemos que AES es una simplificación de Rijndael, verdadero o falso?", "a": "Sabemos que AES es una simplificación de Rijndael: ¿verdadero o falso?"},
+ {"n": 23, "de": "si →", "a": "sí →"},
+ {"n": 23, "de": "→ AES se", "a": "→ ¿AES se"},
+ {"n": 23, "de": "→ DES se", "a": "→ ¿DES se"},
+ {"n": 23, "de": "→ TRIPLE DES se", "a": "→ ¿Triple DES se"},
+ {"n": 24, "de": "los que son RCx", "a": "Los que son RCx"},
+ {"n": 25, "de": "los que son RCx", "a": "Los que son RCx"},
+ {"n": 23, "aviso": "Da Triple DES por seguro hoy; el NIST lo retiró (no se admite para cifrar desde 2024). Se deja como en Daypo."}
+]

@@ -1,0 +1,18 @@
+[
+ {"n": 1, "de": "qué son los comandos net?", "a": "¿Qué son los comandos net?"},
+ {"n": 2, "de": "dominios.\nNos va", "a": "dominios. Nos va"},
+ {"n": 3, "de": "cómo podemos", "a": "¿Cómo podemos"},
+ {"n": 3, "de": "(es decir los que están arrancados y funcionando)", "a": "(es decir, los que están arrancados y funcionando)?"},
+ {"n": 3, "de": "no se están ejecutando (hay 2 correctas)", "a": "no se están ejecutando? (hay 2 correctas)"},
+ {"n": 4, "de": "como se llama", "a": "¿Cómo se llama"},
+ {"n": 5, "de": "cómo se llama", "a": "¿Cómo se llama"},
+ {"n": 6, "de": "enviar mensajes de un ordenador", "a": "Envía mensajes de un ordenador"},
+ {"n": 7, "de": "comandos de windows", "a": "comandos de Windows"},
+ {"n": 7, "de": "nombre del modelo del pc", "a": "Nombre del modelo del PC"},
+ {"n": 7, "de": "muestra todos", "a": "Muestra todos"},
+ {"n": 7, "de": "administra el tiempo", "a": "Administra el tiempo"},
+ {"n": 7, "de": "da información", "a": "Da información"},
+ {"n": 8, "de": "como activo el firewall de windows con netsh", "a": "¿Cómo activo el firewall de Windows con netsh?"},
+ {"n": 8, "de": "como desactivo el firewall de windows con netsh", "a": "¿Cómo desactivo el firewall de Windows con netsh?"},
+ {"n": 8, "de": "como comprobamos si el firewall está activado o desactivado en windows con netsh", "a": "¿Cómo comprobamos si el firewall está activado o desactivado en Windows con netsh?"}
+]

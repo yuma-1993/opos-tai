@@ -1,0 +1,1328 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia: Jerarquía de switches (conmutadores)",
+  "d": [
+   "jerarquía de conmutación o jerarquía de switches",
+   "jerarquía de enrutamiento"
+  ],
+  "o": [
+   "¿Cómo se llama la imagen?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia: Jerarquía de switches (conmutadores)",
+  "d": [
+   "capa core (capa núcleo)",
+   "capa de distribución",
+   "capa de acceso"
+  ],
+  "o": [
+   "A",
+   "B",
+   "C"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia: Jerarquía de switches (conmutadores)",
+  "d": [
+   "Se encarga del transporte rápido y eficiente del tráfico de datos entre los distintos segmentos de la red.\nDebe ser altamente disponible y optimizada para minimizar la latencia.\nSe conecta a Internet y a otros servicios externos.",
+   "Actúa como un intermediario entre la capa de acceso y la capa de núcleo.\nImplementa políticas de seguridad, enrutamiento y control del tráfico.\nPuede incluir funcionalidades como filtrado de tráfico, QoS (Calidad de Servicio) y segmentación de VLANs.",
+   "Es la capa más baja de la jerarquía y se encarga de conectar los dispositivos finales (PCs, impresoras, teléfonos IP, etc.).",
+   "Incluye switches de acceso y a veces puntos de acceso inalámbrico."
+  ],
+  "o": [
+   "Capa core (capa núcleo)",
+   "Capa de distribución",
+   "Capa de Acceso (Access Layer) [hay 2 correctas]"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   2
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "física",
+   "enlace de datos",
+   "red",
+   "transporte",
+   "sesión",
+   "presentación",
+   "aplicación"
+  ],
+  "o": [
+   "capa 1 OSI",
+   "capa 2 OSI",
+   "capa 3 OSI",
+   "capa 4 OSI",
+   "capa 5 OSI",
+   "capa 6 OSI",
+   "capa 7 OSI"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "capa host o capa de acceso a la red",
+   "capa internet (o red)",
+   "transporte",
+   "aplicación"
+  ],
+  "o": [
+   "capa 1 TCP/IP",
+   "capa 2 TCP/IP",
+   "capa 3 TCP/IP",
+   "capa 4 TCP/IP"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Open Systems Interconnection",
+   "Transmission Control Protocol / Internet Protocol",
+   "Open Standards Interconnection",
+   "Transfer Control Protocol / Internet Protocol"
+  ],
+  "o": [
+   "OSI",
+   "TCP/IP"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "la palabra transfer está en:\n\nftp = file transfer protocol\n\nhttp = hypertext transfer protocol",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Local Area Network",
+   "Land Area Network",
+   "Local Address Network",
+   "Wide Area Network",
+   "Work Area Network",
+   "WPN Area Network",
+   "Metropolitan Area Network",
+   "Machine Area Network",
+   "Metadata Area Network"
+  ],
+  "o": [
+   "LAN",
+   "WAN",
+   "MAN"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "e": "WAN = Wide Area Network = Red de Área Extensa\n\nInternet es una WAN de WANs",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Virtual Local Area Network",
+   "VPN Local Area Network",
+   "Variable Local Area Network",
+   "Campus Area Network",
+   "Country Area Network",
+   "Center Area Network",
+   "Personal Area Network",
+   "Printing Area Network",
+   "Portal Area Network"
+  ],
+  "o": [
+   "VLAN",
+   "CAN",
+   "PAN"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "e": "Las redes PAN son redes bluetooth de proximidad, no suele llegar más lejos de un metro",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Storage Area Network",
+   "Stealth Area Network",
+   "Stream Area Network",
+   "Wireless Local Area Network",
+   "Work Local Area Network",
+   "Width Local Area Network",
+   "Global Area Network",
+   "Gain Area Network",
+   "Glide Area Network"
+  ],
+  "o": [
+   "SAN",
+   "WLAN",
+   "GAN"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1,
+   -1,
+   2,
+   -1,
+   -1
+  ],
+  "e": "SAN = Storage Area Network = Redes de Área de Almacenamiento\n\nWLAN = Wireless Local Area Network = Red de Área Local Inalámbrica",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "WLAN",
+   "VLAN",
+   "VPN",
+   "PAN",
+   "WAN",
+   "BAN"
+  ],
+  "o": [
+   "Si hablo de una red wifi, ¿con qué nomenclatura la nombramos?",
+   "Si hablo de una red bluetooth de tu espacio personal (tú y un radio de más o menos un metro), ¿con qué nomenclatura la nombramos?",
+   "Si hablo de una red bluetooth en tu cuerpo (corporal: lo que esté en red y lo lleves puesto), ¿con qué nomenclatura la nombramos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1,
+   2
+  ],
+  "e": "WLAN = Wireless Local Area Network = Red de Área Local Inalámbrica",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Wireless LAN (WLAN)",
+   "Wireless Local Area Network",
+   "VPN",
+   "PAN",
+   "Personal Area Network",
+   "BAN",
+   "Body Area Network"
+  ],
+  "o": [
+   "Si hablo de una red wifi, ¿con qué nomenclatura la nombramos? (hay 2 correctas)",
+   "Si hablo de una red bluetooth de tu espacio personal, ¿con qué nomenclatura la nombramos? (hay 2 correctas)",
+   "Si hablo de una red bluetooth corporal (en tu cuerpo), ¿con qué nomenclatura la nombramos? (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "e": "WLAN = Wireless Local Area Network = Red de Área Local Inalámbrica",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Enterprise Private Network",
+   "Endpoint Private Network",
+   "Edge Area Network",
+   "Virtual Private Network",
+   "Voice Printing Network",
+   "Validation Private Network"
+  ],
+  "o": [
+   "EPN",
+   "VPN"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1,
+   -1
+  ],
+  "e": "La EPN es un tipo de VPN sitio a sitio (site to site VPN)",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "VPN de acceso remoto",
+   "VPN de acceso interesante",
+   "VPN de acceso intenso",
+   "VPN de acceso deslocalizado",
+   "VPN sitio a sitio",
+   "Site to site VPN",
+   "VPN torrezo a torrezno"
+  ],
+  "o": [
+   "Una VPN para conectar a los trabajadores a la red del trabajo",
+   "Una VPN para conectar las sedes entre ellas (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es una red que conecta computadores y dispositivos en un área geográfica pequeña, como una oficina, una casa o un edificio. Se utiliza para compartir recursos como archivos (ficheros), impresoras, juegos, aplicaciones, etc.",
+   "Es una red que cubre un área geográficamente amplia, como una ciudad, un país o un continente",
+   "Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio o incluso la de una ciudad entera"
+  ],
+  "o": [
+   "LAN",
+   "WAN",
+   "MAN"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "e": "[Algunos autores dicen que Internet, al cubrir el mundo entero, es una WAN, pero hay una definición mejor para Internet: WAN de WANs o GAN (Global Area Network)]\n\nWAN = Wide Area Network = Red de Área Extensa\n\nInternet es una WAN de WANs",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es una subred lógica que agrupa dispositivos de dentro de una red física. Ayuda a segmentar la red y a limitar el tráfico de red para mejorar el rendimiento y la seguridad. Ejemplo: En la red de casa podemos tener 5 ordenadores: 3 del trabajo y 2 para usar en el hogar, puedo crear dos redes de este tipo, una tendrá a los 3 del trabajo y la otra a los 2 del hogar, y esas redes estarán aisladas, los computadores de una y de la otra no se encuentran entre sí.",
+   "Es una red que cubre un área específica como un campus universitario, una base militar o una corporación grande. Es más grande que una LAN pero más pequeña que una MAN",
+   "Es una red creada para la comunicación entre dispositivos utilizados por una sola persona, como un computador, un teléfono móvil, una impresora, una tableta y un smartphone (teléfono inteligente conectado a la red y a internet). Un ejemplo común es una red Bluetooth",
+   "Es una red creada para la comunicación entre dispositivos utilizados por una sola persona, como un computador, un teléfono móvil, una impresora, una tableta y un smartwatch (teléfono inteligente conectado a la red y a internet). Un ejemplo común es una red WiFi"
+  ],
+  "o": [
+   "VLAN",
+   "CAN",
+   "PAN"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1
+  ],
+  "e": "En una VLAN todos los computadores están enchufados al mismo aparato (que se llama switch), pero el switch internamente los separa.",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es una red de alto rendimiento que proporciona acceso a dispositivos de almacenamiento (o discos duros [HDD = Hard Disk Drive] o SSD [Solid State Drive]). Se utiliza comúnmente en centros de datos para mejorar el almacenamiento y la recuperación de los datos",
+   "Es una red local que se basa en la tecnología inalámbrica para conectar dispositivos. Un ejemplo común es una red Wi-Fi en tu hogar o lugar de trabajo",
+   "Es una red que cubre un área geográfica muy grande, usualmente el mundo entero, utilizando satélites y redes globales y mundiales de telecomunicaciones. Internet es un ejemplo de este tipo de red",
+   "Es una red que conecta ubicaciones (sedes) de una organización, usualmente una empresa (como oficinas y centros de datos) en varias áreas geográficas (esto es un tipo de VPN site to site, la diferencia es que hay más tipos de VPNs site to site que no son empresariales, por ejemplo las de la administración)",
+   "Es una red que utiliza Internet para proporcionar conexiones remotas seguras a una red privada. Puede ser utilizada para acceder a la red de una organización de manera segura mientras se trabaja de forma remota (también el tipo site to site conecta sedes de la misma organización)"
+  ],
+  "o": [
+   "SAN",
+   "WLAN",
+   "GAN",
+   "EPN",
+   "VPN"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "EPN (Enterprise Private Network)",
+   "EPN (Environment Private Network)"
+  ],
+  "o": [
+   "¿Cómo se llama también una VPN sitio a sitio (Virtual Private Network sitio a sitio)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bluetooth",
+   "Usa WiFi"
+  ],
+  "o": [
+   "PAN y BAN usan...",
+   "WLAN"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SOHO",
+   "DOHO",
+   "POHO",
+   "ZOHO"
+  ],
+  "o": [
+   "Si hablamos de una red de una oficina pequeña o de una oficina en tu casa esto se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Small Office / Home Office",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Small Office / Home Office",
+   "Strong Office / Home Office",
+   "Small Office / Hard Office",
+   "Small Ordenation / Home Ordenation"
+  ],
+  "o": [
+   "SOHO"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Small Office / Home Office",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "NVMe",
+   "JVMe"
+  ],
+  "o": [
+   "La tecnología actual más avanzada para SSD's se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Non-Volatile Memory Express",
+   "Non-Virtual Memory Express"
+  ],
+  "o": [
+   "NVMe"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "No volátil quiere decir que si le quitas la corriente al computador (al ordenador) los datos no se van",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se refiere a un protocolo de comunicación diseñado específicamente para aprovechar al máximo el rendimiento de los dispositivos de almacenamiento basados en memoria flash, como las unidades de estado sólido (SSD). M.2 y U.2 no son el protocolo, son factores de forma.",
+   "Se refiere a un protocolo de comunicación diseñado específicamente para aprovechar al máximo el rendimiento de los dispositivos de almacenamiento basados en memoria bluetooth, como las unidades de estado sólido (SSD). M.2 y U.2 no son el protocolo, son factores de forma."
+  ],
+  "o": [
+   "NVMe"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "flash",
+   "stop",
+   "run"
+  ],
+  "o": [
+   "Al igual que un SSD los pendrives se construyen con tecnología..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Peripheral Component Interconnect Express",
+   "Physical Component Interconnect Express",
+   "Peripheral Center Interconnect Express",
+   "Peripheral Component Interconnect Expression"
+  ],
+  "o": [
+   "A diferencia de las interfaces tradicionales como SATA/IDE que fueron desarrolladas principalmente para discos duros mecánicos, NVMe se creó para aprovechar las ventajas de la tecnología de memoria no volátil y los SSD modernos. Utiliza un enfoque basado en PCIe, que es una tecnología de interconexión de componentes de computador de alta velocidad. Pero ¿qué significa PCIe?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia: Clasifica los elementos según si son volátiles o no (es decir, si pierden los datos al quitar la corriente o no)\n(Indica si cada pareja es correcta)",
+  "d": [
+   "volátil → HDD (disco duro)",
+   "volátil → SSD (unidad de estado sólido)",
+   "volátil → RAM",
+   "volátil → ROM",
+   "volátil → CD",
+   "volátil → DVD",
+   "volátil → BLU-RAY",
+   "volátil → PENDRIVE",
+   "no volátil → HDD (disco duro)",
+   "no volátil → SSD (unidad de estado sólido)",
+   "no volátil → RAM",
+   "no volátil → ROM",
+   "no volátil → CD",
+   "no volátil → DVD",
+   "no volátil → BLU-RAY",
+   "no volátil → PENDRIVE"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia: En caso de que un periférico sea de entrada y salida marca las dos opciones\n(Indica si cada pareja es correcta)",
+  "d": [
+   "periférico de entrada → teclado",
+   "periférico de entrada → ratón",
+   "periférico de entrada → monitor/pantalla corrientes",
+   "periférico de entrada → impresora",
+   "periférico de entrada → escáner",
+   "periférico de entrada → impresora multifunción",
+   "periférico de entrada → monitor/pantalla táctiles",
+   "periférico de salida → teclado",
+   "periférico de salida → ratón",
+   "periférico de salida → monitor/pantalla corrientes",
+   "periférico de salida → impresora",
+   "periférico de salida → escáner",
+   "periférico de salida → impresora multifunción",
+   "periférico de salida → monitor/pantalla táctiles"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un protocolo de red que te permite saber qué dirección MAC tiene un equipo a partir de su dirección IP en una red local",
+   "Un protocolo de red que permite la comunicación bidireccional de texto en una comunicación orientada a la conexión",
+   "Protocolo de red que permite a los servidores asignar automáticamente direcciones IP a dispositivos (y toda la configuración de red)",
+   "Es el protocolo utilizado para enviar correos electrónicos a través de Internet",
+   "Protocolo de Internet para la transferencia de archivos entre un cliente y un servidor"
+  ],
+  "o": [
+   "ARP",
+   "Telnet",
+   "DHCP",
+   "SMTP",
+   "FTP"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un protocolo de redes que permite obtener la dirección MAC de una tarjeta de red de un computador pasándole la dirección IP correspondiente",
+   "Un protocolo de red que permite la comunicación bidireccional de texto en una conexión orientada a la conexión",
+   "Protocolo de red que permite a los servidores asignar automáticamente direcciones IP a dispositivos (y asignar todo tipo de configuración de red)",
+   "Es el protocolo utilizado para enviar correos electrónicos a través de Internet",
+   "Protocolo de Internet para la transferencia de archivos entre un cliente y un servidor",
+   "Protocolo para obtener IP a partir de nombres de dominio (por ejemplo 182.3.2.1 a partir de google.com), y al revés, obtener nombres de dominio a partir de IP"
+  ],
+  "o": [
+   "ARP",
+   "Telnet",
+   "DHCP",
+   "SMTP",
+   "FTP",
+   "DNS"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Internet Service Provider = Proveedor de Servicios de Internet",
+   "Dynamic Host Configuration Protocol",
+   "File Transfer Protocol",
+   "Address Resolution Protocol",
+   "Terminal Virtual",
+   "Secure Shell o Terminal Virtual Seguro",
+   "Simple Mail Transfer Protocol",
+   "Domain Name System"
+  ],
+  "o": [
+   "ISP",
+   "DHCP",
+   "FTP",
+   "ARP",
+   "TELNET",
+   "SSH",
+   "SMTP",
+   "DNS"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "dirección MAC → usualmente salvo excepciones nunca cambia",
+   "dirección MAC → es muy fácil de cambiar",
+   "dirección MAC → dirección física del hardware (de la tarjeta de red)",
+   "dirección MAC → dirección lógica del software",
+   "dirección IP → usualmente salvo excepciones nunca cambia",
+   "dirección IP → es muy fácil de cambiar",
+   "dirección IP → dirección física del hardware (de la tarjeta de red)",
+   "dirección IP → dirección lógica del software"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "NIC (Network Interface Card)",
+   "NIC (Network Internet Connection)",
+   "NIC (Name Identification Card)",
+   "NIC (Netflix Interface Card)"
+  ],
+  "o": [
+   "La tarjeta de red se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RJ45",
+   "RJ49",
+   "RJ23",
+   "RJ15"
+  ],
+  "o": [
+   "El conector de la foto, fabricado en plástico, se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RJ49",
+   "RJ45",
+   "RJ23",
+   "RJ15"
+  ],
+  "o": [
+   "El conector de la foto, fabricado parcialmente con metal, cobre o un baño de oro, se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cable ethernet de red local",
+   "cable internet de red local",
+   "cable eternal de red local",
+   "cable external de red local"
+  ],
+  "o": [
+   "Y el cable que lleva el RJ45 o el RJ49 a cada lado se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "8 pines",
+   "18 pines",
+   "9 pines",
+   "6 pines"
+  ],
+  "o": [
+   "Un cable Ethernet con RJ45 o RJ49 tiene..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "HTTP",
+   "HTTPS",
+   "DNS",
+   "FTP"
+  ],
+  "o": [
+   "¿Cómo se llama la versión no segura del protocolo de la web (WWW = World Wide Web)?",
+   "¿Cómo se llama la versión segura del protocolo de la web (WWW = World Wide Web)?"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "HyperText Transfer Protocol",
+   "HyperText Transfer Protocol over TLS (conocido popularmente como HyperText Transfer Protocol Secure)",
+   "HyperBlock Transfer Protocol",
+   "HyperBlock Transfer Protocol Secure"
+  ],
+  "o": [
+   "HTTP",
+   "HTTPS"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "hipertexto",
+   "hipervínculos o hiperenlaces (o enlaces, o links)",
+   "hiperbloque",
+   "hiperbasesdedatos o hipervariables (o variables, o constantes)"
+  ],
+  "o": [
+   "HTTP o HTTPS representan un contenido con texto e imágenes y enlaces; ese contenido se llama...",
+   "El hipertexto tiene unas zonas de texto donde podemos pinchar (hacer clic) para ir a otras páginas web dentro del sitio web, estas zonas se llaman..."
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "nombre de dominio",
+   "dirección ip (dirección internet protocol)",
+   "nombre de variable",
+   "dirección ip (dirección internet path)"
+  ],
+  "o": [
+   "www.google.es",
+   "142.250.201.67"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "mapear",
+   "clasificar"
+  ],
+  "o": [
+   "Cada nombre de dominio tiene una ip asociada, asociar un nombre de dominio a una ip (el nombre de dominio es más fácil de recordar que la ip para un humano, por eso no chapamos ip's directamente) se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "retardo",
+   "ancho de banda (también se le suele llamar velocidad de la línea de comunicaciones)"
+  ],
+  "o": [
+   "El tiempo que tarda un paquete de datos (un paquete ip o datagrama ip, o el paquete o trama que sea) en llegar desde el emisor al receptor se llama...",
+   "El tamaño máximo que puedes meter en un segundo en el canal de comunicación por donde estás enviando (su cantidad de bits) se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "segundos",
+   "bps (bits por segundo o múltiplos de bits por segundo, por ejemplo megabits/segundo)"
+  ],
+  "o": [
+   "El retardo se mide en...",
+   "El ancho de banda se mide en..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Se usan bits por segundo en vez de bytes por segundo para que la línea de internet parezca más veloz\n\nVamos a suponer una línea de 80 bytes/segundo, son 640 bits/segundo",
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "lag",
+   "pac",
+   "buffer",
+   "raj"
+  ],
+  "o": [
+   "Cuando el retardo es muy grande se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CDN",
+   "CSS",
+   "broadcast"
+  ],
+  "o": [
+   "¿Cómo se llama aquella estructura donde voy poniendo servidores distribuidos geográficamente para que el retardo no sea muy grande, ya que tendrás un servidor de contenidos más o menos cerca de ti?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Content Delivery Network (Red de Distribución de Contenidos)",
+   "Centered Delivery Network (Red de Entrega Centrada)",
+   "Content Data Network (Red de Datos de Contenido)"
+  ],
+  "o": [
+   "CDN significa..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "IrDA",
+   "IsDA"
+  ],
+  "o": [
+   "Si usas un puerto por infrarrojos estás con la tecnología..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-047"
+ },
+ {
+  "n": 48,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Infrared Data Association",
+   "Infrared Drive Association"
+  ],
+  "o": [
+   "Si usas un puerto por infrarrojos estás con la tecnología IrDA que significa..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-048"
+ },
+ {
+  "n": 49,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "5 a 60 centímetros",
+   "5 a 200 centímetros"
+  ],
+  "o": [
+   "La distancia típica para las comunicaciones IrDA es de ... de separación entre los transceptores, en el medio del cono"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test de tipos de redes"
+  ],
+  "id": "tipos-redes-16-049"
+ }
+]

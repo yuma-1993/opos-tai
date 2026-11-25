@@ -1,0 +1,491 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2.5.1",
+   "16 (y actualmente está en desarrollo la 17)",
+   "Tahoe 26.2",
+   "26.2"
+  ],
+  "o": [
+   "Última versión de UML",
+   "Última versión de Android",
+   "Última versión de MacOS",
+   "Última versión de iOS"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Unified Modelling Language",
+   "Unicorn Modelling Language"
+  ],
+  "o": [
+   "UML"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Lenguaje Unificado de Modelado",
+   "Lenguaje Unificado de Mantenimiento"
+  ],
+  "o": [
+   "UML en castellano"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "marco de trabajo",
+   "marco de transacciones"
+  ],
+  "o": [
+   "Un framework (o m.. de tra..o) es un conjunto de herramientas, librerías y reglas ya programadas que sirven como \"esqueleto\" para construir una aplicación\n\nImagina que quieres construir una casa:\n\nSin framework: Tendrías que fabricar tus propios ladrillos, mezclar el cemento desde cero y diseñar las tuberías.\n\nCon framework: Ya tienes la estructura metálica y las conexiones listas. Tú solo te encargas de elegir el color de las paredes, los muebles y la distribución de las habitaciones."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   ".NET MAUI",
+   "Blazor Hybrid",
+   "JavaFX",
+   "WebView"
+  ],
+  "o": [
+   "¿Qué framework se puede usar para aplicaciones de escritorio nativas .NET?",
+   "Es una tecnología de Microsoft que te permite usar tus conocimientos de desarrollo web (HTML, CSS y C#) para crear aplicaciones nativas para móvil y escritorio\n\nEn lugar de que tu código corra en un navegador (como Chrome o Edge), el código se ejecuta directamente en el dispositivo del usuario, pero se muestra a través de una ventana especial llamada WebView",
+   "Es una biblioteca de software diseñada para crear aplicaciones de escritorio con interfaces de usuario modernas, ricas y visualmente atractivas",
+   "Es un mini-navegador de internet que vive dentro de una aplicación móvil o de escritorio, que muestra páginas web"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es el navegador web del usuario (Chrome, Firefox, etc.)",
+   "es un tipo de planeta"
+  ],
+  "o": [
+   "¿Qué es un browser (hojeador) o user-agent?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "apps híbridas",
+   "apps desnaturalizadas"
+  ],
+  "o": [
+   "Imagina que estás construyendo una app nativa (para Android o iPhone) y, en lugar de programar una pantalla entera desde cero con el código nativo del teléfono, simplemente abres una \"ventana\" que carga una página web. Esa ventana es el WebView. Estas apps que se hacen con páginas web incrustadas se llaman..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "renderizar",
+   "factorizar"
+  ],
+  "o": [
+   "A partir de unas instrucciones que se vea una página web, o a partir de unas instrucciones que se cree un vídeo por ejemplo .mp4 se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia: Tecnología web",
+  "d": [
+   "HTML5",
+   "CSS3",
+   "JavaScript"
+  ],
+  "o": [
+   "Es el estándar que define la estructura y el contenido de una página web",
+   "Es el lenguaje de gestión de la apariencia que se utiliza para definir el aspecto visual de un documento estructurado (como una página web escrita en HTML5)",
+   "Es el lenguaje de programación que se encarga de dar interactividad y dinamismo a las páginas web"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia: Tecnología web",
+  "d": [
+   "Es el estándar que define la estructura y el contenido de una página web",
+   "Es el lenguaje de gestión de la apariencia que se utiliza para definir el aspecto visual de un documento estructurado (como una página web escrita en HTML5)",
+   "Es el lenguaje de programación que se encarga de dar interactividad y dinamismo a las páginas web"
+  ],
+  "o": [
+   "HTML5",
+   "CSS3",
+   "JavaScript"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hypertext Markup Language",
+   "Cascading Style Sheets",
+   "Hypertext Markup Linking",
+   "Cascading Style Shapes"
+  ],
+  "o": [
+   "HTML",
+   "CSS"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Ni una. A pesar de la similitud en el nombre, son lenguajes totalmente distintos, creados por diferentes personas y con propósitos diferentes.\n\nComo dice el famoso dicho en el mundo de la programación:\n\n\"Java es a JavaScript lo que el coche es a la escoba\" (o en inglés, \"Java is to JavaScript as Ham (Jamón) is to Hamster\")",
+   "Ni una. A pesar de la similitud en el nombre, son lenguajes totalmente distintos, aunque creados por las mismas personas y con propósitos diferentes.\n\nComo dice el famoso dicho en el mundo de la programación:\n\n\"Java es a JavaScript lo que el coche es a la escoba\" (o en inglés, \"Java is to JavaScript as Ham (Jamón) is to Hamster\")"
+  ],
+  "o": [
+   "¿Java y JavaScript tienen alguna relación?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Tienen nombres parecidos porque cuando salió JavaScript, Java estaba muy de moda",
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2016/2102",
+   "1112/2018",
+   "1494/2007"
+  ],
+  "o": [
+   "Directiva (UE) ----/---- del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, sobre la accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público",
+   "Real Decreto ----/----, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público",
+   "Real Decreto ----/----, de 12 de noviembre, por el que se aprueba el Reglamento sobre las condiciones básicas para el acceso de las personas con discapacidad a las tecnologías, productos y servicios relacionados con la sociedad de la información y medios de comunicación social."
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Usabilidad",
+   "Accesibilidad"
+  ],
+  "o": [
+   "La ... se centra en qué tan fácil, eficaz, eficiente y satisfactorio es para un usuario específico utilizar un producto software para lograr un objetivo concreto",
+   "La usabilidad para personas mayores y discapacitados se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Jakob Nielsen",
+   "Linus Torvalds"
+  ],
+  "o": [
+   "Los principales principios de usabilidad son de..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "User Interface",
+   "User eXperience"
+  ],
+  "o": [
+   "UI",
+   "UX"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "UI",
+   "UX"
+  ],
+  "o": [
+   "User Interface",
+   "User eXperience"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia: Cuando una ...(1)... es fácil de usar y es fácil de conseguir los objetivos que tenemos en ese sistema, resulta que hay muy buena ...(2)... y por lo tanto tenemos una adecuada usabilidad",
+  "d": [
+   "User Interface (UI)",
+   "User eXperience (UX)"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "User Interface (UI)",
+   "User eXperience (UX)"
+  ],
+  "o": [
+   "Es el aspecto y la interactividad",
+   "La sensación y la lógica de que todo funciona bien"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Hedy Lamarr",
+   "George Antheil",
+   "Richard Stallman"
+  ],
+  "o": [
+   "Creadores del espectro expandido y por lo tanto dieron las bases de la tecnología Wifi (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "EN 301549",
+   "UNE 139803",
+   "EN 801549",
+   "UNE 339803"
+  ],
+  "o": [
+   "Norma UE de accesibilidad técnica",
+   "Norma española de accesibilidad técnica"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "European Norm",
+   "Una Norma Española",
+   "European Native",
+   "Una Norma Escondida"
+  ],
+  "o": [
+   "EN",
+   "UNE"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "preparacion tai bloque 3 numero 2"
+  ],
+  "id": "preparacion-tai-bloque-3-numero-2-022"
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un tablespace es una unidad lógica de almacenamiento dentro de una base de datos oracle",
+   "Un tablespace es una unidad física de almacenamiento dentro de una base de datos oracle",
+   "Un tablespace es una unidad lógica de procesamiento dentro de una base de datos oracle",
+   "Un tablespace es una unidad física de procesamiento dentro de una base de datos oracle",
+   "Un tablespace es una unidad lógica de almacenamiento dentro de una base de datos mysql"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de oracle"
+  ],
+  "id": "oracle-1-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El tablespace es un puente entre el sistema de ficheros del sistema operativo y la base de datos",
+   "El tablespace es un switch entre el sistema de ficheros del sistema operativo y la base de datos",
+   "El tablespace es un puente entre el sistema de ficheros del sistema operativo xampp"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "un puente suele ser un elemento intermedio, si hablásemos de programación, sería un middleware",
+  "f": [
+   "test de oracle"
+  ],
+  "id": "oracle-1-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cada tablespace se compone de, al menos, un datafile y un datafile solo puede pertenecer a un tablespace",
+   "Cada tablespace se compone de cero o más datafiles y un datafile solo puede pertenecer a un tablespace",
+   "Cada tablespace se compone de, al menos, un datafile y un datafile puede pertenecer a uno o más tablespaces"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de oracle"
+  ],
+  "id": "oracle-1-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Los datafiles son los ficheros físicos en los que se almacenan los objetos que forman parte de un tablespace",
+   "Los datafiles son los ficheros lógicos en los que se almacenan los objetos que forman parte de un tablespace",
+   "Los datafiles son los ficheros físicos en los que se almacenan los objetos que forman parte de un cluster de computadores"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test de oracle"
+  ],
+  "id": "oracle-1-004"
+ }
+]

@@ -1,0 +1,1931 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CCN-STIC 807",
+   "CCN-STIC 817",
+   "CCN-STIC 814",
+   "CCN-STIC 836",
+   "CCN-STIC 803"
+  ],
+  "o": [
+   "¿Cuál es la guía que desarrolla el ENS (Esquema Nacional de Seguridad) en cuanto a criptología, que es una guía de tipo CCN-STIC (Centro Criptológico Nacional - Seguridad de las Tecnologías de la Información y las Comunicaciones)? (Esta guía se llama «Criptología de empleo en el ENS»)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Simétrico",
+   "Asimétrico"
+  ],
+  "o": [
+   "¿De qué tipo es el algoritmo de cifrado AES?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Advanced Encryption Standard",
+   "Advanced Environment Standard",
+   "ARP Environment Standard",
+   "Advanced Encryption Streaming"
+  ],
+  "o": [
+   "¿Qué significa AES?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Pues que en vez de tener de contraseña \"hola128@!\" tengamos \"el perrito comía comida rica\", es mucho más fácil de recordar una frase que una palabra con quizás símbolos, además la frase (passphrase = frase de paso) suele ser más larga que las palabras de paso (password)",
+   "En realidad es lo mismo password que passphrase"
+  ],
+  "o": [
+   "Se recomienda cambiar la password por una passphrase. ¿Esto qué quiere decir?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → El cifrado y descifrado con este tipo de criptografía es generalmente más rápido que con el otro tipo, lo que la hace adecuada para cifrar grandes volúmenes de datos",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → A misma longitud de clave este cifrado es más fuerte que el otro",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → El proceso es relativamente simple ya que utiliza una única clave",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → La compartición de claves (hacer llegar la clave o las claves a sus usuarios) es un problema y se conoce como el problema de la compartición de las claves",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → El cifrado y descifrado con este tipo de criptografía es generalmente más lento que con el otro tipo, lo que la hace inadecuada para cifrar grandes volúmenes de datos",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → A misma longitud de clave este cifrado es más débil que el otro",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → El proceso criptográfico es más complejo ya que utiliza dos claves (clave pública y clave privada)",
+   "Cifrado simétrico (también llamado cifrado de clave secreta) → La compartición de claves es muy sencilla (hacer llegar la clave o las claves a sus usuarios) habrá una clave que mantendremos en secreto y otra clave que podrá conocer todo el mundo y no pasará nada, el sistema funcionará perfectamente",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → El cifrado y descifrado con este tipo de criptografía es generalmente más rápido que con el otro tipo, lo que la hace adecuada para cifrar grandes volúmenes de datos",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → A misma longitud de clave este cifrado es más fuerte que el otro",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → El proceso es relativamente simple ya que utiliza una única clave",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → La compartición de claves (hacer llegar la clave o las claves a sus usuarios) es un problema y se conoce como el problema de la compartición de las claves",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → El cifrado y descifrado con este tipo de criptografía es generalmente más lento que con el otro tipo, lo que la hace inadecuada para cifrar grandes volúmenes de datos",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → A misma longitud de clave este cifrado es más débil que el otro",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → El proceso criptográfico es más complejo ya que utiliza dos claves (clave pública y clave privada)",
+   "Cifrado asimétrico (también llamado cifrado de clave pública) → La compartición de claves es muy sencilla (hacer llegar la clave o las claves a sus usuarios) habrá una clave que mantendremos en secreto y otra clave que podrá conocer todo el mundo y no pasará nada, el sistema funcionará perfectamente"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "A mayor longitud de clave en bits mayor fortaleza del cifrado",
+   "A menor longitud de clave en bits mayor fortaleza del cifrado"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Confusión y difusión",
+   "Confusión y evitación",
+   "Evitación y difusión",
+   "Confusión y renderizado"
+  ],
+  "o": [
+   "El cifrado se basa en..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Claude Shannon",
+   "Linus Torvalds"
+  ],
+  "o": [
+   "¿Quién creó el concepto criptográfico de confusión y difusión además de ser considerado el padre de la teoría de la información?",
+   "¿Quién creó el núcleo de sistema operativo Linux y además creó el sistema de control de versiones Git?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "n*(n-1)/2",
+   "n*2",
+   "n*(n-1)/3",
+   "n*(n-1)"
+  ],
+  "o": [
+   "¿Cuál es la fórmula para calcular el número necesario de claves simétricas, siendo n el número de usuarios del sistema criptográfico? (que además coincide con el número de cables para conectar todos con todos: full mesh = malla completa)",
+   "¿Cuál es la fórmula para calcular el número necesario de claves asimétricas, siendo n el número de usuarios del sistema criptográfico?"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cifrado simétrico (también llamado cifrado de clave secreta)",
+   "Cifrado asimétrico (también llamado cifrado de clave pública)"
+  ],
+  "o": [
+   "El problema de la compartición de las claves secretas, cuando esas claves hay que mantenerlas secretas y hasta que sean compartidas no tenemos un canal seguro es típico de un tipo de criptografía..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "499.999.500.000 claves secretas o cables",
+   "2.000.000 claves asimétricas",
+   "499.999.500.001 claves secretas o cables",
+   "2.500.000 claves asimétricas"
+  ],
+  "o": [
+   "Si tenemos un millón de usuarias, espías, ordenadores, etc., ¿cuántas claves simétricas necesitamos (o cables si esto va de conectar a las entidades con cables)?",
+   "Si tenemos un millón de usuarias, espías, ordenadores, etc., ¿cuántas claves asimétricas necesitamos (o cables si esto va de conectar a las entidades con cables)?"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En criptografía asimétrica necesitas muchas menos claves y encima no tienes el problema de compartirlas porque con mantener tu clave privada secreta y divulgar a quién sea la clave pública ya funciona el sistema",
+   "En criptografía simétrica necesitas muchas menos claves y encima no tienes el problema de compartirlas porque con mantener tu clave privada secreta y divulgar a quién sea la clave pública ya funciona el sistema"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Criptografía de clave pública",
+   "Criptografía de clave factorizada"
+  ],
+  "o": [
+   "La criptografía asimétrica también se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cada usuario tiene su propia clave pública y clave privada (la clave pública la puede saber cualquier agente, la clave privada no la puede saber nadie más que el propio usuario de esa clave privada)",
+   "Tenemos una sola contraseña o clave que vale para todo (cifrar y descifrar) y la usa tanto el emisor como el receptor"
+  ],
+  "o": [
+   "En la criptografía asimétrica (de clave pública):",
+   "En la criptografía simétrica de clave secreta:"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algoritmo DH",
+   "Algoritmo JK",
+   "Algoritmo RF"
+  ],
+  "o": [
+   "¿Cómo se llama el algoritmo de intercambio para poder generar de forma segura una clave simétrica a través de un canal público inseguro?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En el problema del logaritmo discreto",
+   "En la factorización de números grandes"
+  ],
+  "o": [
+   "El algoritmo Diffie–Hellman se basa...",
+   "RSA se basa..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Primera idea pública de criptografía de clave pública (1976)",
+   "Primer sistema práctico de cifrado usando claves públicas (1977)"
+  ],
+  "o": [
+   "DH",
+   "RSA"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No cifra; sirve para generar una clave compartida simétrica a través de un canal público inseguro",
+   "Sí cifra y firma, pero se inspiró en la idea general que introdujo DH"
+  ],
+  "o": [
+   "DH",
+   "RSA"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ECC",
+   "ABC",
+   "FDC"
+  ],
+  "o": [
+   "Dime un tipo de criptografía de clave pública que usa gráficas/curvas elípticas"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Elliptic Curve Cryptography",
+   "Electric Curve Cryptography",
+   "Elliptic Curve Cryptology"
+  ],
+  "o": [
+   "¿Qué significa ECC?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una cerradura mucho más pequeña, pero igual o más segura gracias a las matemáticas de las curvas elípticas",
+   "Una cerradura igual de grande y pesada"
+  ],
+  "o": [
+   "Si RSA es una cerradura gigante: muy segura, pero pesada y grande. ECC es..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ECC",
+   "RSA"
+  ],
+  "o": [
+   "¿Cuál es más rápido y eficiente, RSA o ECC?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Las del receptor",
+   "Las del emisor"
+  ],
+  "o": [
+   "Cuando enviamos un mensaje secreto en criptografía asimétrica, estamos haciendo confidencialidad, ¿cuáles son las únicas claves que se usan?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No",
+   "Sí"
+  ],
+  "o": [
+   "Al enviar un mensaje secreto que el emisor envía al receptor, ¿se usan las claves del emisor para algo?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Para firmar",
+   "Para pedir una subvención en Júpiter"
+  ],
+  "o": [
+   "Si no se usan para nada las claves del emisor al enviar mensajes secretos al receptor, ¿para qué se usan las claves del emisor?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La criptografía y el criptoanálisis",
+   "La criptografía y la tortilla de patata",
+   "El criptoanálisis y el pan"
+  ],
+  "o": [
+   "La criptología es una ciencia que abarca"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Criptografía",
+   "Criptoanálisis"
+  ],
+  "o": [
+   "Cuando intentamos hacer algoritmos criptográficos muy fuertes que no se puedan romper estamos haciendo...",
+   "Cuando intentamos romper algoritmos criptográficos sin tener las claves, esto se llama..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Peter Shor",
+   "Batman",
+   "Richard Stallman",
+   "Linus Torvalds"
+  ],
+  "o": [
+   "Hay un algoritmo de computación cuántica que rompe RSA, ¿quién diseñó este algoritmo?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:",
+  "d": [
+   "Clave pública del receptor",
+   "Clave privada del receptor",
+   "Clave privada del emisor",
+   "Clave pública del emisor"
+  ],
+  "o": [
+   "El emisor firma con la...",
+   "El receptor comprueba la firma con la..."
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia: En criptografía asimétrica el emisor envía un mensaje privado (confidencialidad) al receptor, por lo tanto:",
+  "d": [
+   "Clave pública del receptor",
+   "Clave privada del receptor",
+   "Clave privada del emisor",
+   "Clave pública del emisor"
+  ],
+  "o": [
+   "El emisor cifra con la...",
+   "El receptor descifra con la..."
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "Notas:\n\n- Cualquier agente (humano o proceso automático) puede enviar un mensaje al receptor\n\n- Solo el receptor puede descifrar el mensaje que es para él",
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:",
+  "d": [
+   "Un hash del mensaje (resumen) con la clave pública del receptor",
+   "Un hash del mensaje (resumen) con la clave privada del receptor",
+   "Un hash del mensaje (resumen) con la clave privada del emisor",
+   "Una base de datos del mensaje (resumen) con la clave pública del emisor",
+   "Una base de datos del mensaje (resumen) con la clave pública del receptor",
+   "Una base de datos del mensaje (resumen) con la clave privada del receptor",
+   "Una base de datos del mensaje (resumen) con la clave privada del emisor",
+   "Un hash del mensaje (resumen) con la clave pública del emisor"
+  ],
+  "o": [
+   "El emisor firma encriptando..."
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:",
+  "d": [
+   "Es el resultado de una función hash, que es un algoritmo que toma una entrada de longitud arbitraria (como un archivo, un mensaje de texto, etc.) y produce una cadena de longitud fija, que se conoce como valor hash, resumen digital, o simplemente hash. Estas funciones están diseñadas para tener ciertas propiedades que las hacen útiles para la verificación de la integridad de datos y la autenticación",
+   "Es el resultado de una función hash, que es un algoritmo que toma una entrada de longitud fija (como un archivo, un mensaje de texto, etc.) y produce una cadena de longitud arbitraria, que se conoce como valor hash, resumen digital, o simplemente hash. Estas funciones están diseñadas para tener ciertas propiedades que las hacen útiles para la verificación de la integridad de datos y la autenticación"
+  ],
+  "o": [
+   "¿Qué es un hash en el contexto de la informática y la criptografía?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:",
+  "d": [
+   "Determinísticas: la misma entrada siempre producirá el mismo hash",
+   "Eficientes: computacionalmente es rápido de calcular el hash de cualquier entrada, sin importar su tamaño",
+   "Resistencia a preimágenes: debe ser computacionalmente inviable encontrar una entrada que produzca un hash dado",
+   "Resistentes a colisiones: debe ser computacionalmente inviable encontrar dos entradas distintas que produzcan el mismo hash",
+   "Sensibles a pequeñas alteraciones: cambiar incluso un pequeño detalle en la entrada debe producir un hash significativamente diferente",
+   "Indeterminísticas: la misma entrada a veces producirá el mismo hash",
+   "Eficaces pero no eficientes: computacionalmente es lento de calcular el hash de cualquier entrada, sin importar su tamaño",
+   "Calculabilidad de preimágenes: debe ser computacionalmente viable encontrar una entrada que produzca un hash dado",
+   "No resistencia a colisiones: debe ser computacionalmente viable encontrar dos entradas distintas que produzcan el mismo hash",
+   "Sensibles a grandes alteraciones: solo cambiar mucho la entrada debe producir un hash significativamente diferente"
+  ],
+  "o": [
+   "Las propiedades clave de las funciones hash son: (hay 5 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Le hago el hash al mensaje en claro y le paso mi clave privada (la del emisor)\n\nAparte, el receptor, para comprobar la firma tendrá que tener el mensaje original; el emisor se lo envía cifrándolo con la pública del receptor",
+   "Le paso mi clave privada (la del emisor) al mensaje en claro\n\nAparte, el receptor, para comprobar la firma tendrá que tener el mensaje original; el receptor se lo envía cifrándolo con la pública del receptor"
+  ],
+  "o": [
+   "¿Cómo firmo (yo, que soy el emisor) un mensaje en claro?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Verdadero",
+   "Falso"
+  ],
+  "o": [
+   "Tu clave privada no se le pasa a nadie. ¿Verdadero o falso?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algoritmo de Diffie-Hellman",
+   "Algoritmo de John Rambo"
+  ],
+  "o": [
+   "El primer algoritmo de clave asimétrica que se inventó era para compartir claves en canales inseguros, se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RSA",
+   "AES"
+  ],
+  "o": [
+   "¿Cómo se llama el primer algoritmo genérico (porque el algoritmo de Diffie-Hellman es muy específico, es para una cosa muy concreta) de clave asimétrica inspirado en el algoritmo de Diffie-Hellman?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algoritmo RSA",
+   "Algoritmo de Diffie-Hellman"
+  ],
+  "o": [
+   "El primer algoritmo genérico de clave asimétrica que permite tanto el cifrado de datos como la autenticación e integridad digital mediante firmas digitales (además la firma en España tiene no repudio)",
+   "Intercambio seguro de claves, no permite directamente el cifrado y descifrado de mensajes o la creación de firmas digitales"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Rivest-Shamir-Adleman",
+   "Rambo-Simba-Aragorn"
+  ],
+  "o": [
+   "RSA significa..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DSA",
+   "JSA"
+  ],
+  "o": [
+   "Después de RSA salió otro algoritmo genérico de clave asimétrica (clave pública). ¿Cuál?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Digital Signature Algorithm",
+   "Docker Signature Algorithm"
+  ],
+  "o": [
+   "DSA significa..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RSA se puede usar para confidencialidad y firma pero DSA está específicamente diseñado para firmas digitales y no se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)\n\nDSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con RSA",
+   "DSA se puede usar para confidencialidad y firma pero RSA está específicamente diseñado para firmas digitales y no se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)\n\nRSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con DSA",
+   "RSA se puede usar para confidencialidad y firma pero DSA está específicamente diseñado para firmas digitales y también se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)\n\nDSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con RSA"
+  ],
+  "o": [
+   "DSA fue diseñado para ser una alternativa a RSA, pero DSA no es ampliamente usado y sigue usándose RSA..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "confidencialidad → RSA (hay 4 correctas)",
+   "confidencialidad → DSA (hay 3 correctas)",
+   "firma → RSA (hay 4 correctas)",
+   "firma → DSA (hay 3 correctas)",
+   "más rápido en la creación de firmas → RSA (hay 4 correctas)",
+   "más rápido en la creación de firmas → DSA (hay 3 correctas)",
+   "más lento en la verificación de firmas → RSA (hay 4 correctas)",
+   "más lento en la verificación de firmas → DSA (hay 3 correctas)",
+   "más lento en la creación de firmas → RSA (hay 4 correctas)",
+   "más lento en la creación de firmas → DSA (hay 3 correctas)",
+   "más rápido en la verificación de firmas → RSA (hay 4 correctas)",
+   "más rápido en la verificación de firmas → DSA (hay 3 correctas)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ECC (Elliptic Curve Cryptography = Criptografía de Curva Elíptica)",
+   "ECC (Elliptic Curve Coreography = Coreografía de Curva Elíptica)",
+   "DCC (Dimensional Curve Cryptography = Criptografía de Curva Dimensional)",
+   "DCC (Dimensional Curve Coreography = Coreografía de Curva Dimensional)"
+  ],
+  "o": [
+   "Sabemos que con la computación cuántica RSA será sobrepasado, una alternativa a RSA que también será sobrepasada con computación cuántica es..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Transport Layer Security",
+   "Secure Sockets Layer",
+   "Transport Link Security",
+   "Secure Sandbox Layer"
+  ],
+  "o": [
+   "TLS",
+   "SSL"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es más nuevo, tiene mejores prácticas y técnicas, que llevan a una seguridad adecuada",
+   "Es más antiguo y ha sido roto, no se puede usar"
+  ],
+  "o": [
+   "TLS",
+   "SSL"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Ataques teóricos y/o prácticos contra SSL y TLS, siendo mucho más efectivos en general contra SSL",
+   "Ataques teóricos y/o prácticos contra ARP"
+  ],
+  "o": [
+   "BEAST, CRIME, POODLE, FREAK, Heartbleed, Logjam, DROWN, SLOTH, etc. son..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-047"
+ },
+ {
+  "n": 48,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Desde la capa de transporte hasta la capa de aplicación (desde la capa 4 hasta la capa 7)",
+   "Solo es de la capa 3 (red)"
+  ],
+  "o": [
+   "¿En qué capas OSI actúan SSL y TLS?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-048"
+ },
+ {
+  "n": 49,
+  "t": "r",
+  "q": "Asocia: Las dimensiones de seguridad en España se llaman DICAT: Disponibilidad, Integridad, Confidencialidad, Autenticidad y Trazabilidad",
+  "d": [
+   "Palatabilidad",
+   "Integridad",
+   "Confidencialidad",
+   "Autenticidad",
+   "Inmunidad al fuego"
+  ],
+  "o": [
+   "SSL/TLS proporcionan las siguientes dimensiones de seguridad (hay 3 correctas)"
+  ],
+  "m": [
+   -1,
+   0,
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-049"
+ },
+ {
+  "n": 50,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Habitualmente, cuando nos conectamos a una página web con TLS (HTTPS) solo el servidor es autenticado (es decir, se garantiza su identidad) mientras que el cliente se mantiene sin autenticar",
+   "Habitualmente, se autentica al servidor y al cliente"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "En muchos servicios públicos de Internet, la identidad específica del cliente no es crucial para la operación del servicio desde el punto de vista de la seguridad del servidor (acceso público y generalizado)",
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-050"
+ },
+ {
+  "n": 51,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "A nivel de aplicación, no a nivel de la capa de transporte (TLS), es decir la aplicación (como por ejemplo Gmail) te dice que metas usuario y contraseña directamente y ya está; pero no metes certificados de cliente en el TLS, es decir, te autentica porque tienes una cuenta que registraste para ese sitio web, pero no andas instalando certificados, ni andas como clientes con clave pública y privada, eso solo el servidor",
+   "A nivel de enlace, no a nivel de la capa de transporte (TLS), es decir la aplicación (como por ejemplo Gmail) te dice que metas usuario y contraseña directamente y ya está; pero no metes certificados de cliente en el TLS, es decir, te autentica porque tienes una cuenta que registraste para ese sitio web, pero no andas instalando certificados, ni andas como clientes con clave pública y privada, eso solo el servidor"
+  ],
+  "o": [
+   "Normalmente no se autentica al cliente con TLS, pero incluso en servicios donde es necesario conocer la identidad del usuario para personalización o restricciones de acceso (como redes sociales, correo electrónico, plataformas de e-commerce), la autenticación del cliente suele manejarse..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-051"
+ },
+ {
+  "n": 52,
+  "t": "r",
+  "q": "Asocia: Fases SSL/TLS",
+  "d": [
+   "Negociar entre las partes el algoritmo o algoritmos (handshake) que se usarán en la comunicación",
+   "Intercambio de claves públicas (por lo menos la del servidor, y es más raro que exista clave pública de cliente) y autenticación basada en certificados digitales (o sea autenticación normalmente del servidor con criptografía asimétrica o criptografía de clave pública)",
+   "Intercambiar clave simétrica con criptografía asimétrica",
+   "Cifrado del tráfico (las páginas web y todo lo que se transmita de cada lado) basado en cifrado simétrico",
+   "Cierre de la conexión (cierre de la sesión)"
+  ],
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-052"
+ },
+ {
+  "n": 53,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Handshake",
+   "Handover o Handoff"
+  ],
+  "o": [
+   "¿Cómo se llama la fase de una conexión en la cual se negocia entre las partes el algoritmo o algoritmos que se usarán en la comunicación?",
+   "Proceso de transferir una conexión activa de un punto de acceso o célula a otro en comunicaciones móviles, especialmente en redes de telecomunicaciones y móviles"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-053"
+ },
+ {
+  "n": 54,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "TLS 1.3",
+   "TLS 1.2",
+   "TLS 1.1"
+  ],
+  "o": [
+   "La última versión de TLS es..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-054"
+ },
+ {
+  "n": 55,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algoritmo de intercambio de claves en canales inseguros Diffie-Hellman",
+   "Algoritmo de intercambio de claves en canales inseguros TLS-ARP"
+  ],
+  "o": [
+   "Cuando cliente y servidor negocian una clave secreta (simétrica) común, llamada master secret (clave simétrica de cifrado que se usará en la comunicación), este master secret lo puede compartir el emisor simplemente cifrándolo con la clave pública del receptor y éste lo descifra con su clave privada, ahora bien también tenemos un algoritmo de intercambio de claves que se puede usar. ¿De qué algoritmo hablamos?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-055"
+ },
+ {
+  "n": 56,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "master secret",
+   "master random"
+  ],
+  "o": [
+   "Cuando cliente y servidor negocian una clave secreta (simétrica) común esta se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-056"
+ },
+ {
+  "n": 57,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "TLS Handshake Protocol",
+   "TLS Record Protocol",
+   "TLS Handover Protocol",
+   "TLS SMB Protocol"
+  ],
+  "o": [
+   "Los dos subprotocolos principales de TLS son:"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-057"
+ },
+ {
+  "n": 58,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Negocia los algoritmos, intercambia claves criptográficas y autentica al servidor (y opcionalmente al cliente) para establecer o reanudar sesiones seguras",
+   "Se encarga de encapsular los datos de la aplicación protegida, asegurando la confidencialidad, autenticidad e integridad de la información transmitida (es el proceso de cifrar todo con la clave simétrica compartida: el master secret)",
+   "Negocia los algoritmos, intercambia claves criptográficas y autentica al cliente (y opcionalmente al servidor) para establecer o reanudar sesiones seguras",
+   "Se encarga de encapsular los datos de la aplicación protegida, asegurando la confidencialidad, autenticidad e integridad de la información transmitida (es el proceso de cifrar todo con la clave simétrica compartida: el master jam)"
+  ],
+  "o": [
+   "TLS Handshake Protocol",
+   "TLS Record Protocol"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-058"
+ },
+ {
+  "n": 59,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Confidencialidad (secreto del mensaje)",
+   "Autenticidad",
+   "Integridad",
+   "No repudio"
+  ],
+  "o": [
+   "¿Qué dimensión/es de seguridad tengo si hago un mensaje o un archivo que no se pueda entender salvo que tengas la clave adecuada?",
+   "¿Qué dimensión/es de seguridad tengo si firmo un mensaje o un archivo?"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-059"
+ },
+ {
+  "n": 60,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ECDSA",
+   "ASCDE"
+  ],
+  "o": [
+   "¿Cuál es el equivalente a DSA en curva elíptica?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-060"
+ },
+ {
+  "n": 61,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Elliptic Curve Digital Signature Algorithm",
+   "Elliptic Currency Digital Signature Algorithm",
+   "Elliptic Curve Digital Significant Algorithm",
+   "Elliptic Curve Digital Signature Alphabet"
+  ],
+  "o": [
+   "¿Qué significa ECDSA?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-061"
+ },
+ {
+  "n": 62,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Protege sesiones y cifrados pasados ante el compromiso posterior de claves a largo plazo",
+   "Permite recuperar sesiones pasadas al conocer la clave privada del servidor"
+  ],
+  "o": [
+   "¿Qué proporciona el secreto perfecto hacia adelante o PFS = Perfect Forward Secrecy?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-062"
+ },
+ {
+  "n": 63,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cliente y servidor se autentican mediante certificados",
+   "Solo el servidor se autentica mediante certificado"
+  ],
+  "o": [
+   "¿Qué caracteriza al TLS mutuo o mTLS con certificados?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-063"
+ },
+ {
+  "n": 64,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No, forma parte del proceso del que se derivan otras claves",
+   "Sí, se utiliza directamente para cifrar todos los registros"
+  ],
+  "o": [
+   "En TLS, ¿el master secret es directamente la clave simétrica de cifrado/descifrado?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Cada pedazo de información que cifras es un registro",
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-064"
+ },
+ {
+  "n": 65,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algoritmos simétricos",
+   "Algoritmos asimétricos"
+  ],
+  "o": [
+   "En TLS 1.3, el tráfico de aplicación se cifra para tener confidencialidad mediante…"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-065"
+ },
+ {
+  "n": 66,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Sí, si se utiliza una clave suficientemente larga",
+   "No, SSL 3.0 está obsoleto y es inseguro"
+  ],
+  "o": [
+   "¿Debe negociarse SSL 3.0 en una configuración segura actual?"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-066"
+ },
+ {
+  "n": 67,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No, la autenticación del cliente mediante certificado es opcional",
+   "Sí, toda conexión TLS necesita certificados de ambas partes"
+  ],
+  "o": [
+   "¿TLS exige siempre que el cliente presente un certificado?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-067"
+ },
+ {
+  "n": 68,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La clave privada de la autoridad emisora",
+   "La clave privada del titular del certificado"
+  ],
+  "o": [
+   "Una autoridad de certificación firma los certificados con…"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-068"
+ },
+ {
+  "n": 69,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Su clave pública",
+   "Su clave privada"
+  ],
+  "o": [
+   "¿Qué clave del titular contiene un certificado digital X.509?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Porque X.509 define el certificado digital, no el formato de la clave privada.\n\nEl certificado vincula una identidad con una clave pública, mediante la firma de una autoridad de certificación. Está pensado para poder compartirse: sirve para que otros comprueben tus firmas o cifren mensajes destinados a ti. Si incluyera tu privada, quienes recibieran el certificado podrían utilizar tu secreto",
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-069"
+ },
+ {
+  "n": 70,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un estándar sobre certificados digitales de clave pública y de atributos",
+   "Un protocolo para intercambiar claves simétricas entre servidores"
+  ],
+  "o": [
+   "¿Qué es X.509?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-070"
+ },
+ {
+  "n": 71,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Public Key Infrastructure: infraestructura de clave pública",
+   "Private Key Infrastructure: infraestructura de clave privada"
+  ],
+  "o": [
+   "¿Qué significa PKI?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-071"
+ },
+ {
+  "n": 72,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Al titular del certificado",
+   "A la autoridad que lo ha emitido"
+  ],
+  "o": [
+   "¿Qué identifica el campo Subject de un certificado X.509?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-072"
+ },
+ {
+  "n": 73,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una lista de certificados revocados (Certificate Revocation List)",
+   "Una lista de certificados revocados (Certificate Revocation Landing)",
+   "Una lista de autoridades de certificación de confianza"
+  ],
+  "o": [
+   "¿Qué es una CRL?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-073"
+ },
+ {
+  "n": 74,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Online Certificate Status Protocol: Sirve para consultar el estado de revocación de un certificado",
+   "Online Certificate Status Protocol: Sirve para consultar el estado de revocación de un PC portátil"
+  ],
+  "o": [
+   "¿Para qué sirve OCSP?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-074"
+ },
+ {
+  "n": 75,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Sí, garantiza que supera todas las comprobaciones",
+   "No, deben comprobarse también otros aspectos, como vigencia y confianza del sistema OCSP"
+  ],
+  "o": [
+   "¿Una respuesta OCSP «good» sustituye toda la validación del certificado?"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-075"
+ },
+ {
+  "n": 76,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Una codificación binaria de estructuras ASN.1 (Abstract Syntax Notation One)",
+   "Una codificación textual basada en caracteres hexadecimales"
+  ],
+  "o": [
+   "¿Qué es DER (Distinguished Encoding Rules) en el contexto de los certificados?",
+   "¿Qué es DER (Distinguished Encoding Randoms) en el contexto de los certificados?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-076"
+ },
+ {
+  "n": 77,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No, Base64 es una codificación, no un cifrado (no vuelve el mensaje inentendible)",
+   "Sí, Base64 impide leerlo sin una clave"
+  ],
+  "o": [
+   "¿Un certificado en formato PEM (Privacy-Enhanced Mail) está cifrado por utilizar Base64?",
+   "¿Un certificado en formato PEM (Privacy-Enhanced Mainstream) está cifrado por utilizar Base64?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Originalmente era para correo electrónico, pero hoy en día es para muchas cosas",
+  "img": true,
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-077"
+ },
+ {
+  "n": 78,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Public-Key Cryptography Standards",
+   "Public-Key Cryptography Sandboxes"
+  ],
+  "o": [
+   "PKCS"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-078"
+ },
+ {
+  "n": 79,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La sintaxis de las solicitudes de firma de certificación o CSR (Certificate Signing Request)",
+   "La sintaxis de las solicitudes de firma certificación o CSR (Certificate Signing Runaway)"
+  ],
+  "o": [
+   "¿Qué especifica PKCS #10?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Formato de los mensajes enviados a una Autoridad de certificación para solicitar la certificación de una clave pública",
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-079"
+ },
+ {
+  "n": 80,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Certificados y claves privadas, entre otros elementos",
+   "Únicamente certificados y claves públicas"
+  ],
+  "o": [
+   "¿Qué puede almacenar un contenedor PKCS #12, como un .p12 o .pfx?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-080"
+ },
+ {
+  "n": 81,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No, la confianza debe establecerse por un mecanismo externo",
+   "Sí, basta con que su firma sea matemáticamente correcta"
+  ],
+  "o": [
+   "¿Un certificado autofirmado es de confianza automáticamente?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-081"
+ },
+ {
+  "n": 82,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un algoritmo de cifrado de flujo",
+   "Un algoritmo de cifrado de bloques"
+  ],
+  "o": [
+   "¿Qué tipo de algoritmo es ChaCha20?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-082"
+ },
+ {
+  "n": 83,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Este tipo de cifrador toma un grupo de datos (un bloque) de tamaño fijo (por ejemplo, 128, 192 o 256 bits) y lo transforma en un bloque de texto cifrado del mismo tamaño utilizando una clave secreta",
+   "Este tipo de cifrador de flujo procesa la información de forma continua, cifrando los datos bit a bit o byte a byte (símbolo a símbolo)"
+  ],
+  "o": [
+   "Un algoritmo de cifrado de bloques",
+   "Un algoritmo de cifrado de flujo"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-083"
+ },
+ {
+  "n": 84,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RSA",
+   "AES"
+  ],
+  "o": [
+   "PKCS#1"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-084"
+ },
+ {
+  "n": 85,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BER = Basic Encoding Rules = Reglas básicas de codificación",
+   "DER = Distinguished Encoding Rules = Reglas de codificación distinguidas",
+   "CER = Canonical Encoding Rules = Reglas de codificación canónicas",
+   "GER = Groundcanonical Encoding Rules = Reglas de codificación canónicas terrestres",
+   "BER = Bitlocker Encoding Rules = Reglas básicas de codificación",
+   "DER = Diffused Encoding Rules = Reglas de codificación distinguidas",
+   "CER = Camp Encoding Rules = Reglas de codificación canónicas"
+  ],
+  "o": [
+   "ITU-T X.690 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)",
+   "ITU-T X.790 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)",
+   "ITU-T X.390 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-085"
+ },
+ {
+  "n": 86,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BER = Basic Encoding Rules = Reglas básicas de codificación",
+   "DER = Distinguished Encoding Rules = Reglas de codificación distinguidas",
+   "CER = Canonical Encoding Rules = Reglas de codificación canónicas"
+  ],
+  "o": [
+   "Es la codificación más flexible. Un mismo valor ASN.1 puede representarse de varias maneras",
+   "Es una versión restringida de BER que garantiza una única codificación para cada valor ASN.1. Se emplea en certificados X.509 y firmas digitales",
+   "También garantiza una codificación única, pero establece reglas diferentes, especialmente para cadenas largas y codificaciones construidas."
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 6"
+  ],
+  "id": "networking-6-086"
+ }
+]

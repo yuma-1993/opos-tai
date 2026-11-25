@@ -1,0 +1,21 @@
+[
+ {"n": 0, "de": "cohesion", "a": "cohesión"},
+ {"n": 0, "de": "cohexión", "a": "cohesión"},
+ {"n": 0, "de": "modulos", "a": "módulos"},
+ {"n": 0, "de": "modulo", "a": "módulo"},
+ {"n": 0, "de": "evolucion", "a": "evolución"},
+ {"n": 0, "de": "comunicacion", "a": "comunicación"},
+ {"n": 2, "de": "unos de otros: bajo acoplamiento", "a": "unos de otros): bajo acoplamiento"},
+ {"n": 2, "de": "unos de otros: alto acoplamiento", "a": "unos de otros): alto acoplamiento"},
+ {"n": 3, "de": "hacer un receta", "a": "hacer una receta"},
+ {"n": 3, "de": "etc)", "a": "etc.)"},
+ {"n": 3, "de": "opciones los suficientemente", "a": "opciones lo suficientemente"},
+ {"n": 3, "de": "ES SECUENCIAS NO PUEDES", "a": "ES SECUENCIAL, NO PUEDES"},
+ {"n": 6, "de": "envia", "a": "envía"},
+ {"n": 6, "de": "logica de ejecucion", "a": "lógica de ejecución"},
+ {"n": 6, "de": "acoplamiento comun", "a": "acoplamiento común"},
+ {"n": 8, "de": "Cuál es el único caso en que el acoplamiento entre dos módulos es cero?", "a": "¿Cuál es el único caso en que el acoplamiento entre dos módulos es cero?"},
+ {"n": 8, "de": "por lo tanto si queremos", "a": "por lo tanto, si queremos"},
+ {"n": 6, "aviso": "«acoplamiento común o global o por datos»: en la terminología habitual el acoplamiento por datos es el bueno (paso de parámetros simples), distinto del común/global. Se deja como en Daypo."},
+ {"n": 6, "aviso": "La explicación «E/S = Entrada/Salida» no casa con la pregunta (quizá iba con el acoplamiento externo). Se deja."}
+]

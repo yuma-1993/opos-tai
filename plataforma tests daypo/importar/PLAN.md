@@ -12,7 +12,7 @@ como subpestaña propia dentro de «Test Daypo», con el **título que pone en D
 | 2. XML descargados con respuestas (`xml/`, `estado.json`, ~1.600 preguntas) | ✅ 47/47 |
 | 3. TAI 0 convertido y revisado a mano (162 erratas) | ✅ `../tai0/` |
 | 4. Página: pestaña genérica + arreglo de letras A–Z | ⏳ hecha en `../tai0/pagina_con_pestana_tai0.html` (solo TAI 0, **falta hacerla genérica**) y **sin publicar** |
-| 5. Convertir + revisar erratas de los 47 | ⏳ pendiente (columna «revisado» en `estado.json`) |
+| 5. Convertir + revisar erratas de los 47 | ✅ **47/47 revisados (1.470 preguntas)** el 25-11-2026, en 5 tandas. En `examen-1-151` (es el examen TAI 2018 PI) se corrigieron 3 claves contra la plantilla oficial INAP (preguntas 107, 111 y 123). Las erratas aceptan `si_hay: true` (no falla si no aparece), útil en `n: 0`. `tecnologia-1-desordenado` repite casi todo `tecnologia-1-4`: se quitaron sus 3 preguntas duplicadas |
 | 6. Subir a `daypo_banco` (docs aparte, `f:[título]`) | ⏳ TAI 0 tampoco subido aún |
 
 ## Cómo seguir (en orden)
@@ -46,6 +46,21 @@ como subpestaña propia dentro de «Test Daypo», con el **título que pone en D
 
 - Revisión: «Sigue con la importación de Daypo: lee plataforma tests daypo/importar/PLAN.md y estado.json y haz la siguiente tanda de revisión completa de erratas, test a test, guardando al terminar cada uno. Para cuando acabes la tanda o cuando te diga "para".»
 - Página: «Sigue con Daypo: haz el paso 1 de plataforma tests daypo/importar/PLAN.md (publicar la página con subpestañas genéricas).»
+
+## Herramientas (tanda 1, 25-11-2026)
+
+- `convertir.py <slug> --volcar` imprime el test en texto compacto para revisarlo; sin `--volcar` escribe `revisado/<slug>.json`.
+- `guardar.py <slug>…` convierte, guarda y marca «revisado» (fecha, título Daypo, nº de arreglos) en `estado.json`.
+- `revisado/<slug>_erratas.json`: lista de arreglos `{n, de, a, re?}` (n = 0 → todo el test), `{n, quitar:"e"}`,
+  `{n, poner:{…}}`, `{n, quitar_d:"texto"}` (quita un elemento repetido de relacionar), `{n, fuera:true}`, `{titulo}` y `{n, aviso}` (dudas de contenido que **no** se cambian, para que las vea el usuario).
+- Título de cada test = `<p><t>` del XML (p. ej. «networking 1», «simulacro b3»), en `f:[título]`; id `<slug>-NNN`.
+
+## Pendiente para la página (paso 1)
+
+- **Tipo nuevo `t:'w'` (respuesta escrita, `t=2` de Daypo)**: `{q, a:[respuestas válidas], e?, img?}`. Hay ~130 en
+  9 tests (comandos-windows-2-1/3/4/5, comandos-powershell, chicas-ccn-cert, networking-2-1, tipos-joins, virtualizacion).
+  La página debe corregirlas comparando sin mayúsculas, espacios dobles ni tildes, o filtrarlas si no se implementa.
+  Casi todas llevan `img:true` (en Daypo tenían captura), pero el enunciado se entiende sin ella.
 
 ## Decisiones ya tomadas (TAI 0)
 

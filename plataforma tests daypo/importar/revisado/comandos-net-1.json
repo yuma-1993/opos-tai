@@ -1,0 +1,251 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En Windows para realizar tareas administrativas relacionadas con la gestión de la red existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio",
+   "En Unix para realizar tareas administrativas relacionadas con la gestión de la red existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio",
+   "En Windows para realizar tareas administrativas relacionadas con la gestión de la red, inteligencia artificial y macrodatos (big data) existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio"
+  ],
+  "o": [
+   "¿Qué son los comandos net?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Net Accounts",
+   "Net Computer",
+   "Net Config",
+   "Net Config Server",
+   "Net Continue",
+   "Net File",
+   "Net Group",
+   "Net Help",
+   "Net Helpmsg",
+   "Net Localgroup"
+  ],
+  "o": [
+   "Actualiza la base de datos y modifica las directivas de seguridad de contraseñas de los usuarios",
+   "Agrega o quita equipos en una base de datos de dominios. Nos va a permitir eliminar o añadir equipos al dominio",
+   "Muestra los servicios configurables que están en ejecución. También se pueden modificar",
+   "Muestra o cambia la configuración para el servicio servidor mientras este está en ejecución",
+   "Inicia de nuevo un servicio interrumpido",
+   "Muestra los nombres de todos los archivos compartidos abiertos en un servidor",
+   "Agrega o elimina grupos globales en un dominio",
+   "Muestra la ayuda de un comando net",
+   "Muestra la ayuda de un número de error, para un número de error te devuelve su mensaje descriptivo",
+   "Agrega o elimina grupos locales"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "net start",
+   "ejecutando: services.msc",
+   "wmic service get name",
+   "ejecutando services.jhk"
+  ],
+  "o": [
+   "¿Cómo podemos sacar por pantalla la lista de daemons (démones = servicios en background) en ejecución (es decir, los que están arrancados y funcionando)?",
+   "¿Cómo podemos sacar por pantalla la lista de daemons (démones = servicios en background) total, los que se están ejecutando y los que no se están ejecutando? (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "spooler (carrete)",
+   "cooler (refrigerador)"
+  ],
+  "o": [
+   "¿Cómo se llama la cola de impresión?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "crasheo",
+   "picnic"
+  ],
+  "o": [
+   "¿Cómo se llama cuando se detiene de forma anómala el ordenador o una aplicación?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Net name",
+   "Net Pause",
+   "Net Print",
+   "wmic service get name",
+   "Net Send",
+   "Net Session",
+   "Net Share",
+   "Net Start (nombre_servicio)",
+   "Net Statistics",
+   "Net Stop"
+  ],
+  "o": [
+   "Agrega o elimina un nombre (a veces llamado alias) para mensajes, o muestra la lista de nombres para los que el equipo aceptará mensajes. Para poder usar este comando, el servicio de Mensajería debe estar en ejecución",
+   "Pausa un servicio que se encuentra en ejecución",
+   "Muestra la cola de impresión",
+   "Nos lista todos los servicios iniciados o no",
+   "Envía mensajes de un ordenador a otro de la red",
+   "Muestra una lista con las sesiones abiertas conectadas a un equipo local. También podemos cerrarlas",
+   "Comparte carpetas o impresoras (recurso compartido) para ser utilizadas en red",
+   "Inicializa un servicio",
+   "Muestra las estadísticas del servicio local o servidor",
+   "Detiene un servicio que se encuentra en ejecución"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia: Son todos comandos de Windows",
+  "d": [
+   "Net Use",
+   "Net User",
+   "Net View",
+   "wmic csproduct get name",
+   "wmic product get name",
+   "Net Time",
+   "Net User osito",
+   "Net Help osito"
+  ],
+  "o": [
+   "Crea unidades de red conectando un recurso compartido en él (y también las desconecta)",
+   "Gestión de usuarios",
+   "Muestra un listado de los recursos compartidos de un equipo",
+   "Nombre del modelo del PC",
+   "Muestra todos los programas instalados",
+   "Administra el tiempo de trabajos de impresión en red y el tiempo de la red",
+   "Da información sobre el usuario osito"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "netsh firewall set opmode enable",
+   "netsh firewall set opmode disable",
+   "netsh advfirewall show currentprofile",
+   "netsh firewall set operatormode activate",
+   "netsh fw set opmode enable",
+   "netsh fw set opmode disable",
+   "netsh firewall set opmode on",
+   "netsh firewall set opmode off"
+  ],
+  "o": [
+   "¿Cómo activo el firewall de Windows con netsh?",
+   "¿Cómo desactivo el firewall de Windows con netsh?",
+   "¿Cómo comprobamos si el firewall está activado o desactivado en Windows con netsh?"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "comandos net"
+  ],
+  "id": "comandos-net-1-008"
+ }
+]

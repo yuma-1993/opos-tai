@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Códigos de estado (códigos de respuesta) HTTP/S",
+  "d": [
+   "Respuestas informativas",
+   "Peticiones correctas",
+   "Redirecciones",
+   "Errores del cliente",
+   "Errores de servidor"
+  ],
+  "o": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Códigos de estado (códigos de respuesta) HTTP/S",
+  "d": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "o": [
+   "Respuestas informativas",
+   "Peticiones correctas",
+   "Redirecciones",
+   "Errores del cliente",
+   "Errores de servidor"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Códigos de respuesta FTP",
+  "d": [
+   "Respuesta preliminar positiva: el servidor inició la acción solicitada, espere otra respuesta antes de continuar con un comando nuevo",
+   "Respuesta de terminación positiva: el servidor terminó con éxito la acción solicitada. El cliente puede iniciar una solicitud nueva",
+   "Respuesta intermedia positiva: el servidor aceptó el comando pero la acción solicitada necesita más información",
+   "Respuesta de terminación negativa transitoria (temporal): el servidor no aceptó el comando, y la acción solicitada no se efectuó",
+   "Respuesta de terminación negativa permanente: el servidor no aceptó el comando y la acción solicitada no se efectuó"
+  ],
+  "o": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Códigos de respuesta FTP",
+  "d": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "o": [
+   "Respuesta preliminar positiva: el servidor inició la acción solicitada, espere otra respuesta antes de continuar con un comando nuevo",
+   "Respuesta de terminación positiva: el servidor terminó con éxito la acción solicitada. El cliente puede iniciar una solicitud nueva",
+   "Respuesta intermedia positiva: el servidor aceptó el comando pero la acción solicitada necesita más información",
+   "Respuesta de terminación negativa transitoria (temporal): el servidor no aceptó el comando, y la acción solicitada no se efectuó",
+   "Respuesta de terminación negativa permanente: el servidor no aceptó el comando y la acción solicitada no se efectuó"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Códigos de respuesta SMTP",
+  "d": [
+   "Respuesta positiva inicial (preliminar)",
+   "Respuesta positiva: La acción solicitada se ha realizado correctamente. Puede realizarse una nueva petición",
+   "Respuesta positiva transitoria (intermedia): Se ha aceptado el comando, pero la acción solicitada está pendiente de recibir más información. El cliente SMTP debería enviar otro comando indicando esa información",
+   "Realización negativa transitoria, no se requiere ninguna acción, el remitente reintentará el envío",
+   "Realización negativa permanente, se requiere acción"
+  ],
+  "o": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Códigos de respuesta SMTP",
+  "d": [
+   "1XX",
+   "2XX",
+   "3XX",
+   "4XX",
+   "5XX"
+  ],
+  "o": [
+   "Respuesta positiva inicial (preliminar)",
+   "Respuesta positiva: La acción solicitada se ha realizado correctamente. Puede realizarse una nueva petición",
+   "Respuesta positiva transitoria (intermedia): Se ha aceptado el comando, pero la acción solicitada está pendiente de recibir más información. El cliente SMTP debería enviar otro comando indicando esa información",
+   "Realización negativa transitoria, no se requiere ninguna acción, el remitente reintentará el envío",
+   "Realización negativa permanente, se requiere acción"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "codigos de estado HTTP HTTPS FTP SMTP"
+  ],
+  "id": "codigos-estado-http-https-ftp-smtp-006"
+ }
+]

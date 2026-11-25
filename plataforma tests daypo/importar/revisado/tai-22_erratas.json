@@ -1,0 +1,563 @@
+[
+ {
+  "n": 1,
+  "de": "un sector geométrico es el sector",
+  "a": "Un sector geométrico es el sector"
+ },
+ {
+  "n": 2,
+  "de": "centralhasta",
+  "a": "central hasta"
+ },
+ {
+  "n": 4,
+  "de": "esta pregunta se basa",
+  "a": "Esta pregunta se basa"
+ },
+ {
+  "n": 4,
+  "de": "del inap",
+  "a": "del INAP"
+ },
+ {
+  "n": 5,
+  "de": "cómo se llama la mínima unidad",
+  "a": "¿Cómo se llama la mínima unidad"
+ },
+ {
+  "n": 5,
+  "de": "a veces al cluster",
+  "a": "A veces al cluster"
+ },
+ {
+  "n": 6,
+  "de": "Cómo se dice en inglés tiempo de búsqueda (en el contexto de los discos duros):",
+  "a": "¿Cómo se dice en inglés tiempo de búsqueda (en el contexto de los discos duros)?"
+ },
+ {
+  "n": 7,
+  "de": "Cómo se dice en inglés Tiempo de Latencia (en el contexto de los discos duros):",
+  "a": "¿Cómo se dice en inglés tiempo de latencia (en el contexto de los discos duros)?"
+ },
+ {
+  "n": 8,
+  "de": "indica la correcta",
+  "a": "Indica la correcta"
+ },
+ {
+  "n": 8,
+  "de": "la unidad mínima",
+  "a": "La unidad mínima"
+ },
+ {
+  "n": 0,
+  "de": "fisico",
+  "a": "físico",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "fisicos",
+  "a": "físicos",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "practico",
+  "a": "práctico",
+  "si_hay": true
+ },
+ {
+  "n": 9,
+  "de": "unidad mínima de almacenamiento en un disco duro",
+  "a": "Unidad mínima de almacenamiento en un disco duro"
+ },
+ {
+  "n": 9,
+  "de": "unidad mínima de almacenamiento que",
+  "a": "Unidad mínima de almacenamiento que"
+ },
+ {
+  "n": 10,
+  "de": "por qué un disco duro",
+  "a": "¿Por qué un disco duro"
+ },
+ {
+  "n": 10,
+  "de": "desde donde partamos",
+  "a": "desde dónde partamos"
+ },
+ {
+  "n": 0,
+  "de": "busqueda",
+  "a": "búsqueda",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "esta situada",
+  "a": "está situada",
+  "si_hay": true
+ },
+ {
+  "n": 12,
+  "de": "estrategica",
+  "a": "estratégica"
+ },
+ {
+  "n": 19,
+  "de": "actualmente con los SSD",
+  "a": "Actualmente con los SSD"
+ },
+ {
+  "n": 21,
+  "de": "Cuantas caras tiene cada plato?",
+  "a": "¿Cuántas caras tiene cada plato?"
+ },
+ {
+  "n": 23,
+  "de": "no volatil",
+  "a": "no volátil"
+ },
+ {
+  "n": 23,
+  "de": "^volatil$",
+  "a": "volátil",
+  "re": true
+ },
+ {
+  "n": 24,
+  "de": "analogica",
+  "a": "analógica"
+ },
+ {
+  "n": 26,
+  "de": "\n\nlatencia de una RAM",
+  "a": "\n\nLatencia de una RAM"
+ },
+ {
+  "n": 27,
+  "de": "solo para memorias",
+  "a": "Solo para memorias"
+ },
+ {
+  "n": 27,
+  "de": "\n\nlatencia de una RAM",
+  "a": "\n\nLatencia de una RAM"
+ },
+ {
+  "n": 28,
+  "de": "cuál es mayor, el tiempo de acceso o el tiempo de ciclo de memoria?",
+  "a": "¿cuál es mayor, el tiempo de acceso o el tiempo de ciclo de memoria?"
+ },
+ {
+  "n": 29,
+  "de": "estructura que porta",
+  "a": "Estructura que porta"
+ },
+ {
+  "n": 29,
+  "de": "cada plato",
+  "a": "Cada plato"
+ },
+ {
+  "n": 31,
+  "de": "Quién puede acceder",
+  "a": "¿Quién puede acceder"
+ },
+ {
+  "n": 31,
+  "de": "en Java (tema: modificadores de acceso)?",
+  "a": "en Java? (Tema: modificadores de acceso)"
+ },
+ {
+  "n": 32,
+  "de": "^tipado fuerte$",
+  "a": "Tipado fuerte",
+  "re": true
+ },
+ {
+  "n": 32,
+  "de": "^tipado débil$",
+  "a": "Tipado débil",
+  "re": true
+ },
+ {
+  "n": 32,
+  "de": "a los lenguajes de programación con tipado débil",
+  "a": "A los lenguajes de programación con tipado débil"
+ },
+ {
+  "n": 33,
+  "de": "ventajas del tipado",
+  "a": "Ventajas del tipado"
+ },
+ {
+  "n": 34,
+  "de": "desventajas del tipado",
+  "a": "Desventajas del tipado"
+ },
+ {
+  "n": 34,
+  "de": "se escribe más código",
+  "a": "Se escribe más código"
+ },
+ {
+  "n": 34,
+  "de": "si no prestamos atención",
+  "a": "Si no prestamos atención"
+ },
+ {
+  "n": 34,
+  "de": "si intentamos comparar",
+  "a": "Si intentamos comparar"
+ },
+ {
+  "n": 34,
+  "de": "hay que hacer mucho casting",
+  "a": "Hay que hacer mucho casting"
+ },
+ {
+  "n": 0,
+  "de": "casting es cuando convertimos",
+  "a": "Casting es cuando convertimos",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "\n\nese (int) es el casting",
+  "a": "\n\nEse (int) es el casting",
+  "si_hay": true
+ },
+ {
+  "n": 35,
+  "de": "casting significa literalmente",
+  "a": "Casting significa literalmente"
+ },
+ {
+  "n": 36,
+  "de": "en un lenguaje de programación el casting",
+  "a": "En un lenguaje de programación el casting"
+ },
+ {
+  "n": 37,
+  "de": "otra forma de definir",
+  "a": "Otra forma de definir"
+ },
+ {
+  "n": 38,
+  "de": "^tipado fuerte$",
+  "a": "Tipado fuerte",
+  "re": true
+ },
+ {
+  "n": 38,
+  "de": "^tipado débil$",
+  "a": "Tipado débil",
+  "re": true
+ },
+ {
+  "n": 38,
+  "de": "Javascript",
+  "a": "JavaScript"
+ },
+ {
+  "n": 38,
+  "quitar": "e"
+ },
+ {
+  "n": 39,
+  "de": "acceso aleatorio o acceso al azar",
+  "a": "Acceso aleatorio o acceso al azar"
+ },
+ {
+  "n": 39,
+  "de": "acceso secuencial",
+  "a": "Acceso secuencial"
+ },
+ {
+  "n": 39,
+  "de": "es la habilidad",
+  "a": "Es la habilidad"
+ },
+ {
+  "n": 39,
+  "de": "significa que un grupo",
+  "a": "Significa que un grupo"
+ },
+ {
+  "n": 40,
+  "de": "un disco duro (HDD: Hard Disk Drive) se considera de...",
+  "a": "Un disco duro (HDD: Hard Disk Drive) se considera de..."
+ },
+ {
+  "n": 40,
+  "de": "las memorias flash (SSD: Solid State Disk), pendrives, etc, se consisderan de...",
+  "a": "Las memorias flash (SSD: Solid State Drive), pendrives, etc., se consideran de..."
+ },
+ {
+  "n": 40,
+  "de": "explicación: un disco duro",
+  "a": "Explicación: un disco duro"
+ },
+ {
+  "n": 40,
+  "de": "\n\nen cuanto al pendrive",
+  "a": "\n\nEn cuanto al pendrive"
+ },
+ {
+  "n": 41,
+  "de": "un cluster (también conocido",
+  "a": "Un cluster (también conocido"
+ },
+ {
+  "n": 41,
+  "de": "es un conjunto de",
+  "a": "Es un conjunto de"
+ },
+ {
+  "n": 41,
+  "de": "sistemas distribuidos de granjas",
+  "a": "Sistemas distribuidos de granjas"
+ },
+ {
+  "n": 41,
+  "de": "si la unidad de asignación",
+  "a": "Si la unidad de asignación"
+ },
+ {
+  "n": 41,
+  "de": "\n\no sea cluster tiene",
+  "a": "\n\nO sea, cluster tiene"
+ },
+ {
+  "n": 42,
+  "de": "es cierto que para algunos autores el tiempo de acceso medio es el tiempo de medio de búsqueda",
+  "a": "¿Es cierto que para algunos autores el tiempo de acceso medio es el tiempo medio de búsqueda"
+ },
+ {
+  "n": 42,
+  "de": "cuidado con esta",
+  "a": "Cuidado con esta"
+ },
+ {
+  "n": 42,
+  "de": "nota: hasta ahora para el inap",
+  "a": "Nota: hasta ahora, para el INAP,"
+ },
+ {
+  "n": 43,
+  "de": "transferencia de",
+  "a": "Transferencia de"
+ },
+ {
+  "n": 43,
+  "de": "la información viaja",
+  "a": "La información viaja"
+ },
+ {
+  "n": 44,
+  "de": "es el estándar que empezó",
+  "a": "Es el estándar que empezó"
+ },
+ {
+  "n": 44,
+  "de": "es el nuevo estándar",
+  "a": "Es el nuevo estándar"
+ },
+ {
+  "n": 44,
+  "de": "sustituyendo a al otro",
+  "a": "sustituyendo al otro"
+ },
+ {
+  "n": 45,
+  "de": "Mientas que",
+  "a": "Mientras que"
+ },
+ {
+  "n": 45,
+  "de": "en caso de que se esta se pierde, corrompe o sobrescribe",
+  "a": "en caso de que esta se pierda, se corrompa o se sobrescriba"
+ },
+ {
+  "n": 46,
+  "de": "cuando tienes alta redundancia y tienes varios sistemas/equipos duplicados para hacer lo mismo qué consigues?",
+  "a": "Cuando tienes alta redundancia y varios sistemas/equipos duplicados para hacer lo mismo, ¿qué consigues?"
+ },
+ {
+  "n": 46,
+  "de": "alta disponibilidad (HA",
+  "a": "Alta disponibilidad (HA"
+ },
+ {
+  "n": 46,
+  "de": "alto rendimiento",
+  "a": "Alto rendimiento"
+ },
+ {
+  "n": 46,
+  "de": "(relacionado con alta disponibilidad) alta resiliencia",
+  "a": "(Relacionado con alta disponibilidad) alta resiliencia"
+ },
+ {
+  "n": 46,
+  "de": "facilidad de",
+  "a": "Facilidad de"
+ },
+ {
+  "n": 46,
+  "de": "es al revés, el mantenimiento",
+  "a": "Es al revés: el mantenimiento"
+ },
+ {
+  "n": 46,
+  "de": "\n\nes al revés, integrar",
+  "a": "\n\nEs al revés: integrar"
+ },
+ {
+  "n": 46,
+  "de": "saber cuando entra",
+  "a": "saber cuándo entra"
+ },
+ {
+  "n": 0,
+  "de": "este código java que saca por pantalla?",
+  "a": "¿Qué saca por pantalla este código Java?",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "cont++ primero uso la variable cont y después la incremento en un unidad",
+  "a": "cont++: primero uso la variable cont y después la incremento en una unidad",
+  "si_hay": true
+ },
+ {
+  "n": 0,
+  "de": "\n\n++cont primero incremento",
+  "a": "\n\n++cont: primero incremento",
+  "si_hay": true
+ },
+ {
+  "n": 49,
+  "de": "cont-- primero uso la variable cont y después la decremento en un unidad",
+  "a": "cont--: primero uso la variable cont y después la decremento en una unidad"
+ },
+ {
+  "n": 49,
+  "de": "--cont primero decremento",
+  "a": "--cont: primero decremento"
+ },
+ {
+  "n": 48,
+  "de": "cont +=1; //cont = cont+1;\n\ncont +=3; //cont = cont +3",
+  "a": "cont -=1; //cont = cont-1;\n\ncont +=2; //cont = cont+2"
+ },
+ {
+  "n": 51,
+  "de": "computación paralela",
+  "a": "Computación paralela"
+ },
+ {
+  "n": 51,
+  "de": "computadores iguales (todos los computadores so o el mismo",
+  "a": "Computadores iguales (todos los computadores son el mismo"
+ },
+ {
+  "n": 51,
+  "de": "todos los computadores que forman",
+  "a": "Todos los computadores que forman"
+ },
+ {
+  "n": 51,
+  "de": "computadores muy distintos",
+  "a": "Computadores muy distintos"
+ },
+ {
+  "n": 51,
+  "de": "los computadores que forman",
+  "a": "Los computadores que forman"
+ },
+ {
+  "n": 51,
+  "de": "computacion homegenea = que todos",
+  "a": "Computación homogénea = que todos"
+ },
+ {
+  "n": 52,
+  "de": "hablando de la latencia",
+  "a": "Hablando de la latencia"
+ },
+ {
+  "n": 52,
+  "de": "es el tiempo en número",
+  "a": "Es el tiempo en número"
+ },
+ {
+  "n": 52,
+  "de": "un sinónimo es timing",
+  "a": "Un sinónimo es timing"
+ },
+ {
+  "n": 53,
+  "de": "un clúster es supercomputación",
+  "a": "Un clúster es supercomputación"
+ },
+ {
+  "n": 53,
+  "de": "\n\nun clúster también",
+  "a": "\n\nUn clúster también"
+ },
+ {
+  "n": 53,
+  "de": "\n\ny un conjunto de servidores",
+  "a": "\n\nY un conjunto de servidores"
+ },
+ {
+  "n": 53,
+  "de": "switchs",
+  "a": "switches"
+ },
+ {
+  "n": 53,
+  "de": "cpd's",
+  "a": "CPD"
+ },
+ {
+  "n": 53,
+  "de": "servidores dns",
+  "a": "servidores DNS"
+ },
+ {
+  "n": 53,
+  "de": "servidores dhcp, etc, etc, etc...",
+  "a": "servidores DHCP, etc.,"
+ },
+ {
+  "n": 53,
+  "de": "también clústers o granjas",
+  "a": "También clústeres o granjas"
+ },
+ {
+  "n": 53,
+  "de": "se llaman sockets",
+  "a": "Se llaman sockets"
+ },
+ {
+  "n": 53,
+  "de": "socket no tiene sentido",
+  "a": "Socket no tiene sentido"
+ },
+ {
+  "n": 4,
+  "aviso": "Da por correcto que el tiempo de acceso medio incluye el de transferencia, pero su propia explicación (y la pregunta 42) dicen que el INAP no lo incluye: tiempo de acceso = búsqueda + latencia. Ojo en el examen."
+ },
+ {
+  "n": 38,
+  "aviso": "Clasifica C como de tipado fuerte; muchas fuentes lo consideran débil (conversiones implícitas). Se quita la explicación, que era la del casting copiada."
+ },
+ {
+  "n": 34,
+  "aviso": "«Hay que hacer mucho casting» aparece como desventaja del tipado débil; el casting explícito es más propio del tipado fuerte. Se deja como en Daypo."
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {"n": 1, "de": "10------.--------.xxxxxxxx.xxxxxxx 14", "a": "10------.--------.xxxxxxxx.xxxxxxxx 14"},
+ {"n": 1, "de": "110-----.--------.--------.xxxxxxx 21", "a": "110-----.--------.--------.xxxxxxxx 21"},
+ {"n": 7, "de": "16 redes de 65534 hosts (20 bits para los hosts)", "a": "16 redes de 65534 hosts (16 bits para los hosts)"},
+ {"n": 10, "de": "ese rango de donde", "a": "Ese rango de donde"},
+ {"n": 7, "aviso": "B privada: decía «16 redes de 65534 hosts (20 bits para los hosts)»; 65534 = 2^16 − 2, así que se corrige a 16 bits."},
+ {"n": 8, "aviso": "«16 redes de 1.048.574 hosts (20 bits para los hosts)»: 1.048.574 = 2^20 − 2 son los hosts de UNA red /12, no de cada una de 16 redes (en la 7 pone 16 redes de 65534). Se deja como en Daypo."},
+ {"n": 9, "aviso": "Igual que la 8: «16 redes de 1.048.574 hosts» mezcla la vista /12 y la de 16 redes /16. Se deja."}
+]

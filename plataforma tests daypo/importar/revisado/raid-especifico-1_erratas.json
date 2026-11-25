@@ -1,0 +1,13 @@
+[
+ {"n": 11, "de": "las paridades dobles", "a": "Las paridades dobles"},
+ {"n": 11, "de": "esto es álgebra pura", "a": "Esto es álgebra pura"},
+ {"n": 0, "de": "supongamos que trabajamos con discos físicos de 1 tera, qué capacidad", "a": "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad"},
+ {"n": 0, "de": "en el cuál", "a": "en el cual"},
+ {"n": 0, "de": "dónde los conjuntos", "a": "donde los conjuntos"},
+ {"n": 0, "de": "stripping", "a": "striping"},
+ {"n": 24, "de": "el RAID que usa bits", "a": "El RAID que usa bits"},
+ {"n": 24, "de": "codigos hamming", "a": "códigos Hamming"},
+ {"n": 25, "de": "el RAID que usa bytes (striping a nivel de bytes)", "a": "El RAID que usa bytes (striping a nivel de bytes) es el..."},
+ {"n": 0, "de": "cuánto espacio", "a": "¿Cuánto espacio"},
+ {"n": 0, "de": "tiene ese raid tiene si", "a": "tiene ese RAID si"}
+]

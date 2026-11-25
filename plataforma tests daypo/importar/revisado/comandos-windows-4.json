@@ -1,0 +1,368 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "compmgmt.msc",
+   "azman.msc",
+   "certlm.msc",
+   "devmgmt.msc"
+  ],
+  "o": [
+   "Pone en pantalla la administración de equipos de Windows",
+   "Administrador de Autorización (Gestionar los almacenes de autorización)",
+   "Certificados del Equipo Local (Carga la lista de certificados del equipo local)",
+   "Administrador de Dispositivos (Abre el Administrador de dispositivos para administrar el hardware y los dispositivos)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-001"
+ },
+ {
+  "n": 2,
+  "t": "w",
+  "q": "Pone en pantalla la administración de equipos de Windows",
+  "a": [
+   "compmgmt.msc"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-002"
+ },
+ {
+  "n": 3,
+  "t": "w",
+  "q": "Administrador de Autorización (Gestionar los almacenes de autorización)",
+  "a": [
+   "azman.msc"
+  ],
+  "e": "El administrador de autorizaciones de Windows es una herramienta que permite gestionar permisos y accesos a recursos en un sistema operativo Windows, configurando quién puede realizar ciertas acciones o acceder a determinados datos\n\nAzMan, o Authorization Manager, es una herramienta de administración de autorizaciones desarrollada por Microsoft.",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-003"
+ },
+ {
+  "n": 4,
+  "t": "w",
+  "q": "Certificados del Equipo Local (Carga la lista de certificados del equipo local)",
+  "a": [
+   "certlm.msc"
+  ],
+  "e": "certificates local manager",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "Administrador de Dispositivos (Abre el Administrador de dispositivos para administrar el hardware y los dispositivos)",
+  "a": [
+   "devmgmt.msc"
+  ],
+  "e": "devices management",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "eventvwr o eventvwr.msc",
+   "fsmgmt.msc"
+  ],
+  "o": [
+   "Mostrará el visor de eventos de Windows",
+   "Se activarán las carpetas compartidas con otros usuarios de Windows"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "Mostrará el visor de eventos de Windows",
+  "a": [
+   "eventvwr o eventvwr.msc",
+   "eventvwr.msc o eventvwr",
+   "eventvwr",
+   "eventvwr.msc"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Se activarán las carpetas compartidas con otros usuarios de Windows",
+  "a": [
+   "fsmgmt.msc"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "services.msc",
+   "control schedtasks",
+   "gpedit.msc"
+  ],
+  "o": [
+   "Se abrirán los servicios en segundo plano de Windows (daemons)",
+   "Se abrirá el programador de tareas en Windows",
+   "Se abrirá el editor de directivas locales de Windows solo para versiones PRO o superiores"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-009"
+ },
+ {
+  "n": 10,
+  "t": "w",
+  "q": "Se abrirán los servicios de Windows",
+  "a": [
+   "services.msc"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-010"
+ },
+ {
+  "n": 11,
+  "t": "w",
+  "q": "Se abrirá el programador de tareas en Windows",
+  "a": [
+   "control schedtasks"
+  ],
+  "e": "control de tareas programadas - scheduled=programadas",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "Se abrirá el editor de directivas locales de Windows solo para versiones PRO o superiores",
+  "a": [
+   "gpedit.msc"
+  ],
+  "e": "gpedit.msc abre el \"Editor de directivas de grupo\" (Group Policy Editor)",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "secpol.msc",
+   "rsop.msc",
+   "wmimgmt.msc"
+  ],
+  "o": [
+   "Se abrirán los ajustes de seguridad local de Windows",
+   "Se abrirá el conjunto resultante de directivas en Windows Pro o superior",
+   "Se abrirá la consola Raíz/control WMI de Windows"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-013"
+ },
+ {
+  "n": 14,
+  "t": "w",
+  "q": "Se abrirán los ajustes de seguridad local de Windows",
+  "a": [
+   "secpol.msc"
+  ],
+  "e": "security policies",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-014"
+ },
+ {
+  "n": 15,
+  "t": "w",
+  "q": "Se abrirá el conjunto resultante de directivas en Windows Pro o superior",
+  "a": [
+   "rsop.msc"
+  ],
+  "e": "rsop.msc es un complemento de consola de administración de Microsoft Management Console (MMC) en sistemas operativos Windows que se utiliza para generar y ver el \"Resultado de la Directiva de Grupo\" (Resultant Set of Policy, RSOP). Este complemento permite a los administradores de sistemas verificar y diagnosticar las configuraciones de políticas de grupo efectivas aplicadas a usuarios y equipos dentro de un dominio.",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-015"
+ },
+ {
+  "n": 16,
+  "t": "w",
+  "q": "Se abrirá la consola Raíz/control WMI de Windows",
+  "a": [
+   "wmimgmt.msc"
+  ],
+  "e": "wmimgmt.msc es un complemento de consola de administración de Microsoft Management Console (MMC) en sistemas operativos Windows que se utiliza para gestionar los servicios de Instrumentos de administración de Windows (Windows Management Instrumentation, WMI)\n\nWindows Management Instrumentation (WMI) es una infraestructura de administración de Windows que proporciona un conjunto de interfaces y servicios para administrar y consultar información sobre los recursos y componentes de software en sistemas operativos Windows. Es una tecnología central para la administración de sistemas en entornos Windows.",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "tpm.msc",
+   "perfmon o perfmon.msc",
+   "mmc",
+   "mdsched",
+   "dxdiag"
+  ],
+  "o": [
+   "Se abrirá el administrador del módulo de plataforma segura en Windows",
+   "Se ejecuta el monitorizador de rendimiento de Windows",
+   "Se abrirá una nueva consola en blanco",
+   "Abre el comprobador de errores de memoria en Windows",
+   "Abre el diagnóstico de DirectX de Windows"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-017"
+ },
+ {
+  "n": 18,
+  "t": "w",
+  "q": "Se abrirá el administrador del módulo de plataforma segura en Windows",
+  "a": [
+   "tpm.msc"
+  ],
+  "e": "Trusted Platform Module\n\nEl comando tpm.msc en Windows abre la consola de administración del Módulo de Plataforma Segura (TPM, por sus siglas en inglés), una característica de Windows que proporciona herramientas para gestionar y configurar el hardware de seguridad TPM\n\nEl TPM es un microcontrolador seguro diseñado para proteger los componentes de hardware mediante la integración de claves criptográficas. Se encuentra generalmente en la placa base de un dispositivo.",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-018"
+ },
+ {
+  "n": 19,
+  "t": "w",
+  "q": "Se ejecuta el monitorizador de rendimiento de Windows",
+  "a": [
+   "perfmon o perfmon.msc",
+   "perfmon.msc o perfmon",
+   "perfmon",
+   "perfmon.msc"
+  ],
+  "e": "performance monitor",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-019"
+ },
+ {
+  "n": 20,
+  "t": "w",
+  "q": "Se abrirá una nueva consola en blanco",
+  "a": [
+   "mmc"
+  ],
+  "e": "Microsoft Management Console",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-020"
+ },
+ {
+  "n": 21,
+  "t": "w",
+  "q": "Abre el comprobador de errores de memoria en Windows",
+  "a": [
+   "mdsched"
+  ],
+  "e": "memory diagnostics scheduled",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-021"
+ },
+ {
+  "n": 22,
+  "t": "w",
+  "q": "Abre el diagnóstico de DirectX de Windows",
+  "a": [
+   "dxdiag"
+  ],
+  "e": "DirectX diagnostic",
+  "img": true,
+  "f": [
+   "comandos windows 4"
+  ],
+  "id": "comandos-windows-4-022"
+ }
+]

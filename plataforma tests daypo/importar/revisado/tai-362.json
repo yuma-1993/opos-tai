@@ -1,0 +1,541 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "bit → 0",
+   "bit → 1",
+   "bit → 1100",
+   "bit → 0101",
+   "bit → 10101010",
+   "bit → 01101001",
+   "nibble → 0",
+   "nibble → 1",
+   "nibble → 1100",
+   "nibble → 0101",
+   "nibble → 10101010",
+   "nibble → 01101001",
+   "byte → 0",
+   "byte → 1",
+   "byte → 1100",
+   "byte → 0101",
+   "byte → 10101010",
+   "byte → 01101001"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "pedacito/trocito",
+   "mordisquito",
+   "mordisco"
+  ],
+  "o": [
+   "bit",
+   "nibble",
+   "byte"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bit",
+   "nibble",
+   "byte"
+  ],
+  "o": [
+   "Un cero o un uno",
+   "Cualquier combinación de 4 bits (usando ceros y unos cojo 4)",
+   "8 bits"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "binary/binario (se refiere a que estas unidades se construyen con potencias de dos, en vez de las decimales con potencias de 10)",
+   "binary/binario (se refiere a que estas unidades se construyen con potencias de 10, en vez de las decimales con potencias de dos)"
+  ],
+  "o": [
+   "ki-bi-byte (significado de lo del medio: \"bi\")"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "potencias de 10 (kilobyte, megabyte, gigabyte...)",
+   "potencias de 2 (kibibyte, mebibyte, gibibyte...)"
+  ],
+  "o": [
+   "Los vendedores de almacenamiento usan potencias de...",
+   "El funcionamiento interno de un computador a nivel de sistema operativo usa potencias de..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Dime el orden de las unidades de mayor a menor:",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º",
+   "8º",
+   "9º",
+   "10º"
+  ],
+  "o": [
+   "kibibyte",
+   "mebibyte",
+   "gibibyte",
+   "tebibyte",
+   "pebibyte",
+   "exbibyte",
+   "zebibyte",
+   "yobibyte",
+   "robibyte",
+   "quebibyte"
+  ],
+  "m": [
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Indica las asociaciones correctas:",
+  "d": [
+   "10^3 bytes",
+   "10^6 bytes",
+   "10^9 bytes",
+   "10^12 bytes",
+   "10^15 bytes",
+   "10^18 bytes",
+   "10^21 bytes",
+   "10^24 bytes",
+   "10^27 bytes",
+   "10^30 bytes"
+  ],
+  "o": [
+   "kilobyte",
+   "megabyte",
+   "gigabyte",
+   "terabyte",
+   "petabyte",
+   "exabyte",
+   "zettabyte",
+   "yottabyte",
+   "ronnabyte",
+   "quettabyte"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Indica las asociaciones correctas:",
+  "d": [
+   "2^10 bytes",
+   "2^20 bytes",
+   "2^30 bytes",
+   "2^40 bytes",
+   "2^50 bytes",
+   "2^60 bytes",
+   "2^70 bytes",
+   "2^80 bytes",
+   "2^90 bytes",
+   "2^100 bytes"
+  ],
+  "o": [
+   "kibibyte",
+   "mebibyte",
+   "gibibyte",
+   "tebibyte",
+   "pebibyte",
+   "exbibyte",
+   "zebibyte",
+   "yobibyte",
+   "robibyte",
+   "quebibyte"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Dime el orden de las unidades de menor a mayor:",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º",
+   "8º",
+   "9º",
+   "10º"
+  ],
+  "o": [
+   "kilobyte",
+   "megabyte",
+   "gigabyte",
+   "terabyte",
+   "petabyte",
+   "exabyte",
+   "zettabyte",
+   "yottabyte",
+   "ronnabyte",
+   "quettabyte"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Dime el orden de las unidades de menor a mayor:",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º",
+   "8º",
+   "9º",
+   "10º"
+  ],
+  "o": [
+   "kibibyte",
+   "mebibyte",
+   "gibibyte",
+   "tebibyte",
+   "pebibyte",
+   "exbibyte",
+   "zebibyte",
+   "yobibyte",
+   "robibyte",
+   "quebibyte"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Dime el orden de las unidades de mayor a menor:",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º",
+   "8º",
+   "9º",
+   "10º"
+  ],
+  "o": [
+   "kilobyte",
+   "megabyte",
+   "gigabyte",
+   "terabyte",
+   "petabyte",
+   "exabyte",
+   "zettabyte",
+   "yottabyte",
+   "ronnabyte",
+   "quettabyte"
+  ],
+  "m": [
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Dime el orden de estas unidades de mayor a menor:",
+  "d": [
+   "1º",
+   "2º",
+   "3º",
+   "4º",
+   "5º",
+   "6º",
+   "7º",
+   "8º",
+   "9º",
+   "10º"
+  ],
+  "o": [
+   "kibibyte",
+   "mebibyte",
+   "gibibyte",
+   "tebibyte",
+   "pebibyte",
+   "exbibyte",
+   "zebibyte",
+   "yobibyte",
+   "robibyte",
+   "quebibyte"
+  ],
+  "m": [
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bug",
+   "glitch"
+  ],
+  "o": [
+   "Error de programación que produce algo no bueno al usuario, algo perjudicial",
+   "Error de programación que NO produce algo no bueno al usuario, produce algo pero no es perjudicial"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Ejemplo de glitch: abates a un enemigo en un videojuego y cae atravesando la pared, no te impide seguir jugando, es un glitch",
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "el videojuego se ha bugueado",
+   "el videojuego se ha glitcheado"
+  ],
+  "o": [
+   "En un videojuego tienes que atravesar una puerta para pasar de fase, pero por un error una roca bloquea la puerta y no consigues completar el nivel, se dice que..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En el ordenador electromecánico Harvard Mark II un equipo encontró una polilla atrapada entre los contactos de un relé. La pegaron en el cuaderno de incidencias y anotaron: “first actual case of bug being found”, es decir, “primer caso real de bug encontrado”. Grace Hopper estaba vinculada al equipo y después popularizó mucho la historia en sus conferencias (bug = polilla)",
+   "En el ordenador electromecánico Harvard Mark II un equipo encontró una polilla atrapada entre los contactos de un relé. La pegaron en el cuaderno de incidencias y anotaron: “first actual case of bug being found”, es decir, “primer caso real de bug encontrado”. Grace Hopper estaba vinculada al equipo y después popularizó mucho la historia en sus conferencias (bug = andamio)"
+  ],
+  "o": [
+   "Origen de la expresión bug como error en informática, por ejemplo en un computador"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Fue una científica de la computación y militar estadounidense con grado de contraalmirante. Fue pionera en el mundo de las ciencias de la computación y la primera programadora que utilizó el Mark I",
+   "Fue una científica de la computación pero no militar estadounidense con grado de contraalmirante. Fue pionera en el mundo de las ciencias de la computación y la primera programadora que utilizó el Mark I"
+  ],
+  "o": [
+   "Grace Hopper"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 362"
+  ],
+  "id": "tai-362-016"
+ }
+]

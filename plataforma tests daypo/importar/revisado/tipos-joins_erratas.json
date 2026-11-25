@@ -1,0 +1,9 @@
+[
+ {"n": 0, "de": "en sql genérico", "a": "en SQL genérico"},
+ {"n": 12, "de": "con sql estándar", "a": "con SQL estándar"},
+ {"n": 12, "de": "con mysqlmariadb", "a": "con MySQL/MariaDB"},
+ {"n": 6, "de": "union incluye duplicados?", "a": "¿UNION incluye duplicados?"},
+ {"n": 7, "de": "union all incluye duplicados?", "a": "¿UNION ALL incluye duplicados?"},
+ {"n": 0, "de": "si, no los filtra", "a": "sí, no los filtra"},
+ {"n": 1, "aviso": "Da por incorrecto «join» (sin inner) en SQL genérico; en SQL estándar JOIN a secas equivale a INNER JOIN. Se deja como en Daypo."}
+]

@@ -1,0 +1,1288 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia (contexto HDD: Hard Disk Drive, discos duros):",
+  "d": [
+   "una pista",
+   "un sector geométrico",
+   "sector físico de disco",
+   "grupo de sectores (un cluster)"
+  ],
+  "o": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "e": "Un sector geométrico es el sector que usamos para marcar las pistas, es una ayuda para dibujar los sectores, el que nos vale es el sector de disco, ahí es donde escribe y lee el disco duro",
+  "img": true,
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Características de un disco duro. Tiempo medio de búsqueda:",
+  "d": [
+   "Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado por la aguja en ir desde la pista más periférica hasta la más central del disco.",
+   "Tiempo medio que tarda la aguja en situarse en el sector deseado; es la mitad del tiempo empleado por la aguja en ir desde el sector más periférico hasta el más central del disco.",
+   "Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado por la aguja en ir desde la pista más central hasta la más periférica del disco.",
+   "Tiempo medio que tarda la aguja en situarse en el sector deseado; es la mitad del tiempo empleado por la aguja en ir desde el sector más central hasta el más periférico del disco."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Características de un disco duro. Latencia media:",
+  "d": [
+   "Tiempo medio que tarda la aguja en situarse en el sector físico deseado; es la mitad del tiempo empleado en una rotación completa del disco, suponemos que ya nos encontramos en la pista deseada",
+   "Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado en una rotación completa del disco."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Es latencia rotacional",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Características de un disco duro. Tiempo de acceso medio (en un medio de acceso secuencial/directo) [hay 2 correctas]:",
+  "d": [
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo de transferencia medio (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto throughput)",
+   "Tiempo máximo que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo medio de transferencia (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto consumo de PCIe)",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado después de una parada técnica; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo de transferencia (tiempo durante el cual los datos son realmente leídos o escritos en el disco con una cierta encriptación)",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda, la Latencia media y el tiempo medio de transferencia",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en el sector) y la Latencia media (situarse a la altura de la pista) y el tiempo de transferencia medio (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto throughput)",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda, la Latencia media y el tiempo medio de transferencia en memorias de acceso aleatorio puro"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "e": "Esta pregunta se basa en considerar que el tiempo de acceso de un disco duro también incluye al tiempo de transferencia, en las preguntas del INAP hasta ahora no se incluye en el tiempo de acceso el tiempo de transferencia",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cluster (racimo)",
+   "sector lógico",
+   "sector geométrico",
+   "pista",
+   "cilindro"
+  ],
+  "o": [
+   "¿Cómo se llama la mínima unidad que un sistema de ficheros puede escribir o leer de una sola vez en un disco duro a efectos de practicidad y rendimiento (no es la unidad mínima de lectura/escritura física)?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "A veces al cluster se le llama sector lógico",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Seek Time",
+   "Rotational Latency",
+   "Random Time"
+  ],
+  "o": [
+   "¿Cómo se dice en inglés tiempo de búsqueda (en el contexto de los discos duros)?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Seek Time",
+   "Rotational Latency",
+   "Random Time"
+  ],
+  "o": [
+   "¿Cómo se dice en inglés tiempo de latencia (en el contexto de los discos duros)?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La unidad mínima de almacenamiento en un disco duro es el sector físico, pero un sistema de archivos no escribe o lee en un solo sector físico, no es práctico ni eficiente, agrupamos los sectores físicos en conjuntos de ellos llamados clusters que son los que se leen o se escriben de una sola vez",
+   "La unidad mínima de almacenamiento en un disco duro es el cluster, pero un sistema de archivos no escribe o lee en un solo, no es práctico ni eficiente, agrupamos los clusters en conjuntos de ellos llamados sectores físicos que son los que se leen o se escriben de una sola vez"
+  ],
+  "o": [
+   "Indica la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sector físico",
+   "cluster (racimo)",
+   "sector geométrico"
+  ],
+  "o": [
+   "Unidad mínima de almacenamiento en un disco duro",
+   "Unidad mínima de almacenamiento que un sistema de archivos escribe o lee en un disco duro para maximizar la eficiencia"
+  ],
+  "m": [
+   0,
+   1,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Aunque técnicamente se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso no es uniforme y depende de la ubicación física de los datos (y desde dónde partamos, en qué posición estén los platos y la aguja)",
+   "Aunque técnicamente no se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso no es uniforme y depende de la ubicación física de los datos (y desde dónde partamos, en qué posición estén los platos y la aguja)",
+   "Aunque técnicamente se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso es uniforme y depende de la ubicación física de los datos (y desde dónde partamos, en qué posición estén los platos y la aguja)"
+  ],
+  "o": [
+   "¿Por qué un disco duro no es ni memoria ni almacenamiento de acceso aleatorio?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Características de un disco duro. Velocidad de rotación:",
+  "d": [
+   "Revoluciones por minuto de los platos. A mayor velocidad de rotación, menor latencia media.",
+   "Revoluciones por minuto de los platos. A mayor velocidad de rotación, menor tiempo medio de búsqueda."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Características de un disco duro. Tasa de transferencia:",
+  "d": [
+   "Velocidad a la que se puede transferir la información a la computadora, una vez la aguja está situada en la pista y sector correctos. Puede ser velocidad sostenida o de pico.",
+   "Velocidad a la que se puede transferir la información a la computadora, una vez la aguja está situada en la pista y sector correctos. Puede ser velocidad sostenida o de crucero",
+   "Velocidad a la que se puede transferir la información a la computadora, una vez la aguja está situada en la pista y sector correctos. Puede ser velocidad inversible o de pico.",
+   "Velocidad a la que se puede transferir la información a la computadora, una vez la aguja está situada en la pista y sector correctos. Puede ser velocidad sostenida o estratégica.",
+   "Velocidad a la que se puede transferir la información a la computadora, una vez la aguja está situada en la pista correcta. Puede ser velocidad sostenida o de pico."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Discos duros.",
+  "d": [
+   "El primer sistema de direccionamiento que se usó fue el CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera del disco. Más adelante se creó otro sistema más sencillo: LBA (Logical Block Addressing = direccionamiento lógico de bloques), que consiste en dividir el disco entero en bloques/clusters y asignar a cada uno un único número. Este es el que actualmente se usa",
+   "El primer sistema de direccionamiento que se usó fue el LBA (Logical Block Addressing = direccionamiento lógico de bloques), que consiste en dividir el disco entero en sectores y asignar a cada uno un único número. Más adelante se creó otro sistema más sencillo: CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera del disco. Este es el que actualmente se usa",
+   "El primer sistema de direccionamiento que se usó fue el CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera de una pista. Más adelante se creó otro sistema más sencillo: LBA (Link Block Addressing = direccionamiento de enlace de bloques), que consiste en dividir el disco entero en bloques/clusters y asignar a cada uno un único número. Este es el que actualmente se usa"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Plato.",
+  "d": [
+   "Cada uno de los discos que hay dentro del disco duro.",
+   "Número de cabezales."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Cara.",
+  "d": [
+   "Cada uno de los discos que hay dentro del disco duro.",
+   "Cada uno de los dos lados de un plato."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   0
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Cabeza:",
+  "d": [
+   "Es uno de los componentes del disco duro, específicamente el responsable de leer y escribir los datos en las pistas y sectores concretos. Está fijado a un brazo mecánico (por lo general hay varios brazos mecánicos en los discos magnéticos) que se desplaza para acceder a la pista correspondiente, posicionando el cabezal de lectura y/o escritura en la pista/sector sobre los que se desea actuar",
+   "Una circunferencia dentro de una cara; la pista 0 está en el borde exterior."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Pista.",
+  "d": [
+   "Una circunferencia dentro de una cara; la pista 0 está en el borde exterior.",
+   "Conjunto de varios clusters; son todas las circunferencias que están alineadas verticalmente (una de cada cara)."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Cilindro.",
+  "d": [
+   "Conjunto de varias pistas; son todas las circunferencias que están alineadas verticalmente (una de cada cara).",
+   "Cada uno de los dos lados de un plato."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Sector:",
+  "d": [
+   "Cada una de las divisiones de una pista. El tamaño del sector no es fijo, siendo el estándar actual 4096 bytes. Antiguamente el número de sectores por pista era fijo, lo cual desaprovechaba el espacio significativamente, ya que en las pistas exteriores pueden almacenarse más sectores que en las interiores. Así, apareció la tecnología ZBR (Zone Bit Recording = grabación de bits por zonas) que aumenta el número de sectores en las pistas exteriores, y usa más eficientemente el disco duro",
+   "Cada una de las divisiones de una pista. El tamaño del sector no es fijo, siendo el estándar actual 1024 bytes. Antiguamente el número de sectores por pista era variable, lo cual desaprovechaba el espacio significativamente, ya que en las pistas exteriores pueden almacenarse más sectores que en las interiores. Así, apareció la tecnología ZBR (Zone Byte Recording = grabación de bytes por zonas) que aumenta el número de sectores en las pistas exteriores, y usa más eficientemente el disco duro"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Actualmente con los SSD lo de los 512 bytes está variando y se tiende a tamaños más grandes\n\nResumen del Estándar Actual\n\nSectores de 512 bytes: Aún presentes por razones de compatibilidad, pero menos comunes en nuevos desarrollos.\n\nSectores de 4096 bytes (4K): El estándar predominante en discos duros modernos, conocido como \"Advanced Format\".",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Cabezal:",
+  "d": [
+   "Es un dispositivo de lectura y escritura, es un conjunto de brazos (o agujas) alineados verticalmente que se mueven hacia dentro o fuera según convenga, todos a la vez, sincronizados. En la punta de dichos brazos están las cabezas de lectura/escritura, que gracias al movimiento del cabezal pueden leer tanto zonas exteriores como interiores del disco. A una aguja también se la conoce como brazo mecánico",
+   "Es un dispositivo de escritura, es un conjunto de brazos (o agujas) alineados verticalmente que se mueven hacia dentro o fuera según convenga, todos a la vez, sincronizados. En la punta de dichos brazos están las cabezas de lectura/escritura, que gracias al movimiento del cabezal pueden leer tanto zonas exteriores como interiores del disco. A una aguja también se la conoce como brazo mecánico"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "¿Cuántas caras tiene cada plato?",
+  "d": [
+   "1",
+   "2"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   0
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Indique la correcta.",
+  "d": [
+   "Es necesaria una cabeza de lectura/escritura para cada cara.",
+   "Es necesaria una cabeza de lectura/escritura para cada plato."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "El disco duro es un dispositivo de almacenamiento...",
+  "d": [
+   "no volátil",
+   "volátil"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Un disco duro emplea...",
+  "d": [
+   "un sistema de grabación magnética digital",
+   "un sistema de grabación magnética analógica"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Define el tiempo de acceso en memorias de acceso aleatorio puro (por ejemplo una RAM):",
+  "d": [
+   "Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector).",
+   "Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "El tiempo de ciclo de memoria solo se aplica a...",
+  "d": [
+   "memorias de acceso aleatorio puro (por ejemplo una RAM)",
+   "memorias de línea de retardo de mercurio"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura\n\nLatencia de una RAM (memoria de acceso aleatorio): tiempo que transcurre entre una petición y su respuesta",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "El tiempo de ciclo de memoria es:",
+  "d": [
+   "Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura",
+   "Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso",
+   "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector)."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1
+  ],
+  "e": "Solo para memorias de acceso aleatorio puro (por ejemplo una RAM)\n\nLatencia de una RAM (memoria de acceso aleatorio): tiempo que transcurre entre una petición y su respuesta",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "En memorias de acceso aleatorio (como por ejemplo una RAM) ¿cuál es mayor, el tiempo de acceso o el tiempo de ciclo de memoria?",
+  "d": [
+   "Es algo mayor el tiempo de ciclo de memoria que el tiempo de acceso, porque también hay que sumar los tiempos de permanencia de las señales en los buses",
+   "Es algo mayor el tiempo de acceso que el tiempo de ciclo de memoria, porque también hay que sumar los tiempos de permanencia de las señales en los buses",
+   "Es algo mayor el tiempo de ciclo de memoria que el tiempo de acceso, porque también hay que sumar los tiempos de renderización",
+   "Es algo mayor el tiempo de acceso que el tiempo de ciclo de memoria, porque también hay que sumar los tiempos de permanencia de renderización"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Aguja:",
+  "d": [
+   "Estructura que porta los cabezales, también se le llama brazo mecánico",
+   "Cada plato del disco duro"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Cabezal:",
+  "d": [
+   "Conjunto de agujas que portan las cabezas",
+   "Cada cara de un plato"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "¿Quién puede acceder a los miembros de una clase (atributos y métodos) en Java? (Tema: modificadores de acceso)\n(Indica si cada pareja es correcta)",
+  "d": [
+   "private → la misma clase accede a los miembros de ella misma si el modificador es",
+   "private → una subclase del mismo paquete accede si el modificador es",
+   "private → una clase del mismo paquete que no sea subclase de la que pretendemos acceder a sus miembros (atributos + métodos), accede si el modificador es",
+   "private → una subclase de la clase a la que pretendemos acceder a sus miembros (atributos + métodos) de diferente paquete accede a dichos miembros si el modificador de estos es",
+   "private → una clase que no sea subclase y que sea de diferente paquete accede si el modificador es",
+   "friendly (sin modificador) → la misma clase accede a los miembros de ella misma si el modificador es",
+   "friendly (sin modificador) → una subclase del mismo paquete accede si el modificador es",
+   "friendly (sin modificador) → una clase del mismo paquete que no sea subclase de la que pretendemos acceder a sus miembros (atributos + métodos), accede si el modificador es",
+   "friendly (sin modificador) → una subclase de la clase a la que pretendemos acceder a sus miembros (atributos + métodos) de diferente paquete accede a dichos miembros si el modificador de estos es",
+   "friendly (sin modificador) → una clase que no sea subclase y que sea de diferente paquete accede si el modificador es",
+   "protected → la misma clase accede a los miembros de ella misma si el modificador es",
+   "protected → una subclase del mismo paquete accede si el modificador es",
+   "protected → una clase del mismo paquete que no sea subclase de la que pretendemos acceder a sus miembros (atributos + métodos), accede si el modificador es",
+   "protected → una subclase de la clase a la que pretendemos acceder a sus miembros (atributos + métodos) de diferente paquete accede a dichos miembros si el modificador de estos es",
+   "protected → una clase que no sea subclase y que sea de diferente paquete accede si el modificador es",
+   "public → la misma clase accede a los miembros de ella misma si el modificador es",
+   "public → una subclase del mismo paquete accede si el modificador es",
+   "public → una clase del mismo paquete que no sea subclase de la que pretendemos acceder a sus miembros (atributos + métodos), accede si el modificador es",
+   "public → una subclase de la clase a la que pretendemos acceder a sus miembros (atributos + métodos) de diferente paquete accede a dichos miembros si el modificador de estos es",
+   "public → una clase que no sea subclase y que sea de diferente paquete accede si el modificador es"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un lenguaje de programación tiene este tipo de tipado si no se permiten violaciones de los tipos de datos, es decir, dado el valor de una variable de un tipo concreto, no se puede usar como si fuera de otro tipo distinto a menos que se haga una conversión. No hay una única definición de este término. Un lenguaje que se dice que no está tipado se refiere a que NO es de este tipo de tipado",
+   "Los lenguajes de programación de este tipo no controlan los tipos de las variables que declaran, de este modo, es posible usar variables de cualquier tipo en un mismo escenario. Por ejemplo, una función puede recibir como parámetro un valor entero, cadena de caracteres, flotante, etc."
+  ],
+  "o": [
+   "Tipado fuerte",
+   "Tipado débil"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "A los lenguajes de programación con tipado débil también se les llama lenguajes de programación no tipados\n\nTipado fuerte\nAquí es en donde indicamos el tipo de dato al declarar la variable. Dicho tipo no puede ser cambiado nunca. Y no podemos operar entre distintos tipos.\n\nLa mayoría de veces, el tipado débil es en donde no indicamos el tipo de variable al declararla. La verdadera diferencia es que podemos asignar, por ejemplo, un valor entero a una variable que anteriormente tenía una cadena.",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Código expresivo: sabemos qué tipo de dato exacto espera un argumento o una función",
+   "Menos errores: no tenemos que comprobar constantemente qué tipo tiene almacenado una variable antes de hacer operaciones con ésta",
+   "No hace falta declarar un tipo de dato explícito al declarar una variable (esto a priori es una ventaja pero luego trae problemas)",
+   "Podemos cambiar el tipo de una variable sobre la marcha. Por ejemplo, asignarle un char a una variable que anteriormente estaba almacenando un int",
+   "Se escribe menos código"
+  ],
+  "o": [
+   "Ventajas del tipado fuerte",
+   "Ventajas del tipado débil"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se escribe más código porque hay que declarar un tipo explícito para una variable",
+   "Si no prestamos atención podemos acabar sumando 200 con \"500\" lo cual provoca un error",
+   "Si intentamos comparar “20” > “100” da true porque compara cadenas de caracteres (strings)",
+   "Hay que hacer mucho casting",
+   "Código menos expresivo. Al declarar los argumentos de una función no sabemos si ésta espera un flotante, un entero, una cadena de caracteres (string), etcétera. Tenemos que ir a la función, ver lo que hace e inferir el tipo de variable que espera",
+   "Inseguridad: existe la posibilidad de que un atacante descubra una vulnerabilidad en donde nosotros esperemos una variable de determinado tipo, y el atacante provea una variable de otro tipo, rompiendo el programa"
+  ],
+  "o": [
+   "Desventajas del tipado fuerte",
+   "Desventajas del tipado débil"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "e": "Casting es cuando convertimos un tipo en otro:\n\nint a;\nchar b='E';\na=(int)b;\n\nEse (int) es el casting, le estamos diciendo que convierta el char b en un entero",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "amoldar",
+   "renderizar"
+  ],
+  "o": [
+   "Casting significa literalmente..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Casting es cuando convertimos un tipo en otro:\n\nint a;\nchar b='E';\na=(int)b;\n\nEse (int) es el casting, le estamos diciendo que convierta el char b en un entero",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "conversión de tipos",
+   "declaración de métodos"
+  ],
+  "o": [
+   "En un lenguaje de programación el casting consiste en una..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Casting es cuando convertimos un tipo en otro:\n\nint a;\nchar b='E';\na=(int)b;\n\nEse (int) es el casting, le estamos diciendo que convierta el char b en un entero",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cambiar una expresión de un tipo de datos a otro",
+   "usar el modificador de acceso protected siempre",
+   "usar polimorfismo"
+  ],
+  "o": [
+   "Otra forma de definir casting es diciendo que se trata de..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Casting es cuando convertimos un tipo en otro:\n\nint a;\nchar b='E';\na=(int)b;\n\nEse (int) es el casting, le estamos diciendo que convierta el char b en un entero",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia tipos de lenguajes con el tipo de tipado de datos que tienen:",
+  "d": [
+   "C",
+   "Java",
+   "C#",
+   "Ruby",
+   "Python",
+   "JavaScript",
+   "PHP"
+  ],
+  "o": [
+   "Tipado fuerte",
+   "Tipado débil"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia (contexto: tipos de memorias/almacenamiento):",
+  "d": [
+   "Es la habilidad para acceder a un elemento arbitrario de una secuencia de datos en tiempos iguales (tarda el mismo tiempo acceder a cualquier elemento)",
+   "Significa que un grupo de elementos es accedido en un predeterminado orden uno a uno (un registro a la vez), y para llegar a uno determinado hay que pasar forzosamente por todos los anteriores; por lo tanto para acceder a un elemento remoto se necesitará más tiempo"
+  ],
+  "o": [
+   "Acceso aleatorio o acceso al azar",
+   "Acceso secuencial"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia (contexto: tipos de memorias/almacenamiento):\n(Indica si cada pareja es correcta)",
+  "d": [
+   "acceso secuencial → Un disco duro (HDD: Hard Disk Drive) se considera de...",
+   "acceso secuencial → Las memorias flash (SSD: Solid State Drive), pendrives, etc., se consideran de...",
+   "acceso aleatorio → Un disco duro (HDD: Hard Disk Drive) se considera de...",
+   "acceso aleatorio → Las memorias flash (SSD: Solid State Drive), pendrives, etc., se consideran de...",
+   "modelo mixto aleatorio secuencial → Un disco duro (HDD: Hard Disk Drive) se considera de...",
+   "modelo mixto aleatorio secuencial → Las memorias flash (SSD: Solid State Drive), pendrives, etc., se consideran de..."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "e": "Explicación: un disco duro se considera de acceso aleatorio porque no hay que pasar forzosamente por todos los elementos anteriores para llegar a un cluster X, pero también es cierto que llegar a cualquier parte no tiene el mismo coste en tiempo (no tarda el mismo tiempo), por lo tanto se asemeja más a un modelo mixto que a puramente aleatorio; aunque otro contraargumento es que un disco duro se dirige directamente a su destino por lo tanto no puede ser nunca acceso aleatorio y sí secuencial\n\nEn cuanto al pendrive flash escribe en capas, a cada capa se llega aleatoriamente pero una vez dentro de la capa tenemos acceso secuencial (por lo tanto en puridad es un modelo mixto aleatorio-secuencial)",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia (contexto: almacenamiento secundario: HDD, SSD y otro contexto: supercomputadores):",
+  "d": [
+   "Es un conjunto de SECTORES CONTIGUOS que componen la unidad más pequeña de almacenamiento de un disco. Los archivos se almacenan en uno o varios clústeres, dependiendo de su tamaño de unidad de asignación. Sin embargo, si el tamaño de archivo es menor que el tamaño de un clúster, este lo ocupa completo",
+   "Sistemas distribuidos de granjas de computadoras unidos entre sí normalmente por una red de área local de alta velocidad y que se comportan como si fuesen un único servidor. A diferencia de la computación en malla (grid), los clústeres de computadoras tienen a cada nodo realizando la misma tarea, controlada y planificada por software (además, cada computador (cada nodo) suele tener unas características similares a los demás nodos: estructura homogénea)",
+   "Es un conjunto de PISTAS CONTIGUAS que componen la unidad más pequeña de almacenamiento de un disco. Los archivos se almacenan en uno o varios clústeres, dependiendo de su tamaño de unidad de asignación. Sin embargo, si el tamaño de archivo es menor que el tamaño de un clúster, este lo ocupa completo",
+   "Sistemas distribuidos de granjas de computadoras unidos entre sí normalmente por una red de área local de alta velocidad y que se comportan como si fuesen un único servidor. A diferencia de la computación en malla (grid), los clústeres de computadoras tienen a cada nodo realizando la misma tarea, controlada y planificada por software (además, cada computador (cada nodo) suele tener unas características similares a los demás nodos: estructura heterogénea)"
+  ],
+  "o": [
+   "Un cluster (también conocido como unidad de asignación) es... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "e": "Si la unidad de asignación fuese un sector el overhead sería enorme (overhead: tareas que hace el ordenador que no son aprovechadas directamente por el usuario; throughput: tareas que hace el ordenador que son aprovechadas directamente por el usuario)\n\nO sea, cluster tiene dos significados: unidad de asignación mínima de un sistema de archivos y supercomputador de área local",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sí",
+   "no"
+  ],
+  "o": [
+   "¿Es cierto que para algunos autores el tiempo de acceso medio es el tiempo medio de búsqueda + el tiempo de latencia media + el tiempo de transferencia; mientras que otros autores no incluyen dentro del tiempo de acceso medio al tiempo de transferencia?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Cuidado con esta, hay discrepancia entre fuentes\n\nNota: hasta ahora, para el INAP, el tiempo de acceso = tiempo de búsqueda + tiempo de latencia",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia (contexto HDD: Hard Disk Drive, discos duros):",
+  "d": [
+   "La información viaja hacia el disco duro",
+   "La información viaja desde el disco duro"
+  ],
+  "o": [
+   "Transferencia de escritura",
+   "Transferencia de lectura"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia (contexto HDD: Hard Disk Drive, discos duros):",
+  "d": [
+   "Es el estándar que empezó a funcionar en 1983 y que a día de hoy sigue siendo totalmente funcional, sin embargo, los años empiezan a pesar en él tal como avanza la tecnología. Una de las principales limitaciones de este estilo de particiones es el tamaño máximo con el que puede trabajar: 2 TB (aunque por software sí es posible superarlo, aunque no recomendable). Otra limitación, aunque no muy importante, es que MBR solo puede trabajar con 4 particiones primarias, por lo que para crear más de 4 debemos recurrir a las particiones extendidas",
+   "Es el nuevo estándar que está sustituyendo al otro sistema y que está asociado con los nuevos sistemas UEFI. Su nombre viene de que a cada partición se le asocia un único identificador global (GUID), un identificador aleatorio tan largo que cada partición en el mundo podría tener su ID único. A día de hoy no tiene ningún límite más allá que los que establezcan los propios sistemas operativos, tanto en tamaño como en número de particiones (por ejemplo, Windows tiene un límite de 128 particiones)",
+   "Es el estándar que empezó a funcionar en 1983 y que a día de hoy sigue siendo totalmente funcional, sin embargo, los años empiezan a pesar en él tal como avanza la tecnología. Una de las principales limitaciones de este estilo de particiones es el tamaño máximo con el que puede trabajar: 2 TB (y por software no es posible superarlo). Otra limitación, aunque no muy importante, es que MBR solo puede trabajar con 8 particiones primarias, por lo que para crear más de 8 debemos recurrir a las particiones extendidas",
+   "Es el nuevo estándar que está sustituyendo al otro sistema y que está asociado con los nuevos sistemas UEFI. Su nombre viene de que a cada partición se le asocian dos identificadores globales (GUID), un identificador aleatorio tan largo que cada partición en el mundo podría tener su ID único. A día de hoy no tiene ningún límite más allá que los que establezcan los propios sistemas operativos, tanto en tamaño como en número de particiones (por ejemplo, Windows tiene un límite de 256 particiones)"
+  ],
+  "o": [
+   "MBR (Master Boot Record)",
+   "GPT (GUID Partition Table)"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia (contexto HDD: Hard Disk Drive, discos duros): La fiabilidad de los discos (1) es mucho mayor que la de (2). Mientras que en esta segunda la tabla de particiones se almacena solo en los primeros sectores del disco, estando en problemas en caso de que esta se pierda, se corrompa o se sobrescriba, (1) crea múltiples copias redundantes a lo largo de todo el disco de manera que, en caso de fallo, problema o error, la tabla de particiones se recupera automáticamente desde cualquiera de dichas copias.",
+  "d": [
+   "GPT",
+   "MBR"
+  ],
+  "o": [
+   "(1)",
+   "(2)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Alta disponibilidad (HA: High Availability)",
+   "Alto rendimiento (alto throughput)",
+   "(Relacionado con alta disponibilidad) alta resiliencia (alta resistencia de los sistemas, cuando se cae un elemento hay otros de reserva para cubrir la funcionalidad)",
+   "Facilidad de mantenimiento",
+   "Facilidad de integración"
+  ],
+  "o": [
+   "Cuando tienes alta redundancia y varios sistemas/equipos duplicados para hacer lo mismo, ¿qué consigues? (hay 3 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "e": "Es al revés: el mantenimiento es más complejo, porque hay más cosas que mantener\n\nEs al revés: integrar todo esto y hacerlo funcionar con lógica es complejo, porque tienes que saber cuándo entra el segundo sistema si cae el primero y tal",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1\n2\n3\n7",
+   "1\n3\n3\n7",
+   "2\n3\n3\n7"
+  ],
+  "o": [
+   "¿Qué saca por pantalla este código Java?\n\nint cont=1;\n\nSystem.out.println(cont++);\n\nSystem.out.println(cont++);\n\nSystem.out.println(cont);\n\ncont +=1;\n\ncont +=3;\n\nSystem.out.println(cont);"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "cont++: primero uso la variable cont y después la incremento en una unidad\n(es igual que cont = cont +1)\n\n++cont: primero incremento y luego uso cont\n\ncont +=1; //cont = cont+1;\n\ncont +=3; //cont = cont +3",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-047"
+ },
+ {
+  "n": 48,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2\n2\n3\n4\n5",
+   "2\n3\n3\n4\n5",
+   "2\n3\n4\n5\n5"
+  ],
+  "o": [
+   "¿Qué saca por pantalla este código Java?\n\nint cont=1;\n\nSystem.out.println(++cont);\n\nSystem.out.println(cont++);\n\nSystem.out.println(cont++);\n\nSystem.out.println(cont);\n\ncont -=1;\n\ncont +=2;\n\nSystem.out.println(cont);"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "cont++: primero uso la variable cont y después la incremento en una unidad\n\n++cont: primero incremento y luego uso cont\n\ncont -=1; //cont = cont-1;\n\ncont +=2; //cont = cont+2",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-048"
+ },
+ {
+  "n": 49,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2\n2\n4\n3\n3\n2",
+   "2\n2\n3\n3\n3\n2",
+   "2\n2\n4\n3\n2\n2"
+  ],
+  "o": [
+   "¿Qué saca por pantalla este código Java?\n\nint cont=1;\n\nSystem.out.println(++cont);\n\nSystem.out.println(cont++);\n\nSystem.out.println(++cont);\n\nSystem.out.println(--cont);\n\nSystem.out.println(cont);\n\ncont -=3;\n\ncont +=2;\n\nSystem.out.println(cont);"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "cont++: primero uso la variable cont y después la incremento en una unidad\n(es igual que cont = cont +1)\n\n++cont: primero incremento y luego uso cont\n\ncont--: primero uso la variable cont y después la decremento en una unidad\n\n--cont: primero decremento y luego uso cont\n\ncont -=3; //cont = cont -3;\n\ncont +=1; //cont = cont+1;\n\ncont +=3; //cont = cont +3",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-049"
+ },
+ {
+  "n": 50,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "String no es un dato primitivo es una clase que viene con Java, por lo tanto String no es una palabra reservada del lenguaje Java",
+   "String es un dato primitivo"
+  ],
+  "o": [
+   "Enlaza la correcta:"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-050"
+ },
+ {
+  "n": 51,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Computación paralela homogénea",
+   "Computadores iguales (todos los computadores son el mismo o casi el mismo modelo)",
+   "Todos Los computadores que forman esta estructura se encuentran en la misma ubicación",
+   "Computación paralela heterogénea",
+   "Computadores muy distintos",
+   "Los computadores que forman esta estructura pueden estar dispersos por todo el mundo"
+  ],
+  "o": [
+   "cluster",
+   "grid"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "e": "Computación homogénea = que todos los ordenadores del cluster son o iguales o muy parecidos, para poder soportar cada uno cargas iguales, o sea el procesador, cantidad de RAM, etc o son iguales o deben ser muy similares",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-051"
+ },
+ {
+  "n": 52,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es el tiempo en número de ciclos de reloj para realizar una operación",
+   "Un sinónimo es timing"
+  ],
+  "o": [
+   "Hablando de la latencia de una memoria RAM..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-052"
+ },
+ {
+  "n": 53,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "También clústeres o granjas o racimos o agrupación",
+   "Se llaman sockets"
+  ],
+  "o": [
+   "Un clúster es supercomputación local homogénea (muchos computadores o procesadores iguales o muy parecidos conectados por una red local de alta velocidad)\n\nUn clúster también es un conjunto de sectores físicos en un disco duro\n\nY un conjunto de servidores, o un conjunto de switches, o un conjunto de routers, o un conjunto de CPD (centro de proceso de datos, también llamado data center = centro de datos), o un conjunto de servidores DNS, o un conjunto de servidores DHCP, etc., ¿cómo se llaman?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Socket no tiene sentido en esta pregunta",
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-053"
+ },
+ {
+  "n": 54,
+  "t": "r",
+  "q": "Resumen del estándar actual del tamaño de los sectores de los discos duros:\n\nSectores de 512 bytes: Aún presentes por razones de compatibilidad, pero menos comunes en nuevos desarrollos.\n\nSectores de 4096 bytes (4K): El estándar predominante en discos duros modernos, conocido como...",
+  "d": [
+   "Advanced Format",
+   "Lineal Format"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "tai 22"
+  ],
+  "id": "tai-22-054"
+ }
+]

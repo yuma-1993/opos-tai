@@ -1,0 +1,12 @@
+[
+ {"n": 1, "de": "via comando", "a": "vía comando"},
+ {"n": 1, "de": "si usted", "a": "Si usted"},
+ {"n": 2, "de": "si usted", "a": "Si usted"},
+ {"n": 3, "de": "abre la herramienta de restauración\ndel sistema", "a": "Abre la herramienta de restauración del sistema"},
+ {"n": 4, "de": "muestra las conexiones", "a": "Muestra las conexiones"},
+ {"n": 4, "de": "abre el firewall", "a": "Abre el firewall"},
+ {"n": 5, "de": "digame la sintaxis", "a": "Dígame la sintaxis"},
+ {"n": 6, "de": "indica cosas", "a": "Indica cosas"},
+ {"n": 5, "de": "telnet ip:puerto es una burrada", "a": "«telnet ip:puerto» es una burrada"},
+ {"n": 6, "de": "telnet ip:puerto es una burrada", "a": "«telnet ip:puerto» es una burrada"}
+]

@@ -1,0 +1,11 @@
+[
+ {"n": 1, "de": "Con qué atajo", "a": "¿Con qué atajo"},
+ {"n": 0, "de": "windows", "a": "Windows"},
+ {"n": 0, "de": "Cómo abrimos", "a": "¿Cómo abrimos"},
+ {"n": 10, "de": "Cómo se llama eso?", "a": "¿Cómo se llama eso?"},
+ {"n": 11, "de": "UAC significa? (en inglés)", "a": "¿Qué significa UAC? (en inglés)"},
+ {"n": 12, "de": "GPT significa?", "a": "¿Qué significa GPT?"},
+ {"n": 15, "de": "configuracion", "a": "configuración"},
+ {"n": 17, "de": "Cómo se dice UAC", "a": "¿Cómo se dice UAC"},
+ {"n": 10, "de": "cuadro de dialogo uac", "a": "cuadro de diálogo uac"}
+]

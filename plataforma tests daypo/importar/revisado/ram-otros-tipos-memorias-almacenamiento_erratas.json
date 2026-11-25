@@ -1,0 +1,23 @@
+[
+ {"n": 3, "de": "qué es eso?", "a": "¿Qué es eso?"},
+ {"n": 5, "de": "qué es esto?", "a": "¿Qué es esto?"},
+ {"n": 4, "de": "indica la correcta", "a": "Indica la correcta"},
+ {"n": 6, "de": "indica la correcta", "a": "Indica la correcta"},
+ {"n": 4, "de": "una señal en este caso acústica para", "a": "una señal, en este caso acústica, para"},
+ {"n": 6, "de": "el núcleo de ferrita y era", "a": "el núcleo de ferrita, y era"},
+ {"n": 7, "de": "cómo se mide", "a": "¿Cómo se mide"},
+ {"n": 8, "de": "si una memoria", "a": "Si una memoria"},
+ {"n": 8, "de": "es muy rápida", "a": "Es muy rápida"},
+ {"n": 8, "de": "es muy lenta", "a": "Es muy lenta"},
+ {"n": 0, "de": "sram", "a": "SRAM"},
+ {"n": 0, "de": "dram", "a": "DRAM"},
+ {"n": 9, "de": "ram)", "a": "RAM)"},
+ {"n": 12, "de": "la menor unidad", "a": "La menor unidad"},
+ {"n": 13, "de": "(en memorias de acceso aleatorio por ejemplo RAM)", "a": "(en memorias de acceso aleatorio, por ejemplo RAM)"},
+ {"n": 14, "de": "latencia de una RAM", "a": "Latencia de una RAM"},
+ {"n": 14, "de": "la latencia en una RAM", "a": "La latencia en una RAM"},
+ {"n": 17, "de": "ruído", "a": "ruido"},
+ {"n": 18, "de": "Número de ciclos es lectura/escritura teóricamente ilimitados", "a": "Número de ciclos de lectura/escritura teóricamente ilimitado"},
+ {"n": 20, "de": "cuando se alcanzan el SSD", "a": "cuando se alcanzan, el SSD"},
+ {"n": 22, "de": "Por qué no sufren la fragmentación los SSD (la hay pero no intefiere", "a": "¿Por qué no sufren la fragmentación los SSD? (la hay, pero no interfiere"}
+]

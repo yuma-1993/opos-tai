@@ -1,0 +1,1021 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Lightweight Directory Access Protocol",
+   "Protocolo Ligero de Acceso a Directorios",
+   "Lightweight Directory Anchoring Protocol",
+   "Protocolo Ligero de Acceso a Datos"
+  ],
+  "o": [
+   "Significado de LDAP en inglés",
+   "Significado de LDAP en castellano"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "servicio de directorio",
+   "servicio de datos"
+  ],
+  "o": [
+   "Cuando hablamos de un directorio de una red realmente estamos hablando de un..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "X.500",
+   "X.600"
+  ],
+  "o": [
+   "LDAP se basa en..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los recursos y usuarios de esa red de computadores. Realiza gestión integral de identidades, autenticación y autorización en entornos de red",
+   "Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los recursos y usuarios de computadores aislados"
+  ],
+  "o": [
+   "Definición de servicio de directorio"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Está formado por 3 pasos:\n\n1. Identificarte delante del sistema: decir quién eres, dar tu identidad (por ejemplo tu DNI)\n\n2. Autenticarte: demostrar que efectivamente eres quien acabas de decir, por ejemplo porque usas tu certificado digital o te sabes tu contraseña o te llega un OTP al dispositivo móvil\n\n3. Obtener autorización: Que el sistema una vez sepa que tú eres tú, te deje entrar a dicho sistema con un rol que poseerá una serie de privilegios y permisos específicos (no tiene los mismos permisos un administrador que un auxiliar administrativo o un administrativo)",
+   "Está formado por 3 pasos:\n\n1. Autenticarte: demostrar que efectivamente eres quien acabas de decir, por ejemplo porque usas tu certificado digital o te sabes tu contraseña o te llega un OTP al dispositivo móvil\n\n2. Identificarte delante del sistema: decir quién eres, dar tu identidad (por ejemplo tu DNI)\n\n3. Autorizarte: Que el sistema una vez sepa que tú eres tú, te deje entrar a dicho sistema con unos privilegios y permisos específicos (no tiene los mismos permisos un administrador que un auxiliar administrativo o un administrativo)"
+  ],
+  "o": [
+   "¿Qué es un login o acceso a un sistema?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "One Time Password: Es un medio de autenticación que consiste en una contraseña de un solo uso",
+   "One Time Printing: Es un medio de autenticación que consiste en una contraseña de un solo uso",
+   "One Time Password: Es un medio de autenticación que consiste en una contraseña permanente que se puede usar muchas veces"
+  ],
+  "o": [
+   "¿Qué es un OTP?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Un OTP caduca en unos minutos",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Directorio Activo (Active Directory) de Microsoft",
+   "OpenLDAP",
+   "Apache Directory Server",
+   "Red Hat Directory Server",
+   "Apple Open Directory",
+   "Cloudera Directory",
+   "Cisco Systems Directory",
+   "Cloud Identity Hub",
+   "Unity Data Sphere",
+   "Echo Net Locator"
+  ],
+  "o": [
+   "Tipos de servicios de directorio [hay 5 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Oracle Internet Directory",
+   "Microsoft Azure Active Directory",
+   "Samba Directory",
+   "SMB/CIFS Directory",
+   "Infinite Access Vault",
+   "Secure Path Finder",
+   "Atlas Connective Layer",
+   "Cipher Root Catalog",
+   "Machine Learning Directory",
+   "Prime Identity Matrix"
+  ],
+  "o": [
+   "Tipos de servicios de directorio [hay 3 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Un servicio de directorio es una base de datos centralizada y jerárquica para almacenar y gestionar información sobre los recursos de una red, como usuarios, grupos, dispositivos y servicios. Facilita la búsqueda, administración, y acceso a estos recursos dentro de una organización, permitiendo controlar quién tiene acceso a qué, autenticando usuarios y asignando permisos de forma eficiente",
+   "Un servicio de directorio es una base de datos que siempre está distribuida y además es jerárquica, para almacenar y gestionar información sobre los recursos de una red, como usuarios, grupos, dispositivos y servicios. Facilita la búsqueda, administración, y acceso a estos recursos dentro de una organización, permitiendo controlar quién tiene acceso a qué, autenticando usuarios y asignando permisos de forma eficiente"
+  ],
+  "o": [
+   "Servicio de directorio como inventario de información"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Piénsalo como un \"libro de teléfonos\" para la red, donde cada entrada detalla cómo encontrar y acceder a los recursos disponibles",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "computadores (de escritorio y portátiles)",
+   "dispositivos móviles (teléfonos inteligentes y tabletas)",
+   "dispositivos de almacenamiento como un NAS",
+   "dispositivos de red (routers, switches, puntos de acceso Wi-Fi)",
+   "sistemas de control de acceso (como los lectores de huellas digitales)",
+   "dispositivos IoT [Internet of Things] (sensores, dispositivos inteligentes, como una nevera con tarjeta de red conectada a la red)",
+   "mobiliario no inteligente",
+   "electrodomésticos no inteligentes",
+   "una cámara conectada directamente a un computador (host = anfitrión)",
+   "un escáner conectado directamente a un computador (host = anfitrión)"
+  ],
+  "o": [
+   "Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los RECURSOS DE UNA RED Y LOS USUARIOS DE UNA RED de computadores. Realiza gestión integral de identidades, autenticación y autorización en entornos de red. Dime recursos típicos de una red: [hay 6 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Los switches, a pesar de funcionar con direcciones MAC físicas tienen una dirección IP para gestionarlos\n\nUna cámara o un escáner conectados directamente a un computador (host = anfitrión) no son visibles directamente en los recursos de red, hay que compartirlos con toda la red y publicarlos en el LDAP",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cámaras de seguridad",
+   "impresoras",
+   "servidores (físicos y virtuales)",
+   "impresoras multifunción que también tienen fotocopiadora y escáner",
+   "usuarios (humanos)",
+   "un ratón",
+   "una cámara conectada directamente a un computador (host = anfitrión)"
+  ],
+  "o": [
+   "Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los RECURSOS DE UNA RED Y LOS USUARIOS DE UNA RED de computadores. Realiza gestión integral de identidades, autenticación y autorización en entornos de red. Dime recursos típicos de una red: [hay 5 correctas]"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "e": "Los switches, a pesar de funcionar con direcciones MAC físicas tienen una dirección IP para gestionarlos",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, dispositivos y los recursos de la red",
+   "Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, dispositivos pero no los recursos de la red",
+   "Los servicios de directorio son accesorios en las redes TIC para gestionar usuarios, dispositivos y los recursos de la red",
+   "Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, solo algunos dispositivos de la red y los recursos de la red"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "Que algo sea accesorio significa que no es fundamental\n\nUn sinónimo de fundamental es esencial",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Los servicios de directorio mejoran la seguridad y eficiencia operativa, simplificando tareas como el acceso a recursos compartidos, la administración de permisos y el seguimiento de la actividad de la red. Son fundamentales en entornos organizacionales (empresas y administraciones públicas) para asegurar que solo los usuarios autorizados accedan a información sensible y a los diversos recursos de la red (por ejemplo impresoras)",
+   "Los servicios de directorio mejoran la seguridad y eficiencia operativa, simplificando tareas como el acceso a recursos compartidos, la administración de permisos pero no el seguimiento de la actividad de la red. Son fundamentales en entornos organizacionales (empresas y administraciones públicas) para asegurar que solo los usuarios autorizados accedan a información sensible y a los diversos recursos de la red (por ejemplo impresoras)"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Puedo introducirlos en el grupo \"impresión en color\"",
+   "Puedo introducirlos en el grupo \"usar escáner\"",
+   "Puedo introducirlos en el grupo \"acceder al NAS\""
+  ],
+  "o": [
+   "Si quiero que un conjunto de usuarios de una red puedan imprimir en color..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un servidor físico o virtual que responde a las solicitudes de login/acceso con seguridad dentro de un dominio de Windows, almacena información de cuentas de usuario, almacena información de equipos y todo tipo de hardware y ejecuta políticas de seguridad y permisos (está al mando de la red y para ello consulta el LDAP, en este caso AD (Active Directory)). Es decir, el controlador de dominio ejecuta en sistemas Windows al directorio activo (Active Directory Domain Services (AD DS))",
+   "Es un servidor físico o virtual que responde a las solicitudes de login/acceso con seguridad dentro de un dominio de Windows, almacena información de cuentas de usuario, almacena información de equipos y todo tipo de hardware y ejecuta políticas de seguridad y permisos (está al mando de la red y para ello consulta el LDAP, en este caso AD (Active Directory)). Es decir, el controlador de dominio no ejecuta en sistemas Windows al directorio activo (Active Directory Domain Services (AD DS)"
+  ],
+  "o": [
+   "En relación con el protocolo LDAP (en especial el Active Directory de Microsoft que es el que usa la denominación dominio), ¿qué es un controlador de dominio?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En informática y redes, un dominio es un conjunto de computadores, dispositivos, usuarios y recursos de red conectados que comparten una base de datos común de seguridad (la base de datos LDAP) y unas políticas de seguridad bajo un mismo nombre de dominio (por ejemplo clasetai.dominio.org). Facilita la administración centralizada de esos recursos, incluyendo el login o acceso de los usuarios, la asignación de permisos y el acceso a recursos compartidos",
+   "En el contexto de internet, un dominio también se refiere al nombre que identifica un sitio web o una zona administrativa en la estructura jerárquica del Sistema de Nombres de Dominio (DNS = Domain Name System) [por ejemplo google.es, administracion.gob.es, administracionelectronica.gob.es, daypo.com]",
+   "En informática y redes, un dominio es un conjunto de computadores, dispositivos, usuarios pero no recursos de red conectados que comparten una base de datos común de seguridad (la base de datos LDAP) y unas políticas de seguridad bajo un mismo nombre de dominio (por ejemplo clasetai.dominio.org). Facilita la administración centralizada de esos recursos, incluyendo el login o acceso de los usuarios, la asignación de permisos y el acceso a recursos compartidos",
+   "En el contexto de internet, un dominio también se refiere al nombre que identifica un sitio web o una zona administrativa en la estructura jerárquica del Sistema de Nombres de Dominio (DNS = Domain Name Server) [por ejemplo google.es, administracion.gob.es, administracionelectronica.gob.es, daypo.com]"
+  ],
+  "o": [
+   "En relación con el protocolo LDAP (en especial el Active Directory de Microsoft que es el que usa la denominación dominio), ¿qué es un dominio?",
+   "¿Qué es un dominio de Internet?"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "DNS = Domain Name Server NO EXISTE\n\nEs Domain Name System",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DAP (Directory Access Protocol)",
+   "DAP (Directory Atribution Protocol)"
+  ],
+  "o": [
+   "LDAP es una evolución ligera de..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se suele usar como 2FA (Segundo factor de autenticación)",
+   "Se suele usar como aplicación de formateo y acceso a disco de bajo nivel"
+  ],
+  "o": [
+   "¿Qué es un OTP? (One Time Password: Es un medio de autenticación que consiste en una contraseña de un solo uso)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Un OTP caduca en unos minutos",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Algo que sabes",
+   "Algo que tienes",
+   "Algo que eres",
+   "Algo que comes"
+  ],
+  "o": [
+   "Los factores de autenticación son de 3 tipos:"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "algo que sabes",
+   "algo que tienes",
+   "algo que eres"
+  ],
+  "o": [
+   "Tu contraseña es...",
+   "Una tarjeta criptográfica con sus certificados (por ejemplo, DNIe), o un dispositivo móvil donde llega un OTP son ...",
+   "Tu ADN, tu cara, tu retina, tu iris, tu huella digital son..."
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No puedes usar dos autenticadores del mismo tipo, no podrías usar dos contraseñas como 2FA, ni dos tokens (tarjetas criptográficas), ni la huella digital y la cara; hay que mezclar tipos; entonces por ejemplo: algo que sabes (contraseña) + algo que tienes (OTP al móvil); o algo que eres (huella digital) + algo que sabes (PIN)",
+   "Puedes usar dos autenticadores del mismo tipo, por ejemplo dos cosas que sabes (dos contraseñas), o dos tokens"
+  ],
+  "o": [
+   "Estás montando un sistema de autenticación, indica la correcta..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Porque la seguridad está reñida con la usabilidad (no puedes estar una hora para realizar login/acceso a un sistema)",
+   "Es perfectamente razonable"
+  ],
+  "o": [
+   "¿Por qué no se usa 10FA (10 factores de autenticación) para acceder a los sistemas?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "mochila",
+   "dongle",
+   "sistema operativo"
+  ],
+  "o": [
+   "El típico dispositivo usb o de cualquier otro tipo de conector que enchufas para que un programa funcione (por ejemplo pasaba con el AutoCAD) se llama... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "e": "https://es.wikipedia.org/wiki/Mochila_(dispositivo)",
+  "img": true,
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia: Ese artículo de categorías especiales de datos personales especialmente protegidos de personas físicas es del RGPD (Reglamento General de Protección de Datos)",
+  "d": [
+   "artículo 9",
+   "Reglamento UE 2016/679",
+   "artículo 10",
+   "Reglamento UE 2016/279"
+  ],
+  "o": [
+   "Dime ese número de artículo del RGPD",
+   "Dime la signatura del RGPD"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "personas físicas",
+   "personas jurídicas"
+  ],
+  "o": [
+   "Cuando el RGPD protege datos personales son los datos de..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Las personas jurídicas suelen tener abogados que pueden proteger los datos personales de la persona jurídica",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "asociación",
+   "fundación",
+   "sociedad de capital (empresa: sociedad limitada, sociedad anónima, etc.)",
+   "cualquier administración"
+  ],
+  "o": [
+   "Persona jurídica privada sin ánimo de lucro (hay 2 correctas)",
+   "Persona jurídica privada con ánimo de lucro",
+   "Persona jurídica pública sin ánimo de lucro"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Asociación: unión de personas para cualquier fin lícito (propósito libre, sin ánimo de lucro)\n\nFundación: un patrimonio (dinero/bienes) afectado duraderamente a fines de interés general (hacer “bien público”, en teoría)",
+   "Asociación: un patrimonio (dinero/bienes) afectado duraderamente a fines de interés general (hacer “bien público”, en teoría)\n\nFundación: unión de personas para cualquier fin lícito (propósito libre, sin ánimo de lucro)"
+  ],
+  "o": [
+   "¿Cuál es la diferencia entre asociación y fundación?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "389",
+   "636"
+  ],
+  "o": [
+   "Puerto de LDAP en claro (sin cifrar)",
+   "Puerto LDAPS (LDAP sobre TLS)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "389: LDAP en “claro” (se recomienda STARTTLS)\n\n636: LDAPS (LDAP sobre TLS directo)",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "se recomienda realizar seguridad con cifrado usando STARTTLS",
+   "no se recomienda realizar seguridad con cifrado usando STARTTLS"
+  ],
+  "o": [
+   "389: LDAP en “claro” sin cifrar"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "389: LDAP en “claro” (se recomienda STARTTLS)\n\n636: LDAPS (LDAP sobre TLS directo)",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "integridad: aseguramos que no ha habido cambios incontrolados no permitidos (cambiar algo sin permiso se llama tampering)",
+   "autenticidad: aseguramos que una entidad humana o digital es quien dice ser y también se asegura la fuente de unos datos o información (el ataque se llama suplantación de identidad o suplantación de origen de datos o información)",
+   "integridad: aseguramos que una entidad humana o digital es quien dice ser y también se asegura la fuente de unos datos (el ataque se llama suplantación de identidad)",
+   "autenticidad: aseguramos que no ha habido cambios incontrolados no permitidos (cambiar algo sin permiso se llama tampering)"
+  ],
+  "o": [
+   "La seguridad no es solo secreto del mensaje (confidencialidad), hay al menos otras dos dimensiones de seguridad críticas: (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "no repudio",
+   "helado de fresa"
+  ],
+  "o": [
+   "Una firma digital básica se hace con integridad + autenticidad como dimensiones técnicas, además se le añade una dimensión jurídica, ¿cuál?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Significa Access Control List (Lista de Control de Acceso), y es una tabla de permisos que dice quién puede hacer qué sobre un recurso (fichero, directorio/carpeta, hardware, etc.)",
+   "Significa Access Control List (Lago de Control de Acceso), y es una tabla de permisos que dice quién puede hacer qué sobre un recurso (fichero, directorio/carpeta, hardware, etc.)"
+  ],
+  "o": [
+   "LDAP suele usar ACL: ¿qué es una ACL?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "device, dispositivo o appliance",
+   "device, dispositivo, appliance, sistema operativo"
+  ],
+  "o": [
+   "Cuando tengo un hardware, un cacharro, dedicado a una función muy específica se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "El DNI electrónico es un appliance, un lector de tarjetas inteligentes es un appliance, todo lo que sea hardware dedicado y no sea un computador de propósito general son appliances",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Disponibilidad",
+   "Integridad",
+   "Confidencialidad",
+   "Autenticidad",
+   "Trazabilidad",
+   "Palatabilidad",
+   "Resiliencia"
+  ],
+  "o": [
+   "La lista completa de dimensiones de seguridad en la administración española es DICAT (hay 5 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Propiedad o característica de los activos consistente en que las entidades o procesos autorizados tienen acceso a los mismos cuando lo requieren",
+   "Propiedad o característica consistente en que el activo de información no ha sido alterado de manera no autorizada",
+   "Propiedad o característica consistente en que la información ni se pone a disposición, ni se revela a individuos, entidades o procesos no autorizados",
+   "Propiedad o característica consistente en que una entidad es quien dice ser o bien que garantiza la fuente de la que proceden los datos",
+   "Posibilidad de identificar el origen de un documento en las distintas fases de su producción, pudiendo determinar en qué fase y por quién se han producido, en su caso, las modificaciones del documento original (esto es la trazabilidad de los documentos, por ejemplo pdf's)\n\nTambién es la capacidad de seguir el rastro completo de datos, procesos y artefactos (requisitos, código, versiones, incidencias) durante todo su ciclo de vida.\nPermite identificar origen, cambios, responsables y efectos, facilitando auditorías, cumplimiento, depuración y calidad del software (esto referido a sistemas de información y se hace guardando logs)"
+  ],
+  "o": [
+   "Disponibilidad",
+   "Integridad",
+   "Confidencialidad",
+   "Autenticidad",
+   "Trazabilidad"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia: Ataques contra dimensiones de seguridad",
+  "d": [
+   "Denegación de servicio (DoS = Denial of Service, DDoS = Distributed Denial of Service)",
+   "Tampering",
+   "Eavesdropping",
+   "Suplantación de identidad y/o suplantación del origen de unos datos",
+   "Borrado de logs, corrupción de logs"
+  ],
+  "o": [
+   "Disponibilidad",
+   "Integridad",
+   "Confidencialidad",
+   "Autenticidad",
+   "Trazabilidad"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Windows Server Update Services",
+   "System Center Configuration Manager",
+   "Windows Sandbox Update Services",
+   "Sandboxing Center Configuration Manager"
+  ],
+  "o": [
+   "WSUS",
+   "SCCM"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "e": "El SCCM ahora se llama Microsoft Endpoint Configuration Manager, MECM, a veces aparece como ECM",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Microsoft Endpoint Configuration Manager (MECM)",
+   "Microsoft Endpoint Configuration Mainframe (MECM)",
+   "Microsoft Endpoint Distribution Manager (MEDM)"
+  ],
+  "o": [
+   "El SCCM ahora se llama de otra forma:"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es una herramienta de Microsoft para gestionar grandes grupos de equipos (por ejemplo PC's) y también gestionar aplicaciones software en plataforma Windows",
+   "Es una herramienta de Microsoft para exclusivamente gestionar grandes grupos de equipos (por ejemplo PC's) en plataforma Windows",
+   "Es una herramienta de Microsoft para exclusivamente gestionar aplicaciones software en plataforma Windows"
+  ],
+  "o": [
+   "El SCCM ahora se llama de otra forma (Microsoft Endpoint Configuration Manager):"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "En seguridad/redes, “endpoint de usuario” suele significar equipo final del usuario (PC de escritorio, portátil, móvil, tablet), es decir, el dispositivo que se conecta a la red y necesita protección (EDR/antivirus, etc.)",
+   "En seguridad/redes, “endpoint de usuario” suele significar equipo no final del usuario (PC de escritorio, portátil, móvil, tablet), es decir, el dispositivo que se conecta a la red y necesita protección (EDR/antivirus, etc.)"
+  ],
+  "o": [
+   "endpoint (equipo final generalmente de usuario)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Endpoint Detection and Response",
+   "Endpoint Protection Platform"
+  ],
+  "o": [
+   "EDR",
+   "EPP"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es un antimalware avanzado, ejecuta el programa en un entorno controlado (una sandbox por ejemplo un entorno de ejecución virtual) y observa lo que hace el programa cuando se ejecuta, si el programa está intentando atacar el sandbox evidentemente es malware y lo bloqueamos en el ordenador principal",
+   "Es un antimalware/antivirus tradicional, busca cadenas características de los virus para detectarlos (no vale contra malware de día cero, del que todavía no tenemos sus códigos característicos (firma))"
+  ],
+  "o": [
+   "EDR",
+   "EPP"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "XDR (eXtended Detection and Response)",
+   "XDR (eXtended Data and Response)"
+  ],
+  "o": [
+   "¿Cómo se llama un EDR avanzado (y más caro)?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "datum = dato\n\ndata = datos",
+  "f": [
+   "networking 4"
+  ],
+  "id": "networking-4-043"
+ }
+]

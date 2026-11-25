@@ -1,0 +1,554 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se usará el modificador \"public\"",
+   "Se usará el modificador \"protected\"",
+   "No se usará ningún modificador (friendly)",
+   "Se usará el modificador \"private\""
+  ],
+  "o": [
+   "En Java SE 17, ¿con qué visibilidad se deben generar los atributos de la clase Data Access Object Solicitudes si se quiere tener acceso directamente desde cualquier otro objeto, sin mediación de métodos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se usará el modificador \"public\"",
+   "Se usará el modificador \"protected\"",
+   "No se usará ningún modificador (friendly)",
+   "Se usará el modificador \"private\""
+  ],
+  "o": [
+   "En Java si quiero que un objeto vea y manipule directamente a otro objeto, cuando los dos no tienen ningún tipo de relación, ni están en el mismo paquete, ni uno es de clase hija y el otro es de clase padre, ni nada, ¿qué modificador usamos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "List",
+   "Stack",
+   "Collection",
+   "Set",
+   "Queue",
+   "Deque"
+  ],
+  "o": [
+   "En Java SE 17, ¿cuál de los siguientes tipos de colección no admite duplicados?",
+   "En Java SE 17, ¿cuáles de los siguientes tipos de colección admiten duplicados? (hay 4 correctas)",
+   "En Java SE 17, ¿cuál de los siguientes tipos de colección admite duplicados a veces sí y a veces no, dependiendo de su implementación? (porque es genérico)"
+  ],
+  "m": [
+   1,
+   1,
+   2,
+   0,
+   1,
+   1
+  ],
+  "e": "El Collection podría materializarse en un Set que no admite duplicados, o en una Lista que sí admite duplicados",
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cola “normal” → trabajas por un extremo (normalmente FIFO)",
+   "double-ended queue (cola de doble terminación) → puedes insertar y extraer por ambos extremos (sirve como cola (FIFO) y como pila (LIFO), es una estructura avanzada dual)"
+  ],
+  "o": [
+   "Queue",
+   "Deque"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "LIFO",
+   "FIFO"
+  ],
+  "o": [
+   "pila",
+   "cola"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Lo último en entrar en la estructura es lo primero en salir",
+   "Lo primero en entrar es lo primero en salir"
+  ],
+  "o": [
+   "pila",
+   "cola"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "LIFO",
+   "FIFO"
+  ],
+  "o": [
+   "Lo último en entrar en la estructura es lo primero en salir",
+   "Lo primero en entrar es lo primero en salir"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "pila",
+   "cola"
+  ],
+  "o": [
+   "Lo último en entrar en la estructura es lo primero en salir",
+   "Lo primero en entrar es lo primero en salir"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "NuGet",
+   "Nocilla"
+  ],
+  "o": [
+   "¿Cómo se llama el gestor de paquetes oficial del ecosistema .NET, que sirve para instalar, actualizar, restaurar y publicar bibliotecas en .NET?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "60 meses (5 años)",
+   "24 meses (2 años)"
+  ],
+  "o": [
+   "Los certificados digitales tienen una vigencia máxima de...",
+   "Los certificados digitales del DNIe tienen una vigencia máxima concreta de..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES",
+   "RSA, PGP y Blowfish",
+   "RC5 y algoritmo de hash MD5",
+   "ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES"
+  ],
+  "o": [
+   "¿Qué algoritmos criptográficos soporta el DNIe v3.0?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cifrado asimétrico",
+   "cifrado simétrico"
+  ],
+  "o": [
+   "ElGamal"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "TRANSACT SQL",
+   "PL/SQL",
+   "FORTRAN",
+   "COBOL"
+  ],
+  "o": [
+   "Si usásemos el motor de Base de Datos ORACLE, indique cuál de los siguientes es un lenguaje de procedimiento cuya sintaxis permite insertar sentencias SQL y se almacena compilado dentro de la base de datos (lenguaje incrustado dentro de Oracle):"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "FORmula TRANslation",
+   "FORmula TRANsport"
+  ],
+  "o": [
+   "FORTRAN (uno de los primeros lenguajes de alto nivel y de tipo matemático): ¿qué significa FORTRAN?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Procedural Language/Structured Query Language",
+   "Printing Language/Structured Query Language"
+  ],
+  "o": [
+   "PL/SQL"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "PL/SQL (Procedural Language/SQL) es la extensión procedimental de SQL de Oracle: permite combinar sentencias SQL con lógica de programación (variables, condiciones, bucles y manejo de excepciones) para ejecutar código en el servidor de base de datos (es meterle a SQL incrustado un lenguaje de programación, es SQL potenciado)",
+   "PL/SQL (Procedural Language/SQL) es la extensión procedimental de SQL de Oracle: no permite combinar sentencias SQL con lógica de programación (variables, condiciones, bucles y manejo de excepciones) para ejecutar código en el servidor de base de datos (es meterle a SQL incrustado un lenguaje de programación, es SQL potenciado)"
+  ],
+  "o": [
+   "PL/SQL"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "DSL (Domain Specific Language)",
+   "lenguaje de propósito general"
+  ],
+  "o": [
+   "SQL es un lenguaje específico de dominio, solo vale para bases de datos, no puedes programar un videojuego en SQL, por lo tanto SQL es un...",
+   "Java es un lenguaje que vale un poco para todo lo que quieras hacer, no se circunscribe al dominio de las bases de datos, ni a ningún dominio en particular, puedes hacer un poco de todo (puedes programar un videojuego en Java, etc.), por lo tanto Java es un..."
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "C# (C Sharp = C Sostenido)",
+   "Visual C++"
+  ],
+  "o": [
+   "El lenguaje de propósito general más famoso de .NET de Microsoft se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El objetivo de haber creado en Oracle a PL/SQL es cubrir las limitaciones del SQL “puro” (que no tiene carácter procedimental, no es un lenguaje de programación de propósito general el SQL) incorporando control de flujo, modularidad y gestión de errores (es decir, incorporamos un lenguaje de programación de propósito general para complementar a SQL)",
+   "El objetivo de haber creado en Oracle a PL/SQL es cubrir las limitaciones del SQL “puro” (que tiene carácter procedimental, no es un lenguaje de programación de propósito general el SQL) incorporando control de flujo, modularidad y gestión de errores (es decir, incorporamos un lenguaje de programación de propósito general para complementar a SQL)"
+  ],
+  "o": [
+   "Indica la correcta..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Unidades de programa o program units",
+   "Unidades de John Rambo o John Rambo's units"
+  ],
+  "o": [
+   "En PL/SQL hay unas unidades específicas que se desarrollan como código fuente, se compilan y se ejecutan en la base de datos (son como programitas). ¿Cómo se llaman estos programitas?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "bloques",
+   "vigas"
+  ],
+  "o": [
+   "Las unidades de programa, los programitas PL/SQL, están compuestas por..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "En PL/SQL todo se construye con bloques y los bloques se agrupan en unidades de programa",
+   "En PL/SQL todo se construye con unidades de programa y las unidades de programa se agrupan en bloques"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia: Un bloque PL/SQL se compone de 3 partes:",
+  "d": [
+   "parte declarativa",
+   "parte ejecutable",
+   "parte de gestión de errores, incidencias, fallos, todo lo que no va como tiene que ir"
+  ],
+  "o": [
+   "DECLARE (declaraciones, opcional)",
+   "BEGIN ... END (parte ejecutable, obligatorio)",
+   "EXCEPTION (manejo de errores, opcional)"
+  ],
+  "m": [
+   0,
+   1,
+   2
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Double-Ended Queue",
+   "Cola doblemente terminada",
+   "Driven-Ended Queue",
+   "Cola doblemente iniciada"
+  ],
+  "o": [
+   "Deque (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia: Un bloque PL/SQL se compone de 3 partes:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "obligatorio → DECLARE (declaraciones)",
+   "obligatorio → BEGIN ... END (parte ejecutable)",
+   "obligatorio → EXCEPTION (manejo de errores)",
+   "opcional → DECLARE (declaraciones)",
+   "opcional → BEGIN ... END (parte ejecutable)",
+   "opcional → EXCEPTION (manejo de errores)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "f": [
+   "supuesto practico tai bloque 3"
+  ],
+  "id": "supuesto-practico-tai-bloque-3-025"
+ }
+]

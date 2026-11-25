@@ -1,0 +1,13 @@
+[
+ {"n": 1, "de": "cuántos bits tiene una dirección mac?", "a": "¿Cuántos bits tiene una dirección MAC?"},
+ {"n": 1, "de": "cuántos bits tiene una dirección IPv4?", "a": "¿Cuántos bits tiene una dirección IPv4?"},
+ {"n": 1, "de": "cuántos bits tiene una dirección IPv6?", "a": "¿Cuántos bits tiene una dirección IPv6?"},
+ {"n": 2, "de": "Asocia: asocia máscaras", "a": "Asocia máscaras"},
+ {"n": 3, "de": "Asocia: A día de hoy cuál se considera seguro y cual vulnerable/inseguro", "a": "A día de hoy, ¿cuál se considera seguro y cuál vulnerable/inseguro?"},
+ {"n": 4, "de": "tenía que más que ver", "a": "tenía más que ver"},
+ {"n": 4, "de": "Open SSL", "a": "OpenSSL"},
+ {"n": 5, "de": "book store", "a": "bookstore"},
+ {"n": 7, "de": "decifrado", "a": "descifrado"},
+ {"n": 9, "quitar": "e"},
+ {"n": 9, "aviso": "Se quita la explicación: era la de TLS por capas (repetida de la 7), no la de capas 1-2."}
+]

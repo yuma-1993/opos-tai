@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Bus",
+   "Estrella",
+   "Mixta",
+   "Anillo",
+   "Doble anillo",
+   "Árbol",
+   "Malla",
+   "(Malla completa) Totalmente conexa"
+  ],
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "img": true,
+  "f": [
+   "topologia en red"
+  ],
+  "id": "topologia-red-4-001"
+ }
+]

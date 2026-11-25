@@ -1,0 +1,570 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia: ¿Cómo abrimos con un comando de PowerShell o comando genérico (no tienen por qué ser todos de PowerShell forzosamente) las siguientes herramientas de Windows?",
+  "d": [
+   "certmgr.msc",
+   "lusrmgr.msc",
+   "control",
+   "control admintools",
+   "control userpasswords",
+   "control userpasswords2",
+   "netplwiz",
+   "netpluginwiz",
+   "lusrmgrs.msc",
+   "certmgs.msc"
+  ],
+  "o": [
+   "Herramienta de administración de certificados en Windows",
+   "Administración de usuarios y grupos locales en Windows",
+   "Panel de control de Windows",
+   "Herramientas administrativas de Windows",
+   "Realizar cambios en las cuentas de usuario de Windows (no solo cambiar la contraseña)",
+   "Administración de usuarios y su acceso (tiene 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   5,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "mgr = manager\n\nlusrmgr = local user manager\n\nmsc = microsoft console\n\nNet: Este elemento es una abreviatura de \"network\" (red en español). Se refiere a la capacidad de administrar cuentas que pueden ser utilizadas en un entorno de red.\n\nPl: Estas letras son una abreviatura de \"pluggable\", haciendo referencia a la naturaleza modular de la herramienta que permite la gestión de diferentes tipos de cuentas y configuraciones a través de plugins o extensiones.\n\nWiz: Es una abreviatura de \"wizard\" (asistente en español). Indica que la herramienta ofrece una interfaz de usuario tipo asistente que guía al usuario a través de los procesos de configuración de cuentas y opciones de inicio de sesión.",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "administración de usuarios y su acceso",
+   "realizar cambios en las cuentas de usuario de Windows (no solo cambiar la contraseña)",
+   "cuadro de herramientas administrativas"
+  ],
+  "o": [
+   "¿A qué corresponde la imagen?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "administración de usuarios y su acceso",
+   "realizar cambios en las cuentas de usuario de Windows (no solo cambiar la contraseña)",
+   "cuadro de herramientas administrativas"
+  ],
+  "o": [
+   "¿A qué corresponde la imagen?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "administración de usuarios y su acceso",
+   "realizar cambios en las cuentas de usuario de Windows (no solo cambiar la contraseña)",
+   "cuadro de herramientas administrativas"
+  ],
+  "o": [
+   "¿A qué corresponde la imagen?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "Herramienta de administración de certificados en Windows",
+  "a": [
+   "certmgr.msc"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-005"
+ },
+ {
+  "n": 6,
+  "t": "w",
+  "q": "Administración de usuarios y grupos locales en Windows",
+  "a": [
+   "lusrmgr.msc"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "Panel de control de Windows",
+  "a": [
+   "control"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Herramientas administrativas de Windows",
+  "a": [
+   "control admintools"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-008"
+ },
+ {
+  "n": 9,
+  "t": "w",
+  "q": "Realizar cambios en las cuentas de usuario de Windows (no solo cambiar la contraseña)",
+  "a": [
+   "control userpasswords"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-009"
+ },
+ {
+  "n": 10,
+  "t": "w",
+  "q": "Administración de usuarios y su acceso: c.. u..\n\n(tiene 2 formas de hacerse, esta es una de ellas)",
+  "a": [
+   "control userpasswords2"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-010"
+ },
+ {
+  "n": 11,
+  "t": "w",
+  "q": "Administración de usuarios y su acceso: n..\n\n(tiene 2 formas de hacerse, esta es una de ellas)",
+  "a": [
+   "netplwiz"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "¿Qué significa \"msc\"?",
+  "a": [
+   "microsoft console"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "cmd",
+   "shellwindows"
+  ],
+  "o": [
+   "Comando para abrir la consola de comandos en Windows, la shell de comandos"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "cmd = command/commands",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Esta interacción escribiendo en la shell cmd es una invitación a interactuar con el sistema a un nivel más fundamental y directo que lo que permite la interfaz gráfica de usuario (GUI) [aunque el GUI también sea un prompt, ahí también ejecutas órdenes, por ejemplo el botón \"enviar\"]",
+   "Es una invitación a interactuar con el sistema a un nivel menos fundamental y directo que lo que permite la interfaz gráfica de usuario (GUI)"
+  ],
+  "o": [
+   "Lo que abres con cmd, una pantalla negra con letras blancas es lo que antiguamente se llamaba MS-DOS, hoy en día se llama símbolo del sistema, el símbolo del sistema es un indicador de que ahí puedes escribir para meter comandos, será un cursor parpadeando, lo que se llama prompt (prompt quiere decir que te invita a escribir)..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "intérprete de comandos",
+   "intérprete de gestión"
+  ],
+  "o": [
+   "Una shell, una terminal, es un sitio donde metes comandos sin tener que conocer la complejidad a bajo nivel del sistema (sistema tanto hardware como software), un sinónimo de shell es..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Command Line Interface",
+   "Graphical User Interface",
+   "Command Lake Interface",
+   "Graphical United Interface"
+  ],
+  "o": [
+   "CLI",
+   "GUI"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "taskmgr",
+   "tareamgr",
+   "gestortarea"
+  ],
+  "o": [
+   "¿Con qué comando de shell abro el administrador de tareas de Windows?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "taskmgr = task manager",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "CPU = Central Processing Unit",
+   "GPU = Graphics Processing Unit",
+   "CPU = Control Processing Unit",
+   "GPU = Graphics Parallel Unit"
+  ],
+  "o": [
+   "1",
+   "2"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-018"
+ },
+ {
+  "n": 19,
+  "t": "w",
+  "q": "¿Con qué comando de shell abro el administrador de tareas de Windows?",
+  "a": [
+   "taskmgr"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "mrt",
+   "mst",
+   "msct"
+  ],
+  "o": [
+   "Comando que ejecuta la herramienta de eliminación de software malintencionado de Windows"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "MRT = Malicious software Removal Tool",
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-020"
+ },
+ {
+  "n": 21,
+  "t": "w",
+  "q": "Comando que ejecuta la herramienta de eliminación de software malintencionado de Windows",
+  "a": [
+   "mrt"
+  ],
+  "e": "MRT = Malicious software Removal Tool",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "msinfo32",
+   "msinfo64"
+  ],
+  "o": [
+   "Se mostrará la información del sistema Windows y de tu ordenador"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Seguimos con el nombre de cuando los procesadores, las CPU, tenían 32 bits, no lo han cambiado",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-022"
+ },
+ {
+  "n": 23,
+  "t": "w",
+  "q": "Se mostrará la información del sistema Windows y de tu ordenador",
+  "a": [
+   "msinfo32"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "rstrui",
+   "rstrnui",
+   "restrui",
+   "rstorui",
+   "rstui"
+  ],
+  "o": [
+   "Abre el restaurador del sistema Windows"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "RSTRUI = ReSToRe User Interface",
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-024"
+ },
+ {
+  "n": 25,
+  "t": "w",
+  "q": "Abre el restaurador del sistema Windows",
+  "a": [
+   "rstrui"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "sndvol",
+   "rndvol",
+   "sndcharacteristics",
+   "sndmgr",
+   "sndmgr.msc"
+  ],
+  "o": [
+   "Abre el mezclador de volumen de Windows"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "SNDVOL = SouND VOLume",
+  "img": true,
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-026"
+ },
+ {
+  "n": 27,
+  "t": "w",
+  "q": "Abre el mezclador de volumen de Windows",
+  "a": [
+   "sndvol"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-027"
+ },
+ {
+  "n": 28,
+  "t": "w",
+  "q": "Procesador central de un computador (unidad central de proceso) (3 letras correspondientes al acrónimo inglés):",
+  "a": [
+   "cpu"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-028"
+ },
+ {
+  "n": 29,
+  "t": "w",
+  "q": "Unidad central gráfica, unidad de procesamiento gráfico (3 letras correspondientes al acrónimo inglés):",
+  "a": [
+   "gpu"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-029"
+ },
+ {
+  "n": 30,
+  "t": "w",
+  "q": "Los elementos del ordenador se conectan por \"autopistas de datos\" llamadas buses, dime un sinónimo en castellano:",
+  "a": [
+   "canales"
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "verdadero → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración avanzada y automatización del sistema",
+   "verdadero → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs menos complejas. Fue diseñado para administración avanzada y automatización del sistema",
+   "verdadero → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular solo archivos y procesos como en el caso de CMD, y en ningún caso componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración simple y con casi ninguna automatización del sistema",
+   "falso → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración avanzada y automatización del sistema",
+   "falso → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs menos complejas. Fue diseñado para administración avanzada y automatización del sistema",
+   "falso → PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular solo archivos y procesos como en el caso de CMD, y en ningún caso componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración simple y con casi ninguna automatización del sistema"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "f": [
+   "comandos powershell"
+  ],
+  "id": "comandos-powershell-031"
+ }
+]

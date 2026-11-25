@@ -1,0 +1,1428 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "IEEE 802.11",
+   "IEEE 802.12",
+   "IEEE 802.9",
+   "IEEE 802.8"
+  ],
+  "o": [
+   "Dime el número de estándar de WiFi (Wireless Fidelity)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "IEEE = Institute of Electrical and Electronics Engineers",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "IEEE 802.11n",
+   "IEEE 802.11ac",
+   "IEEE 802.11ax",
+   "IEEE 802.11be",
+   "IEEE 802.11b",
+   "IEEE 802.11bn",
+   "IEEE 802.11ab",
+   "IEEE 802.11ad",
+   "IEEE 802.11ha",
+   "IEEE 802.11ay"
+  ],
+  "o": [
+   "Wi-Fi 4",
+   "Wi-Fi 5",
+   "Wi-Fi 6",
+   "Wi-Fi 7",
+   "WiGig (hay 2 correctas)",
+   "Wi-Fi 8"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   -1,
+   5,
+   -1,
+   4,
+   -1,
+   4
+  ],
+  "e": "IEEE 802.11ay es una mejora de IEEE 802.11ad\n\nWiGig es una tecnología inalámbrica de conectividad, de corto alcance y de velocidades multi-gigabit. Esta funciona en la banda de 60 GHz, pero no sustituye a la tecnología WiFi, sino que la complementa.\n\nWiGig, también conocido como Wi-Fi de 60 GHz, se refiere a un conjunto de protocolos de red inalámbrica de 60 GHz. Incluye el estándar IEEE 802.11ad actual y también el estándar IEEE 802.11ay.\n\nLa especificación WiGig permite que los dispositivos se comuniquen sin cables a velocidades de varios gigabits. Permite aplicaciones de audio, visualización y datos inalámbricos de alto rendimiento que complementan las capacidades de los dispositivos LAN inalámbricos anteriores. Los dispositivos WiGig tribanda funcionan en las bandas de 2,4, 5 y 60 GHz.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Wi-Fi de 60 GHz",
+   "Wi-Fi de 5 GHz",
+   "Wi-Fi de 2,4 GHz"
+  ],
+  "o": [
+   "Dime otro nombre para WiGig"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Le llaman wifi de 60 GHz pero realmente es tribanda, puede funcionar en 2,4 GHz, en 5 GHz y en 60 GHz",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "WiGig es una tecnología inalámbrica de conectividad, de corto alcance y de velocidades multi-gigabit. Funciona en la banda de 60 GHz, pero no sustituye a la tecnología WiFi, sino que la complementa",
+   "WiGig es una tecnología inalámbrica de conectividad, de corto alcance y de velocidades multi-gigabit. Funciona en la banda de 60 GHz, y está destinada a sustituir a Wi-Fi"
+  ],
+  "o": [
+   "WiGig"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "IEEE 802.11ay es una mejora de IEEE 802.11ad\n\nWiGig es una tecnología inalámbrica de conectividad, de corto alcance y de velocidades multi-gigabit. Esta funciona en la banda de 60 GHz, pero no sustituye a la tecnología WiFi, sino que la complementa.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La banda de espectro de 60 GHz tiene algunas desventajas porque no puede penetrar las paredes, ni pisos o cubrir largas distancias, es decir, está limitada a una habitación. Sin embargo, sus ventajas para el transporte de altas cantidades de datos como la transmisión de vídeo streaming son su fuerte.",
+   "Otra ventaja del WiGig es que tiene una latencia muy baja, lo que significa que trabaja con unos retrasos/retardos/lags mínimos y no causará que los juegos se queden congelados durante unos segundos",
+   "La banda de espectro de 60 GHz tiene algunas desventajas porque no tiene un gran ancho de banda. Sin embargo, sus ventajas es la alta capacidad para atravesar paredes y obstáculos",
+   "Otra desventaja del WiGig es que tiene una latencia muy alta, lo que significa que trabaja con unos retrasos / retardos / lags máximos y causará que los juegos se queden congelados durante unos segundos"
+  ],
+  "o": [
+   "WiGig (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "e": "IEEE 802.11ay es una mejora de IEEE 802.11ad\n\nWiGig es una tecnología inalámbrica de conectividad, de corto alcance y de velocidades multi-gigabit. Esta funciona en la banda de 60 GHz, pero no sustituye a la tecnología WiFi, sino que la complementa.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Más ancho de banda (\"tamaño de la tubería\", \"ancho del canuto\")",
+   "Menos latencia",
+   "Menos ancho de banda (\"tamaño de la tubería\", \"ancho del canuto\")",
+   "Más latencia"
+  ],
+  "o": [
+   "Wi-Fi 7 se ha diseñado para proporcionar (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "MLO",
+   "Multi-Link Operation",
+   "MDO",
+   "Multi-Data Operation"
+  ],
+  "o": [
+   "Nueva tecnología de Wi-Fi 7 (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Se trata de una especie de agregación de canales sin hilos. Con MLO se podrán usar diferentes canales para transmitir los mismos paquetes de la comunicación y garantizar más ancho de banda haciendo uso de varias bandas al mismo tiempo (creando un canal virtual que será la suma teórica de las capacidades de cada canal usado para construirlo). Es una transmisión paralela.",
+   "Se trata de una especie de agregación de canales sin hilos. Con MLO se podrán usar diferentes canales para transmitir los mismos paquetes de la comunicación y garantizar más ancho de banda haciendo uso de varias bandas al mismo tiempo (creando un canal virtual que será la suma teórica de las capacidades de cada canal usado para construirlo). Se trata de transmisión serie, primero por un canal, luego por otro, luego por otro, y así sucesivamente."
+  ],
+  "o": [
+   "Nueva tecnología de Wi-Fi 7 --> MLO"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Es como port aggregation, bonding, link aggregation, trunking y port channel cuando usamos cable",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2,4 GHz",
+   "5 GHz",
+   "6 GHz",
+   "4 GHz",
+   "3 GHz",
+   "8 GHz"
+  ],
+  "o": [
+   "Bandas de frecuencias de Wi-Fi 7 (hay 3 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "4096-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 7 es...",
+   "4096-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "4096-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 6 es...",
+   "4096-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "2048-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 7 es...",
+   "2048-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "2048-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 6 es...",
+   "2048-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "1024-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 7 es...",
+   "1024-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "1024-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 6 es...",
+   "1024-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "16384-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 7 es...",
+   "16384-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "16384-QAM (Quadrature Amplitude Modulation) → La modulación de señal de Wi-Fi 6 es...",
+   "16384-QAM (Quadrature Amplitude Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "OFDMA (Orthogonal Frequency Division Multiple Access) → La modulación de señal de Wi-Fi 7 es...",
+   "OFDMA (Orthogonal Frequency Division Multiple Access) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "OFDMA (Orthogonal Frequency Division Multiple Access) → La modulación de señal de Wi-Fi 6 es...",
+   "OFDMA (Orthogonal Frequency Division Multiple Access) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "4096-QAM (Quadrature Artifact Modulation) → La modulación de señal de Wi-Fi 7 es...",
+   "4096-QAM (Quadrature Artifact Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "4096-QAM (Quadrature Artifact Modulation) → La modulación de señal de Wi-Fi 6 es...",
+   "4096-QAM (Quadrature Artifact Modulation) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es...",
+   "OFDMA (Orthogonal Farming Division Multiplexing) → La modulación de señal de Wi-Fi 7 es...",
+   "OFDMA (Orthogonal Farming Division Multiplexing) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 7 es...",
+   "OFDMA (Orthogonal Farming Division Multiplexing) → La modulación de señal de Wi-Fi 6 es...",
+   "OFDMA (Orthogonal Farming Division Multiplexing) → La técnica de acceso al medio y multiplexación (no modulación) de Wi-Fi 6 es..."
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "e": "OFDMA = Orthogonal Frequency-Division Multiple Access\n\nQAM = Quadrature Amplitude Modulation",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "modulación de amplitud en cuadratura",
+   "quadrature amplitude modulation",
+   "modulación de amplitud en cuantica",
+   "quantum amplitude modulation",
+   "acceso múltiple por división de frecuencias ortogonales",
+   "orthogonal frequency division multiple access",
+   "acceso múltiple por división de framerates ortogonales",
+   "orthogonal frequency division mainframe access"
+  ],
+  "o": [
+   "QAM como técnica de modulación de señales significa... (hay 2 correctas)",
+   "OFDMA como técnica de acceso al medio y multiplexación significa... (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La banda de 6 GHz fue introducida oficialmente en el estándar IEEE 802.11ax en su extensión para Wi-Fi 6E. Aunque el estándar 802.11ax fue diseñado originalmente para las bandas de 2,4 GHz y 5 GHz, Wi-Fi 6E se define como una evolución del mismo para incorporar la banda de 6 GHz",
+   "La banda de 6 GHz fue introducida oficialmente en el estándar IEEE 802.11ax en su extensión para Wi-Fi 5E. Aunque el estándar 802.11ac fue diseñado originalmente para las bandas de 2,4 GHz y 5 GHz, Wi-Fi 6E se define como una evolución del mismo para incorporar la banda de 6 GHz"
+  ],
+  "o": [
+   "Wi-Fi 6E y la banda de 6 GHz"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "MU-MIMO se ha duplicado, pasando de los 8 flujos (de wifi 6 y wifi 6E) a los 16 flujos espaciales (de wifi 7)",
+   "MU-MIMO se ha duplicado, pasando de los 8 flujos (de wifi 6 y wifi 6E a los 32 flujos espaciales (de wifi 7)",
+   "MU-MIMO se ha duplicado, pasando de los 4 flujos (de wifi 6 y wifi 6E) a los 8 flujos espaciales (de wifi 7)"
+  ],
+  "o": [
+   "Wi-Fi 7"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "MU-MIMO empezó en Wi-Fi 5 (802.11ac Release 2, solo de bajada), se amplió en Wi-Fi 6 y se mejora en Wi-Fi 7 (antes era SU-MIMO = Single User-Multiple Input Multiple Output)\n\nEse nuevo estándar, llamado MU-MIMO (Multiple User - Multiple Input and Multiple Output) forma parte del estándar 802.11ac Release 2, y se diferencia del modo MIMO tradicional (SU, Single User) en que en la nueva especificación es posible crear grupos de dispositivos y comunicar con todos ellos con el máximo ancho de banda disponible. En SU-MIMO un router inalámbrico crea pequeñas rodajas de tiempo para cada dispositivo conectado en la red. Cada dispositivo activo reduce el ancho de banda total y hace que la conexión se ralentice: solo ese portátil, ese tablet o ese smartphone puede tener toda la atención del router en cada momento.\n\nQué es la tecnología MIMO\nMIMO es el acrónimo de Multiple-input Multiple-output. En español lo podríamos traducir como Múltiple entrada y múltiple salida. Es una tecnología que ayuda a mejorar las redes inalámbricas, ya que permite una mayor cobertura debido a que emitimos señal inalámbrica simultáneamente con varias antenas que tiene el router o punto de acceso WiFi, gracias al MIMO, conseguiremos algo más de cobertura que si solamente tuviéramos una antena.\n\nOtra característica de la tecnología MIMO, es que es capaz de aprovechar los rebotes de la señal Wi-Fi para aumentar la velocidad inalámbrica, evitando que los rebotes de señal sean perjudiciales para la conexión. Gracias al MIMO, podremos emitir simultáneamente desde varias antenas y la señal recorre diferentes caminos para llegar al destino, esto se consigue a través de un desfase de señal. Podemos decir que la señal, gracias a la tecnología MIMO, no es necesario que nos llegue de forma directa, sino que podría llegarnos también al rebotar en paredes o cualquier otro obstáculo. Así, ese rebote lo podemos usar para potenciar el rendimiento WiFi. Sin esta tecnología, esa señal que rebota se destruye y no se puede aprovechar.\n\nEl wifi 6E es para ampliar las señales electromagnéticas a 6 GHz",
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia: hay 2 correctas",
+  "d": [
+   "rendimiento",
+   "alcance",
+   "penetración de obstáculos"
+  ],
+  "o": [
+   "La tecnología MIMO se aprovecha de un fenómeno de ondas de radio llamado multitrayectoria donde la información transmitida rebota en las paredes, techos y otros objetos, que llegan a la antena de recepción varias veces a través de diferentes ángulos y en diferentes tiempos.\n\nLa tecnología MIMO aprovecha el comportamiento de trayectos múltiples mediante el uso de múltiples e \"inteligentes\" transmisores y receptores con una dimensión \"espacial\", para añadir un aumento espectacular del...\n\n(hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1
+  ],
+  "e": "Necesita varias antenas.\n\nLa penetración de obstáculos no tiene por qué mejorar, porque esto depende de la banda, si usas MIMO con 6 GHz (mayor frecuencia que por ejemplo 2,4 GHz, a mayor frecuencia menor penetración) no vas a tener más penetración\n\nQué es la tecnología MIMO\nMIMO es el acrónimo de Multiple-input Multiple-output. En español lo podríamos traducir como Múltiple entrada y múltiple salida. Es una tecnología que ayuda a mejorar las redes inalámbricas, ya que permite una mayor cobertura debido a que emitimos señal inalámbrica simultáneamente con varias antenas que tiene el router o punto de acceso WiFi, gracias al MIMO, conseguiremos algo más de cobertura que si solamente tuviéramos una antena.\n\nOtra característica de la tecnología MIMO, es que es capaz de aprovechar los rebotes de la señal Wi-Fi para aumentar la velocidad inalámbrica, evitando que los rebotes de señal sean perjudiciales para la conexión. Gracias al MIMO, podremos emitir simultáneamente desde varias antenas y la señal recorre diferentes caminos para llegar al destino, esto se consigue a través de un desfase de señal. Podemos decir que la señal, gracias a la tecnología MIMO, no es necesario que nos llegue de forma directa, sino que podría llegarnos también al rebotar en paredes o cualquier otro obstáculo. Así, ese rebote lo podemos usar para potenciar el rendimiento WiFi. Sin esta tecnología, esa señal que rebota se destruye y no se puede aprovechar.",
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Single User-Multiple Input Multiple Output",
+   "Multiple Unit-Multiple Input Multiple Output",
+   "Multiple User-Multiple Input Multiple Outsorcing",
+   "Multiple User-Multiple Input Multiple Output",
+   "Single Unification-Multiple Input Multiple Output"
+  ],
+  "o": [
+   "SU-MIMO significa...",
+   "MU-MIMO significa..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "SU-MIMO → Wi-Fi 6 y Wi-Fi 6E (hay 2 correctas)",
+   "SU-MIMO → Wi-Fi 7",
+   "MU-MIMO → Wi-Fi 6 y Wi-Fi 6E (hay 2 correctas)",
+   "MU-MIMO → Wi-Fi 7"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "e": "MU-MIMO se duplicará, pasando de los 8 flujos espaciales (en Wi-Fi 6) a los 16 flujos espaciales (en Wi-Fi 7)",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Comunicación paralela entre dispositivos en base a atención/comunicación diferenciada a cada dispositivo y distintas trayectorias paralelas en base a rebotes distintos (las antenas no están en la misma posición, por lo tanto el punto de partida es ligeramente distinto)",
+   "Comunicación paralela entre dispositivos en base a atención/comunicación no diferenciada a cada dispositivo y distintas trayectorias paralelas en base a rebotes distintos (las antenas no están en la misma posición, por lo tanto el punto de partida es ligeramente distinto)",
+   "Comunicación paralela entre dispositivos en base a atención/comunicación diferenciada a cada dispositivo y trayectorias idénticas paralelas en base a rebotes iguales (las antenas no están en la misma posición, por lo tanto el punto de partida es ligeramente distinto)"
+  ],
+  "o": [
+   "MU-MIMO implica..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Paralelo = más ancho de banda",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Realizar una transmisión de flujos de datos simultánea a varios dispositivos (MU = Multi User), mientras que antes debía ser uno a uno, y además aprovechamos tener varias antenas para que los puntos de rebote de las señales no sean iguales y se creen trayectorias espaciales distintas para aumentar el caudal = ancho de banda (MIMO = Multiple Input Multiple Output)",
+   "Realizar una transmisión de flujos de datos simultánea a varios dispositivos (MU = Multi User), mientras que antes debía ser uno a uno, y además aprovechamos tener varias antenas para que los puntos de no rebote de las señales no sean iguales y se creen trayectorias espaciales distintas para aumentar el caudal = ancho de banda (MIMO = Multiple Input Multiple Output)",
+   "Realizar una transmisión de flujos de datos simultánea a varios dispositivos (MU = Multi User), mientras que antes debía ser uno a uno, y además aprovechamos tener varias antenas para que los puntos de rebote de las señales no sean iguales y se creen trayectorias espaciales distintas para disminuir el consumo de corriente = ancho de banda (MIMO = Multiple Input Multiple Output)"
+  ],
+  "o": [
+   "MU-MIMO implica..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Significa que te puedes comunicar con varios dispositivos a la vez",
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Basic Service Set",
+   "Broad Service Set",
+   "Bit Service Stream"
+  ],
+  "o": [
+   "En BSS Coloring, BSS significa..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "El BSS (Basic Service Set) es un término fundamental en las redes Wi-Fi que se refiere a la unidad básica de una red inalámbrica. Aquí tienes una explicación sencilla:\n\n¿Qué es un BSS?\n\nUnidad Básica de Red: Es el conjunto más pequeño de componentes que permite la comunicación inalámbrica.\nPunto de Acceso (AP): En un BSS, hay un punto de acceso (AP) o un dispositivo central que se comunica con los dispositivos conectados.\n\nDispositivos Conectados (Estaciones): Los dispositivos como laptops, smartphones, y tablets que se conectan al AP son conocidos como estaciones (STA).\n\nTipos de BSS\n\nInfraestructura BSS:\n\nPunto de Acceso (AP): Este actúa como el centro de la red.\nEstaciones (STA): Dispositivos que se conectan al AP para comunicarse entre ellos y con otras redes.\nEjemplo: Una red Wi-Fi típica en casa o en una oficina donde todos los dispositivos se conectan a un router Wi-Fi.\n\nIndependent BSS (IBSS):\n\nSin Punto de Acceso (AP): Los dispositivos se comunican directamente entre ellos sin un AP.\nRed Ad-Hoc: Se usa típicamente en configuraciones temporales donde los dispositivos se conectan directamente.\nEjemplo: Cuando conectas dos laptops directamente entre sí para transferir archivos sin usar un router.\n\n¿Por qué es Importante?\n\nOrganización: Ayuda a organizar y gestionar cómo los dispositivos se comunican en una red inalámbrica.\nEficiencia: Mejora la eficiencia de la red al reducir las interferencias y colisiones de datos.\nSeguridad: Facilita la implementación de medidas de seguridad específicas para controlar el acceso y proteger los datos.\n\nEn resumen, el BSS es la estructura básica que permite a los dispositivos comunicarse de manera organizada y eficiente en una red Wi-Fi, ya sea a través de un punto de acceso centralizado o mediante una conexión directa entre dispositivos.\n\nUn BSS no es igual a una red wifi, una red wifi puede tener uno o más BSS.\n\nNo exactamente. Aunque el BSS (Basic Service Set) es un componente crucial dentro de una red Wi-Fi, no es equivalente a una red Wi-Fi en su totalidad. Aquí está la diferencia:\nBSS (Basic Service Set)\n\nComponente de la Red Wi-Fi: El BSS es una unidad básica de una red Wi-Fi, pero no toda la red.\n\nPunto de Acceso y Estaciones: En un BSS, hay un punto de acceso (AP) y las estaciones (STA) que se conectan a este AP.\n\nDos Tipos de BSS:\n\nInfraestructura BSS: Incluye un AP que se conecta a otras redes y dispositivos.\n\nIndependent BSS (IBSS): No tiene AP y las estaciones se conectan entre sí directamente (red Ad-Hoc).\n\nRed Wi-Fi\n\nConjunto de BSSs: Una red Wi-Fi completa puede estar formada por uno o varios BSSs.\n\nComponentes Adicionales: Incluye otros elementos como múltiples puntos de acceso, routers, switches, y la infraestructura de red que conecta estos dispositivos.\n\nCobertura Amplia: Una red Wi-Fi puede cubrir desde un pequeño espacio (como una habitación) hasta áreas muy grandes (como un campus universitario o una ciudad), dependiendo de la cantidad de puntos de acceso y su configuración.\n\nRelación Entre BSS y Red Wi-Fi\n\nParte de la Red: Un BSS es una parte esencial de una red Wi-Fi. Sin embargo, una red Wi-Fi completa abarca más que solo un BSS, incluyendo la gestión de múltiples BSSs, roaming entre ellos, y la integración con redes cableadas.\n\nEscalabilidad: Mientras que un solo BSS puede cubrir un área limitada, una red Wi-Fi puede estar compuesta por muchos BSSs trabajando juntos para proporcionar cobertura continua y una experiencia de usuario unificada.\n\nEjemplo\n\nHogar: En una casa con un solo router Wi-Fi, el BSS creado por el router y los dispositivos conectados a él forman la red Wi-Fi de esa casa.\n\nEmpresa: En una oficina con múltiples puntos de acceso, cada AP crea su propio BSS, y todos estos BSSs juntos forman la red Wi-Fi de la oficina.\n\nEn resumen, el BSS es un componente clave de una red Wi-Fi, pero no es equivalente a la red Wi-Fi completa. Una red Wi-Fi puede estar formada por múltiples BSSs y otros componentes de infraestructura que trabajan juntos para proporcionar conectividad inalámbrica a una gran área o a múltiples áreas interconectadas.\n\nEl nombre de la red Wi-Fi es conocido como SSID (Service Set Identifier), y una red con un solo SSID puede tener varios BSSID (Basic Service Set Identifier). Aquí te explico la diferencia:\nSSID (Service Set Identifier)\n\nNombre de la Red Wi-Fi: El SSID es el nombre visible que identifica una red Wi-Fi. Es el nombre que ves cuando buscas redes inalámbricas disponibles en tu dispositivo.\n\nUnificador de Red: Todos los puntos de acceso (AP) que forman parte de la misma red Wi-Fi comparten el mismo SSID para que los dispositivos puedan conectarse a cualquiera de ellos sin problemas.\n\nBSSID (Basic Service Set Identifier)\n\nIdentificador Único del BSS: El BSSID es una dirección MAC (Media Access Control) única asignada a cada punto de acceso en un BSS. Sirve para identificar de manera específica a cada BSS dentro de una red.\n\nRelacionamiento con SSID: Mientras que el SSID es común para todos los APs dentro de la misma red Wi-Fi, el BSSID es único para cada AP. Así, una red Wi-Fi con un solo SSID puede tener múltiples BSSIDs, uno por cada punto de acceso.\n\nEjemplo Práctico\n\nRed Wi-Fi en una Empresa: Supongamos que una empresa tiene una red Wi-Fi con el SSID \"EmpresaWiFi\".\n\nMúltiples Puntos de Acceso: Esta red puede tener varios puntos de acceso (AP) distribuidos por diferentes áreas de la empresa para asegurar una cobertura completa.\n\nBSSIDs Únicos: Cada uno de estos AP tendrá su propio BSSID único, pero todos transmitirán el mismo SSID \"EmpresaWiFi\". Esto permite que los dispositivos de los empleados se conecten al AP más cercano sin necesidad de cambiar manualmente de red.\n\nBeneficios\n\nRoaming: Permite que los dispositivos se desplacen dentro del área de cobertura de la red sin perder la conexión, ya que pueden cambiar automáticamente entre APs con el mismo SSID pero diferentes BSSIDs.\n\nGestión de Red: Ayuda a los administradores de red a gestionar y optimizar la red Wi-Fi, asegurando que los dispositivos se conecten al mejor AP disponible.\n\nEn resumen, el SSID es el nombre común de la red Wi-Fi que todos los APs transmiten, mientras que cada AP tiene un BSSID único que lo identifica dentro de esa red. Esta estructura permite una red Wi-Fi robusta y escalable con múltiples puntos de acceso que proporcionan una cobertura amplia y continua.\n\nUna misma red Wi-Fi puede tener diferentes BSSs operando en distintas bandas de frecuencia, como 2,4 GHz y 5 GHz, bajo el mismo SSID. Aquí te explico cómo funciona:\nRedes Wi-Fi con Múltiples Bandas\n\nSSID Único: La red puede tener un único SSID, por ejemplo, \"MiRedWiFi\".\n\nBandas de Frecuencia:\n\n2,4 GHz: Una banda que ofrece mayor alcance pero menor velocidad y más susceptibilidad a interferencias.\n\n5 GHz: Una banda que ofrece mayor velocidad y menos interferencias, pero con menor alcance.\n\nBSSs en Diferentes Bandas\n\nBSS en 2,4 GHz: Un conjunto de puntos de acceso (AP) operando en la banda de 2,4 GHz, cada uno con su propio BSSID.\n\nBSS en 5 GHz: Otro conjunto de APs operando en la banda de 5 GHz, también con sus propios BSSIDs.\n\nEjemplo Práctico\n\nConfiguración de Red\n\nSSID: \"MiRedWiFi\"\n\nAP1 (2,4 GHz):\nBSSID: 00:11:22:33:44:55\nFrecuencia: 2,4 GHz\n\nAP2 (5 GHz):\nBSSID: 66:77:88:99:AA:BB\nFrecuencia: 5 GHz\n\nFuncionamiento\n\nDispositivos Conectados: Un dispositivo que se conecta a \"MiRedWiFi\" puede hacerlo en cualquiera de las dos bandas, dependiendo de su compatibilidad y la disponibilidad de señal.\n\nSelección Automática: Muchos dispositivos modernos pueden seleccionar automáticamente la mejor banda (2,4 GHz o 5 GHz) basándose en factores como la intensidad de la señal y la congestión de la red.\n\nRoaming: Si un dispositivo se desplaza dentro del área de cobertura, puede cambiar de un AP en 2,4 GHz a uno en 5 GHz (o viceversa) mientras mantiene la conexión al mismo SSID.\n\nBeneficios\n\nFlexibilidad: Permite a los dispositivos elegir la banda que mejor se adapte a sus necesidades de velocidad y alcance.\n\nOptimización de Recursos: Ayuda a distribuir la carga de red y minimizar las interferencias.\n\nMejor Experiencia de Usuario: Proporciona una conexión más estable y rápida al permitir el uso de ambas bandas de frecuencia.\n\nEn resumen, una red Wi-Fi con un solo SSID puede tener múltiples BSSs en diferentes bandas de frecuencia (2,4 GHz y 5 GHz), cada uno con su propio BSSID, proporcionando una cobertura más eficiente y optimizada para diferentes tipos de dispositivos y necesidades de uso.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "El problema de interferencias ocurre cuando múltiples redes vecinas utilizan el mismo canal, así como también entre los BSS de la misma red. En la práctica, esto genera menos interferencias comparado con Wi-Fi 5 y versiones anteriores que no utilizan BSS Coloring. Con BSS Coloring, cada punto de acceso, tanto en redes vecinas como en la misma red Wi-Fi, recibe un código de color distinto, permitiendo identificar cada BSS de manera única y reduciendo la interferencia entre ellos",
+   "El problema de interferencias ocurre cuando múltiples redes vecinas utilizan el mismo canal, así como también entre los BSS de la misma red. En la práctica, esto genera menos interferencias comparado con Wi-Fi 5 y versiones anteriores que no utilizan BSS Coloring. Con BSS Coloring, cada punto de acceso, tanto en redes vecinas como en la misma red Wi-Fi, recibe un código de color distinto, permitiendo identificar cada BSS de manera única y aumentando la interferencia entre ellos",
+   "Se usa en wifi 5",
+   "Se usa en wifi 6 y wifi 6E",
+   "Se usa en wifi 7"
+  ],
+  "o": [
+   "BSS Coloring se usa... (hay 3 correctas)"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   0,
+   0
+  ],
+  "e": "BSS Coloring empieza con wifi 6, no ponemos que se usa en wifi 8 porque está todavía en fase de borrador",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BSS Coloring es una técnica introducida en Wi-Fi 6 (802.11ax) que etiqueta flujos de tráfico con un \"color\" (un valor numérico binario que representa el ancho de banda de un canal). Su propósito es diferenciar entre Basic Service Sets (BSS) [puntos de acceso distintos] que operan en el mismo canal y están en proximidad cercana. Esta técnica permite una coexistencia más eficiente al reducir la interferencia entre BSS superpuestos y mejorar el rendimiento general de la red. Si se detecta otro BSS con el mismo \"color\", el sistema cambia de canal y, por lo tanto, cambia de color, minimizando la interferencia",
+   "BSS Coloring es una técnica introducida en Wi-Fi 6 (802.11ax) que etiqueta flujos de tráfico con un \"color\" (un valor numérico binario que representa el ancho de banda de un canal). Su propósito es diferenciar entre Basic Service Sets (BSS) [puntos de acceso distintos] que operan en el mismo canal y están en proximidad cercana. Esta técnica no permite una coexistencia más eficiente al reducir la interferencia entre BSS superpuestos y mejorar el rendimiento general de la red. Si se detecta otro BSS con el mismo \"color\", el sistema cambia de canal y, por lo tanto, cambia de color, minimizando la interferencia.",
+   "BSS (Basic Service Set) es el término técnico para describir un punto de acceso que posiblemente está operando en una misma red inalámbrica (en una misma wifi) que otros puntos de acceso",
+   "BSS (Basic Service Set) es lo mismo que SSID"
+  ],
+  "o": [
+   "BSS Coloring",
+   "BSS"
+  ],
+  "m": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "e": "También cambia el color para no chocar con la wifi del vecino, no solo entre tus puntos de acceso (BSS).",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es la unidad fundamental en una red WLAN (Wireless Local Area Network). Se refiere a un grupo compuesto por un punto de acceso inalámbrico (AP) y todos los dispositivos cliente (como computadores y smartphones) asociados a ese AP. En términos simples, un BSS representa una porción de una red Wi-Fi individual controlada por un punto de acceso. La identidad de un BSS se indica a menudo mediante un identificador único llamado BSSID (Basic Service Set Identifier), que es la dirección MAC del punto de acceso",
+   "Es la unidad fundamental en una red WLAN (Wireless Local Area Network). Se refiere a un grupo compuesto por un punto de acceso inalámbrico (AP) y todos los dispositivos cliente (como computadores y smartphones) asociados a ese AP. En términos simples, un BSS representa siempre la totalidad de una red Wi-Fi individual controlada siempre por un punto de acceso. La identidad de un BSS se indica a menudo mediante un identificador único llamado BSSID (Basic Service Set Identifier), que es la dirección MAC del punto de acceso"
+  ],
+  "o": [
+   "BSS"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SSID",
+   "BSSID",
+   "ESS",
+   "ESSID"
+  ],
+  "o": [
+   "El nombre de la red que ve el usuario",
+   "El identificador de cada celda / de cada tarjeta de red wifi de cada punto de acceso = access point = AP concreto, normalmente una MAC",
+   "El conjunto de varios BSS unidos para dar una sola red lógica",
+   "En la práctica, suele usarse como “el nombre de esa red extendida”, o sea, el mismo texto que el SSID"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La banda de 5 GHz tiene su frecuencia mucho menos congestionada que la banda de 2,4 GHz porque el número de redes que emiten en 5 GHz es más reducido y por ello hay menos interferencias, además la banda ISM (industrial, scientific and medical) que emite en 2,4 GHz, y también los microondas, los juguetes de radiocontrol provocan interferencias a la banda de 2,4 GHz. Además puedes enviar datos en varios canales simultáneos con un ancho de banda y una velocidad mucho mayor (retardo mucho menor) en 5 GHz (5 GHz posee más ancho de banda que 2,4 GHz pero a cambio tiene menos alcance y no traspasa bien las paredes ni los obstáculos = tiene más reflexión)",
+   "La banda de 2,4 GHz tiene su frecuencia mucho menos congestionada que la banda de 5 GHz porque el número de redes que emiten en 2,4 GHz es más reducido y por ello hay menos interferencias, además la banda ISM (industrial, scientific and medical) que emite en 5 GHz, y también los microondas, los juguetes de radiocontrol provocan interferencias a la banda de 5 GHz. Además puedes enviar datos en varios canales simultáneos con un ancho de banda y una velocidad mucho mayor (retardo mucho menor) en 2,4 GHz (2,4 GHz posee más ancho de banda que 5 GHz pero a cambio tiene menos alcance y no traspasa bien las paredes ni los obstáculos = tiene más reflexión)"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No es compatible con routers (que incluyan punto de acceso) y todo tipo de dispositivos con alguna función wifi que sean más antiguos (si tienes un dispositivo que va a 2,4 GHz no te vale para nada, pero los puntos de acceso suelen ser duales, emiten una WLAN a 2,4 GHz y otra a 5 GHz)",
+   "No es compatible con routers (que incluyan punto de acceso) y todo tipo de dispositivos con alguna función wifi que sean más nuevos (si tienes un dispositivo que va a 2,4 GHz no te vale para nada, pero los puntos de acceso suelen ser duales, emiten una WLAN a 2,4 GHz y otra a 5 GHz)"
+  ],
+  "o": [
+   "Otro problema de la banda de 5 GHz es que..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "Además, tiene menos penetración de obstáculos que la banda de 2,4 GHz",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia: ",
+  "d": [
+   "802.11ad",
+   "WiGig",
+   "WiFi 5",
+   "802.11ay"
+  ],
+  "o": [
+   "Es un tipo de WiFi que, en vez de usar de forma predeterminada las bandas inalámbricas tradicionales de 2,4 y 5 GHz, usa ondas extremadamente pequeñas (alta frecuencia) del espectro de radio, funcionando a unos 60 GHz (si bien se puede forzar a utilizar tribanda: 2,4, 5 y 60 GHz). Permite la transferencia de datos increíblemente rápida de hasta 7 Gbps. Sin embargo, como trabaja con un rango de frecuencia de microondas, tiene la significante desventaja de no poder traspasar ventanas y tiene un rango de solo 1 a 10 metros. Es increíblemente rápido, pero está diseñado para cubrir solo una habitación sin paredes u obstáculos de por medio\n\n()"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "e": "802.11ad, más antiguo; 802.11ay, más moderno",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia: ",
+  "d": [
+   "WiGig hasta 7 Gbps",
+   "WiGig de más de 20 Gbps y hasta alrededor de 40 Gbps"
+  ],
+  "o": [
+   "802.11ad",
+   "802.11ay"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "WiFi 4",
+   "Wifi 5",
+   "WiFi 6",
+   "WiGig",
+   "WiFi 6E",
+   "WiFi 7"
+  ],
+  "o": [
+   "2,4 GHz (y opcional 5 GHz, solo se implementaban los 5 GHz si el fabricante lo consideraba conveniente)",
+   "Exclusivamente 5 GHz (pero se han encontrado dispositivos compatibles con 2,4 GHz)",
+   "2,4 GHz y 5 GHz (aquí los 5 GHz se implementan en todos los puntos de acceso de este estándar, después de la controversia con wifi 5)",
+   "60 GHz (pero también se puede configurar para 2,4 y 5 GHz [tribanda])",
+   "bandas de 2,4 GHz, 5 GHz y 6 GHz (tribanda) (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   4
+  ],
+  "e": "La principal ventaja de Wi-Fi 6E no es un aumento drástico en la velocidad teórica, sino la expansión en la capacidad del espectro disponible, permitiendo más canales y reduciendo la interferencia, lo que puede mejorar significativamente el rendimiento en entornos con alta densidad de dispositivos\n\nSiempre hablamos de velocidad máxima teórica, en condiciones de laboratorio ideales, porque la velocidad práctica no se puede saber a priori, depende del entorno donde esté funcionando la wifi",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "WiFi 4",
+   "Wifi 5",
+   "WiFi 6",
+   "WiGig",
+   "WiFi 7",
+   "WiFi 6E"
+  ],
+  "o": [
+   "600 Mbps",
+   "1.3 Gbps (ola 1) o 3,5 Gbps (ola 2)",
+   "9,6 Gbps (hay 2 correctas)",
+   "46 Gbps",
+   "802.11ad: 7 Gbps\n\n802.11ay: más de 20 Gbps y hasta 40 Gbps",
+   "800 Mbps",
+   "120 Mbps",
+   "120 Gbps"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   4,
+   3,
+   2
+  ],
+  "e": "La principal ventaja de Wi-Fi 6E no es un aumento drástico en la velocidad teórica, sino la expansión en la capacidad del espectro disponible, permitiendo más canales y reduciendo la interferencia, lo que puede mejorar significativamente el rendimiento en entornos con alta densidad de dispositivos\n\nSiempre hablamos de velocidad máxima teórica, en condiciones de laboratorio ideales, porque la velocidad práctica no se puede saber a priori, depende del entorno donde esté funcionando la wifi",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Es una secuencia de un máximo de 32 octetos incluida en todos los paquetes de una red inalámbrica para identificarlos como parte de esa red. El código consiste en un máximo de 32 caracteres, que la mayoría de las veces son alfanuméricos (aunque el estándar no lo especifica, así que puede consistir en cualquier carácter). Todos los dispositivos inalámbricos que intentan comunicarse entre sí deben compartir la misma secuencia de esta entidad",
+   "Identifica diferentes redes inalámbricas, cada red inalámbrica tiene su \"nombre\". Se puede especificar manualmente y se denomina comúnmente nombre de Wi-Fi o nombre de la red wifi (se usa este nombre cuando solo hay un punto de acceso, solo hay un BSS)",
+   "Es un grupo de terminales que trabajan en la misma área de servicio básico conectados a un solo punto de acceso (es el punto de acceso + los que se conectan al punto de acceso (los terminales)); son cada uno de los puntos de acceso (y sus terminales wifi conectados) de un ESS",
+   "Varios BSS (varios puntos de acceso) integrando una estructura multipunto de acceso básica o multipunto de acceso en malla",
+   "Se utiliza para identificar un BSS en un ESS. Cada BSS tiene su propio identificador de este tipo. Esta entidad la deciden los fabricantes y generalmente está relacionado con la dirección MAC del dispositivo (punto de acceso en su caso). Esta entidad no se puede modificar manualmente",
+   "Es una secuencia de un máximo de 40 octetos incluida en todos los paquetes de una red inalámbrica para identificarlos como parte de esa red. El código consiste en un máximo de 40 caracteres, que la mayoría de las veces son alfanuméricos (aunque el estándar no lo especifica, así que puede consistir en cualquier carácter). Todos los dispositivos inalámbricos que intentan comunicarse entre sí deben compartir la misma secuencia de esta entidad",
+   "Es el identificador del conjunto extendido de servicios (hay varios puntos de acceso y cada uno tiene un BSS); suele coincidir con el SSID (nombre de la wifi)"
+  ],
+  "o": [
+   "SSID (hay 2 correctas)",
+   "BSS",
+   "ESS",
+   "BSSID",
+   "ESSID"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   -1,
+   4
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "No Tienes un punto de acceso central: es una red ad hoc, sin punto de acceso; las estaciones (PC, móviles, televisores) se conectan entre ellas por wifi",
+   "Tienes un punto de acceso central (o más)"
+  ],
+  "o": [
+   "Red wifi independiente",
+   "Red wifi de infraestructura"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Red wifi ad hoc (wifi independiente)",
+   "Red wifi maestra",
+   "Red wifi de infraestructura"
+  ],
+  "o": [
+   "Una red wifi sin punto de acceso, donde cada terminal se comunica con los otros se llama...",
+   "Una red wifi con punto de acceso, donde cada terminal se comunica con los otros a través del punto de acceso se llama..."
+  ],
+  "m": [
+   0,
+   -1,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Broadcast/Difusión BSSID. Un broadcast de este tipo solo puede ser utilizado durante las peticiones de comprobación (sondeo) de todos los BSS del ESS (es decir, se mandan mensajes a todos los puntos de acceso por motivos de chequeo y comprobación: ¿todo bien por ahí? Sí; ¿y por ahí? Sí)",
+   "Colisión BSSID. Se producen colisiones en los BSSID para aumentar el ancho de banda"
+  ],
+  "o": [
+   "Un BSSID con todos los valores a 1 (binario) o sea:\n\nFF:FF:FF:FF:FF:FF\n\nque en binario (si se pudiese representar así) sería:\n11111111:11111111:11111111:11111111:11111111:11111111\n\n[un BSSID que es todo unos binarios] es utilizado para indicar un..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "«Se producen colisiones en los BSSID para aumentar el ancho de banda» es falso: las colisiones nunca aumentan el ancho de banda.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-033"
+ },
+ {
+  "n": 34,
+  "t": "r",
+  "q": "Asocia:\n(Indica si cada pareja es correcta)",
+  "d": [
+   "2,4 GHz → wifi 7 (hay 3 correctas)",
+   "2,4 GHz → wifi 6E (hay 3 correctas)",
+   "2,4 GHz → wifi 6 (hay 2 correctas)",
+   "2,4 GHz → wifi 5",
+   "2,4 GHz → wifi 4 (hay 2 correctas)",
+   "5 GHz → wifi 7 (hay 3 correctas)",
+   "5 GHz → wifi 6E (hay 3 correctas)",
+   "5 GHz → wifi 6 (hay 2 correctas)",
+   "5 GHz → wifi 5",
+   "5 GHz → wifi 4 (hay 2 correctas)",
+   "6 GHz → wifi 7 (hay 3 correctas)",
+   "6 GHz → wifi 6E (hay 3 correctas)",
+   "6 GHz → wifi 6 (hay 2 correctas)",
+   "6 GHz → wifi 5",
+   "6 GHz → wifi 4 (hay 2 correctas)"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "e": "En wifi 5 intentan eliminar la banda de los 2,4 GHz\n\nComo la banda de 2,4 GHz la usaban muy pocos dispositivos wifi 5, no la hemos puesto",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-034"
+ },
+ {
+  "n": 35,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "MU-MIMO empieza en wifi 5 y se mejora posteriormente",
+   "MU-MIMO empieza en wifi 7",
+   "MU-MIMO empieza en wifi 6 y se mejora en wifi 7 (se dobla la capacidad por dos)"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "En wifi 5 tenía 4 flujos, en wifi 6 tiene 8 flujos, y en wifi 7 tiene 16 flujos",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-035"
+ },
+ {
+  "n": 36,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Orthogonal Frequency Division Multiple Access",
+   "Quadrature Amplitude Modulation",
+   "Oscillating Frequency Data Modulation Access",
+   "Orthogonal Frequency Domain Management Algorithm",
+   "Quantum Amplitude Measurement",
+   "Quadratic Amplitude Monitoring"
+  ],
+  "o": [
+   "OFDMA",
+   "QAM"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-036"
+ },
+ {
+  "n": 37,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Service Set",
+   "Service Set Identifier (es el identificador de la wifi, el nombre de la red wifi)",
+   "Sandbox Set",
+   "Service Set Identifier (es el identificador del switch cableado, un código para el switch)"
+  ],
+  "o": [
+   "SS",
+   "SSID"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-037"
+ },
+ {
+  "n": 38,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Extended Service Set",
+   "Extended Service Set Identifier (es el identificador del montaje de varios puntos de acceso, varios BSS, suele coincidir con el nombre de la red wifi)",
+   "Extended Sandbox Set",
+   "Extended Service Set Identifier (es el identificador del switch cableado, un código para el switch)"
+  ],
+  "o": [
+   "ESS",
+   "ESSID"
+  ],
+  "m": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-038"
+ },
+ {
+  "n": 39,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ESS (Extended Service Set)",
+   "BSS (Basic Service Set)"
+  ],
+  "o": [
+   "Todos los APs (cuando hay más de uno) (Wireless Access Points) o nodos de la red wifi (más los otros dispositivos conectados a ellos), todo esto en conjunto ¿cómo se llama?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-039"
+ },
+ {
+  "n": 40,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SS",
+   "ESS básico (red con varios puntos de acceso sin inteligencia)",
+   "ESS en malla"
+  ],
+  "o": [
+   "Los APs (cuando son nodos de malla) están interconectados de forma inalámbrica, creando una red con múltiples rutas de comunicación, esto se llama..."
+  ],
+  "m": [
+   -1,
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-040"
+ },
+ {
+  "n": 41,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Múltiples APs: Varios APs interconectados a través de una red distribuida (por ejemplo, switches cableados y las propias señales wifi)",
+   "Cobertura Ampliada: Proporciona una cobertura más amplia y redundancia",
+   "Roaming (itinerancia): Permite el roaming avanzado entre APs, lo que es útil para grandes áreas y edificios con múltiples APs (roaming es que si te mueves por el edificio te suelte un AP y te coja otro)",
+   "Tiene inteligencia dinámica, puede crear rutas alternativas, los puntos de acceso se sincronizan y se comunican por wifi",
+   "Un solo AP",
+   "Cobertura limitada",
+   "No hay roaming (itinerancia)",
+   "No tiene inteligencia dinámica"
+  ],
+  "o": [
+   "Características de una ESS malla (hay 4 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-041"
+ },
+ {
+  "n": 42,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cobertura Limitada: La cobertura está limitada al alcance del único AP",
+   "Sin Redundancia: Si el AP falla, toda la red inalámbrica deja de funcionar",
+   "Escalabilidad: No es ideal para áreas grandes o en crecimiento, donde se necesitarían múltiples APs para una cobertura adecuada",
+   "Sin inteligencia dinámica, no se pueden comunicar varios AP porque solo hay uno",
+   "Tiene roaming",
+   "Tiene inteligencia dinámica"
+  ],
+  "o": [
+   "BSS (es un solo punto de acceso, o una sola radio (emisor radio), no está en malla porque solo hay uno, es un solo punto de acceso) (hay 4 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-042"
+ },
+ {
+  "n": 43,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Esa red wireless es una wifi monoBSS",
+   "Esa red wireless es una wifi multiBSS"
+  ],
+  "o": [
+   "En un BSS (una wifi con solo un punto de acceso)..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "MonoBSS = un solo BSS",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-043"
+ },
+ {
+  "n": 44,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BSS",
+   "ESS básico",
+   "ESS malla"
+  ],
+  "o": [
+   "Un solo AP (Access Point): La red consiste en un único AP que maneja todas las conexiones de los dispositivos\n\nCobertura limitada: La cobertura de la red está limitada al área que puede cubrir ese único AP. Si el AP tiene un alcance limitado, la cobertura también será limitada\n\nSin redundancia: No hay redundancia en la red. Si el AP falla, todos los dispositivos conectados a él perderán la conectividad"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-044"
+ },
+ {
+  "n": 45,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BSS",
+   "ESS básico",
+   "ESS malla"
+  ],
+  "o": [
+   "Simplicidad: Fácil de configurar y administrar\n\nCoste: Menor coste inicial, ya que solo necesitas un AP\n\nAdecuado para áreas pequeñas: Ideal para hogares o pequeñas oficinas donde un solo AP puede proporcionar suficiente cobertura"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-045"
+ },
+ {
+  "n": 46,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "BSS",
+   "ESS básico",
+   "ESS malla"
+  ],
+  "o": [
+   "Múltiples APs: Varios APs conectados a través de una red distribuida (por ejemplo, switches)\n\nCobertura Ampliada: Proporciona una cobertura más amplia y redundancia\n\nRoaming: Permite el roaming básico entre APs, lo que es útil para grandes áreas y edificios con múltiples APs\n\nNo tiene inteligencia dinámica, ni rutas alternativas, ni los puntos de acceso se sincronizan ni se comunican por wifi"
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-046"
+ },
+ {
+  "n": 47,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "SS",
+   "ESS básico",
+   "ESS malla"
+  ],
+  "o": [
+   "Múltiples APs Interconectados Inalámbricamente: Los APs se conectan de forma inalámbrica, creando una red de rutas múltiples\n\nAutorreparación y Redundancia: La red puede ajustarse dinámicamente para cubrir fallos de APs y optimizar rutas\n\nFlexibilidad y Expansión: Fácil de expandir y ajustar según sea necesario"
+  ],
+  "m": [
+   -1,
+   -1,
+   0
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-047"
+ },
+ {
+  "n": 48,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "Funcionalmente, el SSID (Service Set Identifier) [nombre de la wifi en general] y el ESSID (Extended Service Set Identifier) [identificador del conjunto de AP's trabajando juntos] se nombran con la misma cadena de texto (es decir el nombre de la wifi es también la cadena identificador del conjunto extendido de servicios (ESS))",
+   "Funcionalmente, el SSID (Service Set Identifier) [nombre de la wifi en general] y el ESSID (Extended Service Set Identifier) [identificador del conjunto de AP's trabajando juntos] se nombran con la misma cadena de texto (es decir el nombre de la wifi no es también la cadena identificador del conjunto extendido de servicios (ESS))"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-048"
+ },
+ {
+  "n": 49,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "La dirección MAC física del punto de acceso (AP)",
+   "La IP del router doméstico"
+  ],
+  "o": [
+   "El BSSID (Basic Service Set Identifier) es generalmente..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "e": "La IP del router doméstico no tiene nada que ver con el BSSID.",
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-049"
+ },
+ {
+  "n": 50,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Están en la banda de los 60 GHz",
+   "Fueron superados tecnológicamente por wifi 7 que usa frecuencias más bajas y aún así consigue un ancho de banda más alto que el mejor WiGig (802.11ay)",
+   "Están en la banda de los 20 GHz",
+   "Fueron superados tecnológicamente por wifi 4 que usa frecuencias más bajas y aún así consigue un ancho de banda más alto que el mejor WiGig (802.11ay)"
+  ],
+  "o": [
+   "WiGig 802.11ad y WiGig 802.11ay (hay 2 correctas)"
+  ],
+  "m": [
+   0,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-050"
+ },
+ {
+  "n": 51,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "La principal ventaja de Wi-Fi 6E no es un aumento drástico en la velocidad teórica (se mantiene en 9,6 Gbps igual que Wi-Fi 6), sino la expansión en la capacidad del espectro electromagnético disponible, permitiendo más canales (porque añade la banda de los 6 GHz) y reduciendo la interferencia, lo que puede mejorar significativamente el rendimiento en entornos con alta densidad de dispositivos",
+   "La principal ventaja de Wi-Fi 6E es un aumento drástico en la velocidad teórica (aumenta hasta los 1.000 Gbps (1 Tbps) igual que Wi-Fi 6), y no expande la capacidad del espectro electromagnético disponible, ni permite más canales (porque añade la banda de los 6 GHz) ni reduce la interferencia"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-051"
+ },
+ {
+  "n": 52,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Handover",
+   "Handoff"
+  ],
+  "o": [
+   "Proceso por el que una comunicación activa (una llamada de móvil, sesión wifi o sesión de datos móviles) pasa de una célula, antena o canal a otro/a sin interrumpirse [término en inglés del Reino Unido]",
+   "Proceso por el que una comunicación activa (una llamada de móvil, sesión wifi o sesión de datos móviles) pasa de una célula, antena o canal a otro/a sin interrumpirse [término en inglés de Estados Unidos de América]"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-052"
+ },
+ {
+  "n": 53,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Roaming es pasar a otra red u otro operador u otra infraestructura distinta, por ejemplo te vas al extranjero y cambias de Movistar a un operador francés; handover/handoff es cambiar de célula/AP (Access Point)/canal durante la comunicación en el mismo operador o red wifi",
+   "De forma coloquial roaming frente a handover/handoff es todo lo mismo y se usan como sinónimos",
+   "Handover/Handoff es pasar a otra red u otro operador u otra infraestructura distinta, por ejemplo te vas al extranjero y cambias de Movistar a un operador francés; roaming es cambiar de célula/AP (Access Point)/canal durante la comunicación en el mismo operador o red wifi"
+  ],
+  "o": [
+   "Diferencia de forma estricta entre roaming y handover/handoff",
+   "Cómo se suele decir de forma coloquial"
+  ],
+  "m": [
+   0,
+   1,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-053"
+ },
+ {
+  "n": 54,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "fibre",
+   "fiber"
+  ],
+  "o": [
+   "¿Cómo se dice fibra (por ejemplo fibra óptica) en inglés del Reino Unido?",
+   "¿Cómo se dice fibra (por ejemplo fibra óptica) en inglés de Estados Unidos de América?"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-054"
+ },
+ {
+  "n": 55,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Reasignación de canal (Reasignación de canal radio)",
+   "Reasignación de ethernet (Reasignación de canal ethernet)"
+  ],
+  "o": [
+   "A veces, cuando se produce handover/handoff, no solo cambia la antena o célula, sino también el canal, frecuencia y recursos de radiofrecuencia en general, esto se llama..."
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "test wifi específico"
+  ],
+  "id": "wifi-especifico-055"
+ }
+]

@@ -1,0 +1,274 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Windows + i",
+   "Windows + c",
+   "Windows + e",
+   "Windows + r"
+  ],
+  "o": [
+   "¿Con qué atajo de teclado se abre la configuración de Windows?",
+   "¿Con qué atajo de teclado se abre el asistente de Windows (antes Cortana)?",
+   "¿Con qué atajo de teclado se abre el explorador de Windows (antes llamado administrador de archivos)?",
+   "¿Con qué atajo de teclado se abre el cuadro de diálogo ejecutar en Windows?"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ncpa.cpl",
+   "ncpg.cpl",
+   "ncph.cpl",
+   "netcpa.cpl"
+  ],
+  "o": [
+   "¿Cómo abrimos el cuadro de diálogo \"conexiones de red\"?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "NCPA: Network Connections PAnel\n\nCPL = Control PaneL",
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "ncpa.cpl",
+   "powercfg.cpl",
+   "intl.cpl",
+   "mmsys.cpl",
+   "sysdm.cpl",
+   "wscui.cpl"
+  ],
+  "o": [
+   "¿Cómo abrimos el cuadro de diálogo \"conexiones de red\"?",
+   "¿Cómo abrimos el cuadro de diálogo \"opciones de energía\"?",
+   "¿Cómo abrimos el cuadro de diálogo \"región\"?",
+   "¿Cómo abrimos el cuadro de diálogo \"sonido\"? (no confundir con el mezclador de sonido)",
+   "¿Cómo abrimos el cuadro de diálogo \"propiedades del sistema\"?",
+   "¿Cómo abrimos el cuadro de diálogo \"seguridad y mantenimiento de Windows (centro de seguridad de Windows)\"?"
+  ],
+  "m": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "e": "NCPA: Network Connections PAnel\n\nCPL = Control PaneL\n\npowercfg = power configuration\n\nintl = international\n\nmmsys = multimedia system\n\nsysdm sys es de system y dm podría ser \"dialog manager\"\n\nwscui.cpl Windows security center user interface",
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-003"
+ },
+ {
+  "n": 4,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"conexiones de red\"?",
+  "a": [
+   "ncpa.cpl"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-004"
+ },
+ {
+  "n": 5,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"opciones de energía\"?",
+  "a": [
+   "powercfg.cpl"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-005"
+ },
+ {
+  "n": 6,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"región\"?",
+  "a": [
+   "intl.cpl"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-006"
+ },
+ {
+  "n": 7,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"sonido\"? (no confundir con el mezclador de sonido)",
+  "a": [
+   "mmsys.cpl"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"propiedades del sistema\"?",
+  "a": [
+   "sysdm.cpl"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-008"
+ },
+ {
+  "n": 9,
+  "t": "w",
+  "q": "¿Cómo abrimos el cuadro de diálogo \"seguridad y mantenimiento de Windows (centro de seguridad de Windows)\"?",
+  "a": [
+   "wscui.cpl"
+  ],
+  "e": "wscui = Windows security center user interface",
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-009"
+ },
+ {
+  "n": 10,
+  "t": "w",
+  "q": "¿Cómo se llama eso?",
+  "a": [
+   "uac",
+   "user account control",
+   "cuadro de diálogo uac"
+  ],
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-010"
+ },
+ {
+  "n": 11,
+  "t": "w",
+  "q": "¿Qué significa UAC? (en inglés)",
+  "a": [
+   "user account control"
+  ],
+  "e": "El Control de Cuentas de Usuario (UAC) es una función de seguridad en sistemas operativos Windows que ayuda a prevenir cambios no autorizados en el sistema operativo. Estos cambios pueden ser iniciados por aplicaciones, usuarios, virus o cualquier otro software malicioso. El UAC puede ayudar a limitar los efectos de un software malicioso al requerir que el usuario proporcione credenciales administrativas antes de ejecutar cambios que puedan afectar la operación del sistema o la configuración de otros usuarios.\n\nCuando se intenta realizar una acción que cambia una configuración significativa del sistema, UAC muestra un diálogo de confirmación para que el usuario apruebe o deniegue la solicitud. Esto actúa como una capa de seguridad adicional, asegurando que el usuario esté consciente de los cambios que están a punto de realizarse y que solo los usuarios con privilegios adecuados puedan realizar estos cambios.\n\nFuncionamiento del UAC:\n\nPrevención de cambios automáticos: UAC solicita aprobación para cualquier cambio que necesite acceso administrativo, lo cual es importante para prevenir que los programas realicen cambios sin conocimiento del usuario.\n\nSeparación de privilegios: Aunque un usuario pueda tener privilegios de administrador, UAC solicita confirmación antes de ejecutar acciones que utilicen esos privilegios, lo que reduce el riesgo de acciones maliciosas inadvertidas.\n\nReducción de superficie de ataque: Limitando la cantidad de tiempo que el sistema opera con privilegios elevados, UAC reduce la oportunidad para que los ataques puedan tomar ventaja de estos privilegios.\n\nEn resumen, el Control de Cuentas de Usuario es una herramienta vital para la gestión de seguridad en Windows, ayudando a mantener el control sobre los cambios críticos en el sistema y ofreciendo un nivel adicional de confirmación y protección contra modificaciones no autorizadas",
+  "img": true,
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-011"
+ },
+ {
+  "n": 12,
+  "t": "w",
+  "q": "¿Qué significa GPT?",
+  "a": [
+   "Generative Pretrained Transformer"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-012"
+ },
+ {
+  "n": 13,
+  "t": "w",
+  "q": "Atajo de teclado del asistente de Windows",
+  "a": [
+   "Windows + c",
+   "Windows+c"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-013"
+ },
+ {
+  "n": 14,
+  "t": "w",
+  "q": "Atajo de teclado del explorador de Windows",
+  "a": [
+   "Windows + e",
+   "Windows+e"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-014"
+ },
+ {
+  "n": 15,
+  "t": "w",
+  "q": "Atajo de teclado de la configuración de Windows",
+  "a": [
+   "Windows + i",
+   "Windows+i"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-015"
+ },
+ {
+  "n": 16,
+  "t": "w",
+  "q": "Atajo de teclado de ejecutar",
+  "a": [
+   "Windows + r",
+   "Windows+r"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-016"
+ },
+ {
+  "n": 17,
+  "t": "w",
+  "q": "¿Cómo se dice UAC en castellano?",
+  "a": [
+   "Control de Cuentas de Usuario"
+  ],
+  "f": [
+   "comandos windows 3"
+  ],
+  "id": "comandos-windows-3-017"
+ }
+]

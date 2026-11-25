@@ -1,0 +1,251 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"\n(Indica si cada pareja es correcta)",
+  "d": [
+   "select * from helados inner join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en SQL genérico:",
+   "select * from helados inner join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en MySQL/MariaDB:",
+   "select * from helados join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en SQL genérico:",
+   "select * from helados join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en MySQL/MariaDB:"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre;",
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre;"
+  ],
+  "o": [
+   "Indica la correcta: (las filas que coinciden de las dos tablas, y las filas de la izquierda que no coinciden)"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre;",
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre;"
+  ],
+  "o": [
+   "Indica la correcta: (las filas que coinciden de las dos tablas, y las filas de la derecha que no coinciden)"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"\n(Indica si cada pareja es correcta)",
+  "d": [
+   "select * from helados full outer join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en SQL genérico:",
+   "select * from helados full outer join sabores on helados.sabor_helado = sabores.nombre; → Indica la correcta en MySQL/MariaDB:",
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre union select * from helados right join sabores on helados.sabor_helado=sabores.nombre; → Indica la correcta en SQL genérico:",
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre union select * from helados right join sabores on helados.sabor_helado=sabores.nombre; → Indica la correcta en MySQL/MariaDB:"
+  ],
+  "o": [
+   "Correcta",
+   "Incorrecta"
+  ],
+  "m": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados left join sabores on helados.sabor_helado=sabores.nombre union select * from helados right join sabores on helados.sabor_helado=sabores.nombre;",
+   "select * from helados left join sabores on helados.sabor_helado=sabores.nombre union all select * from helados right join sabores on helados.sabor_helado=sabores.nombre;"
+  ],
+  "o": [
+   "Indica la correcta en MySQL/MariaDB sin incluir duplicados:",
+   "Indica la correcta en MySQL/MariaDB incluyendo duplicados:"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "no, los filtra",
+   "sí, no los filtra"
+  ],
+  "o": [
+   "¿UNION incluye duplicados?"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "no, los filtra",
+   "sí, no los filtra"
+  ],
+  "o": [
+   "¿UNION ALL incluye duplicados?"
+  ],
+  "m": [
+   -1,
+   0
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-007"
+ },
+ {
+  "n": 8,
+  "t": "w",
+  "q": "Escribe un left join con el campo sabor_helado de la tabla helados, y el campo nombre de la tabla sabores:\n\ns.. ... f.. h.. ... ... s.. o.. h------.s.. = s------.n..;",
+  "a": [
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre;",
+   "select * from helados left join sabores on helados.sabor_helado=sabores.nombre;"
+  ],
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-008"
+ },
+ {
+  "n": 9,
+  "t": "w",
+  "q": "Escribe un right join con el campo sabor_helado de la tabla helados, y el campo nombre de la tabla sabores:\n\ns.. ... f.. h.. ... ... s.. o.. h------.s.. = s------.n..;",
+  "a": [
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre;",
+   "select * from helados right join sabores on helados.sabor_helado=sabores.nombre;"
+  ],
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre where sabores.nombre is null;",
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre where sabores.nombre is null;"
+  ],
+  "o": [
+   "Indica la correcta"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre where helados.sabor_helado is null;",
+   "select * from helados right join sabores on helados.sabor_helado = sabores.nombre where helados.sabor_helado is not null;"
+  ],
+  "o": [
+   "Indica la correcta para la imagen",
+   "Indica la correcta para simular un inner join con un right join"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia: Tablas \"helados\" y \"sabores\"",
+  "d": [
+   "select * from helados full outer join sabores on helados.sabor_helado = sabores.nombre where sabores.nombre is null or helados.sabor_helado is null;",
+   "select * from helados left join sabores on helados.sabor_helado = sabores.nombre where sabores.nombre is null union all select * from helados right join sabores on helados.sabor_helado = sabores.nombre where helados.sabor_helado is null;"
+  ],
+  "o": [
+   "Indica la correcta para la imagen con SQL estándar",
+   "Indica la correcta para la imagen con MySQL/MariaDB"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "img": true,
+  "f": [
+   "tipos de joins"
+  ],
+  "id": "tipos-joins-012"
+ }
+]

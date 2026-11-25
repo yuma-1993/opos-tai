@@ -1,0 +1,227 @@
+[
+ {
+  "n": 1,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl version --client",
+   "kubectl idversion --client"
+  ],
+  "o": [
+   "Ver la versión de Kubernetes"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-001"
+ },
+ {
+  "n": 2,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl get nodes",
+   "kubectl push nodes"
+  ],
+  "o": [
+   "Obtener el estado general de los nodos"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-002"
+ },
+ {
+  "n": 3,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl cluster-info",
+   "kubectl info-cluster"
+  ],
+  "o": [
+   "Ver información del clúster"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-003"
+ },
+ {
+  "n": 4,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl get pods",
+   "kubectl list pods"
+  ],
+  "o": [
+   "Listar todos los Pods"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-004"
+ },
+ {
+  "n": 5,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl describe pod <nombre-del-pod>",
+   "kubectl desc pod <nombre-del-pod>"
+  ],
+  "o": [
+   "Describir un Pod específico"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-005"
+ },
+ {
+  "n": 6,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl delete pod <nombre-del-pod>",
+   "kubectl erase pod <nombre-del-pod>"
+  ],
+  "o": [
+   "Eliminar un Pod"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-006"
+ },
+ {
+  "n": 7,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl logs <nombre-del-pod>",
+   "kubectl traceroute <nombre-del-pod>",
+   "kubectl traceability <nombre-del-pod>"
+  ],
+  "o": [
+   "Obtener logs de un Pod"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-007"
+ },
+ {
+  "n": 8,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl exec -it <nombre-del-pod> -- /bin/bash",
+   "kubectl run -it <nombre-del-pod> -- /bin/bash"
+  ],
+  "o": [
+   "Acceder a un Pod en modo interactivo"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-008"
+ },
+ {
+  "n": 9,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl get deployments",
+   "kubectl start deployments"
+  ],
+  "o": [
+   "Listar todos los deployments"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "kubectl apply -f <archivo.yaml>",
+   "kubectl translate -f <archivo.yaml>"
+  ],
+  "o": [
+   "Aplicar cambios desde un archivo de configuración"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "Cultura/metodología centrada en entregar software rápidamente mediante CI/CD/CD.",
+   "Disciplina enfocada en la fiabilidad y escalabilidad, aplicando ingeniería a las operaciones con métricas como SLOs y SLIs"
+  ],
+  "o": [
+   "DevOps",
+   "SRE (Site Reliability Engineering)",
+   "SRE (Sandbox Reliability Engineering)"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "CI/CD/CD = integración continua, entrega continua, despliegue continuo",
+  "f": [
+   "kubernetes"
+  ],
+  "id": "kubernetes-011"
+ }
+]

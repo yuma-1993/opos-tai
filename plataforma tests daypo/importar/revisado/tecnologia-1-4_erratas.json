@@ -1,0 +1,296 @@
+[
+ {
+  "n": 0,
+  "de": "los ordenadores/computadores",
+  "a": "Los ordenadores/computadores"
+ },
+ {
+  "n": 0,
+  "de": "etc (los conjuntos",
+  "a": "etc. (los conjuntos"
+ },
+ {
+  "n": 0,
+  "de": "la memoria/almacenamiento",
+  "a": "La memoria/almacenamiento"
+ },
+ {
+  "n": 0,
+  "de": "el almacenamiento que no se pierde",
+  "a": "El almacenamiento que no se pierde"
+ },
+ {
+  "n": 0,
+  "de": "ademas no suelen",
+  "a": "Además no suelen"
+ },
+ {
+  "n": 0,
+  "de": "\n\nel almacenamiento que se pierde",
+  "a": "\n\nEl almacenamiento que se pierde"
+ },
+ {
+  "n": 0,
+  "de": "este tipo de memoria alimentar al procesar",
+  "a": "este tipo de memoria alimenta al procesador"
+ },
+ {
+  "n": 0,
+  "de": "la practica",
+  "a": "la práctica"
+ },
+ {
+  "n": 0,
+  "de": "Intel's Optane",
+  "a": "Intel Optane"
+ },
+ {
+  "n": 0,
+  "de": "(por ejemplo el dni electrónico)",
+  "a": "(por ejemplo, el DNI electrónico)"
+ },
+ {
+  "n": 0,
+  "de": ", verdadero o falso?",
+  "a": ": ¿verdadero o falso?"
+ },
+ {
+  "n": 0,
+  "de": "Intel optane es",
+  "a": "Intel Optane es"
+ },
+ {
+  "n": 0,
+  "de": "es un tipo de SSD muy rápido",
+  "a": "Es un tipo de SSD muy rápido"
+ },
+ {
+  "n": 0,
+  "de": "Micron la compañía de 3D XPoint se deshizo",
+  "a": "Micron, la compañía de 3D XPoint, se deshizo"
+ },
+ {
+  "n": 0,
+  "de": "significado de",
+  "a": "Significado de"
+ },
+ {
+  "n": 0,
+  "de": "qué interfaz",
+  "a": "¿Qué interfaz"
+ },
+ {
+  "n": 0,
+  "de": "qué significa SCSI",
+  "a": "¿Qué significa SCSI?"
+ },
+ {
+  "n": 0,
+  "de": "qué significa SATA?",
+  "a": "¿Qué significa SATA?"
+ },
+ {
+  "n": 0,
+  "de": "aunque no significan lo mismo son sinónimos",
+  "a": "aunque no significan lo mismo, son sinónimos"
+ },
+ {
+  "n": 0,
+  "de": "para diferenciar un sata de un sas",
+  "a": "Para diferenciar un SATA de un SAS"
+ },
+ {
+  "n": 0,
+  "de": "el sata tiene",
+  "a": "El SATA tiene"
+ },
+ {
+  "n": 0,
+  "de": "el sas tiene",
+  "a": "El SAS tiene"
+ },
+ {
+  "n": 0,
+  "de": "una interfaz SATA con",
+  "a": "Una interfaz SATA con"
+ },
+ {
+  "n": 0,
+  "de": "una interfaz SAS con",
+  "a": "Una interfaz SAS con"
+ },
+ {
+  "n": 0,
+  "de": "esa parte central",
+  "a": "Esa parte central"
+ },
+ {
+  "n": 0,
+  "de": "ese offset central",
+  "a": "Ese offset central"
+ },
+ {
+  "n": 0,
+  "de": "pero si de alimentación",
+  "a": "pero sí de alimentación"
+ },
+ {
+  "n": 0,
+  "de": "pero si para polarizarlo",
+  "a": "pero sí para polarizarlo"
+ },
+ {
+  "n": 0,
+  "de": "entorno profesional",
+  "a": "Entorno profesional"
+ },
+ {
+  "n": 0,
+  "de": "entorno doméstico",
+  "a": "Entorno doméstico"
+ },
+ {
+  "n": 0,
+  "de": "10,000-15,000 RPM",
+  "a": "10.000-15.000 RPM"
+ },
+ {
+  "n": 0,
+  "de": "5,400-7,200 RPM",
+  "a": "5.400-7.200 RPM"
+ },
+ {
+  "n": 0,
+  "de": "sólo",
+  "a": "solo"
+ },
+ {
+  "n": 0,
+  "de": "unidades de estado sólido que protocolo usaban?",
+  "a": "unidades de estado sólido, ¿qué protocolo usaban?"
+ },
+ {
+  "n": 0,
+  "de": "(M.2 y U.2) qué protocolo usan?",
+  "a": "(M.2 y U.2), ¿qué protocolo usan?"
+ },
+ {
+  "n": 0,
+  "de": "generacion",
+  "a": "generación"
+ },
+ {
+  "n": 0,
+  "de": "2.5 GT/s",
+  "a": "2,5 GT/s"
+ },
+ {
+  "n": 0,
+  "de": "1.5 GT/s",
+  "a": "1,5 GT/s"
+ },
+ {
+  "n": 0,
+  "de": ", cuál es el ancho",
+  "a": ", ¿cuál es el ancho"
+ },
+ {
+  "n": 0,
+  "de": "(sumando las dos direcciones de comunicación)",
+  "a": "(sumando las dos direcciones de comunicación)?"
+ },
+ {
+  "n": 0,
+  "de": "el ancho de banda en una sola dirección",
+  "a": "el ancho de banda en una sola dirección?"
+ },
+ {
+  "n": 0,
+  "de": "el ancho de banda en las dos direcciones",
+  "a": "el ancho de banda en las dos direcciones?"
+ },
+ {
+  "n": 0,
+  "de": "fullduplex",
+  "a": "full-duplex"
+ },
+ {
+  "n": 0,
+  "de": "\n\nsi hay dos direcciones",
+  "a": "\n\nSi hay dos direcciones"
+ },
+ {
+  "n": 0,
+  "de": "Qué es eso?",
+  "a": "¿Qué es eso?"
+ },
+ {
+  "n": 0,
+  "de": "(solo datos la alimentación",
+  "a": "(solo datos; la alimentación"
+ },
+ {
+  "n": 0,
+  "de": "usb",
+  "a": "USB"
+ },
+ {
+  "n": 0,
+  "de": "ssd",
+  "a": "SSD"
+ },
+ {
+  "n": 0,
+  "de": "clase M",
+  "a": "clave M"
+ },
+ {
+  "n": 0,
+  "de": "clase B",
+  "a": "clave B"
+ },
+ {
+  "n": 0,
+  "de": "clase A",
+  "a": "clave A"
+ },
+ {
+  "n": 2,
+  "de": "cómo se llama este tipo de almacenamiento?",
+  "a": "¿cómo se llama este tipo de almacenamiento?"
+ },
+ {
+  "n": 3,
+  "de": "al quitar la corriente se llama?",
+  "a": "al quitar la corriente, ¿cómo se llama?"
+ },
+ {
+  "n": 5,
+  "de": "el caso más comentado",
+  "a": "El caso más comentado"
+ },
+ {
+  "n": 5,
+  "de": "característica principal es otra, cuál?",
+  "a": "característica principal es otra, ¿cuál?"
+ },
+ {
+  "n": 5,
+  "de": "dime capacidades que tiene la memoria secundaria?",
+  "a": "¿Qué capacidades tiene la memoria secundaria?"
+ },
+ {
+  "n": 5,
+  "de": "almacenar películas\n\nalmacenar programas",
+  "a": "Almacenar películas; almacenar programas"
+ },
+ {
+  "n": 5,
+  "de": "almacenar las instrucciones",
+  "a": "Almacenar las instrucciones"
+ },
+ {
+  "n": 41,
+  "aviso": "Decía «M.2 clase M/B/A»; en M.2 son «claves» (key M, B, A), como ya pone la pregunta 36. Se corrige en 41-43."
+ }
+]

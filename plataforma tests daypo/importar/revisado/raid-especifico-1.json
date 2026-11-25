@@ -1,0 +1,772 @@
+[
+ {
+  "n": 1,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 0,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-001"
+ },
+ {
+  "n": 2,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 1,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-002"
+ },
+ {
+  "n": 3,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 2,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-003"
+ },
+ {
+  "n": 4,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 3,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-004"
+ },
+ {
+  "n": 5,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 4,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-005"
+ },
+ {
+  "n": 6,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 5,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-006"
+ },
+ {
+  "n": 7,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 6,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-007"
+ },
+ {
+  "n": 8,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 7,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-008"
+ },
+ {
+  "n": 9,
+  "t": "t",
+  "q": "Dime el tipo de RAID del gráfico:",
+  "o": [
+   "RAID 0",
+   "RAID 01 (RAID 0+1)",
+   "RAID 1",
+   "RAID 4",
+   "RAID 5",
+   "RAID 6",
+   "RAID 10 (RAID 1+0)",
+   "RAID 50 (RAID 5+0)",
+   "RAID 100 (RAID 1+0+0)"
+  ],
+  "c": 8,
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-009"
+ },
+ {
+  "n": 10,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "verdadero",
+   "falso"
+  ],
+  "o": [
+   "RAID 4 es como RAID 5, pero en RAID 4 las paridades no están distribuidas"
+  ],
+  "m": [
+   0,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-010"
+ },
+ {
+  "n": 11,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "código Reed-Solomon y exige solo sumas en el Campo de Galois",
+   "código RANDOM y exige solo sumas en el Campo de Galois",
+   "código Reed-Solomon"
+  ],
+  "o": [
+   "Las paridades dobles de RAID 6 se pueden calcular con un simple EXOR pero además son un caso especial del..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "e": "Esto es álgebra pura, nos lo chapamos y ya",
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-011"
+ },
+ {
+  "n": 12,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2 teras",
+   "1 tera",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 0 de 2 discos físicos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-012"
+ },
+ {
+  "n": 13,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "3 teras",
+   "2 teras",
+   "1 tera"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 0 de 3 discos físicos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-013"
+ },
+ {
+  "n": 14,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 1 de 2 discos físicos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-014"
+ },
+ {
+  "n": 15,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 1 de 3 discos físicos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-015"
+ },
+ {
+  "n": 16,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "2 teras",
+   "1 tera",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 4 que tenga dos discos para datos?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-016"
+ },
+ {
+  "n": 17,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 5 en el cual se dedica el espacio de 2 discos para datos?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-017"
+ },
+ {
+  "n": 18,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 5 en el cual se dedica el espacio de 3 discos físicos para datos?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-018"
+ },
+ {
+  "n": 19,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 6 en el cual se dedica el espacio de 2 discos físicos para datos?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-019"
+ },
+ {
+  "n": 20,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras",
+   "4 teras",
+   "5 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad total (capacidad bruta = capacidad de datos + capacidad para las paridades) tendremos en un RAID 6 en el cual dedicamos el espacio de 3 discos físicos para datos?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   -1,
+   0
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-020"
+ },
+ {
+  "n": 21,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras",
+   "4 teras",
+   "5 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad total (capacidad bruta = capacidad de datos + capacidad para las paridades) tendremos en un RAID 5 en el cual dedicamos el espacio de 3 discos físicos para datos?"
+  ],
+  "m": [
+   -1,
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-021"
+ },
+ {
+  "n": 22,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras",
+   "4 teras",
+   "5 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 01 donde los conjuntos internos tengan 2 discos físicos?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-022"
+ },
+ {
+  "n": 23,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "1 tera",
+   "2 teras",
+   "3 teras",
+   "4 teras",
+   "5 teras"
+  ],
+  "o": [
+   "Supongamos que trabajamos con discos físicos de 1 tera: ¿qué capacidad neta (solo capacidad para datos) tendremos en un RAID 10 donde los conjuntos internos tengan 3 discos físicos?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-023"
+ },
+ {
+  "n": 24,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RAID 2",
+   "RAID 3",
+   "RAID 4",
+   "RAID 5"
+  ],
+  "o": [
+   "El RAID que usa bits individuales (striping a nivel de bit) y usa códigos Hamming ECC es el..."
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "e": "ECC = Error-Correcting Code",
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-024"
+ },
+ {
+  "n": 25,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "RAID 2",
+   "RAID 3",
+   "RAID 4",
+   "RAID 5"
+  ],
+  "o": [
+   "El RAID que usa bytes (striping a nivel de bytes) es el..."
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-025"
+ },
+ {
+  "n": 26,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio útil tiene si cada disco es de 2 TB?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-026"
+ },
+ {
+  "n": 27,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio útil tiene si cada disco es de 2 TB?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-027"
+ },
+ {
+  "n": 28,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio útil tenemos en ese conjunto si cada disco tiene 2 TB?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-028"
+ },
+ {
+  "n": 29,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "6 TB",
+   "4 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio útil tenemos en ese conjunto si cada disco tiene 2 TB?"
+  ],
+  "m": [
+   0,
+   -1,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-029"
+ },
+ {
+  "n": 30,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio total tiene ese RAID si cada disco es de 2 TB?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-030"
+ },
+ {
+  "n": 31,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "16 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio total tiene ese RAID si cada disco es de 2 TB?"
+  ],
+  "m": [
+   -1,
+   0,
+   -1,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-031"
+ },
+ {
+  "n": 32,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "4 TB",
+   "8 TB",
+   "12 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio total tiene ese RAID si cada disco es de 2 TB?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-032"
+ },
+ {
+  "n": 33,
+  "t": "r",
+  "q": "Asocia:",
+  "d": [
+   "6 TB",
+   "4 TB",
+   "12 TB",
+   "2 TB"
+  ],
+  "o": [
+   "¿Cuánto espacio bruto tenemos en ese conjunto si cada disco tiene 2 TB?"
+  ],
+  "m": [
+   -1,
+   -1,
+   0,
+   -1
+  ],
+  "img": true,
+  "f": [
+   "raid especifico 1"
+  ],
+  "id": "raid-especifico-1-033"
+ }
+]

@@ -1,0 +1,256 @@
+[
+ {
+  "n": 0,
+  "de": "dnie",
+  "a": "DNIe"
+ },
+ {
+  "n": 0,
+  "de": "eidas",
+  "a": "eIDAS"
+ },
+ {
+  "n": 0,
+  "de": "EIDAS",
+  "a": "eIDAS"
+ },
+ {
+  "n": 1,
+  "de": "ley 6/2020",
+  "a": "Ley 6/2020"
+ },
+ {
+  "n": 1,
+  "de": "ley 5/2020",
+  "a": "Ley 5/2020"
+ },
+ {
+  "n": 1,
+  "de": "real decreto",
+  "a": "Real Decreto"
+ },
+ {
+  "n": 1,
+  "de": "ley reguladora",
+  "a": "Ley reguladora"
+ },
+ {
+  "n": 1,
+  "de": "reglamento por el que",
+  "a": "Reglamento por el que"
+ },
+ {
+  "n": 2,
+  "de": "la validez del DNIe coincide necesariamente con la validez de sus certificados electronicos?",
+  "a": "¿La validez del DNIe coincide necesariamente con la validez de sus certificados electrónicos?"
+ },
+ {
+  "n": 2,
+  "de": "si",
+  "a": "sí"
+ },
+ {
+  "n": 4,
+  "de": "indica las correctas",
+  "a": "Indica las correctas"
+ },
+ {
+  "n": 0,
+  "de": "qué tipos de",
+  "a": "¿Qué tipos de"
+ },
+ {
+  "n": 0,
+  "de": "a un certificado de firma electrónica a veces",
+  "a": "A un certificado de firma electrónica a veces"
+ },
+ {
+  "n": 0,
+  "de": "\n\nel certificado avanzado no existe",
+  "a": "\n\nEl certificado avanzado no existe"
+ },
+ {
+  "n": 8,
+  "de": "(?<!\n)\n(?!\n)",
+  "a": " ",
+  "re": true
+ },
+ {
+  "n": 8,
+  "de": "una declaración electrónica",
+  "a": "Una declaración electrónica"
+ },
+ {
+  "n": 9,
+  "de": "en qué se diferencia",
+  "a": "¿En qué se diferencia"
+ },
+ {
+  "n": 9,
+  "de": "una firma electrónica permite",
+  "a": "Una firma electrónica permite"
+ },
+ {
+  "n": 9,
+  "de": "persona persona jurídica",
+  "a": "persona jurídica"
+ },
+ {
+  "n": 9,
+  "de": "a una física/natural",
+  "a": "a una persona física/natural"
+ },
+ {
+  "n": 9,
+  "de": "la diferencia es conceptual a la hora",
+  "a": "La diferencia es conceptual; a la hora"
+ },
+ {
+  "n": 10,
+  "de": "decir quién eres",
+  "a": "Decir quién eres"
+ },
+ {
+  "n": 10,
+  "de": "y ahora dar",
+  "a": "Y ahora dar"
+ },
+ {
+  "n": 13,
+  "de": "que la misma infraestructura",
+  "a": "Que la misma infraestructura"
+ },
+ {
+  "n": 19,
+  "de": "datos criptográficos: qué claves",
+  "a": "Datos criptográficos: ¿qué claves"
+ },
+ {
+  "n": 19,
+  "de": "las claves del certificado de componente, no son",
+  "a": "Las claves del certificado de componente no son"
+ },
+ {
+  "n": 20,
+  "quitar_d": "número de serie del soporte"
+ },
+ {
+  "n": 23,
+  "de": "Los certificados del ciudadano en el DNIe son de tipo:",
+  "a": "Indica la correcta:"
+ },
+ {
+  "n": 23,
+  "de": "el certificado de firma del DNIe",
+  "a": "El certificado de firma del DNIe"
+ },
+ {
+  "n": 0,
+  "de": "la firma manuscrita expresa",
+  "a": "La firma manuscrita expresa"
+ },
+ {
+  "n": 24,
+  "de": "cuál es la única",
+  "a": "¿Cuál es la única"
+ },
+ {
+  "n": 25,
+  "de": "el DNIe tiene activado",
+  "a": "El DNIe tiene activado"
+ },
+ {
+  "n": 25,
+  "de": "no repudio, qué es el no repudio?",
+  "a": "no repudio. ¿Qué es el no repudio?"
+ },
+ {
+  "n": 25,
+  "de": "que al realizarse",
+  "a": "Que al realizarse"
+ },
+ {
+  "n": 27,
+  "de": "(?<!\n)\n(?!\n)",
+  "a": " ",
+  "re": true
+ },
+ {
+  "n": 28,
+  "de": "(?<!\n)\n(?!\n)",
+  "a": " ",
+  "re": true
+ },
+ {
+  "n": 0,
+  "de": "el certificado cualificado de firma electrónica es un certificado",
+  "a": "El certificado cualificado de firma electrónica es un certificado"
+ },
+ {
+  "n": 0,
+  "de": "del eIDAS, cuáles son",
+  "a": "del eIDAS, ¿cuáles son"
+ },
+ {
+  "n": 0,
+  "de": "que características hay",
+  "a": "qué características hay"
+ },
+ {
+  "n": 27,
+  "de": "servicios de confianza;",
+  "a": "servicios de confianza"
+ },
+ {
+  "n": 27,
+  "de": "si es cualificado",
+  "a": "Si es cualificado"
+ },
+ {
+  "n": 28,
+  "de": "si es cetificado",
+  "a": "Si es certificado"
+ },
+ {
+  "n": 28,
+  "de": "precuntase",
+  "a": "preguntase"
+ },
+ {
+  "n": 28,
+  "de": "electronica",
+  "a": "electrónica"
+ },
+ {
+  "n": 28,
+  "de": "pseudonimo",
+  "a": "pseudónimo"
+ },
+ {
+  "n": 28,
+  "de": "esta es una manera",
+  "a": "Esta es una manera"
+ },
+ {
+  "n": 28,
+  "de": "\n\nsi nos",
+  "a": "\n\nSi nos"
+ },
+ {
+  "n": 28,
+  "de": "de sello electrónico tiene que ser",
+  "a": "de sello electrónico; tiene que ser"
+ },
+ {
+  "n": 20,
+  "aviso": "Había dos elementos «número de serie del soporte»: uno correcto (con «(es la tarjeta de policarbonato)») y otro igual marcado como incorrecto; se quita el repetido."
+ },
+ {
+  "n": 23,
+  "aviso": "El enunciado decía «Los certificados del ciudadano en el DNIe son de tipo:» (copiado de la 22) y las opciones hablan de la firma cualificada; se cambia a «Indica la correcta:»."
+ },
+ {
+  "n": 14,
+  "aviso": "«CC (Criterio de Conformidad)»: CC son los Common Criteria (Criterios Comunes). Y EAL5+ no es el nivel más alto (llega a EAL7). Se deja como en Daypo."
+ }
+]

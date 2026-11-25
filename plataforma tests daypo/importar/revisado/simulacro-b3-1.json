@@ -1,0 +1,330 @@
+[
+ {
+  "n": 1,
+  "t": "t",
+  "q": "Convocatoria interna 2015: ¿Qué relación o relaciones saldrían tras obtener el modelo lógico de datos de la entidad \"Deuda\" hasta 3FN?",
+  "o": [
+   "(idAyuntamiento (PK), idAcreedor (PK), ejercicio, importeDeuda)",
+   "(idAyuntamiento (PK), idAcreedor (PK), ejercicio (PK), importeDeuda)",
+   "(idAyuntamiento (PK), ejercicio (PK), importeDeuda) y (idAcreedor (PK), ejercicio (PK))",
+   "(idAyuntamiento (PK), ejercicio (PK)) y (idAcreedor (PK), ejercicio (PK), importeDeuda)"
+  ],
+  "c": 1,
+  "img": true,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-001"
+ },
+ {
+  "n": 2,
+  "t": "t",
+  "q": "Convocatoria interna 2015: Queremos obligar a que cada auxiliar tenga un interventor asociado, ¿cuál de las siguientes opciones es la correcta?",
+  "o": [
+   "La clave primaria de la tabla \"Auxiliar\" debe ser clave ajena en la tabla \"Interventor\"",
+   "La clave primaria de la tabla \"Interventor\" debe ser clave ajena en la tabla \"Auxiliar\"",
+   "La tabla \"Interventor\" hereda la clave primaria de la tabla \"Auxiliar\" y junto con su propia clave primaria forman la clave ajena",
+   "La tabla \"Auxiliar\" hereda la clave primaria de la tabla \"Interventor\" y junto con su propia clave primaria forman la clave ajena"
+  ],
+  "c": 1,
+  "img": true,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-002"
+ },
+ {
+  "n": 3,
+  "t": "t",
+  "q": "Convocatoria interna 2015: Para sacar un listado con la deuda total de los ayuntamientos que tienen al menos 2 acreedores en el ejercicio 2015, ¿cómo habría que modificar la siguiente consulta para extraer lo que se pretende?\n\nselect idAyuntamiento, sum (Deuda.importeDeuda)\nfrom Ayuntamiento inner join Deuda On Ayuntamiento.idAyuntamiento = Deuda.idAyuntamiento\nwhere Deuda.ejercicio=2015 group by Ayuntamiento.idAyuntamiento",
+  "o": [
+   "Añadir al final \"having count(distinct Deuda.IdAcreedor) > 1\"",
+   "Añadir al final \"having count(*) > 1\"",
+   "Añadir después de la cláusula from esto: \"where count(*) > 1\"",
+   "No se puede resolver mediante SQL únicamente, se necesita un lenguaje 4GL"
+  ],
+  "c": 1,
+  "img": true,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-003"
+ },
+ {
+  "n": 4,
+  "t": "t",
+  "q": "Diga la combinación en git para revertir sin eliminar ningún commit, y para revertir esta vez modificando el historial (se reescribirá el historial de commits):",
+  "o": [
+   "\"git revert [hash_del_commit]\" y \"git reset --hard [hash_del_commit]\" (sin comillas)",
+   "\"git rollback [hash_del_commit]\" y \"git rollback --hard [hash_del_commit]\" (sin comillas)",
+   "\"git reverse [hash_del_commit]\" y \"git --hardreset [hash_del_commit]\" (sin comillas)",
+   "\"git rollback [hash_del_commit]\" y \"git revert --hard [hash_del_commit]\" (sin comillas)"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-004"
+ },
+ {
+  "n": 5,
+  "t": "t",
+  "q": "Supongamos que estamos diseñando una base de datos para realizar un seguimiento de los cursos que ofrece una universidad y los profesores que los imparten. Tenemos las siguientes tablas:\n\nTabla: Cursos (IDCurso, NombreCurso, IDDepartamento, NombreDepartamento, IDProfesor, ProfesorNombre)\n\nTabla: Profesores (IDProfesor, NombreProfesor, Departamento)",
+  "o": [
+   "Este esquema lógico se encuentra en 2FN pero no en 3FN",
+   "Este esquema lógico se encuentra en 3FN pero no en 4FN",
+   "Se trata de una versión degenerada de BCFN",
+   "Para elevar este esquema lógico relacional a la siguiente forma normal necesitaremos crear dos tablas más descomponiendo las relaciones para evitar anomalías de inserción, actualización y borrado"
+  ],
+  "c": 0,
+  "e": "En este caso, la Segunda Forma Normal (2FN) se cumple porque todos los atributos no clave en ambas tablas dependen completamente de las claves primarias (CursoID en la tabla Cursos y ProfesorID en la tabla Profesores). Además, no hay dependencias parciales.\n\nSin embargo, la Tercera Forma Normal (3FN) no se cumple debido a una dependencia transitiva en la tabla Cursos. La columna Departamento en la tabla Cursos depende funcionalmente de ProfesorID, que no es clave primaria en la tabla Cursos.\n\nPara llevar el esquema a la Tercera Forma Normal (3FN), podríamos separar las dependencias transitivas en tablas diferentes:\n\nTabla: Cursos (IDCurso, NombreCurso, IDProfesor)\n\nTabla: Profesores (IDProfesor, NombreProfesor, Departamento)\n\nTabla: Departamentos (IDDepartamento, NombreDepartamento, JefeDepartamento)",
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-005"
+ },
+ {
+  "n": 6,
+  "t": "t",
+  "q": "Para este código en Python:\n\nconjunto_a = {1, 2, 3, 4, 5, 6}\n\nconjunto_b = {4, 5, 6, 7, 8, 9}\n\ndiferencia_simetrica = conjunto_a.symmetric_difference(conjunto_b)\n\nprint(\"Diferencia simétrica:\", diferencia_simetrica)\n\n¿Qué se representaría en el display?",
+  "o": [
+   "Diferencia simétrica: {1, 2, 3, 7, 8, 9}",
+   "Diferencia simétrica: {4, 5, 6}",
+   "Diferencia simétrica: {1, 2, 3, 4, 5, 6}",
+   "Puede haber dos correctas en ciertos casos"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-006"
+ },
+ {
+  "n": 7,
+  "t": "t",
+  "q": "Indica la distribución de selectores que producen ese texto de esos colores en el body",
+  "o": [
+   "<style>\n\nstrong {color: blue}\n\np strong {color:red}\n\np strong b {color: green}\n\n</style>",
+   "<style>\n\nstrong {color: green}\n\np strong {color:red}\n\np strong b {color: blue}\n\n</style>",
+   "<style>\n\nstrong {color: blue}\n\np strong {color: green}\n\np strong b {color: red}\n\n</style>",
+   "<style>\n\nstrong {color: red}\n\np strong {color: blue}\n\np strong b {color: green}\n\n</style>"
+  ],
+  "c": 0,
+  "img": true,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-007"
+ },
+ {
+  "n": 8,
+  "t": "t",
+  "q": "Para este código fragmentario:\n\n<style>\n\nstrong.destacado2 {color: blue}\n\nstrong.destacado {color: red}\n\nstrong.destacado .destacado2 {color: yellow}\n\nstrong.destacado2 .destacado {color: pink}\n\n</style>\n\n</head>\n\n<body>\n\n<strong class=\"destacado2\">aquí luchando mucho en la vida que es muy complicada<span class=\"destacado\">holaaaaaaa</span></strong>\n\n<strong class=\"destacado\"> aquí luchando mucho en la vida que es muy complicada2<span class=\"destacado2\">holaaaaaaa2</span></strong>\n\n</body>",
+  "o": [
+   "\"aquí luchando mucho en la vida que es muy complicada\" sale en color azul\n\"holaaaaaaa\" sale en color rosa\n\"aquí luchando mucho en la vida que es muy complicada2\" sale en color rojo\n\"holaaaaaaa2\" sale en color amarillo",
+   "\"aquí luchando mucho en la vida que es muy complicada\" sale en color azul\n\"holaaaaaaa\" sale en color rojo\n\"aquí luchando mucho en la vida que es muy complicada2\" sale en color rosa\n\"holaaaaaaa2\" sale en color amarillo",
+   "\"aquí luchando mucho en la vida que es muy complicada\" sale en color rojo\n\"holaaaaaaa\" sale en color azul\n\"aquí luchando mucho en la vida que es muy complicada2\" sale en color amarillo\n\"holaaaaaaa2\" sale en color rosa",
+   "\"aquí luchando mucho en la vida que es muy complicada\" sale en color amarillo\n\"holaaaaaaa\" sale en color azul\n\"aquí luchando mucho en la vida que es muy complicada2\" sale en color rosa\n\"holaaaaaaa2\" sale en color rojo"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-008"
+ },
+ {
+  "n": 9,
+  "t": "t",
+  "q": "Si quiero agregar una hoja de estilo externa a html uso la declaración:",
+  "o": [
+   "<link rel=\"stylesheet\" type=\"text/css\" href=\"estilo.css\">",
+   "<link rel=\"stylesheet\" content-type=\"text/css\" url=\"estilo.css\">",
+   "<link type=\"text/css\" rel=\"stylesheet\" href=\"estilo.css\">",
+   "Hay más de una correcta"
+  ],
+  "c": 3,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-009"
+ },
+ {
+  "n": 10,
+  "t": "t",
+  "q": "Indica el código que funciona:",
+  "o": [
+   "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Prueba de función saludo</title>\n</head>\n<body>\n\n<button onclick=\"mostrarSaludo()\">Haz click para saludar</button>\n<div id=\"mensajeSaludo\"></div>\n\n<script>\nfunction saludo(persona, profesion) {\nreturn \"Hola \" + persona + \" tu profesion es \" + profesion + \".\";\n}\n\nfunction mostrarSaludo() {\n// Obtenemos el elemento div por su ID\nlet divSaludo = document.getElementById(\"mensajeSaludo\");\n\n// Usamos la función saludo para obtener el mensaje y lo asignamos al contenido del div\ndivSaludo.textContent = saludo(\"Juan\", \"profesor\");\n}\n</script>\n\n</body>\n</html>",
+   "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<title>Prueba de función saludo</title>\n</head>\n<body>\n\n<button onclick=\"mostrarSaludo()\">Haz click para saludar</button>\n<div id=\"mensajeSaludo\"></div>\n\n<script>\nfunction saludo(persona, profesion) {\nreturn \"Hola \" + persona + \" tu profesion es \" + profesion + \".\";\n}\n\nfunction mostrarSaludo() {\n// Obtenemos el elemento div por su ID\nlet divSaludo = document.getElementByID(\"mensajeSaludo\");\n\n// Usamos la función saludo para obtener el mensaje y lo asignamos al contenido del div\ndivSaludo.textContent = saludo(\"Juan\", \"profesor\");\n}\n</script>\n\n</body>\n</html>",
+   "Los dos códigos son correctos",
+   "Los dos códigos son incorrectos"
+  ],
+  "c": 0,
+  "e": "document.getElementById es la forma correcta",
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-010"
+ },
+ {
+  "n": 11,
+  "t": "t",
+  "q": "Indica el código correcto:",
+  "o": [
+   "<?php\n\n$edad = 18;\n\nif ($edad >= 18) {\necho \"Eres mayor de edad\"; }\nelse {\necho \"Eres menor de edad\";\n}\n?>",
+   "<?php\n\n$edad = 18;\n\nif ($edad = 18) {\necho \"Eres mayor de edad\"; }\nelse {\necho \"Eres menor de edad\";\n}\n?>",
+   "<?php\n\n$edad = 18;\n\nif ($edad == 18) {\necho \"Tienes exactamente 18 años\"; }\nelse\necho \"No tienes 18 años\";\n}\n?>",
+   "<?php\n\n$edad = 18;\n\nif $edad == 18\necho \"Tienes exactamente 18 años\";\nelse\necho \"No tienes 18 años\";\n?>"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-011"
+ },
+ {
+  "n": 12,
+  "t": "t",
+  "q": "Indica el código correcto:",
+  "o": [
+   "<?php\n\n$contrasena = \"miSuperContrasena123\"; // Tu contraseña en texto plano\n\n// Hash usando BCRYPT\n$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_BCRYPT);\n\n// Hash usando ARGON2I (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);\n\n// Hash usando ARGON2ID (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);\n\necho $contrasena_hashed_bcrypt;\n\n?>",
+   "<?php\n\n$contrasena = \"miSuperContrasena123\"; // Tu contraseña en texto plano\n\n// Hash usando JCRYPT\n$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_JCRYPT);\n\n// Hash usando ARGON2I (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);\n\n// Hash usando ARGON2ID (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);\n\necho $contrasena_hashed_bcrypt;\n\n?>",
+   "<?php\n\n$contrasena = \"miSuperContrasena123\"; // Tu contraseña en texto plano\n\n// Hash usando BZCRYPT\n$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_BZCRYPT);\n\n// Hash usando ARGON2I (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);\n\n// Hash usando ARGON2ID (si está disponible en tu versión de PHP)\n// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);\n\necho $contrasena_hashed_bcrypt;\n\n?>",
+   "Todos son códigos correctos"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-012"
+ },
+ {
+  "n": 13,
+  "t": "t",
+  "q": "Indica la combinación correcta:",
+  "o": [
+   "PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP\n\nComposer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto\n\nMaven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java\n\nHibernate: Un ORM (Object-Relational Mapping) Java\n\nMonolog: Una biblioteca de registro similar a log4j de Java, pero para PHP",
+   "PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP\n\nComposer: Un ORM (Object-Relational Mapping) Java\n\nMaven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java\n\nHibernate: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto\n\nMonolog: Una biblioteca de registro similar a log4j de Java, pero para PHP",
+   "PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP\n\nComposer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto\n\nMaven y Gradle: Bibliotecas de registro similar a log4j de Java, pero para PHP\n\nHibernate: Un ORM (Object-Relational Mapping) Java\n\nMonolog: Herramientas de automatización de construcción y gestión de dependencias en Java",
+   "PHPJUnit: Una biblioteca para realizar pruebas unitarias en PHP\n\nComposer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto\n\nMaven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java\n\nHibernate: Un ORM (Object-Relational Mapping) Java\n\nMonolog: Una biblioteca de registro similar a log4j de Java, pero para PHP"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-013"
+ },
+ {
+  "n": 14,
+  "t": "t",
+  "q": "Indica la combinación correcta, convertir un string en un float en varios lenguajes de programación:",
+  "o": [
+   "Java:\n\nString numeroStr = \"123.45\";\nfloat numero = Float.parseFloat(numeroStr);\n\nC#:\n\nString numeroStr = \"123.45\";\nfloat numero = float.Parse(numeroStr);\n\nC++:\n\n#include <sstream>\n#include <string>\n\nstd::string numeroStr = \"123.45\";\nstd::stringstream ss(numeroStr);\nfloat numero;\nss >> numero;\n\nC:\n\n#include <stdlib.h>\n\nchar* numeroStr = \"123.45\";\nfloat numero = atof(numeroStr);",
+   "Java:\n\nString numeroStr = \"123.45\";\nfloat numero = Float.parseFloat(numeroStr);\n\nC#:\n\nString numeroStr = \"123.45\";\nfloat numero = float.Parse(numeroStr);\n\nC++:\n\n#include <sstream>\n#include <string>\n\nstd&string numeroStr = \"123.45\";\nstd&stringstream ss(numeroStr);\nfloat numero;\nss >> numero;\n\nC:\n\n#include <stdlib.h>\n\nchar* numeroStr = \"123.45\";\nfloat numero = atof(numeroStr);",
+   "Java:\n\nString numeroStr = \"123.45\";\nfloat numero = Float.parseFloat(numeroStr);\n\nC#:\n\nString numeroStr = \"123.45\";\nfloat numero = float.Parse(numeroStr);\n\nC++:\n\n#include <sstream>\n#include <string>\n\nstd::string numeroStr = \"123.45\";\nstd::stringstream ss(numeroStr);\nfloat numero;\nss >> numero;\n\nC:\n\n#include <stdlib.h>\n\nchar& numeroStr = \"123.45\";\nfloat numero = atof(numeroStr);",
+   "Java:\n\nString numeroStr = \"123.45\";\nfloat numero = float.Parse(numeroStr);\n\nC#:\n\nString numeroStr = \"123.45\";\nfloat numero = Float.parseFloat(numeroStr);\n\nC++:\n\n#include <sstream>\n#include <string>\n\nstd::string numeroStr = \"123.45\";\nstd::stringstream ss(numeroStr);\nfloat numero;\nss >> numero;\n\nC:\n\n#include <stdlib.h>\n\nchar* numeroStr = \"123.45\";\nfloat numero = atof(numeroStr);"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-014"
+ },
+ {
+  "n": 15,
+  "t": "t",
+  "q": "Si hablamos en UML de un diagrama funcional conceptual (es un tipo de diagrama de comportamiento) estamos hablando de:",
+  "o": [
+   "diagrama de casos de uso",
+   "diagrama de actividad",
+   "diagrama de secuencia",
+   "diagrama de despliegue"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-015"
+ },
+ {
+  "n": 16,
+  "t": "t",
+  "q": "Con esta clase se puede instanciar un objeto que sabe cómo obtener autenticación para una conexión de red. Usualmente, lo hará solicitando información al usuario.\nSe considerará Java Standard Edition 8.",
+  "o": [
+   "clase Authenticator del paquete java.net",
+   "clase NetValidator del paquete java.net",
+   "clase Authenticator del paquete java.Authentication",
+   "clase AuthenticatorProvider del paquete java.Authentication"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-016"
+ },
+ {
+  "n": 17,
+  "t": "t",
+  "q": "Symfony es un framework PHP utilizado para desarrollar aplicaciones web. Proporciona una herramienta de línea de comandos llamada console que ayuda a los desarrolladores a realizar una variedad de tareas, desde la generación de código hasta la gestión de bases de datos. ¿Con qué comando podemos iniciar un servidor de desarrollo?",
+  "o": [
+   "php bin/console server:run",
+   "php bin/console server:exec",
+   "php bin/console server:execute",
+   "php bin/console server:start"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-017"
+ },
+ {
+  "n": 18,
+  "t": "t",
+  "q": "Un servlet es un componente de Java que se ejecuta en un servidor web o en un servidor de aplicaciones para generar contenido dinámico. Indica el código correcto:",
+  "o": [
+   "import java.io.IOException;\nimport java.io.PrintWriter;\nimport javax.servlet.ServletException;\nimport javax.servlet.annotation.WebServlet;\nimport javax.servlet.http.HttpServlet;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletResponse;\n\n@WebServlet(\"/HolaMundoServlet\") // URL para acceder al servlet\npublic class HolaMundoServlet extends HttpServlet {\n\nprivate static final long serialVersionUID = 1L;\n\nprotected void doGet(HttpServletRequest request, HttpServletResponse response)\nthrows ServletException, IOException {\nresponse.setContentType(\"text/html\");\nPrintWriter out = response.getWriter();\nout.println(\"<!DOCTYPE html>\");\nout.println(\"<html>\");\nout.println(\"<head>\");\nout.println(\"<title>Hola Mundo Servlet</title>\");\nout.println(\"</head>\");\nout.println(\"<body>\");\nout.println(\"<h1>¡Hola Mundo desde un Servlet!</h1>\");\nout.println(\"</body>\");\nout.println(\"</html>\");\n}\n}",
+   "import java.io.IOException;\nimport java.io.PrintWriter;\nimport javax.servlet.ServletException;\nimport javax.servlet.annotation.WebServlet;\nimport javax.servlet.http.HttpServlet;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletReply;\n\n@WebServlet(\"/HolaMundoServlet\") // URL para acceder al servlet\npublic class HolaMundoServlet extends HttpServlet {\n\nprivate static final long serialVersionUID = 1L;\n\nprotected void doGet(HttpServletRequest request, HttpServletResponse response)\nthrows ServletException, IOException {\nresponse.setContentType(\"text/html\");\nPrintWriter out = response.getWriter();\nout.println(\"<!DOCTYPE html>\");\nout.println(\"<html>\");\nout.println(\"<head>\");\nout.println(\"<title>Hola Mundo Servlet</title>\");\nout.println(\"</head>\");\nout.println(\"<body>\");\nout.println(\"<h1>¡Hola Mundo desde un Servlet!</h1>\");\nout.println(\"</body>\");\nout.println(\"</html>\");\n}\n}",
+   "import java.io.IOException;\nimport java.io.PrintWriter;\nimport javax.servlet.ServletException;\nimport javax.servlet.annotation.WebServlet;\nimport javax.servlet.http.HttpServlet;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletResponse;\n\n@WebServlet(\"/HolaMundoServlet\") // URL para acceder al servlet\npublic class HolaMundoServlet extends HttpServlet {\n\nprivate static final long serialVersionUID = 1L;\n\nprotected void doGet(HttpServletRequest request, HttpServletResponse response)\nthrows ServletException, IOException {\nresponse.setContentType(\"text/html\");\nPrintWriter out = response.getRun();\nout.println(\"<!DOCTYPE html>\");\nout.println(\"<html>\");\nout.println(\"<head>\");\nout.println(\"<title>Hola Mundo Servlet</title>\");\nout.println(\"</head>\");\nout.println(\"<body>\");\nout.println(\"<h1>¡Hola Mundo desde un Servlet!</h1>\");\nout.println(\"</body>\");\nout.println(\"</html>\");\n}\n}",
+   "Hay dos códigos correctos"
+  ],
+  "c": 0,
+  "e": "modificados:\n\nHttpServletResponse\n\ngetWriter",
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-018"
+ },
+ {
+  "n": 19,
+  "t": "t",
+  "q": "El encabezado HTTP Content-Type indica el tipo de medio (o MIME type) del recurso o de los datos. Estos tipos de medio se utilizan para informar al navegador o al cliente sobre la naturaleza y formato de los datos y, por lo tanto, permiten que los datos se muestren o se procesen adecuadamente. Di el contenido incorrecto para Content-Type:",
+  "o": [
+   "text/plain: Texto sin formato",
+   "video/webm: Videos WebM",
+   "application/vnd.openxmlformats-officedocument.wordprocessingml.document: Documentos de Word (posteriores a Word 2007)",
+   "multipart/data-form: Utilizado para enviar formularios que contienen archivos, imágenes o documentos adjuntos."
+  ],
+  "c": 3,
+  "e": "Es multipart/form-data",
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-019"
+ },
+ {
+  "n": 20,
+  "t": "t",
+  "q": "Para servicios web podemos usar SOAP (es un protocolo) o REST (es una arquitectura no protocolizada basada en HTTP/S). Indica el código correcto para actualizar un recurso existente o crearlo si no existe.",
+  "o": [
+   "PUT /api/users/1\nContent-Type: application/json\n\n{\n\"name\": \"John Smith\",\n\"email\": \"john.smith@example.com\"\n}",
+   "OPTIONS /api/users/1\nContent-Type: application/json\n\n{\n\"name\": \"John Smith\",\n\"email\": \"john.smith@example.com\"\n}",
+   "PATCH-UPDATE /api/users/1\nContent-Type: application/json\n\n{\n\"name\": \"John Smith\",\n\"email\": \"john.smith@example.com\"\n}",
+   "UPDATE /api/users/1\nContent-Type: application/json\n\n{\n\"name\": \"John Smith\",\n\"email\": \"john.smith@example.com\"\n}"
+  ],
+  "c": 0,
+  "f": [
+   "simulacro b3"
+  ],
+  "id": "simulacro-b3-1-020"
+ }
+]
