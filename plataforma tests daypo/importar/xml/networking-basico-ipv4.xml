@@ -1,0 +1,183 @@
+<test v="2.0"><p><t>networking basico ipv4</t><d>networking basico ipv4</d><a>algoritmo</a><c>16</c><o/><v/><p/><m/><e>148521446624402</e><r>23218203769527</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0011223344</c><d><o> 
+clase A
+ </o><o> 
+clase B
+ </o><o> 
+clase C
+ </o><o> 
+clase D
+ </o><o> 
+clase E
+ </o></d><r><o> 
+   0-------.xxxxxxxx.xxxxxxxx.xxxxxxxx  7 bits de red
+ </o><o> 
+10------.--------.xxxxxxxx.xxxxxxx 14 bits de red
+ </o><o> 
+110-----.--------.--------.xxxxxxx     21 bits de red
+ </o><o> 
+1110----.--------.--------.--------
+ </o><o> 
+1111----.--------.--------.--------
+ </o></r></c><c><t>3</t><p>IP: Bits iniciales de cada clase</p><c>0011223344</c><d><o>0</o><o>10</o><o>110</o><o>es una clase multicast: 1110</o><o>es una clase experimental: 1111</o><o>1</o><o>11</o><o>111</o><o>es una clase multicast: 1111</o><o>es una clase experimental: 1110</o></d><r><o>Clase A</o><o>Clase B</o><o>Clase C</o><o>Clase D</o><o>Clase E</o></r></c><c><t>3</t><p>IP: Intervalos</p><c>0011223344</c><d><o>0.0.0.0 - 127.255.255.255</o><o>128.0.0.0 - 191.255.255.255</o><o>192.0.0.0 - 223.255.255.255</o><o>224.0.0.0 - 239.255.255.255</o><o>240.0.0.0 - 255.255.255.254</o></d><r><o>Clase A</o><o>Clase B</o><o>Clase C</o><o>Clase D multicast</o><o>Clase E experimental</o></r></c><c><t>3</t><p>IP: Número de redes</p><c>001122</c><d><o>2^7 = 128 - 2 = 126</o><o>2^14 = 16384 - 2 = 16382</o><o>2^21 = 2.097.152 - 2 = 2.097.150</o><o>2^8 = 256</o><o>2^16 = 65536 - 2 = 65534</o><o>2^24 = 16.777.216 - 2 = 16.777.214</o></d><r><o>Clase A</o><o>Clase B</o><o>Clase C</o></r><h>A    0-------  7 bits de red
+
+B    10------.-------- 14 bits de red
+
+C    110-----.--------.--------      21 bits de red</h></c><c><t>3</t><p>IP:</p><c>005948372211</c><d><o>2^24 = 16.777.216</o><o>2^16 = 65536</o><o>2^8 = 256</o><o>2^7 = 128</o><o>2^15 = 32768</o><o>2^16 - 1 = 65535</o><o>255</o><o>16.777.214</o><o>65534</o><o>254</o></d><r><o> 
+Número de direcciones por red para la clase A
+ </o><o> 
+Número de direcciones por red para la clase B
+ </o><o> 
+Número de direcciones por red para la clase C
+ </o><o> 
+Número de hosts por red para la clase A
+ </o><o> 
+Número de hosts por red para la clase B
+ </o><o> 
+Número de hosts por red para la clase C
+ </o></r></c><c><t>3</t><p>IP:
+ </p><c>001122334455667788</c><d><o> 
+255.0.0.0
+ </o><o> 
+255.255.0.0
+ </o><o> 
+255.255.255.0
+ </o><o> 
+x.255.255.255
+ </o><o> 
+x.x.255.255
+ </o><o> 
+x.x.x.255
+ </o><o> 
+x.0.0.0
+ </o><o> 
+x.x.0.0
+ </o><o> 
+x.x.x.0
+ </o></d><r><o> 
+Máscara de red clase A
+ </o><o> 
+Máscara de red clase B
+ </o><o> 
+Máscara de red clase C
+ </o><o> 
+Dirección de broadcast clase A
+ </o><o> 
+Dirección de broadcast clase B
+ </o><o> 
+Dirección de broadcast clase C
+ </o><o> 
+Dirección de red clase A
+ </o><o> 
+Dirección de red clase B
+ </o><o> 
+Dirección de red clase C
+ </o></r></c><c><t>3</t><p>Direcciones privadas o estáticas en IPv4:
+ </p><c>0011223306172839</c><d><o> 
+10.0.0.0/8
+ </o><o> 
+172.16.0.0/12
+ </o><o> 
+192.168.0.0/16
+ </o><o> 
+169.254.0.0/16
+ </o><o> 
+162.16.0.0 a 162.31.255.255
+ </o><o> 
+138.168.0.0 a 138.168.255.255
+ </o><o> 
+una sola red de 16.777.214 hosts (24 bits para los hosts)
+ </o><o> 
+16 redes de 65534 hosts (20 bits para los hosts)
+ </o><o> 
+256 redes de 254 hosts (8 bits para los hosts)
+ </o><o> 
+una sola red de 65534 hosts (16 bits para los hosts)
+ </o></d><r><o> 
+Clase A
+ </o><o> 
+Clase B
+ </o><o> 
+Clase C
+ </o><o> 
+Clase B APIPA
+ </o></r><h>atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no</h></c><c><t>3</t><p>Direcciones privadas o estáticas en IPv4:
+ </p><c>0011223306172839</c><d><o> 
+10.0.0.0 a 10.255.255.255
+ </o><o> 
+172.16.0.0 a 172.31.255.255
+ </o><o> 
+192.168.0.0 a 192.168.255.255
+ </o><o> 
+169.254.0.1 a 169.254.255.254 
+ </o><o> 
+162.16.0.0 a 162.31.255.255
+ </o><o> 
+138.168.0.0 a 138.168.255.255
+ </o><o> 
+una sola red de 16.777.214 hosts (24 bits para los hosts)
+ </o><o> 
+16 redes de 1.048.574 hosts (20 bits para los hosts)
+ </o><o> 
+256 redes de 254 hosts (8 bits de subred y 8 bits  para los hosts)
+ </o><o> 
+una sola red de 65534 hosts (16 bits para los hosts)
+ </o></d><r><o> 
+Clase A (hay 2 correctas)
+ </o><o> 
+Clase B (hay 2 correctas)
+ </o><o> 
+Clase C (hay 2 correctas)
+ </o><o> 
+Clase B APIPA (hay 2 correctas)
+ </o></r><h>atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no</h></c><c><t>3</t><p>Direcciones privadas o estáticas en IPv4:
+ </p><c>00112233</c><d><o> 
+una sola red de 16.777.214 hosts (24 bits para los hosts)
+ </o><o> 
+16 redes de 1.048.574 hosts (20 bits para los hosts)
+ </o><o> 
+256 redes de 254 hosts (16 bits para los hosts, pero los primeros 8 son una subred)
+ </o><o> 
+una sola red de 65534 hosts (16 bits para los hosts)
+ </o></d><r><o> 
+Clase A privada (10.0.0.0/8)
+ </o><o> 
+Clase B privada (172.16.0.0/12)
+ </o><o> 
+Clase C privada (192.168.0.0/16)
+ </o><o> 
+Clase B APIPA (169.254.0.0/16)
+ </o></r><h>atención: en el bloque APIPA ya están quitadas la dirección de la red y del broadcast, en las demás redes privadas no</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+APIPA
+ </o><o> 
+PEPITA
+ </o><o> 
+IPITA
+ </o><o> 
+ME LO PASO PIPA
+ </o></d><r><o> 
+ese rango de donde se coge una IP cuando el servidor DHCP está apagado o no funciona, se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Automatic Private Internet Protocol Addressing
+ </o><o> 
+Automatic Personal Internet Protocol Addressing
+ </o><o> 
+Automatic Private Internet Protocol Admission
+ </o></d><r><o> 
+¿Qué significa APIPA?
+ </o></r></c><c><t>3</t><p>Asocia: Conceptos de subnetting
+ </p><c>0011</c><d><o> 
+Classless Inter-Domain Routing
+ </o><o> 
+Variable Length Subnet Masking
+ </o><o> 
+Classless Inter-Domain Random
+ </o><o> 
+Virtual Length Subnet Masking
+ </o></d><r><o> 
+CIDR
+ </o><o> 
+VLSM
+ </o></r></c></c></test>

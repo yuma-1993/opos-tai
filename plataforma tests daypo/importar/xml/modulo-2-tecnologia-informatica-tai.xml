@@ -1,0 +1,197 @@
+<test v="2.0"><p><t>test modulo 2 tecnologia informatica tai</t><d>test modulo 2 tecnologia informatica tai</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>219376146361955</e><r>23389644973665</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+no se pierde el contenido de este tipo de memoria al quitar la corriente
+ </o><o> 
+generalmente se pierde el contenido de este tipo de memoria al quitar la corriente (salvo en el caso de la ROM)
+ </o></d><r><o> 
+memoria secundaria
+ </o><o> 
+memoria primaria/principal
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+es de público conocimiento que las memorias principales son la RAM y la ROM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+almacena programas y datos de forma estática (no se están ejecutando)
+ </o><o> 
+almacena programas y datos de forma dinámica (y se están ejecutando y a los programas ahora los llama procesos)
+ </o></d><r><o> 
+memoria secundaria
+ </o><o> 
+memoria primaria/principal
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1401020300060715</c><d><o> 
+HDD
+ </o><o> 
+pendrive
+ </o><o> 
+tarjeta de memoria SD
+ </o><o> 
+SSD
+ </o><o> 
+RAM
+ </o><o> 
+ROM
+ </o><o> 
+cinta
+ </o><o> 
+diskete (floppy disks)
+ </o></d><r><o> 
+memoria secundaria
+ </o><o> 
+memoria primaria/principal
+ </o></r><h>si definimos RAM como una memoria operativa muy cercana al procesador para escribir y leer muy rápidamente, entonces ROM no es memoria principal porque no se puede borrar y escribir de forma trivial pero vamos a decir que la ROM sí es memoria principal (por lo menos para leer datos e instrucciones en el arranque de un ordenador)  porque si no la rom estaría al mismo nivel que un disco duro o un ssd</h></c><c><t>3</t><p>Asocia:
+ </p><c>00112233445566</c><d><o> 
+Hard Disk Drive
+ </o><o> 
+Solid State Drive
+ </o><o> 
+Random Access Memory
+ </o><o> 
+Read-Only Memory
+ </o><o> 
+Programmable Read-Only Memory
+ </o><o> 
+Erasable Programmable Read-Only Memory
+ </o><o> 
+Electrically Erasable Programmable Read-Only Memory
+ </o></d><r><o> 
+HDD
+ </o><o> 
+SSD
+ </o><o> 
+RAM
+ </o><o> 
+ROM
+ </o><o> 
+PROM
+ </o><o> 
+EPROM
+ </o><o> 
+EEPROM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+borra el contenido con luz ultravioleta
+ </o><o> 
+borra el contenido con electricidad
+ </o></d><r><o> 
+EPROM
+ </o><o> 
+EEPROM
+ </o></r><h>la que pone Erasable simplemente (EPROM = Erasable Programmable Read-Only Memory) aunque no lo dice en el acrónimo se borra con luz ultravioleta</h></c><c><t>3</t><p>Asocia:
+ </p><c>001021022313250514271808160429</c><d><o> 
+es de acceso aleatorio
+ </o><o> 
+es de acceso secuencial
+ </o><o> 
+es volátil, cuando se pierde la corriente se pierden los bits almacenados para procesos y datos
+ </o><o> 
+no es volátil
+ </o><o> 
+permite leer de forma muy simple (no hay que realizar nada especial para leer y es casi inmediato)
+ </o><o> 
+permite borrar y escribir de forma muy simple (aunque en algunos casos muy rápidamente y en algunos casos con lentitud)
+ </o><o> 
+para poder borrar y escribir se necesitan procedimientos especiales no triviales, de hecho algunas son imposibles de borrar
+ </o><o> 
+tiene lentitud
+ </o><o> 
+tiene rapidez
+ </o><o> 
+en los medios secuenciales se lee de forma muy sencilla pero nos tenemos que posicionar en la ubicación correcta antes de poder empezar a leer
+ </o></d><r><o> 
+RAM (hay 5 correctas)
+ </o><o> 
+ROM (hay 5 correctas)
+ </o><o> 
+cinta magnética (hay 5 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>211000</c><d><o> 
+precio más elevado
+ </o><o> 
+precio más bajo
+ </o></d><r><o> 
+RAM
+ </o><o> 
+ROM
+ </o><o> 
+cinta magnética
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+memoria primaria o principal operativa, los datos e instrucciones de la operación normal de un ordenador se guardan aquí
+ </o><o> 
+memoria primaria o principal en el arranque del ordenador, los datos y las instrucciones de arranque se guardan aquí
+ </o></d><r><o> 
+RAM
+ </o><o> 
+ROM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+International Business Machines Corporation
+ </o><o> 
+Institute of Molecular Biology
+ </o><o> 
+International Banking Management
+ </o></d><r><o> 
+IBM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Virtual Tape Library
+ </o><o> 
+Virtual Trunk Library
+ </o></d><r><o> 
+VTL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Una Virtual Tape Library es un sistema de almacenamiento que simula una biblioteca de cintas magnéticas, pero realmente guarda los datos en disco u otro almacenamiento moderno (SSD). Se usa sobre todo para copias de seguridad, porque permite que el software de backup crea que está trabajando con cintas, aunque por debajo sea almacenamiento en disco (o sea usa los muy consolidados protocolos de cintas magnéticas pero con la velocidad de HDD o SSD)
+ </o><o> 
+Una Virtual Tape Library es un sistema de almacenamiento que simula una biblioteca de cintas magnéticas, pero realmente guarda los datos en disco u otro almacenamiento moderno (SSD). Nunca se usa para copias de seguridad, porque no permite que el software de backup crea que está trabajando con cintas, aunque por debajo sea almacenamiento en disco (o sea usa los muy consolidados protocolos de cintas magnéticas pero con la velocidad de HDD o SSD)
+ </o></d><r><o> 
+Indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Biblioteca Virtual de Cintas
+ </o><o> 
+Biblioteca Virtual de Condensadores
+ </o></d><r><o> 
+VTL en castellano...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Verdadero
+ </o><o> 
+Falso
+ </o></d><r><o> 
+Una VTL emula una biblioteca de cintas físicas
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Verdadero
+ </o><o> 
+Falso
+ </o></d><r><o> 
+Una VTL se usa normalmente en entornos de backup
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+Verdadero
+ </o><o> 
+Falso
+ </o></d><r><o> 
+Una VTL siempre guarda los datos en cintas físicas reales
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Verdadero
+ </o><o> 
+Falso
+ </o></d><r><o> 
+Una ventaja de una VTL frente a cinta física puede ser una recuperación (y escritura) más rápida
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Verdadero
+ </o><o> 
+Falso
+ </o></d><r><o> 
+El software de backup puede percibir lógicamente una VTL como si fuera una biblioteca de cintas físicas
+ </o></r><h>Al final la VTL es capa de abstracción virtualizada y los programas "creen" que ahí hay cintas físicas</h></c></c></test>

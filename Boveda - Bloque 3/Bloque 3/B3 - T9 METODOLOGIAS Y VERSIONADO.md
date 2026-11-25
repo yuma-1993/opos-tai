@@ -15,9 +15,11 @@ bloque: 3
 tema: "9"
 titulo: "Metodologías de desarrollo, pruebas y control de versiones (Git)"
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.87
 ---
 
-# Tema 9 · Bloque 3 — Metodologías y versionado
+# 🔥🔥🔥 Tema 9 · Bloque 3 — Metodologías y versionado
 
 > [!abstract] De qué va este tema
 > El tema clasifica las metodologías de desarrollo (estructuradas, orientadas a proceso, a objetos y ágiles) y desarrolla las más importantes: RUP, Métrica 3, Scrum y XP. Sigue con la integración/despliegue continuo (Jenkins, SonarQube, JUnit), la clasificación de las pruebas y sus herramientas, las herramientas CASE y, sobre todo, el control de versiones: sistemas centralizados frente a distribuidos y un repaso muy detallado de Git (estados, comandos, ramas, reset/revert), cerrando con plataformas colaborativas y de despliegue.

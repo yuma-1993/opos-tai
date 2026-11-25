@@ -1,0 +1,311 @@
+<test v="2.0"><p><t>ram y otros tipos de memorias y almacenamiento</t><d>ram y otros tipos de memorias y almacenamiento</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>275263035914501</e><r>73204801456069</r></p><f/><c><c><t>3</t><p>Jerarquía de la memoria. Ordena las memorias/almacenamientos de menor capacidad media a mayor capacidad media, de mayor precio a menor precio, de mayor velocidad a menor velocidad
+ </p><b p="4" w="648" h="400" c="0.4122">0</b><c>001122334455</c><d><o> 
+registros de procesador
+ </o><o> 
+memoria caché (Level 1, 2 y 3: L1, L2 y L3)
+ </o><o> 
+RAM
+ </o><o> 
+SSD
+ </o><o> 
+HDD
+ </o><o> 
+cintas magnéticas y todo tipo de soportes de backup
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o><o> 
+3
+ </o><o> 
+4
+ </o><o> 
+5
+ </o><o> 
+6
+ </o></r></c><c><t>3</t><p>Jerarquía de la memoria. Ordena las memorias/almacenamientos de mayor capacidad media a menor capacidad media, de menor precio a mayor precio, de menor velocidad a mayor velocidad
+ </p><b p="4" w="648" h="400" c="0.4122">0</b><c>051423324150</c><d><o> 
+registros de procesador
+ </o><o> 
+memoria caché (Level 1, 2 y 3: L1, L2 y L3)
+ </o><o> 
+RAM
+ </o><o> 
+SSD
+ </o><o> 
+HDD
+ </o><o> 
+cintas magnéticas y todo tipo de soportes de backup
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o><o> 
+3
+ </o><o> 
+4
+ </o><o> 
+5
+ </o><o> 
+6
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="384" h="281" c="0.49">1</b><c>00</c><d><o> 
+Una memoria de línea de retardo de mercurio
+ </o><o> 
+Una memoria de núcleos de ferrita
+ </o></d><r><o> 
+qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="384" h="282" c="0.49">1</b><c>00</c><d><o> 
+Es un dispositivo capaz de almacenar datos aprovechando el tiempo que necesita una señal en este caso acústica para propagarse por un medio físico. Un ejemplo típico son las memorias de línea de retardo de mercurio. Estas están constituidas por un tubo relleno de mercurio con un transductor en cada extremo, que provoca que bits representados por sonidos estén dando vueltas en el tubo con mercurio
+ </o><o> 
+Es un dispositivo capaz de almacenar datos aprovechando el tiempo que necesita una señal en este caso acústica para propagarse por un medio físico. Un ejemplo típico son las memorias de línea de retardo de aceite. Estas están constituidas por un tubo relleno de aceite con un transductor en cada extremo, que provoca que bits representados por sonidos estén dando vueltas en el tubo con mercurio
+ </o></d><r><o> 
+indica la correcta sobre una memoria de línea de retardo de mercurio
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="513" h="365" c="0.4755">2</b><c>00</c><d><o> 
+Una memoria de núcleos de ferrita
+ </o><o> 
+Una memoria de línea de retardo de mercurio
+ </o></d><r><o> 
+qué es esto?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="513" h="365" c="0.4755">2</b><c>00</c><d><o> 
+La memoria de núcleos magnéticos, memoria de ferrita o memoria de toros, fue una forma de memoria principal de los computadores, hasta comienzos de 1970. La función de esta memoria era similar a la que realiza la memoria RAM en la actualidad: es el espacio de trabajo, para la CPU, donde se graban los resultados inmediatos de las operaciones que se van realizando. Se basaba en las propiedades magnéticas de su componente activo, el núcleo de ferrita y era una memoria no volátil
+ </o><o> 
+La memoria de núcleos magnéticos, memoria de ferrita o memoria de toros, fue una forma de memoria principal de los computadores, hasta comienzos de 1970. La función de esta memoria era similar a la que realiza la memoria RAM en la actualidad: es el espacio de trabajo, para la CPU, donde se graban los resultados inmediatos de las operaciones que se van realizando. Se basaba en las propiedades magnéticas de su componente activo, el núcleo de ferrita y era una memoria volátil
+ </o></d><r><o> 
+indica la correcta sobre una memoria de núcleos de ferrita
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+coste por bit
+ </o><o> 
+coste por byte
+ </o></d><r><o> 
+cómo se mide el coste de una memoria?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es muy rápida
+ </o><o> 
+es muy lenta
+ </o></d><r><o> 
+si una memoria por bit es muy cara (por ejemplo los registros del procesador) eso significa que...
+ </o><o> 
+si una memoria por bit es muy barata (por ejemplo una cinta magnética) eso significa que...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="590" h="284" c="0.3217">3</b><c>0011</c><d><o> 
+sram (static ram)
+ </o><o> 
+dram (dynamic ram)
+ </o><o> 
+sram (sandbox ram)
+ </o><o> 
+dram (data ram)
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="590" h="284" c="0.3217">3</b><c>0011</c><d><o> 
+Este tipo de memoria es llamada "estática" porque no necesita ser refrescada periódicamente para mantener su contenido (no necesita recargar su condensador interno). Es más rápida y menos densa que el otro tipo, lo que significa que puede almacenar menos datos en la misma cantidad de espacio. Sin embargo, su mayor velocidad la hace ideal para cachés y otras aplicaciones donde la velocidad es crítica. Este tipo también consume menos energía y es más cara comparada con el otro tipo
+ </o><o> 
+Este tipo de memoria es "dinámica", lo que significa que necesita ser refrescada miles de veces por segundo para mantener la información que almacena (recargar todo el rato un condensador que se va descargando). Esta característica la hace menos costosa y capaz de almacenar más cantidad de datos en comparación con el otro tipo, pero también más lenta. Este tipo es la más comúnmente usada para la memoria principal en computadores y otros dispositivos debido a su costo-efectividad.
+ </o><o> 
+Este tipo de memoria es llamada "estática" porque no necesita ser refrescada periódicamente para mantener su contenido (no necesita recargar su condensador interno). Es más lenta y más densa que el otro tipo, lo que significa que puede almacenar menos datos en la misma cantidad de espacio. Sin embargo, su mayor velocidad la hace ideal para cachés y otras aplicaciones donde la velocidad es crítica. Este tipo también consume más energía y es más cara comparada con el otro tipo
+ </o><o> 
+Este tipo de memoria es "dinámica", lo que significa que no necesita ser refrescada miles de veces por segundo para mantener la información que almacena (recargar todo el rato un condensador que se va descargando). Esta característica la hace más costosa y capaz de almacenar menos cantidad de datos en comparación con el otro tipo, pero también más rápida. Este tipo es la más comúnmente usada para la memoria principal en computadores y otros dispositivos debido a su costo-efectividad.
+ </o></d><r><o> 
+sram
+ </o><o> 
+dram
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="599" h="288" c="0.3217">3</b><c>0001021403151617</c><d><o> 
+consume menos electricidad
+ </o><o> 
+es más rápida
+ </o><o> 
+es más cara
+ </o><o> 
+la misma cantidad de memoria ocupa más espacio
+ </o><o> 
+consume más electricidad
+ </o><o> 
+es más lenta
+ </o><o> 
+es más barata
+ </o><o> 
+la misma cantidad de memoria ocupa menos espacio
+ </o></d><r><o> 
+sram (hay 4 correctas)
+ </o><o> 
+dram (hay 4 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+bit o punto de memoria
+ </o><o> 
+kilobyte o kibibyte
+ </o></d><r><o> 
+la menor unidad de almacenamiento en la memoria de un computador
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura; en memorias de acceso aleatorio como por ejemplo una RAM
+ </o><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura; en cualquier tipo de memoria
+ </o><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso; en memorias de acceso aleatorio como por ejemplo una RAM
+ </o><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso; en cualquier tipo de memoria
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector)
+ </o></d><r><o> 
+Tiempo de ciclo de memoria (en memorias de acceso aleatorio por ejemplo RAM)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+la latencia en una RAM se refiere al retraso entre el momento en que se inicia una solicitud de acceso a la memoria (lectura o escritura) y el momento en que la operación realmente comienza (el tiempo que tarda en responder)
+ </o><o> 
+la latencia en una RAM se refiere al retraso entre el momento en que se inicia una solicitud de acceso a la memoria (lectura o escritura) y el momento en que la operación acaba (el tiempo que tarda en terminar)
+ </o></d><r><o> 
+latencia de una RAM (memoria de acceso aleatorio):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura; en memorias de acceso aleatorio como por ejemplo una RAM
+ </o><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura; en cualquier tipo de memoria
+ </o><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso; en memorias de acceso aleatorio como por ejemplo una RAM
+ </o><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso; en cualquier tipo de memoria
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector)
+ </o></d><r><o> 
+Tiempo de acceso para una memoria de acceso aleatorio
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El tiempo de ciclo suele ser más largo porque no solo incluye el tiempo de acceso, sino también el tiempo necesario para preparar la memoria para el siguiente acceso. Esto incluye varios procesos internos que deben completarse para que la memoria pueda manejar una nueva operación de manera confiable (por ejemplo que los buses de comunicaciones terminen de limpiar los restos de las señales eléctricas)
+ </o><o> 
+El tiempo de acceso suele ser más largo porque no solo incluye el tiempo de acceso, sino también el tiempo necesario para preparar la memoria para el siguiente acceso. Esto incluye varios procesos internos que deben completarse para que la memoria pueda manejar una nueva operación de manera confiable (por ejemplo que los buses de comunicaciones terminen de limpiar los restos de las señales eléctricas)
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000201030405</c><d><o> 
+Tiene partes móviles (susceptibilidad de avería por desgaste debido a la movilidad, las cosas que no se mueven se averían menos)
+ </o><o> 
+Puede hacer ruído
+ </o><o> 
+Para llegar al punto de lectura o escritura el HDD hace que los platos giren y la aguja también se tiene que mover, esta  tecnología es más lenta que la de un SSD puramente eléctrico
+ </o><o> 
+Consume más energía que un SSD (hay que mover un motor)
+ </o><o> 
+Es vulnerable al magnetismo y al electromagnetismo
+ </o><o> 
+Como no cuesta lo mismo llegar a todas las partes del disco (unas están más lejos que otras en relación a la posición actual de la aguja) sufre de fragmentación de datos
+ </o><o> 
+Su tecnología es más barata que la de un SSD
+ </o><o> 
+Resistente al magnetismo y electromagnetismo
+ </o><o> 
+Históricamente menos fiable que un SSD
+ </o><o> 
+Por término medio más caro que un SSD 
+ </o></d><r><o> 
+Inconvenientes del disco duro HDD (hay 6 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00020103</c><d><o> 
+Su tecnología es más barata que la de un SSD
+ </o><o> 
+Tiene más capacidad media que un SSD (a misma capacidad el HDD es más barato o lo que es lo mismo a mismo precio el HDD tiene más capacidad que el SSD)
+ </o><o> 
+Tradicionalmente los HDD han sido más fiables y por término medio se averían menos
+ </o><o> 
+Número de ciclos es lectura/escritura teóricamente ilimitados, no tiene fecha de caducidad como un SSD
+ </o><o> 
+Es vulnerable al magnetismo y al electromagnetismo
+ </o><o> 
+Como no cuesta lo mismo llegar a todas las partes del disco (unas están más lejos que otras en relación a la posición actual de la aguja) sufre de fragmentación de datos
+ </o><o> 
+Resistente al magnetismo y electromagnetismo
+ </o><o> 
+Históricamente menos fiable que un SSD
+ </o><o> 
+Por término medio más caro que un SSD 
+ </o></d><r><o> 
+Ventajas del disco duro HDD (hay 4 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00020103</c><d><o> 
+Resistente al magnetismo y electromagnetismo
+ </o><o> 
+No es vulnerable a la fragmentación (porque es una memoria de acceso de tipo aleatorio, cuesta lo mismo llegar a todos los puntos de memoria)
+ </o><o> 
+Es más rápido que un HDD
+ </o><o> 
+No tiene partes móviles
+ </o><o> 
+Es vulnerable al magnetismo y al electromagnetismo
+ </o><o> 
+Como no cuesta lo mismo llegar a todas las partes del disco (unas están más lejos que otras en relación a la posición actual de la aguja) sufre de fragmentación de datos
+ </o><o> 
+Históricamente menos fiable que un HDD
+ </o><o> 
+Por término medio más caro que un HDD 
+ </o></d><r><o> 
+Ventajas del SSD (hay 4 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000201</c><d><o> 
+Menos capacidad media que un HDD a mismo precio
+ </o><o> 
+Históricamente menos fiable que un HDD
+ </o><o> 
+Número de ciclos de lectura/escritura limitados, cuando se alcanzan el SSD queda inutilizable
+ </o><o> 
+No tiene partes móviles
+ </o><o> 
+Es vulnerable al magnetismo y al electromagnetismo
+ </o><o> 
+Como no cuesta lo mismo llegar a todas las partes del disco (unas están más lejos que otras en relación a la posición actual de la aguja) sufre de fragmentación de datos
+ </o><o> 
+Consume más energía que un HDD 
+ </o></d><r><o> 
+Inconvenientes del SSD (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+En los HDD y los SSD usamos la palabra drive que significa unidad física, no confundir con driver que es un controlador software para un dispositivo físico.
+ </o><o> 
+En los HDD y los SSD usamos la palabra drive que significa unidad física, es lo mismo que driver
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00010203</c><d><o> 
+Acceso Aleatorio Rápido:
+        
+Las SSD utilizan memoria flash, que permite el acceso aleatorio rápido a cualquier parte del almacenamiento sin depender de partes móviles. Esto significa que no hay penalización de tiempo al leer datos fragmentados, a diferencia de los HDD donde los tiempos de búsqueda y latencia comprometen significativamente el rendimiento.
+  </o><o> 
+Sin Partes Móviles:
+
+A diferencia de los HDD, que tienen platos giratorios y cabezales de lectura/escritura que deben moverse físicamente para acceder a diferentes partes del disco, las SSD no tienen partes móviles. Por lo tanto, el tiempo de acceso a los datos es uniforme en toda la unidad, sin importar si los datos están fragmentados o no.
+ </o><o> 
+Gestión de Datos Interna:
+
+Las SSD tienen un controlador interno que maneja la ubicación de los datos a nivel de bloques de memoria. Este controlador optimiza continuamente cómo y dónde se almacenan los datos para maximizar el rendimiento y la longevidad de la unidad. Las técnicas como la nivelación de desgaste (wear leveling) y la recolección de basura (garbage collection) ayudan a mantener la eficiencia de la SSD sin que el usuario necesite preocuparse por la fragmentación.
+ </o><o> 
+Eficiencia de Escritura:
+
+Aunque las SSD pueden sufrir de una forma de fragmentación conocida como fragmentación lógica (donde los archivos pueden estar dispersos a nivel lógico), esto no impacta significativamente en el rendimiento debido a la rápida capacidad de acceso aleatorio. Además, la gestión interna de bloques asegura que las operaciones de escritura y lectura se realicen de manera eficiente.
+ </o><o> 
+Acceso Aleatorio Rápido:
+        
+Las SSD utilizan memoria flash, que permite el acceso aleatorio rápido a cualquier parte del almacenamiento dependiendo de partes móviles. Esto significa que no hay penalización de tiempo al leer datos fragmentados, a diferencia de los HDD donde los tiempos de búsqueda y latencia comprometen significativamente el rendimiento.
+  </o><o> 
+Sin Partes Móviles:
+
+A diferencia de los HDD, que tienen platos giratorios y cabezales de lectura/escritura que deben moverse físicamente para acceder a diferentes partes del disco, las SSD no tienen partes móviles. Por lo tanto, el tiempo de acceso a los datos no es uniforme en toda la unidad, sin importar si los datos están fragmentados o no.
+ </o><o> 
+Gestión de Datos Interna:
+
+Las SSD tienen un controlador interno que maneja la ubicación de los datos a nivel de bloques de tortilla de patatas. Este controlador optimiza continuamente cómo y dónde se almacenan los datos para maximizar el rendimiento y la longevidad de la unidad. Las técnicas como la nivelación de desgaste (wear leveling) y la recolección de basura (garbage collection) ayudan a mantener la eficiencia de la SSD sin que el usuario necesite preocuparse por la fragmentación.
+ </o><o> 
+Eficiencia de Escritura:
+
+Aunque las SSD pueden sufrir de una forma de fragmentación conocida como fragmentación lógica (donde los archivos pueden estar dispersos a nivel lógico), esto impacta significativamente en el rendimiento debido a la rápida capacidad de acceso aleatorio. Además, la gestión interna de bloques asegura que las operaciones de escritura y lectura se realicen de manera eficiente.
+ </o></d><r><o> 
+Por qué no sufren la fragmentación los SSD (la hay pero no intefiere en nada, ni hace al SSD más lento) [hay 4 correctas]
+ </o></r><h>En resumen, las SSD están diseñadas para manejar la distribución y el almacenamiento de datos de manera que la fragmentación no afecte su rendimiento, aprovechando sus capacidades de acceso rápido y la ausencia de partes móviles.</h></c></c></test>

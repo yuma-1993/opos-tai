@@ -12,9 +12,11 @@ bloque: 4
 tema: 4
 titulo: Administración de redes — funciones, monitorización (SNMP, RMON, CMIP) y gestión de usuarios (LDAP)
 estado: por-repasar
+importancia: 1
+preguntas_examen: 1.28
 ---
 
-# Tema 4 · Bloque 4 — Administración de redes
+# 🔥 Tema 4 · Bloque 4 — Administración de redes
 
 > [!abstract] De qué va este tema
 > Primero se enumeran las funciones del administrador de redes (diseño, usuarios, dispositivos, seguridad, almacenamiento, backup, impresión, voz/vídeo y monitorización). Después se desarrollan las dos piezas que el temario detalla: la **monitorización y gestión con SNMP** (modelo Gestor-Agente, SMI, MIB, PDUs, versiones, RMON, herramientas NMS y alternativas OSI como CMIP/CMOT) y la **gestión de usuarios con LDAP** (directorio jerárquico basado en X.500, árbol, DN/RDN, LDIF, ObjectClass).

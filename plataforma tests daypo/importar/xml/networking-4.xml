@@ -1,0 +1,495 @@
+<test v="2.0"><p><t>networking 4</t><d>networking 4 LDAP</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>419246507257310</e><r>181798937855508</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Lightweight Directory Access Protocol
+ </o><o> 
+Protocolo Ligero de Acceso a Directorios
+ </o><o> 
+Lightweight Directory Anchoring Protocol
+ </o><o> 
+Protocolo Ligero de Acceso a Datos
+ </o></d><r><o> 
+significado de LDAP en inglés
+ </o><o> 
+significado de LDAP en castellano
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+servicio de directorio
+ </o><o> 
+servicio de datos
+ </o></d><r><o> 
+cuando hablamos de un directorio de una red realmente estamos hablando de un...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+X.500
+ </o><o> 
+X.600
+ </o></d><r><o> 
+LDAP se basa en...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los recursos y usuarios de esa red de computadores. Realiza gestión intergral de identidades, autenticación y autorización en entornos de red
+ </o><o> 
+Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los recursos y usuarios de computadores aislados
+ </o></d><r><o> 
+definición de servicio de directorio
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Está formado por 3 pasos:
+
+1. Identificarte delante del sistema: decir quien eres, dar tu identidad (por ejemplo tu dni)
+
+2. Autenticarte: demostrar que efectivamente eres quien acabas de decir, por ejemplo porque usas tu certificado digital o te sabes tu contraseña o te llega un otp al dispositivo móvil
+
+3. Obtener autorización: Que el sistema una vez sepa que tú eres tú, te deje entrar a dicho sistema con un rol que poseera una serie de privilegios y permisos específicos (no tiene los mismos permisos un administrador que un auxiliar administrativo o un administrativo)
+ </o><o> 
+Está formado por 3 pasos:
+
+1. Autenticarte: demostrar que efectivamente eres quien acabas de decir, por ejemplo porque usas tu certificado digital o te sabes tu contraseña o te llega un otp al dispositivo móvil
+
+2. Identificarte delante del sistema: decir quien eres, dar tu identidad (por ejemplo tu dni)
+
+3. Autorizarte: Que el sistema una vez sepa que tú eres tú, te deje entrar a dicho sistema con unos privilegios y permisos específicos (no tiene los mismos permisos un administrador que un auxiliar administrativo o un administrativo)
+ </o></d><r><o> 
+Qué es un login o acceso a un sistema?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+One Time Password: Es un medio de autenticación que consiste en una contraseña de un solo uso
+ </o><o> 
+One Time Printing: Es un medio de autenticación que consiste en una contraseña de un solo uso
+ </o><o> 
+One Time Password: Es un medio de autenticación que consiste en una contraseña permanente que se puede usar muchas veces
+ </o></d><r><o> 
+Qué es un OTP?
+ </o></r><h>un OTP caduca en unos minutos</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001020304</c><d><o> 
+Directorio Activo (Active Directory) de microsoft
+ </o><o> 
+OpenLDAP
+ </o><o> 
+Apache Directory Server
+ </o><o> 
+Red Hat Directory Server
+ </o><o> 
+Apple Open Directory
+ </o><o> 
+Cloudera Directory
+ </o><o> 
+Cisco Systems Directory
+ </o><o> 
+Cloud Identity Hub
+ </o><o> 
+Unity Data Sphere
+ </o><o> 
+Echo Net Locator
+ </o></d><r><o> 
+tipos de servicios de directorio [hay 5 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o> 
+Oracle Internet Directory
+ </o><o> 
+Microsoft Azure Active Directory
+ </o><o> 
+Samba Directory
+ </o><o> 
+SMB/CIFS Directory
+ </o><o> 
+Infinite Access Vault
+ </o><o> 
+Secure Path Finder
+ </o><o> 
+Atlas Connective Layer
+ </o><o> 
+Cipher Root Catalog
+ </o><o> 
+Machine Learning Directory
+ </o><o> 
+Prime Identity Matrix
+ </o></d><r><o> 
+tipos de servicios de directorio [hay 3 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Un servicio de directorio es una base de datos centralizada y jerárquica para almacenar y gestionar información sobre los recursos de una red, como usuarios, grupos, dispositivos y servicios. Facilita la búsqueda, administración, y acceso a estos recursos dentro de una organización, permitiendo controlar quién tiene acceso a qué, autenticando usuarios y asignando permisos de forma eficiente
+ </o><o> 
+Un servicio de directorio es una base de datos que siempre está distribuida y además es jerárquica, para almacenar y gestionar información sobre los recursos de una red, como usuarios, grupos, dispositivos y servicios. Facilita la búsqueda, administración, y acceso a estos recursos dentro de una organización, permitiendo controlar quién tiene acceso a qué, autenticando usuarios y asignando permisos de forma eficiente
+ </o></d><r><o> 
+servicio de directorio como inventario de información
+ </o></r><h>Piénsalo como un "libro de teléfonos" para la red, donde cada entrada detalla cómo encontrar y acceder a los recursos disponibles</h></c><c><t>3</t><p>Asocia:
+ </p><c>000102030405</c><d><o> 
+computadores (de escritorio y portátiles)
+ </o><o> 
+dispositivos móviles (teléfonos inteligentes y tabletas)
+ </o><o> 
+dispositivos de almacenamiento como un NAS
+ </o><o> 
+dispositivos de red (routers, switches, puntos de acceso Wi-Fi)
+ </o><o> 
+sistemas de control de acceso (como los lectores de huellas digitales)
+ </o><o> 
+dispositivos IoT [Internet of Things] (sensores, dispositivos inteligentes, como una nevera con tarjeta de red conectada a la red)
+ </o><o> 
+mobiliario no inteligente
+ </o><o> 
+electrodomésticos no inteligentes
+ </o><o> 
+una camara conectada directamente a un computador (host = anfitrión)
+ </o><o> 
+un escáner conectado directamente a un computador (host = anfitrión)
+ </o></d><r><o> 
+Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los RECURSOS DE UNA RED Y LOS USUARIOS DE UNA RED de computadores. Realiza gestión integral de identidades, autenticación y autorización en entornos de red. Dime recursos típicos de una red: [hay 6 correctas]
+ </o></r><h>los switches a pesar de funcionar con direcciones MAC físicas tienen una dirección IP para gestionarlos
+
+una camara o un escáner conectados directamente a un computador (host = anfitrión) no son visibles directamente en los recursos de red, hay que compartirlos con toda la red y publicarlos en el ldap</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001020304</c><d><o> 
+cámaras de seguridad
+ </o><o> 
+impresoras
+ </o><o> 
+servidores (físicos y virtuales)
+ </o><o> 
+impresoras multifunción que también tienen fotocopiadora y escáner
+ </o><o> 
+usuarios (humanos)
+ </o><o> 
+un ratón
+ </o><o> 
+una camara conectada directamente a un computador (host = anfitrión)
+ </o></d><r><o> 
+Un servicio de directorio de una red de computadores es un sistema especializado que almacena, organiza y proporciona acceso a información relacionada con los RECURSOS DE UNA RED Y LOS USUARIOS DE UNA RED de computadores. Realiza gestión integral de identidades, autenticación y autorización en entornos de red. Dime recursos típicos de una red: [hay 5 correctas]
+ </o></r><h>los switches a pesar de funcionar con direcciones MAC físicas tienen una dirección IP para gestionarlos</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, dispositivos y los recursos de la red
+ </o><o> 
+Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, dispositivos pero no los recursos de la red
+ </o><o> 
+Los servicios de directorio son accesorios en las redes TIC para gestionar usuarios, dispositivos y los recursos de la red
+ </o><o> 
+Los servicios de directorio son esenciales en las redes TIC para gestionar usuarios, solo algunos dispositivos de la red y los recursos de la red
+ </o></d><r><o> 
+Indica la correcta
+ </o></r><h>que algo es accesorio es que no es fundamental
+
+un sinónimo de fundamental es esencial</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Los servicios de directorio mejoran la seguridad y eficiencia operativa, simplificando tareas como el acceso a recursos compartidos, la administración de permisos y el seguimiento de la actividad de la red. Son fundamentales en entornos organizacionales (empresas y administraciones públicas) para asegurar que solo los usuarios autorizados accedan a información sensible y a los diversos recursos de la red (por ejemplo impresoras)
+ </o><o> 
+Los servicios de directorio mejoran la seguridad y eficiencia operativa, simplificando tareas como el acceso a recursos compartidos, la administración de permisos pero no el seguimiento de la actividad de la red. Son fundamentales en entornos organizacionales (empresas y administraciones públicas) para asegurar que solo los usuarios autorizados accedan a información sensible y a los diversos recursos de la red (por ejemplo impresoras)
+ </o></d><r><o> 
+Indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Puedo introducirlos en el grupo "impresión en color"
+ </o><o> 
+Puedo introducirlos en el grupo "usar escáner"
+ </o><o> 
+Puedo introducirlos en el grupo "acceder al NAS"
+ </o></d><r><o> 
+Si quiero que un conjunto de usuarios de una red puedan imprimir en color...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Es un servidor físico o virtual que responde a las solicitudes de login/acceso con seguridad dentro de un dominio de windows, almacena información de cuentas de usuario, almacena información de equipos y todo tipo de hardware y ejecuta políticas de seguridad y permisos (está al mando de la red y para ello consulta el LDAP, en este caso ad (active directory)). Es decir, el controlador de dominio ejecuta en sistemas windows al directorio activo (Active Directory Domain Services (AD DS))
+ </o><o> 
+Es un servidor físico o virtual que responde a las solicitudes de login/acceso con seguridad dentro de un dominio de windows, almacena información de cuentas de usuario, almacena información de equipos y todo tipo de hardware y ejecuta políticas de seguridad y permisos (está al mando de la red y para ello consulta el LDAP, en este caso ad (active directory)). Es decir, el controlador de dominio no ejecuta en sistemas windows al directorio activo (Active Directory Domain Services (AD DS)
+ </o></d><r><o> 
+En relación con el protocolo LDAP (en especial el active directory de microsot que es el que usa la denominación dominio) qué es un controlador de dominio?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+En informática y redes, un dominio es un conjunto de computadores, dispositivos, usuarios y recursos de red conectados que comparten una base de datos común de seguridad (la base de datos LDAP) y unas políticas de seguridad bajo un mismo nombre de dominio (por ejemplo clasetai.dominio.org). Facilita la administración centralizada de esos recursos, incluyendo el login o acceso de los usuarios, la asignación de permisos y el acceso a recursos compartidos
+ </o><o> 
+En el contexto de internet, un dominio también se refiere al nombre que identifica un sitio web o una zona administrativa en la estructura jerárquica del Sistema de Nombres de Dominio (DNS = Domain Name System) [por ejemplo google.es, administracion.gob.es, administracionelectronica.gob.es, daypo.com]
+ </o><o> 
+En informática y redes, un dominio es un conjunto de computadores, dispositivos, usuarios pero no recursos de red conectados que comparten una base de datos común de seguridad (la base de datos LDAP) y unas políticas de seguridad bajo un mismo nombre de dominio (por ejemplo clasetai.dominio.org).  Facilita la administración centralizada de esos recursos, incluyendo el login o acceso de los usuarios, la asignación de permisos y el acceso a recursos compartidos
+ </o><o> 
+En el contexto de internet, un dominio también se refiere al nombre que identifica un sitio web o una zona administrativa en la estructura jerárquica del Sistema de Nombres de Dominio (DNS = Domain Name Server) [por ejemplo google.es, administracion.gob.es, administracionelectronica.gob.es, daypo.com]
+ </o></d><r><o> 
+En relación con el protocolo LDAP (en especial el active directory de microsot que es el que usa la denominación dominio) qué es un dominio?
+ </o><o> 
+Qué es un dominio de internet?
+ </o></r><h>DNS = Domain Name Server NO EXISTE
+
+Es Domain Name System</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+DAP (Directory Access Protocol)
+ </o><o> 
+DAP (Directory Atribution Protocol)
+ </o></d><r><o> 
+LDAP es una evolución ligera de...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Se suele usar como 2FA (Segundo factor de autenticación)
+ </o><o> 
+Se suele usar como aplicación de formateo y acceso a disco de bajo nivel
+ </o></d><r><o> 
+Qué es un OTP? (One Time Password: Es un medio de autenticación que consiste en una contraseña de un solo uso)
+ </o></r><h>un OTP caduca en unos minutos</h></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o> 
+Algo que sabes
+ </o><o> 
+Algo que tienes
+ </o><o> 
+Algo que eres
+ </o><o> 
+Algo que comes
+ </o></d><r><o> 
+Los factores de autenticación son de 3 tipos:
+ </o></r><h>un OTP caduca en unos minutos</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+algo que sabes
+ </o><o> 
+algo que tienes
+ </o><o> 
+algo que eres
+ </o></d><r><o> 
+tu contraseña es...
+ </o><o> 
+una tarjeta criptográfica con sus certificados (por ejemplo dnie), o un dispositivo móvil donde llega un OTP son ...
+ </o><o> 
+tu adn, tu cara, tu retina, tu iris, tu huella digital son...
+ </o></r><h>un OTP caduca en unos minutos</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no puedes usar dos autenticadores del mismo tipo, no podrías usar dos contraseñas como 2FA, ni dos tokens (tarjetas criptográficas), ni la huella digital y la cara; hay que mezclar tipos; entonces por ejemplo: algo que sabes (contraseña) + algo que tienes (OTP al móvil); o algo que eres (huella digital) + algo que sabes (pin)
+ </o><o> 
+puedes usar dos autenticadores del mismo tipo, por ejemplo dos cosas que sabes (dos contraseñas), o dos tokens
+ </o></d><r><o> 
+Estás montando un sistema de autenticación, indica la correcta...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+porque la seguridad está reñida con la usabilidad (no puedes estar una hora para realizar login/acceso a un sistema)
+ </o><o> 
+es perfectamente razonable
+ </o></d><r><o> 
+por qué no se usa 10FA (10 factores de autenticación) para acceder a los sistemas
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="319" h="310" c="0.5381">1</b><c>0001</c><d><o> 
+mochila
+ </o><o> 
+dongle
+ </o><o> 
+sistema operativo
+ </o></d><r><o> 
+el típico dispositivo usb o de cualquier otro tipo de conector que enchufas para que un programa funcione (por ejemplo pasaba con el autocad) se llama... (hay 2 correctas)
+ </o></r><h>https://es.wikipedia.org/wiki/Mochila_(dispositivo)</h></c><c><t>3</t><p>Asocia: Ese artículo de categorias especiales de datos personales especialmente protegidos de personas físicas es del RGPD (Reglamento General de Protección de Datos)
+ </p><b p="4" w="518" h="244" c="0.2586">2</b><c>0011</c><d><o> 
+artículo 9
+ </o><o> 
+Reglamento UE 2016/679
+ </o><o> 
+artículo 10
+ </o><o> 
+Reglamento UE 2016/279
+ </o></d><r><o> 
+Dime ese número de artículo del RGPD
+ </o><o> 
+Dime la signatura del RGPD
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+personas físicas
+ </o><o> 
+personas jurídicas
+ </o></d><r><o> 
+Cuando el RGPD protege datos personales son los datos de...
+ </o></r><h>las personas jurídicas suelen tener abogados que pueden proteger los datos personales de la persona jurídica</h></c><c><t>3</t><p>Asocia:
+ </p><c>00011223</c><d><o> 
+asociación
+ </o><o> 
+fundación
+ </o><o> 
+sociedad de capital (empresa: sociedad limitada, sociedad anónima, etc)
+ </o><o> 
+cualquier administración
+ </o></d><r><o> 
+persona jurídica privada sin ánimo de lucro (hay 2 correctas)
+ </o><o> 
+persona jurídica privada con ánimo de lucro
+ </o><o> 
+persona jurídica pública sin ánimo de lucro
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Asociación: unión de personas para cualquier fin lícito (propósito libre, sin ánimo de lucro)
+
+Fundación: un patrimonio (dinero/bienes) afectado duraderamente a fines de interés general (hacer “bien público”, en teoría)
+ </o><o> 
+Asociación: un patrimonio (dinero/bienes) afectado duraderamente a fines de interés general (hacer “bien público”, en teoría)
+
+Fundación: unión de personas para cualquier fin lícito (propósito libre, sin ánimo de lucro)
+ </o></d><r><o> 
+cuál es la diferencia entre asociación y fundación
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+389
+ </o><o> 
+636
+ </o></d><r><o> 
+puerto de ldap en claro (sin cifrar)
+ </o><o> 
+puerto LDAPS (LDAP sobre TLS)
+ </o></r><h>LDAP en “claro” (se recomienda STARTTLS)
+
+636: LDAPS (LDAP sobre TLS directo)</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+se recomienda realizar seguridad con cifrado usando STARTTLS
+ </o><o> 
+no se recomienda realizar seguridad con cifrado usando STARTTLS
+ </o></d><r><o> 
+389: LDAP en “claro” sin cifrar
+ </o></r><h>389: LDAP en “claro” (se recomienda STARTTLS)
+
+636: LDAPS (LDAP sobre TLS directo)</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+integridad: aseguramos que no ha habido cambios incontrolados no permitidos (cambiar algo sin permiso se llama tampering)
+ </o><o> 
+autenticidad: aseguramos que una entidad humana o digital es quien dice ser y también se asegura la fuente de unos datos ó información (el ataque se llama suplantación de identidad o suplantación de origen de datos ó información)
+ </o><o> 
+integridad: aseguramos que una entidad humana o digital es quien dice ser y también se asegura la fuente de unos datos (el ataque se llama suplantación de identidad)
+ </o><o> 
+autenticidad: aseguramos que no ha habido cambios incontrolados no permitidos (cambiar algo sin permiso se llama tampering)
+ </o></d><r><o> 
+la seguridad no es solo secreto del mensaje (confidencialidad), hay al menos otras dos dimensiones de seguridad críticas: (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no repudio
+ </o><o> 
+helado de fresa
+ </o></d><r><o> 
+una firma digital básica se hace con integridad + autenticidad como dimensiones técnicas, además se le añade una dimensión jurídica, ¿cuál?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Significa Access Control List (Lista de Control de Acceso), y es una tabla de permisos que dice quién puede hacer qué sobre un recurso (fichero, directorio/carpeta, hardware, etc.)
+ </o><o> 
+Significa Access Control List (Lago de Control de Acceso), y es una tabla de permisos que dice quién puede hacer qué sobre un recurso (fichero, directorio/carpeta, hardware, etc.)
+ </o></d><r><o> 
+LDAP suele usar ACL's, qué es una ACL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+device, dispositivo o appliance
+ </o><o> 
+device, dispositivo, appliance, sistema operativo
+ </o></d><r><o> 
+cuando tengo un hardware, un cacharro, dedicado a una función muy específica se llama...
+ </o></r><h>el dni electrónico es un appliance, un lector de tarjetas inteligentes es un appliance, todo lo que sea hardware dedicado y no sea un computador de propósito general son appliances</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001020304</c><d><o> 
+Disponibilidad
+ </o><o> 
+Integridad
+ </o><o> 
+Confidencialidad
+ </o><o> 
+Autenticidad
+ </o><o> 
+Trazabilidad
+ </o><o> 
+Palatabilidad
+ </o><o> 
+Resiliencia
+ </o></d><r><o> 
+la lista completa de dimensiones de seguridad en la administración española es DICAT (hay 5 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0022113344</c><d><o> 
+Propiedad o característica de los activos consistente en que las entidades o procesos autorizados tienen acceso a los mismos cuando lo requieren
+ </o><o> 
+Propiedad o característica consistente en que el activo de información no ha sido alterado de manera no autorizada
+ </o><o> 
+Propiedad o característica consistente en que la información ni se pone a disposición, ni se revela a individuos, entidades o procesos no autorizados
+ </o><o>  
+Propiedad o característica consistente en que una entidad es quien dice ser o bien que garantiza la fuente de la que proceden los datos
+ </o><o> 
+Posibilidad de identificar el origen de un documento en las distintas fases de su producción, pudiendo determinar en qué fase y por quién se han producido, en su caso, las modificaciones del documento original (esto es la trazabilidad de los documentos, por ejemplo pdf's)
+
+También es la capacidad de seguir el rastro completo de datos, procesos y artefactos (requisitos, código, versiones, incidencias) durante todo su ciclo de vida.
+Permite identificar origen, cambios, responsables y efectos, facilitando auditorías, cumplimiento, depuración y calidad del software (esto referido a sistemas de información y se hace guardando logs)
+ </o></d><r><o> 
+Disponibilidad
+ </o><o> 
+Integridad
+ </o><o> 
+Confidencialidad
+ </o><o> 
+Autenticidad
+</o><o> 
+Trazabilidad
+ </o></r></c><c><t>3</t><p>Asocia: Ataques contra dimensiones de seguridad
+ </p><c>0011223344</c><d><o> 
+Denegación de servicio (DoS = Denial of Service, DDoS = Distributed Denial of Service)
+ </o><o> 
+Tampering
+ </o><o> 
+Eaves dropping
+ </o><o>  
+Suplantación de identidad y/o suplantación del origen de unos datos
+ </o><o> 
+Borrado de logs, corrupción de logs
+ </o></d><r><o> 
+Disponibilidad
+ </o><o> 
+Integridad
+ </o><o> 
+Confidencialidad
+ </o><o> 
+Autenticidad
+ </o><o> 
+Trazabilidad
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Windows Server Update Services
+ </o><o> 
+System Center Configuration Manager
+ </o><o> 
+Windows Sandbox Update Services
+ </o><o> 
+Sandboxing Center Configuration Manager
+ </o></d><r><o> 
+WSUS
+ </o><o> 
+SCCM
+ </o></r><h>El SCCM ahora se llama Microsoft Endpoint Configuration Manager, MECM, a veces aparece como ECM</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Microsoft Endpoint Configuration Manager (MECM)
+ </o><o> 
+Microsoft Endpoint Configuration Mainframe (MECM)
+ </o><o> 
+Microsoft Endpoint Distribution Manager (MEDM)
+ </o></d><r><o> 
+ El SCCM ahora se llama de otra forma:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+es una herramienta de mocosoft para gestionar grandes grupos de equipos (por ejemplo PC's) y también gestionar aplicaciones software en plataforma windows
+ </o><o> 
+es una herramienta de mocosoft para exclusivamente gestionar grandes grupos de equipos (por ejemplo PC's) en plataforma windows
+ </o><o> 
+es una herramienta de mocosoft para exclusivamente gestionar aplicaciones software en plataforma windows
+ </o></d><r><o> 
+ El SCCM ahora se llama de otra forma (Microsoft Endpoint Configuration Manager):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+En seguridad/redes, “endpoint de usuario” suele significar equipo final del usuario (PC de escritorio, portátil, móvil, tablet), es decir, el dispositivo que se conecta a la red y necesita protección (EDR/antivirus, etc.)
+ </o><o> 
+En seguridad/redes, “endpoint de usuario” suele significar equipo no final del usuario (PC de escritorio, portátil, móvil, tablet), es decir, el dispositivo que se conecta a la red y necesita protección (EDR/antivirus, etc.)
+ </o></d><r><o> 
+ endpoint (equipo final generalmente de usuario)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Endpoint Detection and Response
+ </o><o> 
+Endpoint Protection Platform
+ </o></d><r><o> 
+EDR
+ </o><o> 
+EPP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Es un antimalware avanzado, ejecuta el programa en un entorno controlado (una sandbox por ejemplo un entorno de ejecución virtual) y observa lo que hace el programa cuando se ejecuta, si el programa está intentando atacar el sandbox evidentemente es malware y lo bloqueamos en el ordenado principal
+ </o><o> 
+Es un antimalware/antivirus tradicional, busca cadenas características de los virus para detectarlos (no vale contra malware de día cero que todavía no tenemos sus códigos característicos (firma)
+ </o></d><r><o> 
+EDR
+ </o><o> 
+EPP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+XDR (eXtended Detection and Response)
+ </o><o> 
+XDR (eXtended Data and Response)
+ </o></d><r><o> 
+Un EDR avanzado (y más caro) como se llama?
+ </o></r><h>datum = dato
+
+data = datos</h></c></c></test>

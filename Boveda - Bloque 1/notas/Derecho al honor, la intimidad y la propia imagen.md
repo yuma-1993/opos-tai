@@ -4,7 +4,7 @@ El artículo 18 no protege un derecho, protege **tres** derechos distintos que s
 - **Intimidad personal y familiar**: la esfera de la vida privada que uno no quiere compartir.
 - **Propia imagen**: el control sobre el uso de la propia representación visual (fotos, vídeo).
 
-18.1, texto literal: "Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen." Se puede vulnerar uno sin vulnerar los otros dos — publicar una foto robada sin difamar a nadie afecta a la imagen pero no necesariamente al honor; airear un dato médico privado y verdadero afecta a la intimidad sin ser necesariamente deshonroso.
+- **18.1**, texto literal: "Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen." Se puede vulnerar uno sin vulnerar los otros dos — publicar una foto robada sin difamar a nadie afecta a la imagen pero no necesariamente al honor; airear un dato médico privado y verdadero afecta a la intimidad sin ser necesariamente deshonroso.
 
 El resto del artículo despliega **garantías instrumentales** al servicio de esos tres derechos, no derechos nuevos:
 

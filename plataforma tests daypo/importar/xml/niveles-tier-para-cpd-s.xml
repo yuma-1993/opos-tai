@@ -1,0 +1,221 @@
+<test v="2.0"><p><t>niveles TIER para CPD's</t><d>niveles TIER para CPD's</d><a>algoritmo</a><c>16</c><v/><p/><m/><e>713996203137338</e><r>65834757159104</r></p><f/><c><c><t>3</t><p>Asocia: Disponibilidad garantizada anual, dime qué porcentajes exactos son los TIER's, son tantos por ciento de tiempo anuales
+ </p><c>00112233</c><d><o> 
+99,671%
+ </o><o> 
+99,741%
+ </o><o> 
+99,982%
+ </o><o> 
+99,995%
+ </o><o> 
+99,771%
+ </o><o> 
+99,751%
+ </o><o> 
+99,691%
+ </o><o> 
+99,992%
+ </o><o> 
+99,975%
+ </o><o> 
+99,782%
+ </o></d><r><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+uptime institute (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+la norma ansi/tia 942 (aquí en vez de niveles tier les llama niveles rated: rated 1, rated 2, rated 3 y rated 4)
+ </o><o> 
+el CCN (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+el real observatorio de la armada (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+la norma ansi/tia 952 (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+la norma ansi/tia 932 (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+la norma ansi/tia 962 (tier 1, tier 2, tier 3 y tier 4)
+ </o><o> 
+downtime institute (tier 1, tier 2, tier 3 y tier 4)
+ </o></d><r><o> 
+quién nos da los niveles TIER, quién los ha estandarizado? (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia: Horas de parada máximas anuales (valores aproximados)
+ </p><c>0001121324253637</c><d><o> 
+28,82 horas
+ </o><o> 
+28 horas y 48 minutos 
+ </o><o> 
+22,68 horas
+ </o><o> 
+22 horas y 41 minutos
+ </o><o> 
+1,57 horas
+ </o><o> 
+1 hora y 35 minutos
+ </o><o> 
+0,438 horas
+ </o><o> 
+26,28 minutos
+ </o></d><r><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>11223300</c><d><o> 
+sin redundancia
+ </o><o> 
+redundancia parcial
+ </o><o> 
+N+1
+ </o><o> 
+2·(N+1)
+ </o><o> 
+3·(N+1)
+ </o><o> 
+N+5
+ </o><o> 
+N+8
+ </o></d><r><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o></r></c><c><t>3</t><p>Asocia: Con estos % qué nivel TIER necesitamos como mínimo (o sea poder llegar a ese nivel de uptime aunque sobre un poco de servicio pero que sobre lo mínimo)?         
+
+Explicación adicional: quieres garantizar una disponibilidad del 99,672%, pero TIER I solo llega hasta el 99,671%, por lo tanto tienes que coger el siguiente nivel aunque esté lejos, es decir, TIER II 99,741%
+ </p><c>01122133445261748093</c><d><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o><o> 
+no existe un nivel tier que cubra ese porcentaje de cpd en activo (en uptime)
+ </o></d><r><o> 
+99,672
+ </o><o> 
+99,742
+ </o><o> 
+99,680
+ </o><o> 
+99,990
+ </o><o> 
+99,99999
+ </o><o> 
+99,981
+ </o><o> 
+99,740
+ </o><o> 
+99,996
+ </o><o> 
+99,670
+ </o><o> 
+99,992
+ </o></r><h>nota sobre niveles tier: si por ejemplo me piden que mi disponibilidad sea del 99,983% del tiempo de un año, no me vale tier 3, porque tier 3 da como máximo un 99,982%, hay que coger tier 4</h></c><c><t>3</t><p>Asocia:    
+ </p><c>11003322</c><d><o> 
+Centro de datos Básico
+ </o><o> 
+Centro de datos Redundante (con componentes redundantes)
+ </o><o> 
+Centro de datos Concurrentemente Mantenible (mantenimiento concurrente)
+ </o><o> 
+Centro de datos Tolerante a fallos
+ </o></d><r><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o></r></c><c><t>3</t><p>Asocia: Dime los porcentajes exactos donde empiezan los niveles tier
+ </p><c>11003322</c><d><o> 
+99,671%
+ </o><o> 
+99,741%
+ </o><o> 
+99,982%
+ </o><o> 
+99,995%
+ </o><o> 
+99,672%
+ </o><o> 
+99,981%
+ </o><o> 
+99,740%
+ </o><o> 
+99,998%
+ </o></d><r><o> 
+TIER I
+ </o><o> 
+TIER II
+ </o><o> 
+TIER III
+ </o><o> 
+TIER IV
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+PUE
+ </o><o> 
+DCIE
+ </o><o> 
+PUG
+ </o><o> 
+PAE
+ </o><o> 
+PAL
+ </o><o> 
+DCIM
+ </o><o> 
+DBG
+ </o><o> 
+DCT
+ </o></d><r><o> 
+Cómo se llaman las dos medidas de eficiencia de un cpd (centro de datos)?
+ </o></r><h>DCIM es otra cosa
+
+DCIM (Data Center Infrastructure Management): DCIM se refiere a un conjunto de herramientas y soluciones de software que ayudan en la gestión integral de los CPD. Estas soluciones permiten monitorizar, controlar y optimizar diversos aspectos de un CPD, como el consumo de energía, la temperatura, la capacidad de los equipos, el flujo de aire, la gestión de activos, la administración de cambios, entre otros. El DCIM proporciona una visibilidad completa de la infraestructura del CPD y ayuda a tomar decisiones informadas para mejorar la eficiencia y el rendimiento del centro de datos.</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Power Usage Effectiveness
+ </o><o> 
+Data Center Infrastructure Efficiency
+ </o><o> 
+Power Ultimate Effectiveness
+ </o><o> 
+Data Center Infrastructure Exportation
+ </o></d><r><o> 
+PUE
+ </o><o> 
+DCIE
+ </o></r><h>DCIM es otra cosa
+
+DCIM (Data Center Infrastructure Management): DCIM se refiere a un conjunto de herramientas y soluciones de software que ayudan en la gestión integral de los CPD. Estas soluciones permiten monitorizar, controlar y optimizar diversos aspectos de un CPD, como el consumo de energía, la temperatura, la capacidad de los equipos, el flujo de aire, la gestión de activos, la administración de cambios, entre otros. El DCIM proporciona una visibilidad completa de la infraestructura del CPD y ayuda a tomar decisiones informadas para mejorar la eficiencia y el rendimiento del centro de datos.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00110213</c><d><o> 
+se acerca a 1 "desde arriba"
+ </o><o> 
+se acerca a 1 "desde abajo"
+ </o><o> 
+potencia total consumida por el cpd / potencia total consumida por los equipos TIC
+ </o><o> 
+potencia total consumida por los equipos TIC / potencia total consumida por el cpd
+ </o></d><r><o> 
+PUE
+ </o><o> 
+DCIE
+ </o></r></c></c></test>

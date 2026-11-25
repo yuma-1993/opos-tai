@@ -11,9 +11,11 @@ bloque: 1
 tema: 8
 titulo: Acceso electrónico, Esquema Nacional de Seguridad (ENS) y Esquema Nacional de Interoperabilidad (ENI)
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.85
 ---
 
-# Tema 8 · Bloque 1 — Acceso electrónico, ENS y ENI
+# 🔥🔥🔥 Tema 8 · Bloque 1 — Acceso electrónico, ENS y ENI
 
 > [!abstract] De qué va este tema
 > El Esquema Nacional de Seguridad (ENS, RD 311/2022) regula cómo las Administraciones Públicas protegen la información y los servicios; el Esquema Nacional de Interoperabilidad (ENI, RD 4/2010) regula cómo esas mismas Administraciones consiguen que sus sistemas puedan compartir información entre sí. Ambos se completan con las notificaciones electrónicas a los ciudadanos, algunos registros y mecanismos de la Ley 39/2015, y los formatos y estándares de firma electrónica (CAdES, XAdES, PAdES, perfiles BES/EPES/T/C/X/XL/A) que dan soporte técnico a los dos esquemas.

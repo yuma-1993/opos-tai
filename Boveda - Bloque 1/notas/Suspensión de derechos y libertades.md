@@ -14,8 +14,11 @@ El artículo 55 CE tiene dos apartados que conviene no mezclar, porque regulan d
 | 28.2 | Derecho a la huelga |
 | 37.2 | Medidas de conflicto colectivo |
 
-> [!important] Lo que nunca se suspende, ni en excepción ni en sitio
-> El **artículo 17.3** (información al detenido de los motivos de su detención y de sus derechos) queda fuera de esta lista: es una garantía que se mantiene siempre, incluso en el régimen más grave de suspensión general. Por eso el **[[Habeas corpus]]** conserva su función incluso en estos estados.
+> [!important] El 17.3: no se suspende en excepción, pero sí en sitio
+> El **artículo 17.3** (información al detenido de los motivos de su detención y de sus derechos) es la única excepción del 55.1, y **solo para el estado de excepción**: en el **[[Estado de sitio]]** sí puede suspenderse. Es el dato que distingue sitio de excepción en esta tabla.
+
+> [!note] Corrección 2026-10-15
+> Esta nota decía antes que el 17.3 no se suspendía «ni en excepción ni en sitio», lo que contradecía a [[Estado de sitio]]. Se ha corregido con el texto literal del art. 55.1 CE (conocimiento general, no de los apuntes originales): «Se exceptúa de lo establecido anteriormente el apartado 3 del artículo 17 **para el supuesto de declaración de estado de excepción**».
 
 **55.2 — Suspensión individual**, un mecanismo mucho más específico que casi nunca aparece resumido en los apuntes: una **ley orgánica** puede prever que, **para personas determinadas** (no para la población general, y sin necesidad de que exista un estado de excepción o sitio declarado), se suspendan los derechos de los **artículos 17.2** (plazo de detención) y **18.2 y 18.3** (domicilio y comunicaciones), en relación con investigaciones de **bandas armadas o elementos terroristas**. Esta previsión constitucional es la base histórica de figuras como la detención incomunicada. El propio artículo exige que exista un control judicial adecuado y la participación del Congreso en el conocimiento de la aplicación de estas leyes.
 

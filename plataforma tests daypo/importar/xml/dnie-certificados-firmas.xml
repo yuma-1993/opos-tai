@@ -1,0 +1,450 @@
+<test v="2.0"><p><t>dnie certificados y firmas</t><d>dni electronico</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>192107040054453</e><r>27291681701631</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+ley reguladora de determinados aspectos de los servicios electrónicos de confianza
+ </o><o> 
+reglamento por el que se regula la expedición del documento nacional de identidad y sus certificados de firma electrónica
+ </o></d><r><o> 
+ley 6/2020
+ </o><o> 
+real decreto 1553/2005
+ </o><o> 
+ley 5/2020
+ </o><o> 
+real decreto 1543/2005
+ </o><o> 
+real decreto 1553/2008
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+si
+ </o><o> 
+no
+ </o></d><r><o> 
+la validez del dnie coincide necesariamente con la validez de sus certificados electronicos?
+ </o></r></c><c><t>3</t><p>Asocia: Periodos de validez del dnie
+ </p><c>00112233</c><d><o> 
+validez de 2 años
+ </o><o> 
+validez de 5 años
+ </o><o> 
+validez de 10 años
+ </o><o> 
+validez permanente
+ </o></d><r><o> 
+cuando el solicitante no haya cumplido los 5 años de edad
+ </o><o> 
+cuando el titular haya cumplido los 5 años de edad y no haya alcanzado los 30 al momento de la expedición o renovación
+ </o><o> 
+cuando el titular haya cumplido los 30 y no haya alcanzado los 70
+ </o><o> 
+cuando el titular haya cumplido los 70 años
+ </o><o> 
+cuando el solicitante tenga menos de 5 años de edad o 5 años de edad
+ </o><o> 
+cuando el titular haya cumplido los 5 años de edad y tenga menos de 30 años o también 30 años
+ </o><o> 
+cuando el titular haya cumplido los 30 y no haya alcanzado los 70, pero también con 70 años se tendrá este periodo de validez
+ </o><o> 
+cuando el titular tenga más de 70 años
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Con independencia de la validez del documento nacional de identidad, la vigencia de los certificados electrónicos reconocidos incorporados al mismo no podrá ser superior a cinco años (reglamento dnie)
+ </o><o> 
+El período de vigencia de los certificados CUALIFICADOS (certificados del dnie o de la FNMT) no será superior a cinco años (eidas) y ley 6/2020
+ </o><o> 
+Con independencia de la validez del documento nacional de identidad, la vigencia de los certificados electrónicos reconocidos incorporados al mismo no podrá ser superior a cuatro años (reglamento dnie)
+ </o><o> 
+El período de vigencia de los certificados cualificados no será superior a cuatro años (eidas)
+ </o></d><r><o> 
+indica las correctas (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+certificado de firma electrónica
+ </o><o> 
+certificado cualificado de firma electrónica
+ </o><o> 
+certificado avanzado de firma electrónica
+ </o></d><r><o> 
+qué tipos de certificados electrónicos existen? (hay 2 correctas)
+ </o></r><h>a un certificado de firma electrónica a veces se le llama certificado simple
+
+el certificado avanzado no existe, es firma avanzada</h></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o> 
+firma electrónica
+ </o><o> 
+firma electrónica avanzada
+ </o><o> 
+firma electrónica cualificada
+ </o><o> 
+firma electrónica digitalizada
+ </o></d><r><o> 
+qué tipos de firmas electrónicas existen? (hay 3 correctas)
+ </o></r><h>a un certificado de firma electrónica a veces se le llama certificado simple
+
+el certificado avanzado no existe, es firma avanzada</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001131415</c><d><o> 
+certificado de firma electrónica
+ </o><o> 
+certificado cualificado de firma electrónica
+ </o><o> 
+certificado avanzado de firma electrónica
+ </o><o> 
+firma electrónica
+ </o><o> 
+firma electrónica avanzada
+ </o><o> 
+firma electrónica cualificada
+ </o><o> 
+firma electrónica digitalizada
+ </o></d><r><o> 
+qué tipos de certificados electrónicos existen? (hay 2 correctas)
+ </o><o> 
+qué tipos de firmas electrónicas existen? (hay 3 correctas)
+ </o></r><h>a un certificado de firma electrónica a veces se le llama certificado simple
+
+el certificado avanzado no existe, es firma avanzada</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+certificado de firma electrónica
+ </o><o> 
+certificado de sello electrónico
+ </o></d><r><o> 
+una declaración electrónica que vincula los datos de validación de una firma con
+una persona física y confirma, al menos, el nombre o el seudónimo de esa persona
+ </o><o> 
+una declaración electrónica que vincula los datos de validación de un sello con una
+persona jurídica y confirma el nombre de esa persona
+ </o><o> 
+una declaración electrónica que vincula los datos de validación de una firma con
+una persona física y confirma, al menos, el nombre 
+ </o><o> 
+una declaración electrónica que vincula los datos de validación de un sello con una
+persona jurídica y confirma el nombre de o el seudónimo de esa persona
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+una firma electrónica permite firmar a una persona física/natural y un sello electrónico permite firmar a una persona jurídica (una persona legal, una persona que no tiene pulmones)
+ </o><o> 
+una firma electrónica permite firmar a una persona persona jurídica (una persona legal, una persona que no tiene pulmones) y un sello electrónico permite firmar a una física/natural
+ </o></d><r><o> 
+en qué se diferencia una firma electrónica de un sello electrónico?
+ </o></r><h>la diferencia es conceptual a la hora de la técnica no hay diferencias</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+identificación
+ </o><o> 
+autenticación
+ </o><o> 
+autorización
+ </o></d><r><o> 
+decir quién eres, expresar tu identidad, esto se llama...
+ </o><o> 
+El propósito general de la parte electrónica del DNI es dotar al documento de las capacidades criptográficas necesarias para permitir acreditar esa identidad electrónica que se asocia al titular del DNI. Una vez establecida esa identidad y asociada a los elementos criptográficos del DNI podremos demostrar electrónicamente que somos quienes decimos ser y esto se llama (demostrar que somos quienes decimos ser)
+ </o><o> 
+y ahora dar unos permisos, un rol, unos privilegios al usuario que acaba de autenticarse
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+login o acceso
+ </o><o> 
+firma digital
+ </o><o> 
+confidencialidad en general
+ </o></d><r><o> 
+identificación + autenticación + autorización
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+SLE78CLFX408AP de Infineon Technologies
+ </o><o> 
+SLE78CLFX408AP de Network Technologies
+ </o><o> 
+SLE78CLCX408AP de Infineon Technologies
+ </o><o> 
+SLE78HLFX408AP de Network Technologies
+ </o><o> 
+SLE78CLFX409AP de Infineon Technologies
+ </o></d><r><o> 
+Modelo del Chip del DNI3
+ </o></r></c><c><t>3</t><p>Asocia: Chip SLE78CLFX408AP de Infineon Technologies
+ </p><c>00</c><d><o> 
+que la misma infraestructura física vale para dnie 3.0 y dnie 4.0, lo que cambia es el sistema operativo (el firmware)
+ </o><o> 
+que la misma infraestructura física no vale para dnie 3.0 y dnie 4.0, lo que cambia es el sistema operativo (el firmware)
+ </o></d><r><o> 
+Sistema operativo: DNIe v4.0 (Versión comercial DNI 3.0), esto quiere decir que...
+ </o></r></c><c><t>3</t><p>Asocia: Chip SLE78CLFX408AP de Infineon Technologies</p><c>0001020304</c><d><o> 
+400 KB memoria Flash (código + personalización) [almacenamiento de programas]
+ </o><o> 
+8 KB memoria RAM [memoria principal para ejecución del proceso o procesos]
+  </o><o>  
+Dual Interface (con contactos / sin contactos [NFC = Near Field Communications])
+  </o><o>  
+Criptolibrería RSA
+  </o><o>  
+CC (Criterio de Conformidad) EAL5+ (cumplimiento de ese estándar de seguridad: Evaluation Assurance Level 5+)
+  </o><o> 
+500 KB memoria Flash (código + personalización) [almacenamiento de programas]
+ </o><o> 
+12 KB memoria RAM [memoria principal para ejecución del proceso o procesos]
+  </o><o>  
+Dual Interface (con contactos / sin contactos [Wifi])
+  </o><o>  
+Criptolibrería DSA
+  </o><o>  
+CC EAL4 (cumplimiento de ese estándar de seguridad: Evaluation Assurance Level 5+)
+  </o></d><r><o> 
+Características (hay 5 correctas)
+ </o></r><h>EAL5+ es el estándar EAL de seguridad más alto para productos civiles
+
+EAL = Evaluation Assurance Level</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>000102</c><d><o> 
+zona pública
+ </o><o> 
+zona privada
+  </o><o>  
+zona de seguridad
+  </o><o>  
+zona criptográfica
+  </o><o>  
+zona de auditoría
+  </o></d><r><o> 
+La información en el chip está distribuida en tres zonas con diferentes niveles y condiciones de acceso: (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00010203</c><d><o>  
+es accesible en lectura sin restricciones, para cualquier entidad (proceso)
+  </o><o>  
+posee un certificado CA intermedia emisora
+ </o><o>  
+posee claves Diffie-Hellman
+ </o><o>  
+posee certificado x509 de componente
+  </o><o>  
+es accesible en lectura por el ciudadano propietario del dnie, mediante la utilización de la Clave Personal de Acceso o PIN
+  </o><o>  
+es accesible en lectura por el ciudadano, en los Puntos de Actualización del DNIe
+ </o><o>  
+datos de filiación del ciudadano
+ </o><o>  
+certificado de Firma (No Repudio)
+ </o><o>  
+certificado de Autenticación
+ </o><o>  
+imagen de la firma manuscrita
+ </o></d><r><o> 
+zona pública (hay 4 correctas)
+ </o></r><h>CA = Certification Authority
+
+el certificado x509 ahora mismo está en la versión 3, por eso solemos ver escrito certificado x509 v3</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>040708</c><d><o>  
+es accesible en lectura sin restricciones, para cualquier entidad (proceso)
+  </o><o>  
+posee un certificado CA intermedia emisora
+ </o><o>  
+posee claves Diffie-Hellman
+ </o><o>  
+posee certificado x509 de componente
+  </o><o>  
+es accesible en lectura por el ciudadano propietario del dnie, mediante la utilización de la Clave Personal de Acceso o PIN
+  </o><o>  
+es accesible en lectura por el ciudadano, en los Puntos de Actualización del DNIe
+ </o><o>  
+datos de filiación del ciudadano
+ </o><o>  
+certificado de Firma (No Repudio)
+ </o><o>  
+certificado de Autenticación
+ </o><o>  
+imagen de la firma manuscrita
+ </o></d><r><o> 
+zona privada (hay 3 correctas)
+ </o></r><h>CA = Certification Authority
+
+el certificado x509 ahora mismo está en la versión 3, por eso solemos ver escrito certificado x509 v3</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>05060709</c><d><o>  
+es accesible en lectura sin restricciones, para cualquier entidad (proceso)
+  </o><o>  
+posee un certificado CA intermedia emisora
+ </o><o>  
+posee claves Diffie-Hellman
+ </o><o>  
+posee certificado x509 de componente
+  </o><o>  
+es accesible en lectura por el ciudadano propietario del dnie, mediante la utilización de la Clave Personal de Acceso o PIN
+  </o><o>  
+es accesible en lectura por el ciudadano, en los Puntos de Actualización del DNIe
+ </o><o>  
+datos de filiación del ciudadano
+ </o><o>  
+Imagen de la fotografía
+ </o><o>  
+certificado de Autenticación
+ </o><o>  
+imagen de la firma manuscrita
+ </o></d><r><o> 
+zona de seguridad (hay 4 correctas)
+ </o></r><h>CA = Certification Authority
+
+el certificado x509 ahora mismo está en la versión 3, por eso solemos ver escrito certificado x509 v3</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00010203</c><d><o>  
+clave RSA pública de autenticación
+  </o><o>  
+clave RSA pública de firma
+ </o><o>  
+clave RSA privada de autenticación
+ </o><o>  
+clave RSA privada de firma
+  </o><o>  
+clave pública de root CA para certificados card-verificables (clave pública raíz de la autoridad de certificación, o sea la DGP Dirección General de la Policía)
+  </o><o>  
+patrón de impresión dactilar
+  </o><o>   
+claves Diffie-Hellman
+ </o><o> 
+certificado de componente
+ </o><o> 
+número de serie del soporte
+ </o><o>  
+imagen de la firma manuscrita
+ </o></d><r><o> 
+datos criptográficos: qué claves de ciudadano contiene un dnie? (hay 4 correctas)
+ </o></r><h>las claves del certificado de componente, no son del ciudadano y así lo expresamos
+
+pero las DH (Diffie-Hellman) y la clave pública de la DGP tampoco lo son, pero ahí lo ponen como válido
+
+el patrón de impresión dactilar tampoco es una clave del ciudadano, pero lo ponen como válido</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>0001</c><d><o>  
+traza de fabricación
+  </o><o>  
+número de serie del soporte (es la tarjeta de policarbonato)
+ </o><o>  
+clave RSA privada de autenticación
+ </o><o>  
+clave RSA privada de firma
+  </o><o>  
+clave pública de root CA para certificados card-verificables (clave pública raíz de la autoridad de certificación, o sea la DGP Dirección General de la Policía)
+  </o><o>  
+patrón de impresión dactilar
+  </o><o>   
+claves Diffie-Hellman
+ </o><o> 
+certificado de componente
+ </o><o> 
+número de serie del soporte
+ </o><o>  
+imagen de la firma manuscrita
+ </o></d><r><o> 
+datos de gestión en el dnie (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>0002</c><d><o>  
+Certificado de componente. Su propósito es la autenticación de la tarjeta del DNIe mediante el protocolo de autenticación mutua definido en CWA 14890
+
+Permite el establecimiento de un canal cifrado y autenticado entre la tarjeta y los drivers del sistema operativo
+
+Este certificado no estará accesible directamente por las interfaces estándar (PKCS#11 o CSP)
+  </o><o>  
+Certificado de componente. Su propósito es la autenticación de la tarjeta del DNIe mediante el protocolo de autenticación mutua definido en CWA 15890
+
+Permite el establecimiento de un canal cifrado y autenticado entre la tarjeta y los drivers del sistema operativo
+
+Este certificado estará accesible directamente por las interfaces estándar (PKCS#11 o CSP)
+  </o><o>  
+Certificado de autenticación. Este certificado es el que utilizaremos para el establecimiento del canal seguro con autenticación de cliente y servidor
+ </o><o>  
+Certificado de autenticación. Este certificado es el que utilizaremos para el establecimiento del canal inseguro con autenticación de cliente y servidor
+ </o></d><r><o> 
+El chip de la tarjeta almacena los siguientes certificados electrónicos: (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00</c><d><o>  
+X509v3 estándar
+  </o><o>  
+X508v3 estándar
+  </o><o>  
+X505v3 estándar
+  </o></d><r><o> 
+Los certificados del ciudadano en el dnie son de tipo:
+ </o></r></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00</c><d><o>  
+el certificado de firma del dnie es de tipo certificado cualificado y como la firma se crea en un dispositivo cualificado de creación de firma (el propio dnie es un dispositivo cualificado de creación de firma), entonces tenemos una firma cualificada que es equivalente a la firma manuscrita
+  </o><o>  
+el certificado de firma del dnie es de tipo certificado cualificado y como la firma se crea en un dispositivo cualificado de creación de firma (el propio dnie es un dispositivo cualificado de creación de firma), entonces tenemos una firma cualificada que no es equivalente a la firma manuscrita
+  </o></d><r><o> 
+Los certificados del ciudadano en el dnie son de tipo:
+ </o></r><h>la firma manuscrita expresa consentimiento, y hace que quien firma se obligue a cumplir algo; la única firma electrónica equivalente a la firma manuscrita y por lo tanto de obligado cumplimiento lo que se firme es la firma electrónica cualificada</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00</c><d><o>  
+firma cualificada
+  </o><o>  
+firma avanzada
+  </o></d><r><o> 
+cuál es la única firma electrónica que es equivalente a la firma manuscrita y obliga jurídicamente a quien firma?
+ </o></r><h>la firma manuscrita expresa consentimiento, y hace que quien firma se obligue a cumplir algo; la única firma electrónica equivalente a la firma manuscrita y por lo tanto de obligado cumplimiento lo que se firme es la firma electrónica cualificada</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00</c><d><o>  
+que al realizarse la firma no se ocultará en ningún momento lo que se está firmando, por eso el firmante no podrá repudiar su firma, porque está garantizado que si el documento a firmar no se ve en pantalla la firma no podrá llevarse a cabo
+  </o><o>  
+que al realizarse la firma se podrá ocultar en algún momento lo que se está firmando, por eso el firmante no podrá repudiar su firma, porque está garantizado que si el documento a firmar no se ve en pantalla la firma no podrá llevarse a cabo
+  </o></d><r><o> 
+el dnie tiene activado un bit de no repudio, sabemos que una firma cualificada da autenticidad, integridad y en este caso también no repudio, qué es el no repudio?
+ </o></r><h>la firma manuscrita expresa consentimiento, y hace que quien firma se obligue a cumplir algo; la única firma electrónica equivalente a la firma manuscrita y por lo tanto de obligado cumplimiento lo que se firme es la firma electrónica cualificada</h></c><c><t>3</t><p>Asocia: Características electrónicas de la tarjeta</p><c>00</c><d><o>  
+CWA 14890
+  </o><o>  
+CWA 12890
+  </o><o>  
+CWA 16890
+  </o><o>  
+CWA 14990
+  </o><o>  
+CWA 14895
+  </o><o>  
+CWA 24890
+  </o></d><r><o> 
+Certificado de componente. Su propósito es la autenticación de la tarjeta del DNIe mediante el protocolo de autenticación mutua definido en...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001020304</c><d><o> 
+el código de identidad (código identificador) del certificado (LA CLAVE PRIMARIA DEL CERTIFICADO), que debe ser único para el prestador cualificado de servicios de confianza
+ </o><o> 
+la firma electrónica avanzada o el sello electrónico avanzado del prestador de servicios de confianza expedidor
+ </o><o> 
+el lugar en que está disponible gratuitamente el certificado que respalda la firma electrónica avanzada o el sello
+electrónico avanzado del prestador de servicios de confianza expedidor
+ </o><o> 
+la localización (una URL por ejemplo) de los servicios que pueden utilizarse para consultar el estado de validez del certificado cualificado
+ </o><o> 
+cuando los datos de creación de firma electrónica (clave privada) relacionados con los datos de validación de firma electrónica (clave pública) se
+encuentren en un dispositivo cualificado de creación de firma electrónica (por ejemplo un dnie), deberemos indicar en el certificado cualificado una indicación adecuada de esto (que estamos en un dispositivo cualificado de creación de firma), al menos en una forma apta para el procesamiento automático
+ </o><o> 
+el código de identidad (código identificador) del certificado (LA CLAVE PRIMARIA DEL CERTIFICADO), que puede repetirse para el prestador cualificado de servicios de confianza;
+ </o><o> 
+la firma electrónica simple o el sello electrónico simple del prestador de servicios de confianza expedidor
+ </o><o> 
+el lugar en que está disponible onerosamente (previo pago) el certificado que respalda la firma electrónica avanzada o el sello electrónico avanzado del prestador de servicios de confianza expedidor
+ </o><o> 
+la localización (una URL por ejemplo) de los servicios que no pueden utilizarse para consultar el estado de validez del certificado cualificado
+ </o><o> 
+cuando los datos de creación de firma electrónica (clave privada) relacionados con los datos de validación de firma electrónica (clave pública) se
+encuentren en un dispositivo cualificado de creación de firma electrónica (por ejemplo un dnie), deberemos indicar en el certificado cualificado una indicación adecuada de esto (que estamos en un dispositivo cualificado de creación de firma)
+ </o></d><r><o> 
+el certificado cualificado de firma electrónica es un certificado (simple) de firma electrónica que además cumple las características del anexo I del EIDAS, cuáles son las características del anexo I del EIDAS para que sea certificado cualificado y no certificado simple, que características hay que añadir al certificado simple para que sea cualificado (PARTE 1, SON 10 EN TOTAL)? (hay 5 correctas)
+ </o></r><h>si es cualificado de firma electrónica, la firma electrónica es para personas físicas (personas naturales) que estas sí pueden tener pseudónimos</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001020304</c><d><o> 
+una indicación, al menos [preceptivo, obligatorio] en un formato adecuado para el procesamiento automático, de que el certificado ha sido expedido como certificado cualificado de firma electrónica
+ </o><o> 
+un conjunto de datos que represente inequívocamente al prestador cualificado de servicios de confianza que expide los
+certificados cualificados, incluyendo como mínimo el Estado miembro en el que dicho prestador está establecido, y
+
+— para personas jurídicas: el nombre y, cuando proceda, el número de registro según consten en los registros
+oficiales
+
+— para personas físicas, el nombre de la persona
+ </o><o> 
+al menos el nombre del firmante o un seudónimo; si se usara un seudónimo, se indicará claramente
+ </o><o> 
+datos de validación de la firma electrónica (clave pública) que correspondan a los datos de creación de la firma electrónica (clave privada)
+ </o><o> 
+los datos relativos al inicio y final del período de validez del certificado
+ </o><o> 
+una indicación, opcionalmente en un formato adecuado para el procesamiento automático, de que el certificado ha sido
+expedido como certificado cualificado de firma electrónica
+ </o><o> 
+un conjunto de datos que represente inequívocamente al prestador cualificado de servicios de confianza que expide los
+certificados cualificados, incluyendo como mínimo el Estado miembro en el que dicho prestador está establecido, y
+
+— para personas jurídicas: el nombre de la persona
+
+— para personas físicas: el nombre y, cuando proceda, el número de registro según consten en los registros
+oficiales 
+ </o><o> 
+al menos el nombre del firmante
+ </o><o> 
+datos de validación de la firma electrónica (clave privada) que correspondan a los datos de creación de la firma electrónica (clave pública)
+ </o><o> 
+el dato relativo al inicio pero no al final del período de validez del certificado
+ </o></d><r><o> 
+el certificado cualificado de firma electrónica es un certificado (simple) de firma electrónica que además cumple las características del anexo I del EIDAS, cuáles son las características del anexo I del EIDAS para que sea certificado cualificado y no certificado simple, que características hay que añadir al certificado simple para que sea cualificado (PARTE 2, SON 10 EN TOTAL)? (hay 5 correctas)
+ </o></r><h>si es cetificado cualificado de firma electrónica, la firma electrónica es para personas físicas (personas naturales) que estas sí pueden tener pseudónimos
+
+si nos precuntase lo mismo pero dijese certificado cualificado de sello electrónico entonces no puede haber pseudónimo
+
+esta es una manera de diferenciar un certificado de firma electronica de un certificado de sello electrónico, si nos dicen que se puede poner el pseudonimo de la persona propietaria del certificado entonces no puede ser un certificado de sello electrónico tiene que ser un certificado de firma electrónica (perteneciente a una persona natural)</h></c></c></test>

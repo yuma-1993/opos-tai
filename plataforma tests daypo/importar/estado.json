@@ -1,0 +1,378 @@
+{
+ "wifi-especifico": {
+  "url": "https://www.daypo.com/wifi-especifico.html",
+  "id": "614654",
+  "titulo": "Test wifi específico",
+  "preguntas": 55,
+  "xml": "xml/wifi-especifico.xml",
+  "estado": "descargado"
+ },
+ "chicas-ccn-cert": {
+  "url": "https://www.daypo.com/chicas-ccn-cert.html",
+  "id": "583846",
+  "titulo": "Test chicas del ccn-cert",
+  "preguntas": 37,
+  "xml": "xml/chicas-ccn-cert.xml",
+  "estado": "descargado"
+ },
+ "networking-0": {
+  "url": "https://www.daypo.com/networking-0.html",
+  "id": "800593",
+  "titulo": "Test networking 0",
+  "preguntas": 51,
+  "xml": "xml/networking-0.xml",
+  "estado": "descargado"
+ },
+ "networking-1-1": {
+  "url": "https://www.daypo.com/networking-1-1.html",
+  "id": "778951",
+  "titulo": "Test networking 1 1",
+  "preguntas": 9,
+  "xml": "xml/networking-1-1.xml",
+  "estado": "descargado"
+ },
+ "networking-2-1": {
+  "url": "https://www.daypo.com/networking-2-1.html",
+  "id": "787107",
+  "titulo": "Test networking 2 1",
+  "preguntas": 45,
+  "xml": "xml/networking-2-1.xml",
+  "estado": "descargado"
+ },
+ "tecnologia-1-4": {
+  "url": "https://www.daypo.com/tecnologia-1-4.html",
+  "id": "813244",
+  "titulo": "Test tecnologia 1 4",
+  "preguntas": 49,
+  "xml": "xml/tecnologia-1-4.xml",
+  "estado": "descargado"
+ },
+ "virtualizacion-hipervisor-tipo-1-tipo-2": {
+  "url": "https://www.daypo.com/virtualizacion-hipervisor-tipo-1-tipo-2.html",
+  "id": "655659",
+  "titulo": "Test virtualizacion, hipervisor, tipo 1, tipo 2",
+  "preguntas": 91,
+  "xml": "xml/virtualizacion-hipervisor-tipo-1-tipo-2.xml",
+  "estado": "descargado"
+ },
+ "usb-firewire": {
+  "url": "https://www.daypo.com/usb-firewire.html",
+  "id": "1127291",
+  "titulo": "Test usb y firewire",
+  "preguntas": 6,
+  "xml": "xml/usb-firewire.xml",
+  "estado": "descargado"
+ },
+ "prefijos-ip-6": {
+  "url": "https://www.daypo.com/prefijos-ip-6.html",
+  "id": "944973",
+  "titulo": "Test prefijos ip-6",
+  "preguntas": 20,
+  "xml": "xml/prefijos-ip-6.xml",
+  "estado": "descargado"
+ },
+ "preparacion-tai-bloque-3-numero-2": {
+  "url": "https://www.daypo.com/preparacion-tai-bloque-3-numero-2.html",
+  "id": "1119073",
+  "titulo": "Test preparacion tai bloque 3 numero 2",
+  "preguntas": 22,
+  "xml": "xml/preparacion-tai-bloque-3-numero-2.xml",
+  "estado": "descargado"
+ },
+ "libertades-software-libre": {
+  "url": "https://www.daypo.com/libertades-software-libre.html",
+  "id": "551105",
+  "titulo": "Test libertades del software libre",
+  "preguntas": 20,
+  "xml": "xml/libertades-software-libre.xml",
+  "estado": "descargado"
+ },
+ "networking-basico-ipv4": {
+  "url": "https://www.daypo.com/networking-basico-ipv4.html",
+  "id": "535468",
+  "titulo": "Test networking basico ipv4",
+  "preguntas": 12,
+  "xml": "xml/networking-basico-ipv4.xml",
+  "estado": "descargado"
+ },
+ "comandos-net-1": {
+  "url": "https://www.daypo.com/comandos-net-1.html",
+  "id": "573534",
+  "titulo": "Test comandos net 1",
+  "preguntas": 8,
+  "xml": "xml/comandos-net-1.xml",
+  "estado": "descargado"
+ },
+ "programacion-2-8": {
+  "url": "https://www.daypo.com/programacion-2-8.html",
+  "id": "1057922",
+  "titulo": "Test programacion 2 8",
+  "preguntas": 14,
+  "xml": "xml/programacion-2-8.xml",
+  "estado": "descargado"
+ },
+ "networking-7": {
+  "url": "https://www.daypo.com/networking-7.html",
+  "id": "830496",
+  "titulo": "Test networking 7",
+  "preguntas": 25,
+  "xml": "xml/networking-7.xml",
+  "estado": "descargado"
+ },
+ "bases-datos-sql-2": {
+  "url": "https://www.daypo.com/bases-datos-sql-2.html",
+  "id": "878317",
+  "titulo": "Test bases de datos y sql 2",
+  "preguntas": 35,
+  "xml": "xml/bases-datos-sql-2.xml",
+  "estado": "descargado"
+ },
+ "tipos-joins": {
+  "url": "https://www.daypo.com/tipos-joins.html",
+  "id": "966283",
+  "titulo": "Test tipos de joins",
+  "preguntas": 12,
+  "xml": "xml/tipos-joins.xml",
+  "estado": "descargado"
+ },
+ "supuesto-practico-tai-bloque-3": {
+  "url": "https://www.daypo.com/supuesto-practico-tai-bloque-3.html",
+  "id": "1099333",
+  "titulo": "Test supuesto practico tai bloque 3",
+  "preguntas": 25,
+  "xml": "xml/supuesto-practico-tai-bloque-3.xml",
+  "estado": "descargado"
+ },
+ "networking-6": {
+  "url": "https://www.daypo.com/networking-6.html",
+  "id": "821926",
+  "titulo": "networking 6",
+  "preguntas": 86,
+  "xml": "xml/networking-6.xml",
+  "estado": "descargado"
+ },
+ "networking-3": {
+  "url": "https://www.daypo.com/networking-3.html",
+  "id": "850061",
+  "titulo": "Test networking 3",
+  "preguntas": 22,
+  "xml": "xml/networking-3.xml",
+  "estado": "descargado"
+ },
+ "networking-4": {
+  "url": "https://www.daypo.com/networking-4.html",
+  "id": "813959",
+  "titulo": "Test networking 4",
+  "preguntas": 43,
+  "xml": "xml/networking-4.xml",
+  "estado": "descargado"
+ },
+ "networking-5": {
+  "url": "https://www.daypo.com/networking-5.html",
+  "id": "817222",
+  "titulo": "networking 5",
+  "preguntas": 43,
+  "xml": "xml/networking-5.xml",
+  "estado": "descargado"
+ },
+ "kubernetes": {
+  "url": "https://www.daypo.com/kubernetes.html",
+  "id": "922043",
+  "titulo": "Test kubernetes",
+  "preguntas": 11,
+  "xml": "xml/kubernetes.xml",
+  "estado": "descargado"
+ },
+ "dependencias-funcionales-anomalias-sql": {
+  "url": "https://www.daypo.com/dependencias-funcionales-anomalias-sql.html",
+  "id": "978517",
+  "titulo": "Test dependencias funcionales y anomalias sql",
+  "preguntas": 16,
+  "xml": "xml/dependencias-funcionales-anomalias-sql.xml",
+  "estado": "descargado"
+ },
+ "modulo-2-tecnologia-informatica-tai": {
+  "url": "https://www.daypo.com/modulo-2-tecnologia-informatica-tai.html",
+  "id": "802647",
+  "titulo": "Test modulo 2 tecnologia informatica tai",
+  "preguntas": 18,
+  "xml": "xml/modulo-2-tecnologia-informatica-tai.xml",
+  "estado": "descargado"
+ },
+ "tecnologia-1-desordenado": {
+  "url": "https://www.daypo.com/tecnologia-1-desordenado.html",
+  "id": "833664",
+  "titulo": "Test tecnologia 1 desordenado",
+  "preguntas": 47,
+  "xml": "xml/tecnologia-1-desordenado.xml",
+  "estado": "descargado"
+ },
+ "simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3": {
+  "url": "https://www.daypo.com/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3.html",
+  "id": "740534",
+  "titulo": "Test simulacro parte teorica tai 80 preguntas b1 b2 b3 b4 3",
+  "preguntas": 80,
+  "xml": "xml/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-3.xml",
+  "estado": "descargado"
+ },
+ "simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1": {
+  "url": "https://www.daypo.com/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1.html",
+  "id": "694078",
+  "titulo": "Test simulacro parte teorica tai 80 preguntas, b1 b2 b3 b4 1",
+  "preguntas": 80,
+  "xml": "xml/simulacro-parte-teorica-tai-80-preguntas-b1-b2-b3-b4-1.xml",
+  "estado": "descargado"
+ },
+ "simulacro-b3-1": {
+  "url": "https://www.daypo.com/simulacro-b3-1.html",
+  "id": "742104",
+  "titulo": "Test simulacro b3 1",
+  "preguntas": 20,
+  "xml": "xml/simulacro-b3-1.xml",
+  "estado": "descargado"
+ },
+ "examen-1-151": {
+  "url": "https://www.daypo.com/examen-1-151.html",
+  "id": "1162568",
+  "titulo": "Test examen 1 151",
+  "preguntas": 129,
+  "xml": "xml/examen-1-151.xml",
+  "estado": "descargado"
+ },
+ "dnie-certificados-firmas": {
+  "url": "https://www.daypo.com/dnie-certificados-firmas.html",
+  "id": "685493",
+  "titulo": "Test dnie certificados y firmas",
+  "preguntas": 28,
+  "xml": "xml/dnie-certificados-firmas.xml",
+  "estado": "descargado"
+ },
+ "tipos-cohesion-acoplamiento-desarrollo-software": {
+  "url": "https://www.daypo.com/tipos-cohesion-acoplamiento-desarrollo-software.html",
+  "id": "547462",
+  "titulo": "Test tipos de cohesión y acoplamiento en desarrollo de software",
+  "preguntas": 8,
+  "xml": "xml/tipos-cohesion-acoplamiento-desarrollo-software.xml",
+  "estado": "descargado"
+ },
+ "tai-362": {
+  "url": "https://www.daypo.com/tai-362.html",
+  "id": "293595",
+  "titulo": "Test tai 362",
+  "preguntas": 16,
+  "xml": "xml/tai-362.xml",
+  "estado": "descargado"
+ },
+ "niveles-tier-para-cpd-s": {
+  "url": "https://www.daypo.com/niveles-tier-para-cpd-s.html",
+  "id": "502016",
+  "titulo": "Test niveles tier para cpd's",
+  "preguntas": 10,
+  "xml": "xml/niveles-tier-para-cpd-s.xml",
+  "estado": "descargado"
+ },
+ "raid-especifico-1": {
+  "url": "https://www.daypo.com/raid-especifico-1.html",
+  "id": "499151",
+  "titulo": "Test raid especifico 1",
+  "preguntas": 33,
+  "xml": "xml/raid-especifico-1.xml",
+  "estado": "descargado"
+ },
+ "codigos-estado-http-https-ftp-smtp": {
+  "url": "https://www.daypo.com/codigos-estado-http-https-ftp-smtp.html",
+  "id": "781300",
+  "titulo": "Test codigos de estado http https ftp smtp",
+  "preguntas": 6,
+  "xml": "xml/codigos-estado-http-https-ftp-smtp.xml",
+  "estado": "descargado"
+ },
+ "tipos-redes-16": {
+  "url": "https://www.daypo.com/tipos-redes-16.html",
+  "id": "731577",
+  "titulo": "de tipos de redes 16",
+  "preguntas": 49,
+  "xml": "xml/tipos-redes-16.xml",
+  "estado": "descargado"
+ },
+ "topologia-red-4": {
+  "url": "https://www.daypo.com/topologia-red-4.html",
+  "id": "869849",
+  "titulo": "Test topologia en red 4",
+  "preguntas": 1,
+  "xml": "xml/topologia-red-4.xml",
+  "estado": "descargado"
+ },
+ "ram-otros-tipos-memorias-almacenamiento": {
+  "url": "https://www.daypo.com/ram-otros-tipos-memorias-almacenamiento.html",
+  "id": "835368",
+  "titulo": "Test ram y otros tipos de memorias y almacenamiento",
+  "preguntas": 22,
+  "xml": "xml/ram-otros-tipos-memorias-almacenamiento.xml",
+  "estado": "descargado"
+ },
+ "tai-22": {
+  "url": "https://www.daypo.com/tai-22.html",
+  "id": "266985",
+  "titulo": "Test tai 22",
+  "preguntas": 54,
+  "xml": "xml/tai-22.xml",
+  "estado": "descargado"
+ },
+ "oracle-1": {
+  "url": "https://www.daypo.com/oracle-1.html",
+  "id": "570398",
+  "titulo": "Test de oracle 1",
+  "preguntas": 4,
+  "xml": "xml/oracle-1.xml",
+  "estado": "descargado"
+ },
+ "algunos-comandos-windows": {
+  "url": "https://www.daypo.com/algunos-comandos-windows.html",
+  "id": "577989",
+  "titulo": "Test algunos comandos windows",
+  "preguntas": 6,
+  "xml": "xml/algunos-comandos-windows.xml",
+  "estado": "descargado"
+ },
+ "comandos-powershell": {
+  "url": "https://www.daypo.com/comandos-powershell.html",
+  "id": "819589",
+  "titulo": "Test comandos powershell",
+  "preguntas": 31,
+  "xml": "xml/comandos-powershell.xml",
+  "estado": "descargado"
+ },
+ "comandos-windows-2-1": {
+  "url": "https://www.daypo.com/comandos-windows-2-1.html",
+  "id": "829121",
+  "titulo": "Test comandos windows 2 1",
+  "preguntas": 27,
+  "xml": "xml/comandos-windows-2-1.xml",
+  "estado": "descargado"
+ },
+ "comandos-windows-3": {
+  "url": "https://www.daypo.com/comandos-windows-3.html",
+  "id": "833967",
+  "titulo": "Test comandos windows 3",
+  "preguntas": 17,
+  "xml": "xml/comandos-windows-3.xml",
+  "estado": "descargado"
+ },
+ "comandos-windows-4": {
+  "url": "https://www.daypo.com/comandos-windows-4.html",
+  "id": "840016",
+  "titulo": "Test comandos windows 4",
+  "preguntas": 22,
+  "xml": "xml/comandos-windows-4.xml",
+  "estado": "descargado"
+ },
+ "comandos-windows-5": {
+  "url": "https://www.daypo.com/comandos-windows-5.html",
+  "id": "840303",
+  "titulo": "Test comandos windows 5",
+  "preguntas": 8,
+  "xml": "xml/comandos-windows-5.xml",
+  "estado": "descargado"
+ }
+}

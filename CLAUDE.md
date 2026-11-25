@@ -179,6 +179,99 @@ resto de la bóveda (`opos-importar`), o trocear un tema ya escrito en
 conceptos sueltos enlazables dentro de `notas/` (`opos-conceptos`).
 Ver `.claude/commands/opos.md` y los agentes en `.claude/agents/`.
 
+### Lo que me cuesta (plataforma web)
+
+El curso de la plataforma web tiene el botón «⚑ Me cuesta» (en cada
+lección, cada bloque, cada mini-test y cada pregunta fallada de un
+test) para guardar lo que cuesta retener. Las marcas están en la
+colección `dificiles` de la base de datos del artifact y se vuelcan a
+`Boveda - Bloque 2/_dificiles.md` (solo lectura, lo reescribe
+`.claude/scripts/opos_dificiles.mjs` al usar `/opos`; ver «Lo que me
+cuesta» en `.claude/commands/opos.md`). `/socratico`, `opos-dia` y
+`opos-memoriza` leen ese archivo para priorizar. Pendiente: exportar
+a Anki.
+
+### Claude en cualquier parte (plataforma web)
+
+En toda la web, al seleccionar un texto aparece la burbuja «✨ Explicar con Claude»: abre un panel lateral derecho con una explicación breve y sencilla (Sonnet 5.5) apoyada en las notas del tema —la web tiene una copia de todas las notas en la colección `notas`; hay que volver a sincronizarla si se editan— y un chat de seguimiento. También se abre con el botón flotante «✨ Claude» o con Ctrl+K (chat libre); seleccionar texto dentro del panel añade la pregunta al mismo hilo. Prioriza las notas, cita de cuál sale y marca lo externo como conocimiento general. Cada consulta es un hilo en la colección `consultas`, con historial y buscador en el propio panel; desde el hilo: «⚑ Me cuesta», «＋ Anki» y «Guardar como nota». Se vuelcan a `Boveda - Bloque 2/_consultas.md` (lo consultado varias veces primero) y a notas `Consulta - …` en `notas/` con `.claude/scripts/opos_consultas.mjs` (ver «Consultas a Claude» en `.claude/commands/opos.md`).
+
+### Vídeos explicativos (plataforma web)
+
+Pestaña «Vídeos» (y botón «🎬 Hacer vídeo» en cada tema): se eligen los apartados (`##`) de la nota de un tema y Claude (Sonnet 5.5) genera, capítulo a capítulo, un guion de escenas fiel a la nota, de lo general a lo concreto, con analogías y pausas de recuerdo activo; una segunda pasada lo contrasta con la nota y corrige cifras, listas y datos inventados. No es vídeo de IA generativa: son escenas animadas hechas en la propia web (puntos, tablas, comparativas, flujos, datos, analogías, mnemotecnias) sincronizadas con la voz (la de Claude vía `tts`, con respaldo de la voz del navegador). Se guardan en `videos` / `video_caps` / `video_prog` (progreso y respuestas de las pausas). Las pausas falladas pasan solas a «Lo que me cuesta», y se pueden pasar a Anki. «No lo entendí» abre el panel ✨ con esa escena. Sin MP4 descargable.
+
+### Test Daypo (plataforma web)
+
+Pestaña de la web con un banco de **1.983 preguntas** importadas de los 51 XML de Daypo de `plataforma tests daypo/` (1.084 de opción múltiple y 899 de «Relaciona», sin duplicadas). Se elige el número de preguntas, el tipo y los tests de origen; el test sale al azar y se corrige con A − E/3. El banco está en la colección `daypo_banco` (10 documentos) y una copia en `respaldo-plataforma/daypo_banco.json`; los resultados, en `daypo_res`, de donde sale «repasar solo mis fallos». No entraron 65 preguntas (relacionar ambiguas o con 10 o más elementos, «ordena la frase»); las 20 con imagen están ocultas por defecto porque la imagen no está en el XML.
+
+### 📝 Exámenes reales (plataforma web)
+
+Pestaña junto a Test Daypo con las **1.138 preguntas** de los 10 exámenes oficiales de TAI (2018–2025, LI y PI). Las respuestas salen de las plantillas definitivas del INAP (`examenes/_banco/plantillas_oficiales.json`); las 15 anuladas no se usan. Están en la colección `examenes_q`, generada con `examenes/_banco/clasificacion/banco_web.py`.
+
+- **Practicar:** se filtra por año, LI/PI, 1ª parte o supuestos, bloque y tema. Los supuestos traen el texto del enunciado, pero no las figuras. Se corrige con A − E/3; tiene «Repasar mis fallos y blancos», dudosas, «＋ Anki» y resultados en `examenes_res`.
+- **Derivadas:** el objetivo es llegar a unas 2.500 preguntas. Por lotes y por tema, Claude (Sonnet 5.5) escribe 2 preguntas por cada pregunta real: una con el mismo dato preguntado de otra forma y otra con un dato vecino o una mezcla de ambos. Sale de la nota, con su cita verificada por código; si la nota no lo trae, se usa conocimiento general y aparece el aviso «falta en tu nota». Se pueden reanudar y se guardan en `derivadas`.
+- **🕵️ ¿Real o IA?:** test a ciegas con 20 preguntas reales y 20 hechas por la IA, con el formato igualado. Mide si las preguntas generadas se distinguen de las oficiales. Se puede hacer con las preguntas antiguas de la web, con las nuevas (`estilo:2`) o con las derivadas, y se guarda en `ciegas`.
+
+**Estilo INAP en todas las preguntas generadas.** Los prompts del test por tema, del repaso de fallos, del simulacro web, de los mini-tests y de las variantes incluyen `GUIA_INAP` (moldes reales y lista de lo prohibido) y ejemplos reales del tema, sacados de la colección `estilo_inap`. Los distractores pueden ser términos reales que no estén en la nota; la respuesta correcta sale siempre de la nota. Cada lote pasa además por el filtro anti-adivinanza:
+
+1. Comprobaciones por código.
+2. Un «opositor listillo» intenta acertar solo por la forma.
+3. Lo que adivina se reescribe.
+
+Las preguntas nuevas del test por tema llevan `estilo:2`.
+
+**Bloque I: desde la letra de la ley.** El test a ciegas del 24-11-2026 mostró que en el Bloque I las preguntas de la IA se notaban mucho: el INAP pregunta el texto de la norma y la IA preguntaba casos sacados de la nota. Por eso, en los temas B1 que tienen leyes asignadas:
+
+- la respuesta correcta sale del **texto consolidado vigente del BOE**;
+- la nota sirve para priorizar;
+- los enunciados siguen la fórmula «Según el artículo X de la Ley…»;
+- los distractores son el mismo artículo con una pieza cambiada;
+- la explicación empieza con el artículo y la cita, comprobada por código, y avisa con «no está en tu nota» si la nota no lo trae.
+
+Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las derivadas y a `opos-simulacro`.
+
+- **Leyes:** 24 normas en `examenes/_banco/leyes/` (`descargar_leyes.py`, con un `.json` y un `.txt` por norma, y `temas.json` con el tema → normas y artículos). En la web están en la colección `leyes`: 31 documentos más `_indice`.
+- **Actualizar:** si cambia una ley, vuelve a ejecutar el script y vuelve a subir los documentos.
+- **Fuera de este sistema:** B1-T4.3 (Agenda 2030) y B1-T6.2 (Agenda Digital) no son leyes y siguen saliendo de la nota. eIDAS (Reglamento 910/2014) no está: el BOE no tiene su texto consolidado.
+
+Esto es una excepción a la regla de oro, pedida por el usuario: en el Bloque I la ley es fuente primaria, igual que el PDF del tema. La guía está en `examenes/_banco/README.md`, en el apartado «Moldes y anti-adivinanza».
+
+### Anki (plataforma web)
+
+Pestaña de la web para estudiar tarjetas con repetición espaciada **FSRS-4.5** (pesos por defecto, retención objetivo 90 %, 20 nuevas y 200 repasos al día, intervalo máximo de 30 días —«Fácil» hasta el máximo, «Bien» hasta el 60 % y «Difícil» hasta el 30 %—, todo ajustable). Tarjetas de pregunta→respuesta y cloze, en mazos por tema (`B1-T3`…) más el mazo `Daypo`. El botón «＋ Anki» abre un editor (con aviso de duplicados) en las preguntas de test, de simulacro, de Daypo, en los fallos del cuaderno y en «Lo que me cuesta»; en las lecciones, con el texto seleccionado o con «✨ Tarjetas con IA» (hasta 10). Las tarjetas con 8 fallos se avisan como sanguijuelas y se ofrece reescribirlas con IA. Estadísticas: pendientes, retención real, previsión a 14 días, racha y difíciles. Importa texto de Anki o copia JSON y exporta `.txt` (Basic y Cloze) y JSON. Datos en las colecciones `anki_cards` y `anki_cfg`; las tarjetas pendientes salen en el plan de hoy de la pestaña /opos. Limitación: desde el texto de Anki no se importa el calendario.
+
+### Cuaderno de errores (plataforma web)
+
+Pestaña de la web para estudiar lo fallado en los simulacros: tipo de
+error (la IA propone, el usuario confirma), concepto detrás con el
+fragmento literal de la nota, solución a demanda, sesión de fallos
+(test, recuerdo libre, variante nueva o Feynman) con repaso a 1, 3, 7 y
+15 días, informe de fallos, predicción de nota antes de entregar y texto
+para Anki. Los fallos no salen nunca del cuaderno. Se vuelcan a
+`Boveda - Bloque 2/_fallos.md`, a notas `Fallos <simulacro> (Bloque N)`
+en cada `notas/`, a un aviso al final de cada nota de tema y a
+`examenes/anki/fallos.txt` con `.claude/scripts/opos_fallos.mjs`
+(ver «Cuaderno de errores» en `.claude/commands/opos.md`).
+
+### 🤔 Dudosas (plataforma web)
+
+Para no perder las preguntas acertadas por suerte. En el simulacro web, el test por tema (también «Crear test» y repaso de fallos), el test Daypo y el test tipo examen de ★ Imprescindibles, debajo de las opciones están «Dudo entre 2», «Dudo entre 3» y «Ni idea». Con «entre 2» se marcan además las dos opciones dudadas. La web recuerda la regla: entre 2 → contesta; entre 3 o ni idea → en blanco. Las dudosas se marcan en el navegador de preguntas (en el simulacro se guardan con las respuestas). Al corregir aparece el panel «Tus dudas»: cuántas de cada grado se acertaron, fallaron o quedaron en blanco, la **nota segura** (la que sale dejando en blanco todas las dudosas; en el simulacro, en la escala 0–50) y cuánto sumó o restó la regla. Las dudosas se guardan solas en la colección `dudosas`, una por pregunta, y si se repite la duda se cuenta cuántas veces. La pestaña «🤔 Dudosas» tiene filtros por estado, origen, grado y resultado, y estadísticas de si la regla te funciona (% de aciertos al dudar; contestar compensa por encima del 25 %). También tiene un repaso a 1, 3, 7, 15 y 30 días, con «Sigo dudando»: acertar con duda no cuenta, y tres aciertos seguros seguidos la dan por resuelta. Cada pregunta tiene «⚑ Me cuesta» y «＋ Anki». En Imprescindibles, acertar con duda cuenta como «con dudas» y la ficha vuelve al día siguiente. Pendiente: volcado a la bóveda.
+
+### ★ Imprescindibles (plataforma web)
+
+Lista aparte (pestaña «★ Imprescindibles» y pestaña dentro de cada tema) para lo que cae seguro y cuesta memorizar. Se marca seleccionando texto y pulsando la estrella «★ Imprescindible» junto a la burbuja de Claude. Claude (Sonnet 5.5) prepara una **ficha** a partir de la nota —dato literal, 1-3 preguntas de recuerdo, truco mnemotécnico y con qué se confunde— y cada cita se **verifica por código** contra el texto de la nota (chip «✓ literal en tu nota» o aviso); la ficha no se guarda hasta que el usuario la revisa y la acepta. «✨ Sugerir imprescindibles» propone candidatos de un tema apoyándose en los exámenes reales (`examenes_banco`, subidos literalmente desde `examenes/_banco`). Estudio: repaso, test tipo examen (preguntas nuevas creadas por Claude en estilo INAP, fieles a la nota; los exámenes viejos solo marcan estilo y temas) y recuerdo libre corregido por Claude; «🎬 Mini vídeo» por tema. Calendario intenso (1, 2, 4, 7, 12, 20, 35, 60 días) que se adapta a aciertos y fallos, «grabado» tras 3 aciertos seguidos en ≥2 modos y en días distintos, y mantenimiento a 30/60/90/120 días; fecha de examen opcional que comprime el calendario. Datos en `imprescindibles` e `imp_cfg`. Pendiente: volcado a la bóveda y exportar a Anki.
+
+### Pestaña /opos · Hoy (plataforma web)
+
+Centrada en los temas 🔥🔥🔥 (importancia 3 en `FUEGO`: los que más caen). El plan de hoy, los próximos repasos, el contador de la pestaña y las dudas pendientes solo cuentan esos temas. Los 🔥🔥🔥 que aún no tienen fila en `_repasos.md` salen como «sin empezar · Fase 0». Los repasos y dudas de los demás temas no se borran: quedan plegados en «Otros temas» y «Dudas de otros temas» por si se quiere uno concreto.
+
+### 💡 Técnica de examen (plataforma web)
+
+Pestaña de consulta con la regla de las dudas (cuándo compensa contestar con A − E/3) y 12 consejos: cómo responder durante el examen (en varias vueltas, usar unas preguntas como pista de otras, cuándo cambiar una respuesta, negaciones, reservas, pasar a la hoja por bloques), pistas para desempatar, estrategia de nota (plazas y supuesto) y técnicas de estudio (recuerdo activo, espaciado e intercalado, análisis de errores, simulacros en condiciones reales). Es estática: no guarda datos.
+
+### Al límite (plataforma web)
+
+Pestaña de recuerdo exigente basada en las *dificultades deseables* (Bjork; Roediger y Karpicke 2006): si recordar cuesta, se almacena mejor. Sesión de 15 a 20 minutos sobre **un apartado (`##`)** de la nota: estructura de memoria → escritura libre → huecos que detecta el propio usuario → segundo intento → corrección de Claude (Sonnet 5.5) contra la nota. La nota (% de puntos de la nota recordados, sin ponderar) solo cuenta puntos cuya cita se verifica por código como literal en la nota. La dificultad (niveles 0 a 3, por apartado) sube con dos notas seguidas por encima del 85 % y baja con menos del 30 %; las pruebas en frío siguen 1, 3, 7, 15, 30, 60 y 90 días. Los fallos se enseñan y el usuario decide qué va a «⚑ Me cuesta» y a Anki. Aviso al releer un tema sin volcado reciente (solo en temas 🔥🔥🔥) y meta diaria de un apartado. El selector de tema muestra solo los 🔥🔥🔥; «Otro tema…» abre la lista completa, y las pruebas en frío ya programadas de otros temas siguen saliendo. Datos en `limite_ap`, `limite_ses`. Especificación completa y decisiones en `Especificaciones/Al límite - especificación.md`. Pendiente: plan de hoy de /opos, volcado a la bóveda y tipo test en fase avanzada.
+
 ## Pendiente / próximos pasos
 
 - Extender `opos-importar` a un directorio completo de PDFs (una nota

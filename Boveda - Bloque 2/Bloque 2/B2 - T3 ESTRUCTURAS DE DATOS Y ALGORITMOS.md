@@ -15,9 +15,11 @@ bloque: 2
 tema: 3
 titulo: Estructuras de datos y algoritmos
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.53
 ---
 
-# Tema 3 · Bloque 2 — Estructuras de datos y algoritmos
+# 🔥🔥🔥 Tema 3 · Bloque 2 — Estructuras de datos y algoritmos
 
 > [!abstract] De qué va este tema
 > Cubre la relación entre **Tipos Abstractos de Datos (TAD)** y las **Estructuras de Datos (EEDD)** que los implementan (pilas, colas, listas, tablas hash, montículos), profundiza en **árboles** (recorridos, tipos, árboles B) y **grafos** (representación y algoritmos de caminos), repasa los **métodos de acceso y ordenación de ficheros**, la teoría general de **algoritmos** (técnicas de diseño, complejidad, familias de ordenación con su detalle algorítmico), y cierra con un extenso catálogo de **formatos de fichero** (ofimática, imagen, audio, vídeo).

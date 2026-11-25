@@ -1,0 +1,295 @@
+<test v="2.0"><p><t>networking 3</t><d>protocolo smtp</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>514166636153860</e><r>229259002303783</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Simple Mail Transfer Protocol
+ </o><o> 
+Simple Mail Transmission Protocol
+ </o><o> 
+Simple Mail Transfer Printing
+ </o></d><r><o> 
+SMTP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+comunicación asíncrona
+ </o><o> 
+comunicación síncrona (también puede ser asíncrona)
+ </o></d><r><o> 
+Correo electrónico
+ </o><o> 
+Chat
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+envías una petición para que sea contestada y esperas la respuesta para continuar (te quedas bloqueado esperando a que te contesten y no haces otra cosa mientras esperas). Ejemplo: una llamada telefónica, en la que ambos participan en ese momento
+ </o><o> 
+envías una petición o mensaje y puedes continuar sin esperar la respuesta que llegará después, si corresponde (no te quedas bloqueado esperando la respuesta, sigues a tu rollo mientras te responden). Ejemplo: un correo electrónico.
+ </o></d><r><o> 
+comunicación síncrona
+ </o><o> 
+comunicación asíncrona
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Una petición síncrona que tarda 200 segundos sigue siendo síncrona, aunque no sea inmediata. Y un sensor puede enviar avisos asíncronos que se procesan en milisegundos, cumpliendo requisitos de tiempo real
+
+Además, tiempo real no significa simplemente “muy rápido”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta ya no vale para nada
+ </o><o> 
+Una petición síncrona debe ser muy rápida
+
+Además, tiempo real no significa simplemente “muy rápido”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta ya no vale para nada
+ </o><o> 
+Una petición síncrona que tarda 200 segundos sigue siendo síncrona, aunque no sea inmediata. Y un sensor puede enviar avisos asíncronos que se procesan en milisegundos, cumpliendo requisitos de tiempo real
+
+Además, tiempo real no significa simplemente “muy lento”, sino responder dentro del plazo exigido, responder a tiempo, no cuando la respuesta todavía sirve
+ </o></d><r><o> 
+indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+comunicación síncrona/asíncrona: cómo se coordina la comunicación; si se espera la respuesta para continuar (o se continúa haciendo otra cosa mientras se espera la respuesta)
+
+comunicación en tiempo real: se refiere a si llega dentro del plazo necesario para que sea útil
+ </o><o> 
+comunicación síncrona/asíncrona: se refiere a si llega dentro del plazo necesario para que sea útil
+
+comunicación en tiempo real: cómo se coordina la comunicación; si se espera la respuesta para continuar (o se continúa haciendo otra cosa mientras se espera la respuesta)
+ </o></d><r><o> 
+indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012243547</c><d><o> 
+Hypertext Transfer Protocol
+ </o><o> 
+Hypertext Transmission Protocol
+ </o><o> 
+Simple Mail Transfer Protocol
+ </o><o> 
+Simple Mail Transmission Protocol
+ </o><o> 
+Transmission Control Protocol
+ </o><o> 
+File Transfer Protocol
+ </o><o> 
+File Transport Protocol
+ </o><o> 
+Real-time Transport Protocol
+ </o><o> 
+Real-time Transfer Protocol
+ </o><o> 
+Transfer Control Protocol
+ </o></d><r><o> 
+HTTP
+ </o><o> 
+SMTP
+ </o><o> 
+TCP
+ </o><o> 
+FTP
+ </o><o> 
+RTP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El correo electrónico -también llamado simplemente correo-  (en inglés: electronic mail, normalmente abreviado e-mail o email) es un servicio de red que permite a los usuarios enviar y recibir mensajes mediante redes de comunicación electrónica
+ </o><o> 
+El correo electrónico -también llamado simplemente correo-  (en inglés: electronic mail, normalmente abreviado e-mail o email) es un servicio de red que permite exclusivamente a los robots software -bots- enviar y recibir mensajes mediante redes de comunicación electrónica
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Muchas veces los usuarios de correo electrónico o de otras aplicaciones no son humanos, son robots software, bots software y todo tipo de agentes automáticos
+ </o><o> 
+Muchas veces los usuarios de correo electrónico o de otras aplicaciones no son humanos, son robots software, bots software pero no todo tipo de agentes automáticos
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+No, aparte de los humanos muchísimos usuarios de computación son procesos automáticos (lo que llamamos "máquinas")
+ </o><o> 
+Si
+ </o></d><r><o> 
+Un usuario de correo electrónico (tanto el que envía como el que recibe) siempre es un humano? Es más, los usuarios de los sistemas computacionales siempre son humanos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="281" h="151" c="0.3026">0</b><c>00</c><d><o> 
+Mail Transfer Agent
+ </o><o> 
+Mail Transformer Agent
+ </o><o> 
+Main Transfer Agent
+ </o></d><r><o> 
+MTA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="105" h="182" c="0.9738">1</b><c>00</c><d><o> 
+Mail User Agent
+ </o><o> 
+Mail Unseen Agent
+ </o><o> 
+Mail User Algorithm
+ </o></d><r><o> 
+MUA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="555" h="400" c="0.4144">4</b><c>0011243546</c><d><o> 
+Mail Delivery Agent
+ </o><o> 
+Mail Access Agent
+ </o><o> 
+Mail Denying Agent
+ </o><o> 
+Mail Actual Agent
+ </o><o> 
+Mail Transfer Agent
+ </o><o> 
+Mail User Agent
+ </o><o> 
+Mail Submission Agent
+ </o><o> 
+Mail String Agent
+ </o></d><r><o> 
+MDA
+ </o><o> 
+MAA
+ </o><o> 
+MTA
+ </o><o> 
+MUA
+ </o><o> 
+MSA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="633" h="400" c="0.3634">6</b><c>00</c><d><o> 
+Vamos a suponer que enviamos un correo electrónico a otro dominio y posiblemente otra red. Cuando un usuario envía un correo electrónico a otro dominio, su MUA —Mail User Agent—, como Thunderbird u Outlook, lo entrega mediante SMTP al MSA —Mail Submission Agent— del servidor de origen. El MSA comprueba que el usuario está autorizado a enviar y pasa el mensaje al MTA —Mail Transfer Agent— para su transporte.
+
+Como el destinatario pertenece a otro dominio, el MTA de origen transmite el correo por Internet mediante SMTP al MTA de destino.
+
+El MTA de destino se lo da al MDA —Mail Delivery Agent— para que lo guarde en el sistema de ficheros del destino o en el mecanismo de almacenamiento que utilice el servidor.
+
+Finalmente, el MUA del destinatario accede al correo almacenado mediante IMAP o POP3, a través del MAA —Mail Access Agent—. Según el protocolo y la configuración, podrá consultar, descargar o sincronizar los mensajes.
+ </o><o> 
+Vamos a suponer que enviamos un correo electrónico a otro dominio y posiblemente otra red. Cuando un usuario envía un correo electrónico a otro dominio, su MUA —Mail User Agent—, como Thunderbird u Outlook, lo entrega mediante SMTP al MSA —Mail Submission Agent— del servidor de origen. El MSA comprueba que el usuario está autorizado a enviar y pasa el mensaje al MTA —Mail Transfer Agent— para su transporte.
+
+Como el destinatario pertenece a otro dominio, el MTA de origen transmite el correo por Internet mediante SMTP al MTA de destino.
+
+El MTA de destino se lo da al MAA —Mail Delivery Agent— para que lo guarde en el sistema de ficheros del destino o en el mecanismo de almacenamiento que utilice el servidor.
+
+Finalmente, el MUA del destinatario accede al correo almacenado mediante IMAP o POP3, a través del MAA —Mail Access Agent—. Según el protocolo y la configuración, podrá consultar, descargar o sincronizar los mensajes.
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="409" h="225" c="0.3609">2</b><c>00</c><d><o> 
+Cuando almacenamos un correo electrónico en el sistema de ficheros del servidor lo almacena/escribe el MDA y lo lee (para llevarlo al MUA) el MAA
+ </o><o> 
+Cuando almacenamos un correo electrónico en el sistema de ficheros del servidor lo almacena/escribe el MAA y lo lee (para llevarlo al MUA) el MDA
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="409" h="225" c="0.3609">2</b><c>00</c><d><o> 
+MDA escribe correos en el almacenamiento
+
+MAA lee correos del almacenamiento (para llevarlos al MUA)
+ </o><o> 
+MAA escribe correos en el almacenamiento
+
+MDA lee correos del almacenamiento (para llevarlos al MUA)
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Para poder enviar o recibir mensajes de un correo electrónico es necesario disponer de una cuenta de correo. Dicha cuenta es un buzón virtual identificado por una dirección de correo electrónico algo@algo.net
+ </o><o> 
+Para poder enviar o recibir mensajes de un correo electrónico no es necesario disponer de una cuenta de correo. Dicha cuenta es un buzón virtual identificado por una dirección de correo electrónico algo@algo.net
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="633" h="400" c="0.3634">6</b><c>004433221156</c><d><o> 
+Mail Transfer Agent
+ </o><o> 
+Mail Delivery Agent
+ </o><o> 
+Mail Access Agent
+ </o><o> 
+Mail User Agent
+ </o><o> 
+un sistema de ficheros en almacenamiento secundario (HDD = Hard Disk Drive, SSD = Solid State Drive, etc)
+ </o><o> 
+un notepad
+ </o><o> 
+Mail Submission Agent
+ </o><o> 
+Mail Stream Agent
+ </o><o> 
+Mail Unity Agent
+ </o><o> 
+una impresora
+ </o></d><r><o> 
+MTA
+ </o><o> 
+MDA
+ </o><o> 
+MAA
+ </o><o> 
+MUA
+ </o><o> 
+Qué hace falta además para guardar los correos?
+ </o><o> 
+MSA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+web user agent (o simplemente "user agent")
+ </o><o> 
+circuito electrónico
+ </o><o> 
+printer agent (agente de impresión)
+ </o></d><r><o> 
+Es una aplicación de software que actúa en nombre de un usuario para acceder a recursos web. Los ejemplos más comunes son los navegadores web (como Google Chrome, Mozilla Firefox, Safari y Microsoft Edge)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0033221144</c><d><o> 
+sendmail, postfix, qmail, exim, cyrus, courier, zimbra
+ </o><o> 
+procmail, maildrop, dovecot (local delivery agent)
+ </o><o> 
+dovecot (imap/pop3 server), uw, qpopper
+ </o><o> 
+evolution, kmail, thunderbird, outlook, apple mail, sylpheed o incluso squirrelmail (los webmails, también gmail etc)
+ </o><o> 
+postfix, exim, sendmail, openSMTPD (muchas veces estas soluciones coinciden con las de MTA, porque es software que realiza varias funciones)
+ </o></d><r><o> 
+MTA
+ </o><o> 
+MDA
+ </o><o> 
+MAA
+ </o><o> 
+MUA
+ </o><o> 
+MSA
+ </o></r><h>cyrus y courier implementan también sus propios MDA
+
+cyrus y courier implementan también sus propios MAA</h></c><c><t>3</t><p>Asocia:
+ </p><c>001112</c><d><o> 
+SMTP
+ </o><o> 
+IMAP
+ </o><o> 
+POP3
+ </o></d><r><o> 
+generalmente para enviar correos electrónicos usamos el protocolo
+ </o><o> 
+para cargar los correos electrónicos en la bandeja de entrada con el MAA usamos los protocolos (hay dos correctas)
+ </o></r><h>lo que hemos explicado es la arquitectura y componentes de SMTP, aparte está el protocolo SMTP que es lo que preguntamos aquí</h></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o> 
+browser/hojeador [de paginas web]
+ </o><o> 
+navegador web
+ </o><o> 
+el programa con el que navegas en internet
+ </o><o> 
+servidor dns
+ </o><o> 
+módulo ARP
+ </o></d><r><o> 
+si decimos "user agent" a secas nos referimos a un concepto que se puede decir con 3 sinónimos
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001112</c><d><o> 
+SMTP
+ </o><o> 
+POP
+ </o><o> 
+IMAP
+ </o></d><r><o> 
+enviar correo
+ </o><o> 
+recibir correo (hay 2 correctas)
+ </o></r></c></c></test>

@@ -1,0 +1,443 @@
+<test v="2.0"><p><t>bases de datos y sql 2</t><d>bases de datos y sql 2</d><a>preparador</a><c>15</c><v/><p/><m/><e>53975399463128</e><r>167323208316</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+es un paquete de software libre para aplicaciones web que agrupa a varias soluciones software libres, consiste principalmente en el servidor web Apache, el sistema de gestión de bases de datos MySQL y los intérpretes para lenguajes de script PHP y Perl
+ </o><o> 
+es un paquete de software libre para aplicaciones web que agrupa a varias soluciones software libres, consiste principalmente en el servidor web Apache, el sistema de gestión de bases de datos MySQL y los intérpretes para lenguajes de script PHP y Java
+ </o></d><r><o> 
+XAMPP
+ </o></r><h>PHP y Perl, lo de Java es un invento en XAMPP</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El nombre es en realidad un acrónimo: X (para cualquiera de los diferentes sistemas operativos, la X de XAMPP significa Cross-platform (multiplataforma), Apache, MariaDB/MySQL, PHP, Perl. 
+
+A partir de la versión 5.6.15, XAMPP cambió la base de datos MySQL por MariaDB, un fork de MySQL con licencia GPL
+ </o><o> 
+El nombre es en realidad un acrónimo: X (para cualquiera de los diferentes sistemas operativos, la X de XAMPP significa Cross-platform (multiplataforma), Apache, MariaDB/MySQL, PHP, Perl. 
+
+A partir de la versión 5.6.15, XAMPP cambió la base de datos MySQL por MariaDB, un fork de MySQL con licencia LGPL
+ </o></d><r><o> 
+XAMPP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+GPL y en algunos casos LGPL
+ </o><o> 
+GPL y Licencia de uso comercial (tiene dos tipos de licencias)
+ </o></d><r><o> 
+Qué licencia tiene MariaDB?
+ </o><o> 
+Qué licencia tiene MySQL?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+LAMP es el acrónimo usado para describir un sistema de infraestructura de internet para crear aplicaciones web que usa las siguientes herramientas:
+
+Linux, el sistema operativo (en realidad GNU/Linux)
+
+Apache, el servidor web.
+
+MySQL/MariaDB, el gestor de bases de datos.
+
+PHP, el lenguaje de programación (y en algunos casos Perl y Python)
+ </o><o> 
+LAMP es el acrónimo usado para describir un sistema de infraestructura de internet para crear aplicaciones web que usa las siguientes herramientas:
+
+Linux, el sistema operativo (en realidad GNU/Linux)
+
+Apache, el servidor web.
+
+Oracle, el gestor de bases de datos.
+
+PHP, el lenguaje de programación (y en algunos casos Perl y Python)
+ </o></d><r><o> 
+LAMP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+WAMP es el acrónimo usado para describir un sistema de infraestructura de Internet para crear aplicaciones web que usa las siguientes herramientas:
+
+Windows como sistema operativo;
+
+Apache, como servidor web;
+
+MySQL, como gestor de bases de datos;
+
+PHP (generalmente), Perl, o Python, como lenguajes de programación.
+ </o><o> 
+WAMP es el acrónimo usado para describir un sistema de infraestructura de Internet para crear aplicaciones web que usa las siguientes herramientas:
+
+Windows como sistema operativo;
+
+Apache, como servidor web;
+
+MySQL, como gestor de bases de datos;
+
+JavaScript (generalmente), Perl, o Python, como lenguajes de programación.
+ </o></d><r><o> 
+WAMP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012</c><d><o> 
+Python puede ser utilizado como un lenguaje de scripting ejecutando scripts directamente
+
+Es ideal para automatización y tareas rápidas gracias a su simplicidad y versatilidad
+
+Aunque es un lenguaje de propósito general, se adapta perfectamente al uso como script
+ </o><o> 
+Python no puede ser utilizado como un lenguaje de scripting ejecutando scripts directamente
+
+Es ideal para automatización y tareas rápidas gracias a su simplicidad y versatilidad
+
+Aunque es un lenguaje de propósito general, se adapta perfectamente al uso como script
+ </o><o> 
+Java es estrictamente un lenguaje de propósito general
+ </o><o> 
+Java es estrictamente un lenguaje de propósito general aunque al igual que Python es habitual usarlo como lenguaje de scripting al igual que JavaScript
+ </o></d><r><o> 
+hablame de Python
+ </o><o> 
+hablame de Java
+ </o></r><h>Java es estrictamente un lenguaje de propósito general aunque al igual que Python es habitual usarlo como lenguaje de scripting al igual que JavaScript = esto es una trola</h></c><c><t>3</t><p>Asocia:
+ </p><c>000102131415</c><d><o> 
+Interpretado: Se ejecuta directamente sin necesidad de compilación previa
+ </o><o> 
+Dinámico: Menos énfasis en el tipado de variables y estructuras rígidas (una variable puede ser un char ahora y un entero después y no pasa nada)
+ </o><o> 
+Uso: Ideal para automatización, manipulación de archivos, y tareas rápidas (muy útil en "tareas sencillas")
+ </o><o> 
+Compilado y/o Interpretado: Puede requerir compilación y/o ejecución a través de una máquina virtual (el ejemplo más paradigmático es Java)
+ </o><o> 
+Estructurado, Rígido y Tipado: Enfocado en la robustez y escalabilidad, con tipado más estricto, no se permiten muchas ligerezas que se permiten en los lenguajes ligeros de scripting
+ </o><o> 
+Uso: Adecuado para desarrollar aplicaciones completas y complejas, desde sistemas informáticos y sistemas de información completos, hasta software empresarial
+ </o></d><r><o> 
+Lenguaje de Scripting: (hay 3 correctas)
+ </o><o> 
+Lenguaje de Propósito General:  (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+drop table clientes2;
+ </o><o> 
+drop clientes2;
+ </o></d><r><o> 
+cómo borro una tabla completa de una base de datos llamada "asaltooposicion", la tabla es de prueba y se llama "clientes2"?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012222524153532</c><d><o> 
+drop table clientes2;
+ </o><o> 
+drop clientes2;
+ </o><o> 
+delete from clientes2;
+ </o><o> 
+delete from table clientes2;
+ </o><o> 
+truncate clientes2;
+ </o><o> 
+truncate table clientes2;
+ </o></d><r><o> 
+cómo hago desaparecer una tabla del todo, borrarla del todo?
+ </o><o> 
+cómo vacío todo el contenido de una tabla con SQL estándar? (hay 2 correctas)
+ </o><o> 
+cómo vacío todo el contenido de una tabla con PostgreSQL, MySQL y MariaDB, RedShift, Snowflake, etc.? (hay 3 correctas) 
+ </o><o> 
+cómo vacío todo el contenido de una tabla con  SQL Server y Oracle (hay 2 correctas)
+ </o></r><h>el delete no lleva "table", el drop si que lleva "table"
+
+truncate puede llevar el elemento sintáctico "table" o no llevarlo dependiendo del motor SGBDR</h></c><c><t>3</t><p>Asocia: ESTO ES EL FUNCIONAMIENTO EN MySQL y MariaDB
+ </p><c>00</c><d><o> 
+DELETE FROM (SIN EL WHERE): Elimina filas individuales una a una (AL NO HABER UN WHERE LAS ELIMINA TODAS)
+
+TRUNCATE: HACE UN DROP TABLE + CREATE TABLE (o sea borra la tabla y la vuelve a crear)
+ </o><o> 
+DELETE FROM (SIN EL WHERE): HACE UN DROP TABLE + CREATE TABLE (o sea borra la tabla y la vuelve a crear)
+
+TRUNCATE: Elimina filas individuales una a una (AL NO HABER UN WHERE LAS ELIMINA TODAS)
+ </o></d><r><o> 
+tanto DELETE FROM sin el WHERE, como TRUNCATE BORRAN TODOS LO REGISTROS DE UNA TABLA
+
+PERO NO FUNCIONAN INTERNAMENTE DE LA MISMA MANERA (AL MENOS NO EN MYSQL Y MARIADB), AUNQUE CONSIGAN EL MISMO RESULTADO = BORRAR TODAS LAS TUPLAS/REGISTROS DE LA TABLA/RELACIÓN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+drop database asaltooposicion;
+ </o><o> 
+drop asaltooposicion;
+ </o></d><r><o> 
+cómo borrarías la base de datos "asaltooposición" por completo?
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>0011</c><d><o> 
+DDL
+ </o><o> 
+DML
+ </o></d><r><o> 
+TRUNCATE
+ </o><o> 
+DELETE SIN WHERE
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+mysqldump -u tu_usuario -p asaltooposicion &gt; /ruta/archivo_respaldo_asaltooposicion.sql;
+ </o><o> 
+mysqldump -u root -p --all-databases &gt; /ruta/archivo_respaldo_todas_las_basesdedatos.sql;
+ </o><o> 
+mysql -u tu_usuario -p asaltooposicion &lt; /ruta/archivo_respaldo_asaltooposicion.sql;
+ </o><o> 
+mysql -u root -p &lt; /ruta/archivo_respaldo_todas_las_basesdedatos.sql;
+ </o></d><r><o> 
+cómo harías una copia de seguridad de la base de datos "asaltooposición"?
+ </o><o> 
+cómo harías una copia de seguridad de todas las base de datos de MariaDB?
+ </o><o> 
+cómo recuperarías la copia de seguridad de la base de datos "asaltooposición"?
+ </o><o> 
+cómo recuperarías la copia de seguridad de todas las bases de datos de MariaDB?
+ </o></r><h>CUIDADO mysqldump y mysql SON COMANDOS DEL SIMBOLO DE SISTEMA, NO SE USAN DENTRO DE MYSQL Y/O MARIADB
+
+tu_usuario puede ser el root
+
+-p es para la password pero para pruebas la dejamos vacía (pulsamos intro y eso es la password)</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+No es necesario especificar el nombre de una base de datos (o de cada base de datos) cuando restauras un respaldo hecho con --all-databases, ya que el fichero respaldo incluye instrucciones para recrear todas las bases de datos y restaurar sus contenidos (y además el mysql/mariadb saben que esa copia es de todas las bases de datos sin que tengas que decirlo tú)
+ </o><o> 
+Es necesario especificar el nombre de una base de datos (o de cada base de datos) cuando restauras un respaldo hecho con --all-databases, ya que el fichero respaldo incluye instrucciones para recrear todas las bases de datos y restaurar sus contenidos (y además el mysql/mariadb saben que esa copia es de todas las bases de datos sin que tengas que decirlo tú)
+ </o></d><r><o> 
+cuándo restauras todas las bases de datos salvadas en copia de seguridad qué es lo que ocurre?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+si
+ </o><o> 
+no
+ </o></d><r><o> 
+cuando salvas una base de datos (le haces un backup) es necesario dar una ruta y nombre de archivo de backup?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+si
+ </o><o> 
+no
+ </o></d><r><o> 
+cuando salvas una base de datos (le haces un backup) es necesario dar una ruta y nombre de archivo de backup, pero hace falta ponerle una extensió específica?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+crear una base de datos vacía que se llama asaltooposición, si no te va a decir 
+
+ERROR 1049 (42000): Unknown database 'asaltooposicion'
+ </o><o> 
+no hace falta crear una base de datos vacía con igual nombre para recuperar el contenido
+ </o></d><r><o> 
+si quieres recuperar el backup de "asaltooposicion" con todo su contenido necesitas (suponiendo que te has cargado esa base de datos completamente)...
+ </o></r><h>para recuperar una base de datos que te has cargado completamente con un backup, tienes que crearla vacía primero</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+las tablas que ya existiesen no se tocan a menos que tengan el mismo nombre que las tablas del backup, en ese caso la nueva tabla del backup pisa a la tabla que tuviese el mismo nombre
+ </o><o> 
+las tablas que ya existiesen no se tocan a menos que tengan el mismo nombre que tablas del backup, en ese caso la nueva tabla del backup no pisa a la tabla que tuviese el mismo nombre, se nombran con números:
+
+clientes1
+
+clientes2
+
+...
+ </o></d><r><o> 
+si recuperas el backup de la base de datos "asaltooposicion" con todo su contenido y resulta que ya tienes una base de datos llamada "asaltoposicion", cuál es el comportamiento?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="577" h="210" c="0.241">0</b><c>0011</c><d><o> 
+zona de proyección
+ </o><o> 
+zona de selección
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="675" h="149" c="0.1438">1</b><c>0011</c><d><o> 
+zona de proyección
+ </o><o> 
+zona de selección
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="266" h="219" c="0.4401">4</b><c>0011</c><d><o> 
+La operación de selección se utiliza para obtener un subconjunto de tuplas de una relación (de una tabla) que cumplen con una condición específica que en SQL se pone después del WHERE. Es decir, coge las filas que cumplen con una condición determinada. La letra griega en el álgebra relacional para la selección es sigma
+ </o><o> 
+La operación de proyección se utiliza para obtener un subconjunto de los atributos (campos o columnas) de una relación, es decir, selecciona las columnas específicas cuyos valores se van a mostrar. En SQL cuando pones * se muestran los valores de todas las columnas. La letra griega en el álgebra relacional para la proyección es pi
+ </o><o> 
+La operación de selección se utiliza para obtener un subconjunto de los atributos (campos o columnas) de una relación, es decir, selecciona las columnas específicas cuyos valores se van a mostrar. En SQL cuando pones * se muestran los valores de todas las columnas. La letra griega en el álgebra relacional para la selección es pi
+ </o><o> 
+La operación de proyección se utiliza para obtener un subconjunto de tuplas de una relación (de una tabla) que cumplen con una condición específica que en SQL se pone después del WHERE. Es decir, coge las filas que cumplen con una condición determinada. La letra griega en el álgebra relacional para la proyección es sigma
+ </o></d><r><o> 
+Qué es la selección y qué letra griega la representa?
+ </o><o> 
+Qué es la proyección y qué letra griega la representa?
+ </o></r></c><c><t>3</t><p>Asocia:
+ 
+no va una con cada una, hay distractores a la derecha, pero todos los de la izquierda hay que unirlos
+ </p><c>00223210</c><d><o> 
+proyecta id y hint donde hint sea 1 o sea 300
+ </o><o> 
+proyecta id y hint donde hint sea 1 y sea 300
+ </o><o> 
+proyecta id y hint donde hint sea 1 o sea 500
+ </o><o> 
+proyecta id y hint donde hint sea 1 y sea 500
+ </o></d><r><o> 
+select id, hint from demo where hint='1' OR hint = '300';
+ </o><o> 
+select id, hint from demo where hint in (1,300);
+ </o><o> 
+select id, hint from demo where hint='1' OR hint = '500';
+ </o><o> 
+select id, hint from demo where hint in (1,500);
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+select id as "algo", hint as "otra cosa" from demo where hint='1' OR hint = '300';
+  </o><o> 
+select id alias "algo", hint alias "otra cosa" from demo where hint='1' OR hint = '300';
+  </o></d><r><o> 
+select id, hint from demo where hint='1' OR hint = '300';
+
+queremos ofuscar con alias los nombres de las columnas (atributos o campos)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+selecciona filas cuyo dni_cliente tenga un 34 en algún sitio: al principio, por el medio, al final
+  </o><o> 
+selecciona filas cuyo dni_cliente tenga un 34 al final
+  </o><o> 
+selecciona filas cuyo dni_cliente tenga un 34 al principio
+  </o><o> 
+selecciona filas cuyo dni_cliente sea exactamente un 34
+  </o></d><r><o> 
+SELECT * FROM clientes WHERE dni_cliente LIKE '%34%'
+ </o><o> 
+SELECT * FROM clientes WHERE dni_cliente LIKE '%34'
+ </o><o> 
+SELECT * FROM clientes WHERE dni_cliente LIKE '34%'
+ </o><o> 
+SELECT * FROM clientes WHERE dni_cliente LIKE '34'
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+update clientes set nombre_cliente = "Felix" where telefono = "644334543";
+  </o><o> 
+update clientes update nombre_cliente = "Felix" where telefono = "644334543";
+  </o><o> 
+update clientes set nombre_cliente = "Felix" set telefono = "644334543";
+  </o><o> 
+translate clientes set nombre_cliente = "Felix" set telefono = "644334543";
+  </o></d><r><o> 
+sintaxis correcta de UPDATE
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+entonces no pongo el where
+  </o><o> 
+entonces uso la partícula *
+  </o></d><r><o> 
+si quiero seleccionar todas las filas de una tabla...
+ </o><o> 
+si quiero proyectar (mostrar) todos los campos del conjunto seleccionado...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+CREATE TABLE nombre_nueva_tabla LIKE nombre_tabla_original;
+ </o><o> 
+CREATE TABLE nombre_nueva_tabla AS SELECT * FROM nombre_tabla_original;
+ </o><o> 
+CREATE TABLE nombre_nueva_tabla CLONEJ nombre_tabla_original;
+ </o><o> 
+CREATE TABLE nombre_nueva_tabla COPY SELECT * FROM nombre_tabla_original;
+ </o></d><r><o> 
+Clonar solo la estructura completa también la estructura relacional de la tabla (se creará vacía)
+ </o><o> 
+Clonar la tabla con la estructura base de los campos (la estructura relacional no se clona) y todos las tuplas también se copian en el clon
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ALTER TABLE clientes
+ADD COLUMN direccion varchar (100);
+ </o><o> 
+MODIFY TABLE clientes
+ADD COLUMN direccion varchar (100);
+ </o><o> 
+ALTER TABLE clientes
+AGGREGATE COLUMN direccion varchar (100);
+ </o></d><r><o> 
+como añadimos una columna o sea un campo o sea un dato o sea un atributo a una tabla?
+ </o></r></c><c><t>3</t><p>Asocia: ESAS DOS INSTRUCCIONES SON COMPLETAMENTE IGUALES PERO NO SON OPERATIVAMENTE IGUALES, NI TIENEN LA MISMA EFICIENCIA EN TODOS LOS ESCENARIOS
+ </p><b p="4" w="675" h="363" c="0.3492">5</b><c>0011</c><d><o> 
+es una selección con operadores de igualad encadenados [ dni_cliente = "34" or dni_cliente = "44" or dni_cliente = "443" ]
+
+ES EFICIENTE CUANDO NO HAY MUCHOS VALORES A COMPARAR Y PUEDE QUE NECESITEMOS COMPARAR DISTINTOS CAMPOS
+ </o><o> 
+es una selección por comparación por pertenencia a conjunto [ dni_cliente in ("34","44","443") ]
+
+ES EFICIENTE CUANDO HAY MUCHOS VALORES A COMPARAR SOBRE EL MISMO CAMPO/ATRIBUTO/COLUMNA/DATO
+ </o><o> 
+es una selección con operadores de igualad encadenados [ dni_cliente = "34" or dni_cliente = "44" or dni_cliente = "443" ]
+
+ES EFICIENTE CUANDO HAY MUCHOS VALORES A COMPARAR SOBRE EL MISMO CAMPO/ATRIBUTO/COLUMNA/DATO
+ </o><o> 
+es una selección por comparación por pertenencia a conjunto [ dni_cliente in ("34","44","443") ]
+
+ES EFICIENTE CUANDO NO HAY MUCHOS VALORES A COMPARAR Y PUEDE QUE NECESITEMOS COMPARAR DISTINTOS CAMPOS
+ </o></d><r><o> 
+select * from pruebas where dni_cliente = "34" or dni_cliente = "44" or dni_cliente = "443";
+ </o><o> 
+select * from pruebas where dni_cliente in ("34","44","443");
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>00</c><d><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion DATE;
+ </o><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion CALENDAR;
+ </o></d><r><o> 
+sintaxis correcta para añadir un campo fecha a una tabla
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>0012</c><d><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion DATE;
+ </o><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion CALENDAR;
+ </o><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion DATETIME;
+ </o><o> 
+ALTER TABLE eventos
+ADD COLUMN fecha_creacion CALENDARTIME;
+ </o></d><r><o> 
+sintaxis correcta para añadir un campo fecha (solo la fecha) a una tabla
+ </o><o> 
+sintaxis correcta para añadir un campo fecha  con hora a una tabla
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>00</c><d><o> 
+si
+ </o><o> 
+no
+ </o></d><r><o> 
+es correcto comparar fechas directamente con el operador de igualdad?
+
+SELECT * 
+FROM eventos 
+WHERE fecha_evento = '2000-01-01';
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>00</c><d><o> 
+SELECT * 
+FROM eventos 
+WHERE fecha_evento BETWEEN '2020-01-01 AND '2020-01-31';
+ </o><o> 
+SELECT * 
+FROM eventos 
+WHERE fecha_evento INTO '2020-01-01 AND '2020-01-31';
+ </o></d><r><o> 
+como seleccionamos tuplas que estén entre dos fechas?
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>00</c><d><o> 
+SELECT * 
+FROM productos 
+WHERE precio BETWEEN 10 AND 20;
+ </o><o> 
+SELECT * 
+FROM productos 
+WHERE precio INTO 10 AND 20;
+ </o></d><r><o> 
+como seleccionamos tuplas que estén entre dos valores en su campo precio?
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>00</c><d><o> 
+MySQL y MariaDB no tiene full join nativo pero se puede simular (se hace con UNION) primero Left Join y después Right Join
+ </o><o> 
+MySQL y MariaDB tiene full join nativo
+ </o></d><r><o> 
+indica la correcta
+ </o></r></c></c></test>

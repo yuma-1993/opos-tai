@@ -1,0 +1,149 @@
+<test v="2.0"><p><t>usb y firewire</t><d>usb y firewire</d><a>algoritmo</a><c>15</c><o/><v/><p/><m/><e>JCsL60J1fxQbJFD</e><r>321105991342163</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0011223344546575768798</c><d><o> 
+1.5 Mb/s
+ </o><o> 
+12 Mb/s
+ </o><o> 
+480 Mb/s
+ </o><o> 
+5 Gb/s
+ </o><o> 
+10 Gb/s
+ </o><o> 
+20 Gb/s
+ </o><o> 
+40 Gbps
+ </o><o> 
+80 Gbps
+ </o><o> 
+120 Gbps/40 Gbps
+ </o></d><r><o> 
+USB 1.x Low-Speed
+ </o><o> 
+USB 1.x Full-Speed
+ </o><o> 
+USB 2.0 High-Speed
+ </o><o> 
+USB 3.0 / USB 3.1 Gen 1 / USB 3.2 Gen 1x1 (SuperSpeed)
+ </o><o> 
+USB 3.1 Gen 2 / USB 3.2 Gen 2x1 (SuperSpeed+)
+ </o><o> 
+USB 3.2 Gen 1x2 (2 “lanes” (carriles) a 5)
+ </o><o> 
+USB 3.2 Gen 2x2 (2 “lanes” (carriles) a 10)
+ </o><o> 
+USB4 (hay 2 correctas)
+ </o><o> 
+USB4 v2
+ </o><o> 
+USB4 v2 (modo asimétrico)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011223344546575768798</c><d><o> 
+0.19 MB/s
+ </o><o> 
+1.5 MB/s
+ </o><o> 
+60 MB/s
+ </o><o> 
+625 MB/s
+ </o><o> 
+1.250 MB/s
+ </o><o> 
+2.500 MB/s
+ </o><o> 
+5.000 MB/s
+ </o><o> 
+10.000 MB/s
+ </o><o> 
+15.000 MB/s / 5.000 MB/s
+ </o></d><r><o> 
+USB 1.x Low-Speed
+ </o><o> 
+USB 1.x Full-Speed
+ </o><o> 
+USB 2.0 High-Speed
+ </o><o> 
+USB 3.0 / USB 3.1 Gen 1 / USB 3.2 Gen 1x1 (SuperSpeed)
+ </o><o> 
+USB 3.1 Gen 2 / USB 3.2 Gen 2x1 (SuperSpeed+)
+ </o><o> 
+USB 3.2 Gen 1x2 (2 “lanes” (carriles) a 5)
+ </o><o> 
+USB 3.2 Gen 2x2 (2 “lanes” (carriles) a 10)
+ </o><o> 
+USB4 (hay 2 correctas)
+ </o><o> 
+USB4 v2
+ </o><o> 
+USB4 v2 (modo asimétrico)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+IEEE 1394
+ </o><o> 
+IEEE 1395
+ </o><o> 
+IEEE 1094
+ </o></d><r><o> 
+FireWire
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Institute of Electrical and Electronics Engineers
+ </o><o> 
+Instituto de Ingenieros Eléctricos y Electrónicos
+ </o><o> 
+Institute of Electrical and Electronics Endogroups
+ </o><o> 
+Índice de Ingenieros Eléctricos y Electrónicos
+ </o></d><r><o> 
+IEEE (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122334455</c><d><o> 
+100 Mb/s
+ </o><o> 
+200 Mb/s
+ </o><o> 
+400 Mb/s
+ </o><o> 
+800 Mb/s
+ </o><o> 
+1.6 Gb/s
+ </o><o> 
+3,2 Gb/s
+ </o></d><r><o> 
+FireWire S100
+ </o><o> 
+FireWire S200
+ </o><o> 
+FireWire S400
+ </o><o> 
+FireWire S800
+ </o><o> 
+FireWire S1600
+ </o><o> 
+FireWire S3200
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122334455</c><d><o> 
+12,5 MB/s
+ </o><o> 
+25 MB/s
+ </o><o> 
+50 MB/s
+ </o><o> 
+100 MB/s
+ </o><o> 
+200 MB/s
+ </o><o> 
+400 MB/s
+ </o></d><r><o> 
+FireWire S100
+ </o><o> 
+FireWire S200
+ </o><o> 
+FireWire S400
+ </o><o> 
+FireWire S800
+ </o><o> 
+FireWire S1600
+ </o><o> 
+FireWire S3200
+ </o></r></c></c></test>

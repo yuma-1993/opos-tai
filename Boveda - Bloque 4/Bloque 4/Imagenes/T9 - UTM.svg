@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="30" font-size="20" font-weight="bold" text-anchor="middle" fill="#16222e">UTM = firewall + varias funciones, en un solo equipo</text>
+
+<text x="400" y="58" font-size="14" text-anchor="middle" fill="#16222e">Está dentro de los firewalls "Next Generation" de mi nota</text>
+
+<rect x="20" y="75" width="170" height="60" rx="6" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="105" y="100" font-size="14" text-anchor="middle" fill="#16222e">Firewall clásico</text>
+<text x="105" y="120" font-size="14" text-anchor="middle" fill="#16222e">(filtrado, stateful...)</text>
+
+<line x1="190" y1="105" x2="245" y2="105" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="218" y="95" font-size="14" text-anchor="middle" fill="#16222e">+</text>
+
+<rect x="250" y="75" width="530" height="60" rx="6" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="515" y="100" font-size="14" text-anchor="middle" fill="#16222e">Next Generation: IPS, WAF (ModSecurity, OWASP),</text>
+<text x="515" y="120" font-size="14" text-anchor="middle" fill="#16222e">UTM</text>
+
+<rect x="130" y="175" width="540" height="200" rx="12" fill="#e6f4ea" stroke="#1e7d34" stroke-width="3"/>
+<text x="400" y="203" font-size="18" font-weight="bold" text-anchor="middle" fill="#16222e">UTM · Gestión Unificada de Amenazas</text>
+<text x="400" y="223" font-size="14" text-anchor="middle" fill="#16222e">Palabra clave: UNIFICADA (un único equipo)</text>
+
+<rect x="160" y="245" width="140" height="50" rx="6" fill="#ffffff" stroke="#1e7d34" stroke-width="2"/>
+<text x="230" y="275" font-size="14" text-anchor="middle" fill="#16222e">Firewall</text>
+<rect x="330" y="245" width="140" height="50" rx="6" fill="#ffffff" stroke="#1e7d34" stroke-width="2"/>
+<text x="400" y="275" font-size="14" text-anchor="middle" fill="#16222e">Antivirus</text>
+<rect x="500" y="245" width="140" height="50" rx="6" fill="#ffffff" stroke="#1e7d34" stroke-width="2"/>
+<text x="570" y="275" font-size="14" text-anchor="middle" fill="#16222e">IPS</text>
+<rect x="330" y="310" width="140" height="50" rx="6" fill="#ffffff" stroke="#1e7d34" stroke-width="2"/>
+<text x="400" y="340" font-size="14" text-anchor="middle" fill="#16222e">... etc.</text>
+
+<text x="400" y="405" font-size="14" text-anchor="middle" fill="#16222e">Pregunta tipo: "cortafuegos que integra antivirus, IPS y otras</text>
+<text x="400" y="425" font-size="14" text-anchor="middle" fill="#16222e">funciones de seguridad" → respuesta: UTM</text>
+<text x="400" y="448" font-size="14" text-anchor="middle" fill="#b3261e">No confundir: IPS solo = prevención; WAF solo = web</text>
+</svg>

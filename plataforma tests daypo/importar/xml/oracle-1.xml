@@ -1,0 +1,41 @@
+<test v="2.0"><p><t>test de oracle</t><d>test de oracle</d><a>algoritmo</a><c>16</c><o/><v/><p/><m/><e>848839691074190</e><r>396595529763948</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Un tablespace es una unidad lógica de almacenamiento dentro de una base de datos oracle
+ </o><o> 
+Un tablespace es una unidad física de almacenamiento dentro de una base de datos oracle
+ </o><o> 
+Un tablespace es una unidad lógica de procesamiento dentro de una base de datos oracle
+ </o><o> 
+Un tablespace es una unidad física de procesamiento dentro de una base de datos oracle
+ </o><o> 
+Un tablespace es una unidad lógica de almacenamiento dentro de una base de datos mysql
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El tablespace es un puente entre el sistema de ficheros del sistema operativo y la base de datos
+ </o><o> 
+El tablespace es un switch entre el sistema de ficheros del sistema operativo y la base de datos
+ </o><o> 
+El tablespace es un puente entre el sistema de ficheros del sistema operativo xampp
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r><h>un puente suele ser un elemento intermedio, si hablasemos de programación sería un middleware</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Cada tablespace se compone de, al menos, un datafile y un datafile solo puede pertenecer a un tablespace
+ </o><o> 
+Cada tablespace se compone de cero o más datafiles y un datafile solo puede pertenecer a un tablespace
+ </o><o> 
+Cada tablespace se compone de, al menos, un datafile y un datafile puede pertenecer a un o más tablespaces
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Los datafiles son los ficheros físicos en los que se almacenan los objetos que forman parte de un tablespace
+ </o><o> 
+Los datafiles son los ficheros lógicos en los que se almacenan los objetos que forman parte de un tablespace
+ </o><o> 
+Los datafiles son los ficheros físicos en los que se almacenan los objetos que forman parte de un cluster de computadores
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c></c></test>

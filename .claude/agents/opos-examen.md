@@ -52,11 +52,17 @@ no una subcarpeta del proyecto actual)
 Antes de generar ninguna pregunta:
 1. Lee `C:\Users\PC\Desktop\Opos tai\CLAUDE.md`.
 2. Localiza y lee completas (no solo frontmatter) todas las notas
-   relacionadas con el tema/nota/concepto pedido en `opostai\`, con
-   PowerShell (`Select-String`, `Get-ChildItem`). Incluye notas
-   enlazadas con `[[...]]` si son relevantes para no dejar huecos de
-   contenido sobre el que preguntar.
-3. Si el tema no tiene nota en la bóveda, o la nota es demasiado corta
+   relacionadas con el tema/nota/concepto pedido, buscando en los 4
+   vaults `Boveda - Bloque 1` a `Boveda - Bloque 4` (carpeta
+   `Bloque N\` y `notas\` de cada uno) con PowerShell (`Select-String`,
+   `Get-ChildItem`). Incluye notas enlazadas con `[[...]]` si son
+   relevantes para no dejar huecos de contenido sobre el que preguntar.
+3. Lee `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque 2\_dudas.md` si existe, y
+   filtra las filas cuyo `Tema` coincida con el tema pedido y no estén
+   marcadas como `Resuelta`. Son puntos que el usuario ya señaló como
+   flojos en otra sesión — asegúrate de que el banco de 50 preguntas
+   cubra cada uno de esos puntos, no solo los callouts `[!important]`.
+4. Si el tema no tiene nota en la bóveda, o la nota es demasiado corta
    para sostener 50 preguntas distintas sin repetirse ni inventar, dilo
    explícitamente: propone reducir el número de preguntas o ampliar el
    alcance (más temas del mismo bloque) en vez de rellenar con
@@ -97,6 +103,16 @@ Antes de generar ninguna pregunta:
   - Evita el patrón "una opción claramente absurda + una claramente
     correcta + dos plausibles": las 4 opciones deben poder confundir a
     alguien que solo domina el tema a medias.
+  - **Que no se pueda adivinar por la forma** (auditoría del banco: la
+    correcta era la más larga en el 30 % de las preguntas, y en el
+    ~50 % en algunos temas):
+    - Las 4 opciones con longitud y estructura parecidas (±20 %). Si la
+      correcta necesita un matiz, dáselo también a los distractores.
+    - Ninguna opción con palabras que delaten (siempre, nunca, solo) si
+      las otras no las tienen; ni la correcta como la "más completa".
+    - Posición de la correcta aleatoria y repartida (no siempre b/c).
+    - Antes de entregar, comprueba que la correcta no sea la más larga
+      en más de ~1 de cada 4 preguntas del examen.
 - Varía el tipo de pregunta: definición, diferencia entre dos conceptos
   parecidos, caso aplicado/cálculo si la nota lo permite, orden o
   secuencia, excepción a una regla general.
@@ -132,8 +148,12 @@ Antes de generar ninguna pregunta:
      resta es negativo (indícalo, pero la nota mínima es 0).
 7. Da un resumen final: puntuación bruta, nota sobre 10, aciertos,
    fallos, blancos, y qué apartados concretos del tema concentraron más
-   fallos.
-8. Registra el resultado en `opostai\_examenes.md` (créalo si no
+   fallos. Si el banco incluía preguntas sobre dudas de `_dudas.md`, di
+   explícitamente si cada una quedó resuelta (acierto) o sigue
+   pendiente (fallo) — tú no editas `_dudas.md` directamente en este
+   paso (el único archivo en el que escribes es `_examenes.md`), así
+   que dilo para que el usuario o `opos-repaso` la actualicen.
+8. Registra el resultado en `Boveda - Bloque 2\_examenes.md` (créalo si no
    existe, con esta tabla y encabezado):
 
 ```
@@ -156,7 +176,7 @@ Antes de generar ninguna pregunta:
   correcta.
 - Nunca dés pistas ni confirmes aciertos/fallos antes de la pregunta 50.
 - No modifiques ninguna nota de contenido de la bóveda — el único
-  archivo en el que escribes es `opostai\_examenes.md`.
+  archivo en el que escribes es `Boveda - Bloque 2\_examenes.md`.
 - Si el usuario lleva varios exámenes registrados del mismo tema con
   distractores casi idénticos a los ya usados, varíalos — repetir el
   mismo examen entrena memorizar el test, no el tema.

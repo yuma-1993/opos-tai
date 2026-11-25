@@ -1,0 +1,185 @@
+<test v="2.0"><p><t>networking 1</t><d>networking 1</d><a>preparador</a><c>15</c><v/><p/><m/><e>604811433235992</e><r>137290700422424</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+48 bits
+ </o><o> 
+32 bits
+ </o><o> 
+128 bits
+ </o></d><r><o> 
+cuántos bits tiene una dirección mac?
+ </o><o> 
+cuántos bits tiene una dirección IPv4?
+ </o><o> 
+cuántos bits tiene una dirección IPv6?
+ </o></r></c><c><t>3</t><p>Asocia: asocia máscaras con tipos de redes
+ </p><c>001122</c><d><o> 
+tipo A
+ </o><o> 
+tipo B
+ </o><o> 
+tipo C
+ </o></d><r><o> 
+255.0.0.0
+ </o><o> 
+255.255.0.0
+ </o><o> 
+255.255.255.0
+ </o></r></c><c><t>3</t><p>Asocia: A día de hoy cuál se considera seguro y cual vulnerable/inseguro
+ </p><c>0011</c><d><o> 
+vulnerable/inseguro
+ </o><o> 
+razonablemente seguro a partir de TLS 1.2
+ </o><o> 
+razonablemente seguro a partir de TLS 1.10
+ </o></d><r><o> 
+SSL
+ </o><o> 
+TLS
+ </o></r><h>El protocolo TLS (Transport Layer Security), especialmente en su versión 1.2 y posteriores, ha abordado varios problemas de seguridad que eran problemáticos en las versiones anteriores de TLS y SSL (Secure Sockets Layer). Algunos de los ataques conocidos contra SSL que ya no son efectivos a partir de TLS 1.2 son:
+
+BEAST (Browser Exploit Against SSL/TLS): Este ataque explotaba una vulnerabilidad en el modo en que ciertas versiones de SSL manejan los bloques de cifrado en cadena (CBC). TLS 1.2 resuelve esto al usar un método de cifrado más seguro y no depender del cifrado CBC de la misma manera que las versiones anteriores.
+
+CRIME (Compression Ratio Info-leak Made Easy): Este ataque se basaba en la compresión de datos antes de su cifrado para revelar información sobre los contenidos del mensaje cifrado, como cookies de sesión. TLS 1.2 no es vulnerable a CRIME siempre que se deshabilite la compresión de datos.
+
+POODLE (Padding Oracle On Downgraded Legacy Encryption): Este ataque aprovechaba las debilidades del SSL 3.0, especialmente en el relleno de los bloques de datos. TLS 1.2 elimina las vulnerabilidades de relleno presentes en SSL 3.0.
+
+FREAK (Factoring RSA Export Keys) y Logjam: Ambos ataques explotaban debilidades en el cifrado debido a la implementación de "export-grade" (de menor seguridad) en RSA y Diffie-Hellman, respectivamente. TLS 1.2 soporta suites de cifrado más fuertes que no están sujetas a estas restricciones.
+
+Sweet32: Este ataque explotaba vulnerabilidades en los cifrados de bloque de 64 bits, como 3DES y Blowfish, que eran utilizados en SSL/TLS. TLS 1.2, con su soporte para cifrados más seguros y modernos, reduce significativamente el riesgo de este tipo de ataques.
+
+Heartbleed: Aunque más asociado con una vulnerabilidad en la implementación de OpenSSL que con SSL/TLS en sí, este bug permitía la fuga de información de la memoria. Las versiones más recientes de TLS, cuando se implementan correctamente, no son susceptibles a este tipo de vulnerabilidades.
+
+Lucky 13: Un ataque de temporización que afectaba al cifrado CBC en TLS 1.0 y 1.1. TLS 1.2 no es vulnerable a Lucky 13 cuando se configura correctamente y se utilizan suites de cifrado más seguras.
+
+Cabe destacar que la efectividad de TLS 1.2 y versiones posteriores depende en gran medida de una implementación adecuada y de la elección de suites de cifrado seguras. Además, es fundamental desactivar protocolos y algoritmos más antiguos y vulnerables para mantener la seguridad en las comunicaciones.
+
+
+
+
+
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+El gran problema que hubo con SSL al hacer HTTPS (HTTP + SSL) tenía que más que ver con la implementación concreta de la biblioteca Open SSL que con el protocolo SSL en sí mismo
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+biblioteca (viene de library en inglés, cuidado que library se traduce en castellano como biblioteca, librería en inglés es book store)
+ </o><o> 
+librería
+ </o></d><r><o> 
+Cuando tenemos una serie de funciones predefinidas en un lenguaje de programación le llamamos...
+ </o></r></c><c><t>3</t><p>Asocia: Ahora estamos comparando con OSI aunque haya protocolos (casi todos) de la pila de protocolos TCP/IP
+ </p><c>00102030416272825292</c><d><o> 
+capa 7 aplicación
+ </o><o> 
+capa 4 transporte
+ </o><o> 
+capa 3 red
+ </o></d><r><o> 
+FTP
+ </o><o> 
+TFTP
+ </o><o> 
+DNS (no lo usa directamente el usuario o al menos no siempre, pero sí lo usa directamente la aplicación del usuario por ejemplo un browser, un navegador web)
+ </o><o> 
+HTTP y HTTPS
+ </o><o> 
+TCP y UDP
+ </o><o> 
+IPv4 e IPv6
+ </o><o> 
+IPsec
+ </o><o> 
+ICMP (Internet Control Message Protocol): Mensajes de control del protocolo IP
+ </o><o> 
+IGMP
+ </o><o> 
+IS-IS (Intermediate System - Intermediate System)
+ </o></r></c><c><t>3</t><p>Asocia: Ahora estamos comparando con OSI aunque haya protocolos (casi todos) de la pila de protocolos TCP/IP
+ </p><c>021220304050607081838480</c><d><o> 
+capa 7 aplicación
+ </o><o> 
+capa 4 transporte
+ </o><o> 
+capa 3 red
+ </o><o> 
+capa 5 sesión
+ </o><o> 
+capa 6 presentación
+ </o></d><r><o> 
+RIP (Routing Information Protocol)
+ </o><o> 
+OSPF (Open Shortest Path First)
+ </o><o> 
+SMTP
+ </o><o> 
+POP
+ </o><o> 
+IMAP
+ </o><o> 
+TELNET
+ </o><o> 
+SSH
+ </o><o> 
+LDAP (Lightweight Directory Access Protocol)
+ </o><o> 
+SSL/TLS (4 correctas)
+ </o></r><h>El Protocolo de Seguridad de la Capa de Transporte (TLS) es un protocolo complejo que interactúa con varias capas del modelo OSI (Interconexión de Sistemas Abiertos), a pesar de que originalmente está diseñado para operar en la capa de transporte. A continuación, detallo cómo TLS interactúa con las capas de transporte, sesión, presentación y aplicación en el modelo OSI:
+
+Capa de Transporte (Capa 4): Aquí es donde TLS opera de manera más directa. En la capa de transporte, TLS proporciona seguridad para los datos en tránsito entre dos puntos finales de la red. Esto incluye el cifrado de los datos, la autenticación de la conexión y la integridad del mensaje, asegurando que los datos no sean leídos ni alterados durante su tránsito.
+
+Capa de Sesión (Capa 5): Aunque TLS no está diseñado específicamente para la capa de sesión del modelo OSI, de alguna manera maneja aspectos relacionados con esta capa. En particular, TLS se encarga de establecer y mantener una sesión segura entre dos puntos. Esto incluye el manejo del handshake (saludo inicial) para establecer las claves de cifrado y los parámetros de la sesión, así como el manejo de la sesión durante la comunicación para asegurar su continuidad y seguridad.
+
+Capa de Presentación (Capa 6): En el modelo OSI, la capa de presentación se ocupa de la representación de los datos, incluyendo su cifrado y compresión. TLS desempeña un papel en esta capa al proporcionar servicios de cifrado y decifrado para los datos que se transmiten. Además, TLS puede negociar los detalles de la compresión de datos y el formato de los mensajes, asegurando que los datos se presenten de una manera que ambos puntos finales puedan interpretar correctamente.
+
+Capa de Aplicación (Capa 7): En la capa de aplicación, TLS se utiliza para proporcionar una capa segura sobre los protocolos de aplicación existentes, como HTTP (resultando en HTTPS), SMTP, IMAP y muchos otros. En este nivel, TLS permite a las aplicaciones comunicarse de manera segura a través de la red, protegiendo la información sensible del usuario y asegurando la privacidad y la seguridad de las transacciones.
+
+En resumen, aunque TLS se asocia principalmente con la capa de transporte en el modelo OSI, sus funciones y capacidades se extienden a las capas de sesión, presentación y aplicación. Esta versatilidad de TLS muestra cómo ciertos protocolos pueden abarcar múltiples capas del modelo OSI, proporcionando un conjunto de servicios de seguridad integral que es fundamental para la seguridad en la comunicación moderna en internet.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Lightweight Directory Access Protocol
+ </o><o> 
+LAN Directory Access Protocol
+ </o><o> 
+Lightweight Dark Access Protocol
+ </o><o> 
+Lightweight Directory Activation Protocol
+ </o></d><r><o> 
+LDAP es un protocolo de servicio de directorio que almacena permisos, privilegios y características de todos los elementos de una red: equipos, grupos, usuarios, etc, etc, etc y significa...
+ </o></r></c><c><t>3</t><p>Asocia: Ahora estamos comparando con OSI aunque haya protocolos (casi todos) de la pila de protocolos TCP/IP
+ </p><c>05152536</c><d><o> 
+capa 7 aplicación
+ </o><o> 
+capa 4 transporte
+ </o><o> 
+capa 3 red
+ </o><o> 
+capa 5 sesión
+ </o><o> 
+capa 6 presentación
+ </o><o> 
+capa 2 enlace de datos
+ </o><o> 
+capa 1 física
+ </o></d><r><o> 
+Ethernet/802.3
+ </o><o> 
+PPP (Protocolo Punto a Punto)
+ </o><o> 
+802.11 (WiFi)
+ </o><o> 
+Protocolo Ethernet físico (802.3 físico) (características de los cables de par trenzado, fibra óptica, características de los conectores, etc.)
+ </o></r><h>El Protocolo de Seguridad de la Capa de Transporte (TLS) es un protocolo complejo que interactúa con varias capas del modelo OSI (Interconexión de Sistemas Abiertos), a pesar de que originalmente está diseñado para operar en la capa de transporte. A continuación, detallo cómo TLS interactúa con las capas de transporte, sesión, presentación y aplicación en el modelo OSI:
+
+Capa de Transporte (Capa 4): Aquí es donde TLS opera de manera más directa. En la capa de transporte, TLS proporciona seguridad para los datos en tránsito entre dos puntos finales de la red. Esto incluye el cifrado de los datos, la autenticación de la conexión y la integridad del mensaje, asegurando que los datos no sean leídos ni alterados durante su tránsito.
+
+Capa de Sesión (Capa 5): Aunque TLS no está diseñado específicamente para la capa de sesión del modelo OSI, de alguna manera maneja aspectos relacionados con esta capa. En particular, TLS se encarga de establecer y mantener una sesión segura entre dos puntos. Esto incluye el manejo del handshake (saludo inicial) para establecer las claves de cifrado y los parámetros de la sesión, así como el manejo de la sesión durante la comunicación para asegurar su continuidad y seguridad.
+
+Capa de Presentación (Capa 6): En el modelo OSI, la capa de presentación se ocupa de la representación de los datos, incluyendo su cifrado y compresión. TLS desempeña un papel en esta capa al proporcionar servicios de cifrado y decifrado para los datos que se transmiten. Además, TLS puede negociar los detalles de la compresión de datos y el formato de los mensajes, asegurando que los datos se presenten de una manera que ambos puntos finales puedan interpretar correctamente.
+
+Capa de Aplicación (Capa 7): En la capa de aplicación, TLS se utiliza para proporcionar una capa segura sobre los protocolos de aplicación existentes, como HTTP (resultando en HTTPS), SMTP, IMAP y muchos otros. En este nivel, TLS permite a las aplicaciones comunicarse de manera segura a través de la red, protegiendo la información sensible del usuario y asegurando la privacidad y la seguridad de las transacciones.
+
+En resumen, aunque TLS se asocia principalmente con la capa de transporte en el modelo OSI, sus funciones y capacidades se extienden a las capas de sesión, presentación y aplicación. Esta versatilidad de TLS muestra cómo ciertos protocolos pueden abarcar múltiples capas del modelo OSI, proporcionando un conjunto de servicios de seguridad integral que es fundamental para la seguridad en la comunicación moderna en internet.</h></c></c></test>

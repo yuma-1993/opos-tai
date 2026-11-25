@@ -1,0 +1,585 @@
+<test v="2.0"><p><t>tai 22</t><d>test 22 daypo del tai</d><a>algoritmo</a><c>15</c><o/><v/><p/><m/><e>588989312062039</e><r>48485516410522</r></p><f/><c><c><t>3</t><p>Asocia (contexto HDD: Hard Disk Drive, discos duros):
+ </p><b p="2" w="265" h="400" c="0.99">0</b><c>00112233</c><d><o> 
+una pista
+ </o><o> 
+un sector geométrico
+ </o><o> 
+sector físico de disco
+ </o><o> 
+grupo de sectores (un cluster)
+ </o></d><r><o> 
+A
+ </o><o> 
+B
+ </o><o> 
+C
+ </o><o> 
+D
+ </o></r><h>un sector geométrico es el sector que usamos para marcar las pistas, es una ayuda para dibujar los sectores, el que nos vale es el sector de disco, ahí es donde escribe y lee el disco duro</h></c><c><t>1</t><p>Características de un disco duro. Tiempo medio de búsqueda:</p><c>2111</c><r><o> 
+Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado por la aguja en ir desde la pista más periférica hasta la más central del disco.
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en el sector deseado; es la mitad del tiempo empleado por la aguja en ir desde el sector más periférico hasta el más central del disco.
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado por la aguja en ir desde la pista más central hasta la más periférica del disco.
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en el sector deseado; es la mitad del tiempo empleado por la aguja en ir desde el sector más centralhasta el más periférico  del disco.
+ </o></r></c><c><t>1</t><p>Características de un disco duro. Latencia media:</p><c>21</c><r><o> 
+Tiempo medio que tarda la aguja en situarse en el sector físico deseado; es la mitad del tiempo empleado en una rotación completa del disco, suponemos que ya nos encontramos en la pista deseada 
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista deseada; es la mitad del tiempo empleado en una rotación completa del disco.
+ </o></r><h>Es latencia rotacional</h></c><c><t>1</t><p>Características de un disco duro. Tiempo de acceso medio (en un medio de acceso secuencial/directo) [hay 2 correctas]:</p><c>211211</c><r><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo de transferencia  medio (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto throughput)
+ </o><o> 
+Tiempo máximo que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo medio de transferencia (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto consumo de PCIe)
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado después de una parada técnica; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse a la altura del sector) y el tiempo de transferencia (tiempo durante el cual los datos son realmente leídos o escritos en el disco con una cierta encriptación)
+  </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda, la Latencia media y el tiempo medio de transferencia
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en el sector) y la Latencia media (situarse a la altura de la pista) y el tiempo de transferencia  medio (tiempo durante el cual los datos son realmente leídos o escritos en el disco con un cierto throughput)
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda, la Latencia media y el tiempo medio de transferencia en memorias de acceso aleatorio puro
+ </o></r><h>esta pregunta se basa en considerar que el tiempo de acceso de un disco duro también incluye al tiempo de transferencia, en las preguntas del inap hasta ahora no se incluye en el tiempo de acceso el tiempo de transferencia</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cluster (racimo)
+ </o><o> 
+sector lógico
+ </o><o> 
+sector geométrico
+ </o><o> 
+pista
+ </o><o> 
+cilindro
+ </o></d><r><o> 
+cómo se llama la mínima unidad que un sistema de ficheros puede escribir o leer de una sola vez en un disco duro a efectos de practicidad y rendimiento (no es la unidad mínima de lectura/escritura física)?
+ </o></r><h>a veces al cluster se le llama sector lógico</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Seek Time
+ </o><o> 
+Rotational Latency
+ </o><o> 
+Random Time
+ </o></d><r><o> 
+Cómo se dice en inglés tiempo de búsqueda (en el contexto de los discos duros):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+Seek Time
+ </o><o> 
+Rotational Latency
+ </o><o> 
+Random Time
+ </o></d><r><o> 
+Cómo se dice en inglés Tiempo de Latencia (en el contexto de los discos duros):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+la unidad mínima de almacenamiento en un disco duro es el sector fisico, pero un sistema de archivos no escribe o lee en un solo sector fisico, no es practico ni eficiente, agrupamos los sectores fisicos en conjuntos de ellos llamados clusters que son los que se leen o se escriben de una sola vez
+ </o><o> 
+la unidad mínima de almacenamiento en un disco duro es el cluster, pero un sistema de archivos no escribe o lee en un solo, no es practico ni eficiente, agrupamos los clusters en conjuntos de ellos llamados sectores físicos que son los que se leen o se escriben de una sola vez
+ </o></d><r><o> 
+indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+sector físico
+ </o><o> 
+cluster (racimo)
+ </o><o> 
+sector geométrico
+ </o></d><r><o> 
+unidad mínima de almacenamiento en un disco duro
+ </o><o> 
+unidad mínima de almacenamiento que un sistema de archivos escribe o lee en un disco duro para maximizar la eficiencia
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Aunque técnicamente se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso no es uniforme y depende de la ubicación física de los datos (y desde donde partamos, en qué posición estén los platos y la aguja)
+ </o><o> 
+Aunque técnicamente no se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso no es uniforme y depende de la ubicación física de los datos (y desde donde partamos, en qué posición estén los platos y la aguja)
+ </o><o> 
+Aunque técnicamente se puede acceder a cualquier parte del disco directamente (aleatoriamente), el tiempo de acceso es uniforme y depende de la ubicación física de los datos (y desde donde partamos, en qué posición estén los platos y la aguja)
+ </o></d><r><o> 
+por qué un disco duro no es ni memoria ni almacenamiento de acceso aleatorio?
+ </o></r></c><c><t>1</t><p>Características de un disco duro. Velocidad de rotación:</p><c>21</c><r><o>Revoluciones por minuto de los platos. A mayor velocidad de rotación, menor latencia media.</o><o>Revoluciones por minuto de los platos. A mayor velocidad de rotación, menor tiempo medio de busqueda.</o></r></c><c><t>1</t><p>Características de un disco duro. Tasa de transferencia:</p><c>21111</c><r><o> 
+Velocidad a la que se puede transferir la información a la computadora, una vez la aguja esta situada en la pista y sector correctos. Puede ser velocidad sostenida o de pico.
+ </o><o> 
+Velocidad a la que se puede transferir la información a la computadora, una vez la aguja esta situada en la pista y sector correctos. Puede ser velocidad sostenida o de crucero
+ </o><o> 
+Velocidad a la que se puede transferir la información a la computadora, una vez la aguja esta situada en la pista y sector correctos. Puede ser velocidad inversible o de pico.
+ </o><o> 
+Velocidad a la que se puede transferir la información a la computadora, una vez la aguja esta situada en la pista y sector correctos. Puede ser velocidad sostenida o estrategica.
+ </o><o> 
+Velocidad a la que se puede transferir la información a la computadora, una vez la aguja esta situada en la pista correcta. Puede ser velocidad sostenida o de pico.
+ </o></r></c><c><t>1</t><p>Discos duros.</p><c>211</c><r><o> 
+El primer sistema de direccionamiento que se usó fue el CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera del disco. Más adelante se creó otro sistema más sencillo: LBA (Logical Block Addressing = direccionamiento lógico de bloques), que consiste en dividir el disco entero en bloques/clusters y asignar a cada uno un único número. Este es el que actualmente se usa
+ </o><o> 
+El primer sistema de direccionamiento que se usó fue el LBA (Logical Block Addressing = direccionamiento lógico de bloques), que consiste en dividir el disco entero en sectores y asignar a cada uno un único número.  Más adelante se creó otro sistema más sencillo: CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera del disco. Este es el que actualmente se usa
+ </o><o> 
+El primer sistema de direccionamiento que se usó fue el CHS (Cylinder-Head-Sector = cilindro-cabeza-sector), ya que con estos tres valores se puede situar un dato cualquiera de una pista. Más adelante se creó otro sistema más sencillo: LBA (Link Block Addressing = direccionamiento de enlace de bloques), que consiste en dividir el disco entero en bloques/clusters y asignar a cada uno un único número. Este es el que actualmente se usa
+ </o></r></c><c><t>1</t><p>Plato.</p><c>21</c><r><o>Cada uno de los discos que hay dentro del disco duro.</o><o>Número de cabezales.</o></r></c><c><t>1</t><p>Cara.</p><c>12</c><r><o>Cada uno de los discos que hay dentro del disco duro.</o><o>Cada uno de los dos lados de un plato.</o></r></c><c><t>1</t><p>Cabeza: </p><c>21</c><r><o>Es uno de los componentes del disco duro, específicamente el responsable de leer y escribir los datos en las pistas y sectores concretos. Está fijado a un brazo mecánico (por lo general hay varios brazos mecánicos en los discos magnéticos) que se desplaza para acceder a la pista correspondiente, posicionando el cabezal de lectura y/o escritura en la pista/sector sobre los que se desea actuar</o><o>Una circunferencia dentro de una cara; la pista 0 está en el borde exterior.</o></r></c><c><t>1</t><p>Pista.</p><c>21</c><r><o> 
+Una circunferencia dentro de una cara; la pista 0 está en el borde exterior.
+ </o><o> 
+Conjunto de varios clusters; son todas las circunferencias que están alineadas verticalmente (una de cada cara).
+ </o></r></c><c><t>1</t><p>Cilindro.</p><c>21</c><r><o> 
+Conjunto de varias pistas; son todas las circunferencias que están alineadas verticalmente (una de cada cara).
+ </o><o> 
+Cada uno de los dos lados de un plato.
+ </o></r></c><c><t>1</t><p>Sector:</p><c>21</c><r><o> 
+Cada una de las divisiones de una pista. El tamaño del sector no es fijo, siendo el estándar actual 4096 bytes. Antiguamente el número de sectores por pista era fijo, lo cual desaprovechaba el espacio significativamente, ya que en las pistas exteriores pueden almacenarse más sectores que en las interiores. Así, apareció la tecnología ZBR (Zone Bit Recording = grabación de bits por zonas) que aumenta el número de sectores en las pistas exteriores, y usa más eficientemente el disco duro
+ </o><o> 
+Cada una de las divisiones de una pista. El tamaño del sector no es fijo, siendo el estándar actual 1024 bytes. Antiguamente el número de sectores por pista era variable, lo cual desaprovechaba el espacio significativamente, ya que en las pistas exteriores pueden almacenarse más sectores que en las interiores. Así, apareció la tecnología ZBR (Zone Byte Recording = grabación de bytes por zonas) que aumenta el número de sectores en las pistas exteriores, y usa más eficientemente el disco duro
+ </o></r><h>actualmente con los SSD lo de los 512 bytes está variando y se tiende a tamaños más grandes
+
+Resumen del Estándar Actual
+
+    Sectores de 512 bytes: Aún presentes por razones de compatibilidad, pero menos comunes en nuevos desarrollos.
+
+    Sectores de 4096 bytes (4K): El estándar predominante en discos duros modernos, conocido como "Advanced Format".</h></c><c><t>1</t><p>Cabezal:</p><b p="2" w="130" h="400" c="1.711">1</b><c>21</c><r><o> 
+Es un dispositivo de lectura y escritura, es un conjunto de brazos (o agujas) alineados verticalmente que se mueven hacia dentro o fuera según convenga, todos a la vez, sincronizados. En la punta de dichos brazos están las cabezas de lectura/escritura, que gracias al movimiento del cabezal pueden leer tanto zonas exteriores como interiores del disco. A una aguja también se la conoce como brazo mecánico
+ </o><o> 
+Es un dispositivo de escritura, es un conjunto de brazos (o agujas) alineados verticalmente que se mueven hacia dentro o fuera según convenga, todos a la vez, sincronizados. En la punta de dichos brazos están las cabezas de lectura/escritura, que gracias al movimiento del cabezal pueden leer tanto zonas exteriores como interiores del disco. A una aguja también se la conoce como brazo mecánico
+ </o></r></c><c><t>1</t><p>Cuantas caras tiene cada plato?</p><c>12</c><r><o>1</o><o>2</o></r></c><c><t>1</t><p>Indique la correcta.</p><c>21</c><r><o>Es necesaria una cabeza de lectura/escritura para cada cara.</o><o>Es necesaria una cabeza de lectura/escritura para cada plato.</o></r></c><c><t>1</t><p>El disco duro es un dispositivo de almacenamiento...</p><c>21</c><r><o>no volatil</o><o>volatil</o></r></c><c><t>1</t><p>Un disco duro emplea...</p><c>21</c><r><o>un sistema de grabación magnética digital</o><o>un sistema de grabación magnética analogica</o></r></c><c><t>1</t><p>Define el tiempo de acceso en memorias de acceso aleatorio puro (por ejemplo una RAM):</p><c>211</c><r><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector).
+ </o><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura
+ </o></r></c><c><t>1</t><p>El tiempo de ciclo de memoria solo se aplica a...</p><c>21</c><r><o>memorias de acceso aleatorio puro (por ejemplo una RAM)</o><o>memorias de línea de retardo de mercurio</o></r><h>Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura
+
+latencia de una RAM (memoria de acceso aleatorio): tiempo que transcurre entre una petición y su respuesta</h></c><c><t>1</t><p>El tiempo de ciclo de memoria es:</p><c>211</c><r><o> 
+Tiempo que transcurre desde que se da la orden de una operación de lectura/escritura hasta que se pueda dar otra orden de lectura/escritura
+ </o><o> 
+Tiempo que transcurre desde el instante en el que se presenta una dirección a la memoria hasta que el dato, o ha sido memorizado, o está disponible para su uso
+ </o><o> 
+Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado; es la suma del Tiempo medio de búsqueda (situarse en la pista) y la Latencia media (situarse en el sector).
+ </o></r><h>solo para memorias de acceso aleatorio puro (por ejemplo una RAM)
+
+latencia de una RAM (memoria de acceso aleatorio): tiempo que transcurre entre una petición y su respuesta</h></c><c><t>1</t><p>En memorias de acceso aleatorio (como por ejemplo una RAM) cuál es mayor, el tiempo de acceso o el tiempo de ciclo de memoria?</p><c>2111</c><r><o> 
+Es algo mayor el tiempo de ciclo de memoria que el tiempo de acceso, porque también hay que sumar los tiempos de permanencia de las señales en los buses
+ </o><o> 
+Es algo mayor el tiempo de acceso que el tiempo de ciclo de memoria, porque también hay que sumar los tiempos de permanencia de las señales en los buses
+ </o><o> 
+Es algo mayor el tiempo de ciclo de memoria que el tiempo de acceso, porque también hay que sumar los tiempos de renderización
+ </o><o> 
+Es algo mayor el tiempo de acceso que el tiempo de ciclo de memoria, porque también hay que sumar los tiempos de permanencia de renderización
+ </o></r></c><c><t>1</t><p>Aguja: </p><c>21</c><r><o> 
+estructura que porta los cabezales, también se le llama brazo mecánico
+ </o><o> 
+cada plato del disco duro
+ </o></r></c><c><t>1</t><p>Cabezal:</p><c>21</c><r><o>Conjunto de agujas que portan las cabezas</o><o>Cada cara de un plato</o></r></c><c><t>3</t><p>Quién puede acceder a los miembros de una clase (atributos y métodos) en Java (tema: modificadores de acceso)?
+ </p><c>00010203431112132122233332</c><d><o>private</o><o>friendly (sin modificador)</o><o>protected</o><o>public</o></d><r><o> 
+la misma clase accede a los miembros de ella misma si el modificador es
+ </o><o> 
+una subclase del mismo paquete accede si el modificador es
+ </o><o> 
+una clase del mismo paquete que no sea subclase de la que pretendemos acceder a sus miembros (atributos + métodos), accede si el modificador es
+ </o><o> 
+una subclase de la clase a la que pretendemos acceder a sus miembros (atributos + métodos) de diferente paquete accede a dichos miembros si el modificador de estos es
+ </o><o> 
+una clase que no sea subclase y que sea de diferente paquete accede si el modificador es
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Un lenguaje de programación tiene este tipo de tipado si no se permiten violaciones de los tipos de datos, es decir, dado el valor de una variable de un tipo concreto, no se puede usar como si fuera de otro tipo distinto a menos que se haga una conversión. No hay una única definición de este término. Un lenguaje que se dice que no está tipado se refiere a que NO es de este tipo de tipado
+ </o><o> 
+Los lenguajes de programación de este tipo no controlan los tipos de las variables que declaran, de este modo, es posible usar variables de cualquier tipo en un mismo escenario. Por ejemplo, una función puede recibir como parámetro un valor entero, cadena de caracteres, flotante, etc.
+ </o></d><r><o> 
+tipado fuerte
+ </o><o> 
+tipado débil
+ </o></r><h>a los lenguajes de programación con tipado débil también se les llama lenguajes de programación no tipados
+
+Tipado fuerte
+Aquí es en donde indicamos el tipo de dato al declarar la variable. Dicho tipo no puede ser cambiado nunca. Y no podemos operar entre distintos tipos.
+
+La mayoría de veces, el tipado débil es en donde no indicamos el tipo de variable al declararla. La verdadera diferencia es que podemos asignar, por ejemplo, un valor entero a una variable que anteriormente tenía una cadena.
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001121314</c><d><o> 
+Código expresivo: sabemos qué tipo de dato exacto espera un argumento o una función
+ </o><o> 
+Menos errores: no tenemos que comprobar constantemente qué tipo tiene almacenado una variable antes de hacer operaciones con ésta
+ </o><o> 
+No hace falta declarar un tipo de dato explícito al declarar una variable (esto a priori es una ventaja pero luego trae problemas)
+ </o><o> 
+Podemos cambiar el tipo de una variable sobre la marcha. Por ejemplo, asignarle un char a una variable que anteriormente estaba almacenando un int
+ </o><o> 
+Se escribe menos código
+ </o></d><r><o> 
+ventajas del tipado fuerte
+ </o><o> 
+ventajas del tipado débil
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001112131415</c><d><o> 
+se escribe más código porque hay que declarar un tipo explícito para una variable
+ </o><o> 
+si no prestamos atención podemos acabar sumando 200 con "500" lo cual provoca un error
+ </o><o> 
+si intentamos comparar “20” &gt; “100” da true porque compara cadenas de caracteres (strings)
+ </o><o> 
+hay que hacer mucho casting
+ </o><o> 
+Código menos expresivo. Al declarar los argumentos de una función no sabemos si ésta espera un flotante, un entero, una cadena de caracteres (string), etcétera. Tenemos que ir a la función, ver lo que hace e inferir el tipo de variable que espera
+ </o><o> 
+Inseguridad: existe la posibilidad de que un atacante descubra una vulnerabilidad en donde nosotros esperemos una variable de determinado tipo, y el atacante provea una variable de otro tipo, rompiendo el programa
+ </o></d><r><o> 
+desventajas del tipado fuerte
+ </o><o> 
+desventajas del tipado débil
+ </o></r><h>casting es cuando convertimos un tipo en otro:
+
+int a;
+char b='E';
+a=(int)b;
+
+ese (int) es el casting, le estamos diciendo que convierta el char b en un entero</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+amoldar
+ </o><o> 
+renderizar
+ </o></d><r><o> 
+casting significa literalmente...
+ </o></r><h>casting es cuando convertimos un tipo en otro:
+
+int a;
+char b='E';
+a=(int)b;
+
+ese (int) es el casting, le estamos diciendo que convierta el char b en un entero</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+conversión de tipos
+ </o><o> 
+declaración de métodos
+ </o></d><r><o> 
+en un lenguaje de programación el casting consiste en una...
+ </o></r><h>casting es cuando convertimos un tipo en otro:
+
+int a;
+char b='E';
+a=(int)b;
+
+ese (int) es el casting, le estamos diciendo que convierta el char b en un entero</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cambiar una expresión de un tipo de datos a otro
+ </o><o> 
+usar el modificador de acceso protected siempre
+ </o><o> 
+usar polimorfismo
+ </o></d><r><o> 
+otra forma de definir casting es diciendo que se trata de...
+ </o></r><h>casting es cuando convertimos un tipo en otro:
+
+int a;
+char b='E';
+a=(int)b;
+
+ese (int) es el casting, le estamos diciendo que convierta el char b en un entero</h></c><c><t>3</t><p>Asocia tipos de lenguajes con el tipo de tipado de datos que tienen:
+ </p><c>00010203041516</c><d><o> 
+C
+ </o><o> 
+Java
+ </o><o> 
+C#
+ </o><o> 
+Ruby
+ </o><o> 
+Python
+ </o><o> 
+Javascript
+ </o><o> 
+PHP
+ </o></d><r><o> 
+tipado fuerte
+ </o><o> 
+tipado débil
+ </o></r><h>casting es cuando convertimos un tipo en otro:
+
+int a;
+char b='E';
+a=(int)b;
+
+ese (int) es el casting, le estamos diciendo que convierta el char b en un entero</h></c><c><t>3</t><p>Asocia (contexto: tipos de memorias/almacenamiento):
+ </p><c>0011</c><d><o> 
+es la habilidad para acceder a un elemento arbitrario de una secuencia de datos en tiempos iguales (tarda el mismo tiempo acceder a cualquier elemento)
+ </o><o> 
+significa que un grupo de elementos es accedido en un predeterminado orden uno a uno (un registro a la vez), y para llegar a uno determinado hay que pasar forzosamente por todos los anteriores; por lo tanto para acceder a un elemento remoto se necesitará más tiempo
+ </o></d><r><o> 
+acceso aleatorio o acceso al azar
+ </o><o> 
+acceso secuencial
+ </o></r></c><c><t>3</t><p>Asocia (contexto: tipos de memorias/almacenamiento):
+ </p><c>0212</c><d><o> 
+acceso secuencial
+ </o><o> 
+acceso aleatorio
+ </o><o> 
+modelo mixto aleatorio secuencial
+ </o></d><r><o> 
+un disco duro (HDD: Hard Disk Drive) se considera de...
+ </o><o> 
+las memorias flash (SSD: Solid State Disk), pendrives, etc, se consisderan de...
+</o></r><h>explicación: un disco duro se considera de acceso aleatorio porque no hay que pasar forzosamente por todos los elementos anteriores para llegar a un cluster X, pero también es cierto que llegar a cualquier parte no tiene el mismo coste en tiempo (no tarda el mismo tiempo), por lo tanto se asemeja más a un modelo mixto que a puramente aleatorio; aunque otro contraargumento es que un disco duro se dirige directamente a su destino por lo tanto no puede ser nunca acceso aleatorio y sí secuencial
+
+en cuanto al pendrive flash escribe en capas, a cada capa se llega aleatoriamente pero una vez dentro de la capa tenemos acceso secuencial (por lo tanto en puridad es un modelo mixto aleatorio-secuencial)</h></c><c><t>3</t><p>Asocia (contexto: almacenamiento secundario: HDD, SSD y otro contexto: supercomputadores):
+ </p><c>0001</c><d><o> 
+es un conjunto de SECTORES CONTIGUOS que componen la unidad más pequeña de almacenamiento de un disco. Los archivos se almacenan en uno o varios clústeres, dependiendo de su tamaño de unidad de asignación. Sin embargo, si el tamaño de archivo es menor que el tamaño de un clúster, este lo ocupa completo
+ </o><o> 
+sistemas distribuidos de granjas de computadoras unidos entre sí normalmente por una red de área local de alta velocidad y que se comportan como si fuesen un único servidor. A diferencia de la computación en malla (grid), los clústeres de computadoras tienen a cada nodo realizando la misma tarea, controlada y planificada por software (además, cada computador (cada nodo) suele tener unas características similares a los demás nodos: estructura homogénea)
+ </o><o> 
+es un conjunto de PISTAS CONTIGUAS que componen la unidad más pequeña de almacenamiento de un disco. Los archivos se almacenan en uno o varios clústeres, dependiendo de su tamaño de unidad de asignación. Sin embargo, si el tamaño de archivo es menor que el tamaño de un clúster, este lo ocupa completo
+ </o><o> 
+sistemas distribuidos de granjas de computadoras unidos entre sí normalmente por una red de área local de alta velocidad y que se comportan como si fuesen un único servidor. A diferencia de la computación en malla (grid), los clústeres de computadoras tienen a cada nodo realizando la misma tarea, controlada y planificada por software (además, cada computador (cada nodo) suele tener unas características similares a los demás nodos: estructura heterogénea)
+ </o></d><r><o> 
+un cluster (también conocido como unidad de asignación) es... (hay 2 correctas)
+ </o></r><h>si la unidad de asignación fuese un sector el overhead sería enorme (overhead: tareas que hace el ordenador que no son aprovechadas directamente por el usuario; throughput: tareas que hace el ordenador que son aprovechadas directamente por el usuario)
+
+o sea cluster tiene dos significados: unidad de asignación mínima de un sistema de archivos y supercomputador de área local</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+sí
+ </o><o> 
+no
+ </o></d><r><o> 
+es cierto que para algunos autores el tiempo de acceso medio es el tiempo de medio de búsqueda + el tiempo de latencia media + el tiempo de transferencia; mientras que otros autores no incluyen dentro del tiempo de acceso medio al tiempo de transferencia?
+ </o></r><h>cuidado con esta, hay discrepancia entre fuentes
+
+nota: hasta ahora para el inap el tiempo de acceso = tiempo de busqueda + tiempo de latencia</h></c><c><t>3</t><p>Asocia (contexto HDD: Hard Disk Drive, discos duros):
+ </p><c>0011</c><d><o> 
+la información viaja hacia el disco duro
+ </o><o> 
+la información viaja desde el disco duro
+ </o></d><r><o> 
+transferencia de escritura
+ </o><o> 
+transferencia de lectura
+ </o></r></c><c><t>3</t><p>Asocia (contexto HDD: Hard Disk Drive, discos duros):
+ </p><c>0011</c><d><o> 
+es el estándar que empezó a funcionar en 1983 y que a día de hoy sigue siendo totalmente funcional, sin embargo, los años empiezan a pesar en él tal como avanza la tecnología. Una de las principales limitaciones de este estilo de particiones es el tamaño máximo con el que puede trabajar: 2 TB (aunque por software sí es posible superarlo, aunque no recomendable). Otra limitación, aunque no muy importante, es que MBR solo puede trabajar con 4 particiones primarias, por lo que para crear más de 4 debemos recurrir a las particiones extendidas
+ </o><o> 
+es el nuevo estándar que está sustituyendo al otro sistema y que está asociado con los nuevos sistemas UEFI. Su nombre viene de que a cada partición se le asocia un único identificador global (GUID), un identificador aleatorio tan largo que cada partición en el mundo podría tener su ID único. A día de hoy no tiene ningún límite más allá que los que establezcan los propios sistemas operativos, tanto en tamaño como en número de particiones (por ejemplo, Windows tiene un límite de 128 particiones)
+ </o><o> 
+es el estándar que empezó a funcionar en 1983 y que a día de hoy sigue siendo totalmente funcional, sin embargo, los años empiezan a pesar en él tal como avanza la tecnología. Una de las principales limitaciones de este estilo de particiones es el tamaño máximo con el que puede trabajar: 2 TB (y por software no es posible superarlo). Otra limitación, aunque no muy importante, es que MBR solo puede trabajar con 8 particiones primarias, por lo que para crear más de 8 debemos recurrir a las particiones extendidas
+ </o><o> 
+es el nuevo estándar que está sustituyendo a al otro sistema y que está asociado con los nuevos sistemas UEFI. Su nombre viene de que a cada partición se le asocian dos identificadores globales (GUID), un identificador aleatorio tan largo que cada partición en el mundo podría tener su ID único. A día de hoy no tiene ningún límite más allá que los que establezcan los propios sistemas operativos, tanto en tamaño como en número de particiones (por ejemplo, Windows tiene un límite de 256 particiones)
+ </o></d><r><o> 
+MBR (Master Boot Record)
+ </o><o> 
+GPT (GUID Partition Table)
+ </o></r></c><c><t>3</t><p>Asocia (contexto HDD: Hard Disk Drive, discos duros): La fiabilidad de los discos (1) es mucho mayor que la de (2). Mientas que en esta segunda la tabla de particiones se almacena solo en los primeros sectores del disco, estando en problemas en caso de que se esta se pierde, corrompe o sobrescribe, (1) crea múltiples copias redundantes a lo largo de todo el disco de manera que, en caso de fallo, problema o error, la tabla de particiones se recupera automáticamente desde cualquiera de dichas copias.
+ </p><c>0011</c><d><o> 
+GPT
+ </o><o> 
+MBR
+ </o></d><r><o> 
+(1)
+ </o><o> 
+(2)
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>000102</c><d><o> 
+alta disponibilidad (HA: High Availability)
+ </o><o> 
+alto rendimiento (alto throughput)
+ </o><o> 
+(relacionado con alta disponibilidad) alta resiliencia (alta resistencia de los sistemas, cuando se cae un elemento hay otros de reserva para cubrir la funcionalidad)
+ </o><o> 
+facilidad de mantenimiento
+ </o><o> 
+facilidad de integración
+ </o></d><r><o> 
+cuando tienes alta redundancia y tienes varios sistemas/equipos duplicados para hacer lo mismo qué consigues? (hay 3 correctas)
+ </o></r><h>es al revés, el mantenimiento es más complejo, porque hay más cosas que mantener
+
+es al revés, integrar todo esto y hacerlo funcionar con lógica es complejo, porque tienes que saber cuando entra el segundo sistema si cae el primero y tal</h></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+1
+2
+3
+7
+ </o><o> 
+1
+3
+3
+7
+ </o><o> 
+2
+3
+3
+7
+ </o></d><r><o> 
+este código java que saca por pantalla?
+
+
+int cont=1;
+		
+		System.out.println(cont++);
+		
+		System.out.println(cont++);
+
+		System.out.println(cont);
+		
+		cont +=1; 
+		
+		cont +=3;
+		
+			System.out.println(cont);
+ </o></r><h>cont++      primero uso la variable cont y después la incremento en un unidad
+(es igual que cont = cont +1)
+
+++cont     primero incremento y luego uso cont
+
+cont +=1; //cont = cont+1;
+		
+		
+cont +=3; //cont = cont +3
+
+</h></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+2
+2
+3
+4
+5
+ </o><o> 
+2
+3
+3
+4
+5
+ </o><o> 
+2
+3
+4
+5
+5
+ </o></d><r><o> 
+este código java que saca por pantalla?
+
+
+int cont=1;
+		
+		System.out.println(++cont);
+		
+		System.out.println(cont++);
+		
+		System.out.println(cont++);
+
+		System.out.println(cont);
+		
+		cont -=1;
+		
+		cont +=2;
+		
+		System.out.println(cont);
+ </o></r><h>cont++      primero uso la variable cont y después la incremento en un unidad
+
+++cont     primero incremento y luego uso cont
+
+cont +=1; //cont = cont+1;
+		
+		
+cont +=3; //cont = cont +3
+
+</h></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+2
+2
+4
+3
+3
+2
+ </o><o> 
+2
+2
+3
+3
+3
+2
+ </o><o> 
+2
+2
+4
+3
+2
+2
+ </o></d><r><o> 
+este código java que saca por pantalla?
+
+
+	int cont=1;
+		
+		System.out.println(++cont);
+		
+		System.out.println(cont++);
+		
+		System.out.println(++cont);
+		
+		System.out.println(--cont);
+
+		System.out.println(cont);
+				
+		      cont -=3;
+		
+		cont +=2; 
+			
+		System.out.println(cont);
+ </o></r><h>cont++      primero uso la variable cont y después la incremento en un unidad
+(es igual que cont = cont +1)
+
+++cont     primero incremento y luego uso cont
+
+cont--      primero uso la variable cont y después la decremento en un unidad
+
+--cont     primero decremento y luego uso cont
+
+
+
+cont -=3;  //cont = cont -3;
+
+cont +=1; //cont = cont+1;
+		
+		
+cont +=3; //cont = cont +3
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+String no es un dato primitivo es una clase que viene con Java, por lo tanto String no es una palabra reservada del lenguaje Java
+ </o><o> 
+String es un dato primitivo
+ </o></d><r><o> 
+Enlaza la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000102131415</c><d><o> 
+computación paralela homogénea
+ </o><o> 
+computadores iguales (todos los computadores so o el mismo o casi el mismo modelo)
+ </o><o> 
+todos los computadores que forman esta estructura se encuentran en la misma ubicación
+ </o><o> 
+computación paralela heterogénea
+ </o><o> 
+computadores muy distintos
+ </o><o> 
+los computadores que forman esta estructura pueden estar dispersos por todo el mundo
+ </o></d><r><o> 
+cluster
+ </o><o> 
+grid
+ </o></r><h>computacion homegenea = que todos los ordenadores del cluster son o iguales o muy parecidos, para poder soportar cada uno cargas iguales, o sea el procesador, cantidad de RAM, etc o son iguales o deben ser muy similares</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+es el tiempo en número de ciclos de reloj para realizar una operación
+ </o><o> 
+un sinónimo es timing
+ </o></d><r><o> 
+hablando de la latencia de una memoria RAM...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+también clústers o granjas o racimos o agrupación
+ </o><o> 
+se llaman sockets
+ </o></d><r><o> 
+un clúster es supercomputación local homogénea (muchos computadores o procesadores iguales o muy parecidos conectados por una red local de alta velocidad)
+
+un clúster también es un conjunto de sectores físicos en un disco duro
+
+y un conjunto de servidores, o un conjunto de switchs, o un conjunto de routers, o un conjunto de cpd's (centro de proceso de datos, también llamado data center = centro de datos), o un conjunto de servidores dns, o un conjunto de servidores dhcp, etc, etc, etc... ¿cómo se llaman?
+ </o></r><h>socket no tiene sentido en esta pregunta</h></c><c><t>1</t><p>Resumen del estándar actual del tamaño de los sectores de los discos duros:
+
+    Sectores de 512 bytes: Aún presentes por razones de compatibilidad, pero menos comunes en nuevos desarrollos.
+
+    Sectores de 4096 bytes (4K): El estándar predominante en discos duros modernos, conocido como...
+ </p><c>21</c><r><o> 
+Advanced Format
+ </o><o> 
+Lineal Format
+ </o></r></c></c></test>

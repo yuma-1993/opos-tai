@@ -1,0 +1,1189 @@
+<test v="2.0"><p><t>virtualizacion, hipervisor, tipo 1, tipo 2</t><d>paravirtualizacion, maquinas virtuales, contenedores virtuales</d><a>preparador</a><c>15</c><v/><p/><m/><e>783863920381683</e><r>145643057767077</r></p><f/><c><c><t>3</t><p>Asocia: Dime sinónimos:
+ </p><b p="4" w="379" h="400" c="0.6996">0</b><c>0001021314</c><d><o> 
+bare metal
+ </o><o> 
+nativo
+ </o><o> 
+metal desnudo
+ </o><o> 
+hosted
+ </o><o> 
+alojado
+ </o></d><r><o> 
+virtualización o hipervisor tipo 1 (hay 3 correctas)
+ </o><o> 
+virtualización o hipervisor tipo 2 (hay 2 correctas)
+ </o></r><h>hay otro tipo de hipervisor:
+
+Hipervisor híbrido
+
+Sobre el hardware se ejecuta un sistema operativo anfitrión y el hipervisor. El hipervisor a veces interacciona directamente sobre el hardware pero otras veces usa servicios que le proporciona el sistema operativo anfitrión. Ejemplo de estos sistemas son Microsoft Virtual PC y Microsoft Virtual Server 2005 R2.</h></c><c><t>3</t><p>Asocia: Tipos de hipervisores
+ </p><b p="4" w="501" h="349" c="0.4628">5</b><c>002211</c><d><o> 
+También denominado nativo, unhosted o bare metal (sobre el metal desnudo), es software que se ejecuta directamente sobre el hardware físico, para ofrecer la funcionalidad descrita. Las máquina virtuales se ejecutan sobre él y todos los accesos directos a hardware son controlados por el hipervisor.
+ </o><o> 
+También denominado hosted, sobre el hardware físico se ejecuta un sistema operativo anfitrión el cual ejecuta el hipervisor que es una aplicación de virtualización que se encarga de ofrecer la funcionalidad descrita.
+ </o><o> 
+Sobre el hardware se ejecuta un sistema operativo anfitrión y también un hipervisor que a veces se comporta como bare metal y a veces como hosted. El hipervisor a veces interacciona directamente sobre el hardware pero otras veces usa servicios que le proporciona el sistema operativo anfitrión (sistema operativo host); es decir se comporta a veces como hipervisor tipo 1 y a veces como hipervisor tipo 2
+ </o></d><r><o> 
+virtualización o hipervisor tipo 1
+ </o><o> 
+virtualización o hipervisor tipo 2
+ </o><o> 
+virtualización híbrida o hipervisor híbrido
+ </o></r><h>hay otro tipo de hipervisor:
+
+Hipervisor híbrido
+
+Sobre el hardware se ejecuta un sistema operativo anfitrión y el hipervisor. El hipervisor a veces interacciona directamente sobre el hardware pero otras veces usa servicios que le proporciona el sistema operativo anfitrión. Ejemplo de estos sistemas son Microsoft Virtual PC y Microsoft Virtual Server 2005 R2.</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+La paravirtualización es un método de virtualización en el que el sistema operativo invitado (guest, el que está por encima) está modificado para interactuar directamente con el hipervisor, en lugar de interaccionar con un hardware virtual. Esto permite una mayor eficiencia al reducir la sobrecarga de emulación y permite al sistema operativo invitado realizar operaciones directamente en el hardware subyacente a través del hipervisor
+
+Definición base de paravirtualización (eliminar imágenes de hardware virtual e interaccionar para peticiones a hardware directamente con el hipervisor)
+ </o><o> 
+La paravirtualización también es que los sistemas operativos invitados (guests) antes de la instalación dentro de una máquina virtual (VM) en el host se modifican, para permitir que todos los sistemas operativos invitados (guests) dentro del sistema compartan recursos y colaboren con éxito, en lugar de intentar emular un entorno de hardware completo (aspecto colaborativo, todos los guests colaboran y no intentan simular cada uno "a su bola") 
+
+[esto es el aspecto colaborativo de la paravirtualización]
+ </o><o> 
+La paravirtualización es un método de virtualización en el que el sistema operativo anfitrión (host, el que está por debajo) está modificado para interactuar directamente con el hipervisor, en lugar de interaccionar con un hardware virtual. Esto permite una mayor eficiencia al reducir la sobrecarga de emulación y permite al sistema operativo invitado realizar operaciones directamente en el hardware subyacente a través del hipervisor
+
+Definición base de paravirtualización (eliminar imágenes de hardware virtual e interaccionar para peticiones a hardware directamente con el hipervisor)
+ </o><o> 
+La paravirtualización también es que los sistemas operativos invitados (guests) antes de la instalación dentro de una máquina virtual (VM) en el host no se modifican, para permitir que todos los sistemas operativos invitados (guests) dentro del sistema compartan recursos y colaboren con éxito, en lugar de intentar emular un entorno de hardware completo (aspecto no colaborativo, todos los guests colaboran y no intentan simular cada uno "a su bola") 
+
+[esto es el aspecto colaborativo de la paravirtualización]
+ </o></d><r><o> 
+qué es la paravirtualización? (hay 2 correctas)
+ </o></r><h>La paravirtualización es un método de virtualización en el que los sistemas operativos invitados (guests) se modifican para interactuar directamente con el hipervisor, eliminando la necesidad de emular un hardware virtual completo. Esto permite una mayor eficiencia y rendimiento, ya que las peticiones de hardware se gestionan directamente a través del hipervisor, reduciendo la sobrecarga y mejorando la colaboración entre los sistemas operativos invitados y el hipervisor.
+
+
+
+
+tiene una connotación de eficiencia, hacer la virtualización menos costosa, con más rendimiento ("saltándose pasos") y tiene una connotación de personalización (el guest el invitado puede estar modificado y suele estar, por ejemplo para poder colaborar con otros guests)
+
+en la paravirtualización se ofrece una API especial que debe usarse modificando el sistema operativo "guest"</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001110203140516070809</c><d><o> 
+Xen
+ </o><o> 
+Hyper-V de microsoft
+ </o><o> 
+VMware vSphere
+ </o><o> 
+VMware ESXi
+ </o><o> 
+VMware Workstation
+ </o><o> 
+Oracle VM
+ </o><o> 
+Oracle VirtualBox 
+
+(se puede encontrar como Oracle VM VirtualBox)
+ </o><o> 
+KVM (ver nota)
+ </o><o> 
+Citrix Hypervisor
+ </o><o> 
+OpenStack
+ </o></d><r><o> 
+hipervisores tipo 1
+ </o><o> 
+hipervisores tipo 2
+ </o></r><h>Hyper-V de microsoft tiene versión empresarial/organizacional de tipo 1, y también a nivel de windows (de tipo 2)
+
+KVM (Máquina Virtual Basada en Kernel): KVM está integrado en Linux como una funcionalidad adicional. Te permite convertir el kernel de Linux en un hipervisor. A veces se piensa que es un hipervisor tipo 2. En realidad, tiene acceso directo al hardware junto con las máquinas virtuales que aloja. KVM es un hipervisor de código abierto que contiene todas las características de Linux con la adición de muchas otras funcionalidades, lo que lo convierte en una de las mejores opciones para entornos empresariales. Algunos de los aspectos destacados incluyen la migración en vivo, la programación y el control de recursos, y una mayor priorización.</h></c><c><t>3</t><p>Asocia:
+ </p><c>03050607080911121410</c><d><o> 
+QEMU
+ </o><o> 
+VMware Fusion
+ </o><o> 
+Parallels Desktop (tener windows en mac)
+ </o><o> 
+VMware ESXi
+ </o><o> 
+VMware Workstation
+ </o><o> 
+Oracle VM
+ </o><o> 
+KVM (ver nota)
+ </o><o> 
+Citrix Hypervisor
+ </o><o> 
+Proxmox VE
+ </o><o> 
+Red Hat Enterprise Virtualization (RHEV)
+ </o></d><r><o> 
+hipervisores tipo 1
+ </o><o> 
+hipervisores tipo 2
+ </o></r><h>Hyper-V de microsoft tiene versión empresarial/organizacional de tipo 1, y también a nivel de windows (de tipo 2)
+
+KVM (Máquina Virtual Basada en Kernel): KVM está integrado en Linux como una funcionalidad adicional. Te permite convertir el kernel de Linux en un hipervisor. A veces se piensa que es un hipervisor tipo 2. En realidad, tiene acceso directo al hardware junto con las máquinas virtuales que aloja. KVM es un hipervisor de código abierto que contiene todas las características de Linux con la adición de muchas otras funcionalidades, lo que lo convierte en una de las mejores opciones para entornos empresariales. Algunos de los aspectos destacados incluyen la migración en vivo, la programación y el control de recursos, y una mayor priorización.
+
+QEMU es un hipervisor de tipo 2. Esto significa que se ejecuta sobre un sistema operativo anfitrión existente y no directamente sobre el hardware, a diferencia de los hipervisores de tipo 1 que operan directamente sobre el hardware y actúan como sistemas operativos ligeros. Cuando se usa junto con KVM, QEMU puede aprovechar las capacidades de virtualización del hardware para ofrecer un rendimiento cercano al de un hipervisor de tipo 1, pero sigue siendo considerado de tipo 2 porque depende de un sistema operativo anfitrión.</h></c><c><t>3</t><p>Asocia: Tipos concretos de virtualización, "sabores" de la virtualización, uno de los enunciados de la izquierda matchea con 3 de los enunciados de la derecha
+ </p><c>0011222324</c><d><o> 
+máquina virtual
+ </o><o> 
+contenedor virtual de aplicación
+ </o><o> 
+VDI
+ </o><o> 
+Virtual Desktop Infraestructure
+ </o><o> 
+Escritorio virtual
+ </o></d><r><o> 
+cuando yo virtualizo un sistema operativo completo, a esto le llamo...
+ </o><o> 
+cuando yo virtualizo solo una aplicación concreta y nada más, a esto le llamo...
+ </o><o> 
+cuando yo virtualizo un escritorio y tengo una serie de iconos de acceso a servicios, a esto le llamo... (hay 3 correctas)
+ </o></r><h>por ejemplo para contenedores virtuales tienes docker y para coordinarlos lo que se llama componerlo con orquestación tienes varias soluciones: kubernetes, docker swarm
+
+un contenedor virtual es un wrapper, un envoltorio donde se ejecuta esa aplicación ella solita consumiendo pocos recursos (porque ya no tengo que virtualizar todo el sistema operativo completo)
+
+cuidado: escritorio virtual y acceso a escritorio remoto no es lo mismo, el escritorio virtual no existe físicamente, está virtualizado. Y el escritorio remoto sí que existe físicamente y accedemos a él a través de una red</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Un hipervisor (en inglés hypervisor) o monitor de máquina virtual (virtual machine monitor) es una capa de software (un middleware) para realizar una virtualización de hardware (excepto en paravirtualización) que permite utilizar, al mismo tiempo, diferentes sistemas operativos (modificados en el caso de paravirtualización) en un mismo computador. Es una extensión de un término anterior, «supervisor», que se aplicaba a los kernels de los sistemas operativos de computadora
+ </o><o> 
+Un hipervisor (en inglés hypervisor) o monitor de máquina virtual (virtual machine monitor) es una capa de software (un middleware) para realizar una virtualización de hardware (excepto en paravirtualización) que permite utilizar, al mismo tiempo, diferentes sistemas operativos (no modificados en el caso de paravirtualización) en un mismo computador. Es una extensión de un término anterior, «supervisor», que se aplicaba a los kernels de los sistemas operativos de computadora
+ </o></d><r><o> 
+indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011121314</c><d><o> 
+Virtuozzo
+ </o><o> 
+Alfresco (además es un BPM = Business Process Manager)
+ </o><o> 
+Nuxeo
+ </o><o> 
+Documentum
+ </o><o> 
+Magnolia
+ </o></d><r><o> 
+dime una empresa que se dedica a la virtualización
+ </o><o> 
+dime gestores de contenidos y gestor documental (hay 4) [los gestores documentales son subprogramas de gestores de contenidos]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+consolidación de servidores
+ </o><o> 
+consolidación de API programática inversa
+ </o></d><r><o> 
+Generalmente el primer paso en un proceso de virtualización de infraestructuras TIC (pasar de máquinas físicas con programas físicos a máquinas físicas con máquinas virtuales o contenedores virtuales) en una organización suele ser un proyecto de:
+ </o></r><h>se hace consolidación de servidores porque antes de la virtualización los cpd's centros de proceso de datos (o data centers = centros de datos) eran muy ineficientes, había muchos servidores físicos desperdiciando recursos</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+virtualización
+ </o><o> 
+virtualización pero solo de máquinas virtuales
+ </o></d><r><o> 
+La consolidación de servidores es la reestructuración de la infraestructura de una organización (el cpd (centro de proceso de datos) o data center = centro de datos) con el fin de reducir costos (mantenimiento, consumo de energía y administración), volviéndose el área TIC más eficiente y eficaz, mejorando el control de sus recursos mediante la optimización. Se consigue con la tecnología de...
+ </o></r><h>virtualización pero solo de máquinas virtuales, eso es falso, podría también virtualizar a nivel de contenedores de aplicación, escritorios virtuales o todo lo que se nos ocurra</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Gestión agrupada (pooled) de recursos a lo largo de toda la organización (todo el cpd)
+ </o><o> 
+Gestión no agrupada (unpooled) de recursos a lo largo de toda la organización (todo el cpd)
+ </o></d><r><o> 
+Una de las grandes ventajas que aporta la virtualización de infraestructuras en un centro de datos es:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+un procesador imaginario conceptual de la tecnología java en base a bytecodes
+ </o><o> 
+procesos batch en base a bytecodes de forma exclusiva
+ </o></d><r><o> 
+Qué es lo que se virtualiza con una máquina virtual JAVA?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="595" h="341" c="0.385">1</b><c>0304</c><d><o> 
+docker
+ </o><o> 
+kubernetes
+ </o><o> 
+openshift
+ </o><o> 
+jira
+ </o><o> 
+bitbucket
+ </o></d><r><o> 
+Señale cuál de las siguientes opciones NO está relacionada con el ámbito de software de contenedores (hay 2 que no):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="410" h="400" c="0.6541">4</b><c>0304050607</c><d><o> 
+docker
+ </o><o> 
+kubernetes
+ </o><o> 
+openshift
+ </o><o> 
+jira
+ </o><o> 
+bitbucket
+ </o><o> 
+tomEE
+ </o><o> 
+glassfish
+ </o><o> 
+wildfly
+ </o></d><r><o> 
+Señale cuál de las siguientes opciones NO está relacionada con el ámbito de software de contenedores (hay 5 que no):
+ </o></r><h>ver la imagen original en el grupo de tai de 2021-2022, está con la etiqueta    imagen_soluciones_servidores_y_mas</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+VMM
+ </o><o> 
+docker
+ </o></d><r><o> 
+actualmente hipervisor es sinonimo de...
+ </o></r><h>Diferencias clave
+
+    Terminología y uso:
+
+        "Hipervisor" es un término más moderno y específico, especialmente usado en el contexto de la tecnología actual de virtualización.
+
+        "VMM" es un término más amplio y puede referirse a componentes adicionales de gestión y supervisión de VMs.
+
+
+    Alcance de las funciones:
+
+        Un hipervisor se enfoca principalmente en la creación y ejecución de VMs y la asignación de recursos de hardware.
+
+        Un VMM puede abarcar una gama más amplia de funciones, incluyendo tareas de monitoreo, gestión de rendimiento, y funcionalidades adicionales de administración de la infraestructura virtual.
+
+En resumen, todos los hipervisores pueden considerarse VMM, pero no todos los VMM son necesariamente hipervisores, especialmente cuando se habla de componentes adicionales de gestión en un entorno de virtualización.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Virtual Machine Monitor
+ </o><o> 
+Valid Machine Monitor
+ </o><o> 
+Virtual Mask Monitor
+ </o></d><r><o> 
+VMM significa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+software de virtualización de aplicaciones (contenedores virtuales de aplicaciones concretas)
+ </o><o> 
+hipervisor tipo 1 de sistemas operativo
+ </o><o> 
+software de virtualización de sistemas operativos
+ </o><o> 
+hipervisor tipo 2 de sistemas operativo
+ </o></d><r><o> 
+Citrix XenApp, o XenAppServer, o Citrix Virtual Apps consiste en...
+ </o></r><h>Citrix XenApp es una solución de entrega de aplicaciones “on-demand” con la cual podrás virtualizar, centralizar y administrar cualquier aplicación Windows en el centro de datos y al instante esté disponible para los usuarios en cualquier lugar y dispositivo. Además cumple con la promesa de compatibilidad de aplicaciones comprobada. Sería como saas (software as a service) en la nube y posiblemente usa contenedores virtuales de aplicación.</h></c><c><t>3</t><p>Asocia: (hay 4 correctas)
+ </p><c>000102</c><d><o> 
+kubernetes
+ </o><o> 
+portainer
+ </o><o> 
+docker swarm
+ </o><o> 
+docker k8s
+ </o><o> 
+docker xen
+ </o><o> 
+wildfly
+ </o><o> 
+tomEE
+ </o></d><r><o> 
+digame soluciones software para componer, desplegar, gestionar dockers (poder usar coordinamente dockers) [hay 3 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000306</c><d><o> 
+Proxmox VE
+ </o><o> 
+VMware
+ </o><o> 
+PowerVM
+ </o><o> 
+Xen Project
+ </o><o> 
+docker xen
+ </o><o> 
+versión comercial de XenServer
+ </o><o> 
+XenServer en general
+ </o></d><r><o> 
+Indique cuál de los siguientes entornos de virtualización de servidores es de código abierto (hay 3 correctas):
+ </o></r><h>En 2013 se anunció que el proyecto Xen se movía bajo los auspicios de la Linux Foundation como un proyecto colaborativo.​ La Linux Foundation lanzó la marca Xen Project para diferenciar el proyecto de cualquier uso comercial de la antigua marca Xen. Además se creó un nuevo sitio web para la comunidad xenproject.org. En 2013 XenServer se lanza como software libre bajo la licencia GPLv2, manteniendo Citrix una versión comercial de XenServer, que viene con instalación automatizada, correcciones de seguridad y mantenimiento de software.</h></c><c><t>3</t><p>Asocia: (hay 2 correctas)
+ </p><c>0001021314</c><d><o> 
+es un estándar abierto para empaquetar y distribuir servicios virtualizados o de forma más general software a ejecutar en máquinas virtuales (empaqueta los archivos de las máquinas virtuales: los archivos con la descripción de la máquina virtual y sus componentes)
+ </o><o> 
+es un estándar abierto para empaquetar y distribuir aplicaciones software que se ejecutan en máquinas virtuales
+ </o><o> 
+Open Virtualization Format
+ </o><o> 
+Open Virtualization Appliance
+ </o><o> 
+Es un archivo empaquetado que guarda dentro un conjunto de archivos OVF en un único archivo comprimido, utilizando el formato de archivo TAR. (Appliance en sentido de paquete)
+ </o><o> 
+Open Virtualization Finding
+ </o><o> 
+Open Virtualization Anchor
+ </o></d><r><o> 
+ OVF (hay 3 correctas)
+ </o><o> 
+OVA (hay 2 correctas)
+ </o></r><h>Es muy curioso, el OVF empaqueta aplicaciones, y el OVA empaqueta a los OVF</h></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+Simulación del Hardware Completo
+ </o><o> 
+Simulación del Sistema Operativo
+ </o><o> 
+Ocultación de los detalles técnicos (que sea transparente para el usuario, que el usuario no tenga que conocer ni usar los detalles técnicos) a través de la encapsulación (a esto se le llama que lo que estamos manejando es transparente para nosotros = transparencia)
+ </o><o> 
+Es un firewall de aplicaciones web
+ </o><o> 
+Paravirtualización, donde se ofrece una API (Application Programming Interface) especial que debe usarse modificando el sistema operativo "guest"
+ </o><o> 
+Ocultación de los detalles técnicos (que sea transparente para el usuario, que el usuario tenga que conocer y usar los detalles técnicos) a través de la encapsulación (a esto se le llama que lo que estamos manejando es transparente para nosotros = transparencia)
+ </o></d><r><o> 
+¿Qué es común a todas las tecnologías de virtualización?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+La virtualización del sistema operativo ofrece un conjunto de bibliotecas (API's) (también llamadas en castellano librerías) que hace que las aplicaciones que se ejecutan aparenten que lo hacen en una máquina hardware física dedicada 
+ </o><o> 
+La virtualización del sistema operativo es la mejor solución para configuraciones heterogéneas
+ </o><o> 
+La virtualización del sistema operativo hace que las aplicaciones funcionen siempre igual de rápido que en el mismo sistema dedicado (un sistema operativo directamente sobre el hardware sin hipervisor, un sistema físico, no virtual)
+ </o><o> 
+En emulación hardware o VMM (o hipervisor) las aplicaciones no pueden migrarse entre máquinas diferentes
+ </o></d><r><o> 
+Si hablamos de virtualización ¿cuál de las siguientes afirmaciones es correcta?
+ </o></r><h>La virtualización del sistema operativo en la máquina virtual (hardware virtual) [ATENCIÓN: AUNQUE SERÍA MÁS CORRECTO LA EXPRESIÓN VIRTUALIZAR HARDWARE CONSTRUYENDO UNA MÁQUINA VIRTUAL, EL CONCEPTO VOS (VIRTUAL OPERATING SYSTEM) TAMBIÉN EXISTE] es la mejor solución para configuraciones HOMOGENEAS. En un sistema muy cambiante, con múltiples configuraciones, heterógeno, múltiples configuraciones software, hardware, todo diferente y muy variado, quizás lo mejor no es hacer maquinas virtuales (virtualizar sistemas operativos completos en máquinas virtuales), quizas sea mejor virtualizar aplicaciones --&gt; depende de lo que estés haciendo (siempre hay que analizar el caso concreto)
+
+La virtualización del sistema operativo en una máquina virtual hace que las aplicaciones funcionen siempre igual de rápido que en el mismo sistema dedicado --&gt; FALSÍSIMO, si hay un hipervisor que es un middleware por el medio ahí hay una latencia, por lo tanto va más lento
+
+En emulación hardware o VMM (o hipervisor) las aplicaciones no pueden migrarse entre máquinas diferentes --&gt; TOTALMENTE FALSO, la gracia está en poder mover aplicaciones entre máquinas o contenedores, si una máquina está a punto de petar, alivio su carga moviendo las aplicaciones a otra máquina que esté más libre</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Docker volume
+ </o><o> 
+volumen Docker
+ </o><o> 
+SGBDR
+ </o><o> 
+partición física de disco duro directamente a nivel lógico
+ </o><o> 
+partición lógica de disco duro directamente a nivel lógico
+ </o></d><r><o> 
+Docker es un software de código abierto para crear y gestionar contenedores de aplicaciones software. Existe una estructura lógica que hace que sea posible intercambiar datos entre contenedores o guardar los datos de un contenedor de manera permanente (persistir la información), cómo se llama esta estructura? (hay 2 correctas)
+ </o></r><h>SGBDR = Sistema Gestor de Bases de Datos Relacionales
+
+disco duro siempre es falsa porque es el almacenamiento físico, y aquí hablamos de estructuras lógicas</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011132214</c><d><o> 
+Docker
+ </o><o> 
+Kubernetes
+ </o><o> 
+VirtualBox
+ </o><o> 
+Portainer
+ </o><o> 
+Docker Swarm
+ </o></d><r><o> 
+¿Qué tecnología se corresponde con un entorno virtual de uno o más procesos aislados y separados del resto del sistema operativo dentro un único servidor físico o virtual? (se suele usar para crear contenedores de aplicaciones)
+ </o><o> 
+¿Qué tecnologías se corresponden con compositores de dockers? (hay 3 correctas)
+ </o><o> 
+dime un software de virtualización para máquinas virtuales (virtualizar sistemas operativos completos, aplicaciones en contenedores NO) que se ejecuten sobre un sistema operativo host (anfitrión) [las máquinas virtuales serán guests (invitados)]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+el modelo de máquina virtual
+ </o><o> 
+el modelo paravirtual
+ </o></d><r><o> 
+El modelo de virtualización que está basado en la arquitectura cliente/servidor, donde cada cliente funciona con una imagen virtual de la capa hardware y que permite virtualizar un sistema operativo cliente que funcione sin modificaciones, permitiendo al administrador crear diferentes sistemas cliente con sistemas operativos independientes entre sí, se corresponde con:
+ </o><o> 
+El modelo de virtualización que está basado en la arquitectura cliente/servidor, donde cada cliente a nivel de hardware hace las peticiones al hipervisor (el sistema invitado hay que modificarlo) y que permite virtualizar un sistema operativo cliente que funcione, como decimos, con modificaciones (customización, personalización), permitiendo al administrador crear diferentes sistemas cliente con sistemas operativos independientes entre sí, se corresponde con:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+virtualización de máquinas virtuales corriente o virtualización completo de tipo 1
+ </o><o> 
+virtualización parcial
+ </o><o> 
+virtualización sobre S.O.
+ </o></d><r><o> 
+En este modelo la máquina virtual (de un sistema operativo completo) simula un hardware suficiente para permitir un sistema operativo huésped sin modificar (uno diseñado para la misma CPU) para ejecutar de forma aislada, además se ejecuta el hipervisor directamente sobre el hardware, sin otro sistema operativo host intermediario. Típicamente, muchas instancias pueden ejecutarse al mismo tiempo DE FORMA AISLADA, SIN COMPARTIR RECURSOS, CADA MÁQUINAS LOS SUYOS
+ </o><o> 
+La máquina virtual simula múltiples instancias de gran parte (PERO NO DE TODO) del entorno subyacente del hardware, particularmente los espacios de direcciones (la memoria principal ram y la memoria secundaria disco duro (HDD) o unidad de estado sólido (SSD)). Tal entorno acepta compartir recursos y alojar procesos, pero no permite instancias separadas de sistemas operativos huésped (GUEST), (NO ADMITE INSTANCIAS SEPARADAS PORQUE ESTÁS COMPARTIENDO HARDWARE VIRTUAL ENTRE LAS MÁQUINAS VIRTUALES, CADA SISTEMA OPERATIVO NO TIENE SU PROPIO HARDWARE VIRTUAL)
+ </o><o> 
+En la base reside un sistema operativo anfitrión estándar con una aplicación de vitualización que incluye un hipervisor. A continuación (encima del SO anfitrión host) encontramos la capa de virtualización (hipervisor), con un sistema de archivos propio y una capa de abstracción de servicio de kernel que garantiza el aislamiento y seguridad de los recursos entre distintos contenedores. La capa de virtualización (hipervisor) hace que cada una de las máquinas virtuales sea autónoma. Finalmente, la máquina virtual aloja aplicaciones propias y diversas cargas de trabajo
+ </o></r><h>virtualización parcial: Aunque no es vista como dentro de la categoría de máquina virtual, históricamente éste fue un importante acercamiento, y lo usaron en sistemas como CTSS, el experimental IBM M44/44X, y podría mencionarse para sistemas como OS/VS1, OS/VS2 y MVS.
+
+La virtualización de tipo 2 también se conoce como "virtualización alojada"</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+la paravirtualización suele estar asociada a virtualización parcial (las máquinas virtuales comparten los mismos recursos, en vez de tener hardware virtual exclusivo) pero no tiene porqué, podría llegar a hacerse paravirtualización con recusos exclusivos para cada máquina (aunque es infrecuente)
+ </o><o> 
+la paravirtualización siempre está asociada a virtualización parcial (las máquinas virtuales comparten los mismos recursos, en vez de tener hardware virtual exclusivo)
+ </o></r><h>se le suele llamar "paravirtualización parcial"</h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Un contenedor Docker se puede desplegar en cualquier sistema que soporte esta tecnología
+ </o><o> 
+El arranque de un contenedor Docker supone arrancar un proceso en el sistema
+ </o><o> 
+Un contenedor Docker contiene las dependencias necesarias para la ejecución de la aplicación
+ </o><o> 
+Docker es una solución propietaria de virtualización del sistema operativo
+ </o></d><r><o> 
+En relación a Docker, es FALSO que:
+ </o></r><h>Docker es software libre (y además open source = código abierto)</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+hardware
+ </o><o> 
+un sistema operativo
+ </o></d><r><o> 
+Un software de virtualización de máquina virtual (un hipervisor) a bajo nivel (a nivel muy íntimo del computador) virtualiza...
+ </o><o> 
+Un software de virtualización de máquina virtual (un hipervisor) a alto nivel (lo que se ve desde fuera) virtualiza...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+hardware
+ </o><o> 
+un sistema operativo
+ </o></d><r><o> 
+Un software de virtualización de máquina virtual (un hipervisor) virtualiza (responde todo lo que sea plausible, todo lo que podría ser válido)
+ </o></r><h>desde que existen páginas en internet que dicen "a virtual operating system (VOS) runs in a virtual machine", desde que existe el concepto VOS virtualo operating system tenemos que tener cuidado</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+composición
+ </o><o> 
+factorización
+ </o></d><r><o> 
+cómo se llama cuando coordinamos varios módulos, aplicaciones, objetos para que funcionen coordinadamente entre ellos...
+ </o></r><h>más concretamente composición de módulos o incluso composición de dockers</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+orquestación (hay un nodo central que los controla a todos los módulos)
+ </o><o> 
+coreografía (no hay nodo central, los módulos se coordinan pasándose mensajes entre si)
+ </o><o> 
+abstracción (siempre se hace en java y es una composición de metadatos)
+ </o></d><r><o> 
+qué tipos de composición existen? (hay 2 correctas)
+ </o></r><h>abstracción es por ejemplo introducir bajo una misma estructura datos y funciones, por ejemplo construir clases y luego instanciar objetos con esas clases
+
+abstracción (siempre se hace en java y es una composición de metadatos) = invento total</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es una composición de por ejemplo módulos o cualquier tipo de entidades para que funcionen juntas coordinadamente, con un módulo central que controla y coordina a los demás
+ </o><o> 
+es una composición de por ejemplo módulos o cualquier tipo de entidades para que funcionen juntas coordinadamente, sin un módulo central, es decir es una relación peer to peer, para a par, todos los módulos tienen la misma jerarquía y se pasan mensajes coordinatorios entre ellos, sin que uno mande sobre los demás
+ </o></d><r><o> 
+orquestación
+ </o><o> 
+coreografía
+ </o></r><h>el orquestador central es como un árbitro</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+formato de serialización de datos legible por humanos inspirado en lenguajes como XML, C, Python, Perl, así como en el formato de los correos electrónicos (o sea un lenguaje para compartir datos)
+ </o><o> 
+formato de serialización de datos legible por humanos inspirado en lenguajes como HTML, C, Python, Perl, así como en el formato de los correos electrónicos
+ </o></d><r><o> 
+qué es YAML?
+ </o></r><h>con XML puedes compartir datos, archivos que contienen datos; con HTML pues no
+
+serializar datos es convertirlos en ceros y unos para poder transmitirlos</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+La serialización es el proceso de convertir un objeto en una secuencia de bytes (y dentro de los bytes tendremos bits) para almacenarlo en la memoria, una base de datos o un archivo; o transmitirlo por un canal de comunicación. Su propósito principal es guardar el estado de un objeto para poder volver a crearlo cuando sea necesario. El proceso inverso se denomina deserialización.
+ </o><o> 
+La serialización es el proceso de convertir un objeto en una secuencia de bytes (y dentro de los bytes tendremos bits) para almacenarlo en la memoria, una base de datos o un archivo; o transmitirlo por un canal de comunicación. Su propósito principal es configurar una red. El proceso inverso se denomina deserialización.
+ </o><o> 
+La serialización es el proceso de convertir un objeto en una secuencia de bytes (y dentro de los bytes tendremos bits) para almacenarlo en la memoria, una base de datos o un archivo; o transmitirlo por un canal de comunicación. Su propósito principal es guardar el estado de un rack para poder volver a crearlo cuando sea necesario. El proceso inverso se denomina deserialización.
+ </o></d><r><o> 
+qué es la serialización?
+ </o></r><h>"guardar el estado de un rack" es una tontería</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+mockup o maqueta (o prototipo)
+ </o><o> 
+clase abstracta
+ </o><o> 
+interfaz
+ </o></d><r><o> 
+Es un diseño digital de una web y/o aplicación. Se utiliza en la fase de diseño inicial para visualizar ideas y conceptos en el contexto del diseño web o diseño de aplicaciones e incluye la estructura de navegación, el sitio y los elementos de diseño en detalle (es algo parecido a un borrador de una aplicación). Pueden ser plantillas producidas con programas de edición de imágenes sin funcionalidad o diseños que se crean con herramientas especiales de maquetas y donde los elementos de control ya están vinculados con funciones simples, este concepto se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Un programa informático que simula el funcionamiento de una terminal de un ordenador central (mainframe)
+ </o><o> 
+Es exactamente lo mismo que una máquina virtual
+ </o><o> 
+Es exactamente lo mismo que un contenedor virtual de aplicación
+ </o><o> 
+Es exactamente lo mismo que un escritorio virtual (VDI)
+ </o></d><r><o> 
+pero maqueta tiene otro significado, cuando se dice "maqueta virtual"
+
+qué es una maqueta virtual?
+ </o></r><h>Una "maqueta virtual" en el contexto de mainframe se refiere a una simulación digital y visual interactiva de un sistema mainframe, utilizada para diseño, desarrollo, pruebas y capacitación sin necesidad de acceder a la infraestructura física real.
+
+Aplicaciones de una Maqueta Virtual con Mainframe
+
+    Diseño y Desarrollo:
+        Los ingenieros y desarrolladores pueden crear y modificar sistemas mainframe de manera virtual, probando configuraciones y soluciones antes de implementarlas físicamente.
+
+    Pruebas:
+        Se puede simular el comportamiento del sistema bajo diferentes cargas y condiciones, permitiendo identificar y corregir problemas potenciales sin riesgo de afectar el sistema real.
+
+    Capacitación:
+        Los nuevos empleados o estudiantes pueden aprender a interactuar con un sistema mainframe en un entorno controlado y seguro, sin necesidad de acceder al hardware costoso y delicado.
+
+    Documentación y Presentación:
+        Las maquetas virtuales se utilizan para documentar procesos y sistemas, facilitando la presentación y comprensión de las estructuras y funciones del mainframe a stakeholders y equipos técnicos.
+
+Ejemplo de Maqueta Virtual en Mainframe
+
+Imaginemos una empresa que está migrando sus aplicaciones críticas a un nuevo mainframe. Antes de realizar la migración física, crean una maqueta virtual del entorno del mainframe actual y del nuevo. Esto les permite:
+
+    Probar la migración de datos y aplicaciones: Asegurarse de que todas las aplicaciones funcionen correctamente en el nuevo entorno.
+    Evaluar el rendimiento: Verificar que el nuevo mainframe puede manejar la carga esperada.
+    Entrenar al personal: Permitir que los operadores y administradores se familiaricen con el nuevo sistema.
+
+Beneficios de Utilizar Maquetas Virtuales en Mainframe
+
+    Reducción de Costos: Minimiza la necesidad de hardware adicional para pruebas y capacitación.
+    Mejora en la Calidad del Software: Permite identificar y corregir errores antes de la implementación.
+    Mayor Flexibilidad: Facilita el ensayo de múltiples escenarios y configuraciones sin impacto en el entorno de producción.
+
+En resumen, una maqueta virtual en el contexto de mainframe es una herramienta poderosa para el diseño, desarrollo, prueba y capacitación, ofreciendo un entorno seguro y flexible para interactuar con sistemas complejos sin los riesgos asociados al hardware físico.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Virtual Desktop Infraestructure
+ </o><o> 
+Virtual Drive Infraestructure
+ </o></d><r><o> 
+qué es VDI?
+ </o></r><h>virtualización de escritorios, escritorios virtuales</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+si
+ </o></d><r><o> 
+un escritorio virtual y un escritorio remoto (se puede encontrar como terminal server) es lo mismo?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Ring deprivileging (ejecución no privilegiada) [aquí hay mecanismos de control, anillos de seguridad]. Ahora bien no es una regla universal, porque con Intel VT-x / AMD-V modernos el invitado puede ejecutar su kernel en ring 0 no-root, mientras el hipervisor controla desde el modo root. Ahí ya no es exactamente el clásico “ring deprivileging”
+ </o><o> 
+Ring privileging (ejecución privilegiada) [se está ejecutando el sistema operativo virtual directamente en anillo 0, con máximos privilegios, pero solo en virtualización asistida por hardware el invitado puede ejecutar su kernel en un ring 0 virtualizado o no-root, pero el hipervisor sigue estando por encima en cuestión de privilegios]. 
+
+Pero realmente este modelo tampoco consiste en que el sistema operativo invitado ejecute directamente instrucciones privilegiadas como si mandara sobre el hardware. Consiste en que el sistema operativo invitado está modificado para saber que está virtualizado y, en vez de ejecutar ciertas instrucciones sensibles directamente, hace hypercalls (hiperllamadas) al hipervisor + SO invitado modificado
+ </o><o> 
+Ring deprivileging (ejecución no privilegiada) [aquí hay mecanismos de control, anillos de seguridad]. Siempre es así.
+ </o></d><r><o> 
+la virtualización en general (tipo 1 y tipo 2)
+ </o><o> 
+la paravirtualización (también es tipo 1 y tipo 2 pero sin máquina virtual) usa
+ </o></r><h>Desprivilegio de Anillo: En la virtualización general, tanto el Tipo 1 (bare-metal) como el Tipo 2 (hosted) usan desprivilegio de anillo. Esto significa que el núcleo del sistema operativo invitado se ejecuta en un anillo menos privilegiado de lo habitual. Típicamente, el núcleo opera en el anillo 0, pero en la virtualización, se ejecuta en un anillo superior para evitar el acceso directo al hardware y las instrucciones privilegiadas.
+
+Privilegio de Anillo: La paravirtualización permite que el sistema operativo invitado use directamente instrucciones privilegiadas, pero requiere modificaciones en el sistema operativo invitado para trabajar con el hipervisor. Este método proporciona un mejor rendimiento ya que el sistema operativo invitado interactúa más directamente con el hardware.</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es una petición normal que hace un programa de usuario al sistema operativo real/físico para que este ejecute una operación privilegiada o gestione un recurso del sistema
+ </o><o> 
+es una llamada que hace un sistema operativo invitado al hipervisor para pedirle una operación que no puede o no debe ejecutar directamente sobre el hardware (es el equivalente, en virtualización, a una system call) [llamada al hipervisor o VMM]
+ </o></d><r><o> 
+system call o llamada al sistema 
+ </o><o> 
+hypercall
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Memory Management Unit es la unidad de gestión de memoria del procesador. Su función principal es traducir las direcciones de memoria virtuales que usa un programa o un sistema operativo en direcciones de memoria físicas reales de RAM
+ </o><o> 
+Memory Management Unload es la unidad de gestión de memoria del procesador. Su función principal es traducir las direcciones de memoria virtuales que usa un programa o un sistema operativo en direcciones de memoria físicas reales de RAM
+ </o><o> 
+Memory Management Unit es la unidad de gestión de memoria del procesador. Su función principal no es traducir las direcciones de memoria virtuales que usa un programa o un sistema operativo en direcciones de memoria físicas reales de RAM
+ </o></d><r><o> 
+MMU
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+separación entre el escritorio que ya no es físico, que engloba los datos y programas que utilizan los usuarios para trabajar, de la máquina física que realiza el procesamiento en remoto
+ </o><o> 
+permite a un usuario establecer una conexión con otro ordenador (dispositivo terminal) a través del propio ordenador (cliente) a través de una red de comunicaciones, el escritorio remoto es un escritorio físico (no virtual) en el cuál queremos actuar o queremos proveer asistencia remota (entrar en remoto en el ordenador de otra persona o en un ordenador remoto que usa la persona cliente)
+ </o></d><r><o> 
+escritorio virtual
+ </o><o> 
+escritorio remoto
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+EMULACIÓN
+ </o><o> 
+INDUCCIÓN
+ </o><o> 
+REFRACCIÓN
+ </o></d><r><o> Si la máquina virtual está pensada para un procesador y la máquina física real tiene otro tipo de procesador, ya no hay ejecución directa de instrucciones. La CPU x86-64 no entiende instrucciones ARM64. Entonces no basta con que el hipervisor controle memoria, interrupciones o privilegios. Hay que traducir las instrucciones sin correspondencia, sin posibilidad de mapeo, esto se llama...Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Sistema de virtualización de contenedores de aplicaciones (no se virtualiza un sistema operativo completo sino una aplicación/app/programa particular)
+ </o><o> 
+Hypervisor nativo o bare-metal (se ejecuta directamente sobre el hardware para virtualizar un sistema operativo completo en una máquina virtual)
+ </o><o> 
+Simulador de carga de bases de datos relacionales
+ </o><o> 
+Emulador (ejecución de aplicaciones sobre arquitecturas de procesador diferentes)
+ </o></d><r><o> 
+¿Qué es Docker?
+ </o></r><h>docker no virtualiza sistemas operativos completos, virtualiza aplicaciones sueltas
+
+la diferencia entre un emulador y la virtualización es que en el emulador no tienes hardware virtual, se simulará como se simule pero no tienes máquina virtual ni hardware virtual
+
+se puede decir que ambos maquina virtual (u otra estructura virtual) y los emuladores son tipos de simulación
+
+Emulador (ejecución de aplicaciones sobre arquitecturas de procesador diferentes) --&gt; esto es una tontería cuando lo asociamos con el concepto de docker, puede tener sentido en otros contextos, aqui no</h></c><c><t>3</t><p>Asocia:
+ </p><c>04</c><d><o> 
+KVM
+ </o><o> 
+XEN
+ </o><o> 
+Hyper-V
+ </o><o> 
+VSuite
+ </o><o> 
+VJava
+ </o></d><r><o> 
+NO es una plataforma de virtualización:
+ </o></r><h>VJava es un invento</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Es la plataforma que permite ejecutar concurrentemente varios sistemas operativos virtualizados sobre una máquina física (pero cuidado podría ser un solo sistema operativo virtual). Cuando es tipo 1 le solemos llamar hypervisor, que está directamente sobre el hardware y es muy magro, hace muy pocas cosas. En tipo 2 le solemos llamar VMM (Virtual Machine Monitor) y hace bastantes cosas más. Hipervisor y VMM son aproximadamente sinónimos.
+ </o><o> 
+Es la plataforma que permite ejecutar concurrentemente varios sistemas operativos virtualizados sobre una máquina física (pero cuidado podría ser un solo sistema operativo virtual). Cuando es tipo 1 le solemos llamar VMM (Virtual Machine Monitor), que está directamente sobre el hardware y es muy magro, hace muy pocas cosas. En tipo 2 le solemos llamar hypervisor y hace bastantes cosas más. Hipervisor y VMM son aproximadamente sinónimos.
+ </o></d><r><o> 
+En el contexto de la virtualización, ¿qué es el hypervisor?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="5" w="217" h="400" c="1.2526">7</b><c>02</c><d><o> 
+Docker
+ </o><o> 
+Kubernetes
+ </o><o> 
+PackerBox
+ </o><o> 
+LXC
+ </o></d><r><o> 
+¿Cuál de las siguientes NO es una tecnología relacionada con contenedores de software?
+ </o></r><h>Packerbox es una empresa de alquiler de contenedores físicos</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+VMWare Parallels
+ </o><o> 
+VMWare ESXi
+ </o><o> 
+VMWare vSphere
+ </o><o> 
+VMWare Workstation
+ </o><o> 
+VMWare Fusion
+ </o></d><r><o> 
+¿Cuál de estos no es un producto de virtualización de VMware?
+ </o></r><h>VMWare Parallels no existe</h></c><c><t>3</t><p>Asocia:
+ </p><c>00011213</c><d><o> 
+VMWare ESXi
+ </o><o> 
+VMWare vSphere
+ </o><o> 
+VMWare Workstation
+ </o><o> 
+VMWare Fusion
+ </o></d><r><o> 
+¿Cuál de estos es un producto de virtualización de VMware de tipo 1?
+ </o><o> 
+¿Cuál de estos es un producto de virtualización de VMware de tipo 2?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+sistemas operativos de tipo bare-metal (tipo 1) que incluye virtualización por contenedores, máquinas virtuales basadas en KVM y almacenamiento definido por software
+ </o><o> 
+sistemas operativos de tipo bare-metal (tipo 1) que incluye virtualización por contenedores, máquinas virtuales basadas en KVM y almacenamiento definido por hardware
+ </o></d><r><o> 
+Virtuozzo es una solución de virtualización de:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Kernel-based Virtual Machine o KVM, (en español, Máquina virtual basada en el núcleo) es una solución para implementar virtualización completa con GNU/Linux. Está formada por un módulo del núcleo (con el nombre kvm.ko) y herramientas en el espacio de usuario, siendo en su totalidad software libre. El componente KVM para el núcleo está incluido en Linux desde la versión 2.6.20
+ </o><o> 
+Kernel-based Virtual Machine o KVM, (en español, Máquina virtual basada en el núcleo) es una solución para implementar virtualización completa con GNU/Linux. Está formada por un módulo del núcleo (con el nombre kvm.io) y herramientas en el espacio de usuario, siendo en su totalidad software libre. El componente KVM para el núcleo está incluido en Linux desde la versión 2.6.20
+ </o></d><r><o> 
+KVM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Software Defined Networking, o red definida por software, es una arquitectura de red en la que la inteligencia de control de la red se separa del hardware que mueve los paquetes (haces control y configuración total de la red computadores con programas, con software)
+ </o><o> 
+Software Defined Networking, o red definida por software, es una arquitectura de red en la que la inteligencia de control de la red se separa del hardware que mueve los paquetes (haces control y configuración total de la red computadores con programas, con hardware)
+ </o></d><r><o> 
+SDN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011332244</c><d><o> 
+Clustering (cluster, racimo de computadores)
+ </o><o> 
+Computación grid (supercomputación distribuida)
+ </o><o> 
+Deduplicación
+ </o><o> 
+este concepto se llama virtualización en general
+ </o><o> 
+Contenerización
+ </o></d><r><o> 
+Sistemas distribuidos de granjas de computadores unidos entre sí normalmente por una red local de alta velocidad y que se comportan como si fuesen un único supercomputador (normalmente un superservidor), todos los computadores están más o menos próximos y son homogéneos
+ </o><o> 
+Sistemas distribuidos de granjas de computadores unidos entre sí normalmente por una red de área amplia o global (típicamente Internet) y que se comportan como si fuesen un único supercomputador (normalmente un superservirdor), todos los computadores están distribuidos de forma lejana y son heterogéneos
+ </o><o> 
+Es una técnica de respaldo especializada en eliminar los bloques de datos duplicados que se generan cuando se realizan y transfieren copias de seguridad. Para ello, se genera y guarda una única copia idéntica de los datos (sin que los datos o archivos estén repetidos veinte veces, ahorrando así almacenamiento secundario), reemplazando las copias generadas anteriormente
+ </o><o> 
+La tecnología de software que permite ejecutar al mismo tiempo varios sistemas operativos (o incluso uno solo), aplicaciones en el mismo servidor/computador; y escritorios virtuales (VDI)
+ </o><o> 
+Una técnica de virtualización para aplicaciones concretas y no sistemas operativos completos
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Virtualización de Sistema Operativo
+ </o><o> 
+Virtualzación de escritorio (VDI = Virtual Desktop Infraestructure = escritorio virtual)
+ </o><o> 
+Virtualización de red
+ </o><o> 
+Escritorio remoto
+ </o></d><r><o> 
+Señale la opción que no corresponde a un tipo de virtualización:
+ </o></r><h>La virtualización de red (NV = Network Virtualization) hace referencia a la desvinculación de los recursos de red que tradicionalmente se proporcionaban en forma de hardware. La virtualización de red puede combinar varias redes físicas en una red virtual, mediante software o dividir una red física en redes virtuales independientes y separadas.</h></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="510" h="347" c="0.4628">8</b><c>0011</c><d><o> 
+hipervisor o VMM (Virtual Machine Monitor)
+ </o><o> 
+el sistema operativo anfitrión
+ </o><o> 
+el sistema operativo invitado (hosted so)
+ </o></d><r><o> 
+En un entorno de virtualización de máquinas virtuales tipo 1, ¿cuál de los siguientes elementos está más próximo al hardware?
+ </o><o> 
+En un entorno de virtualización de máquinas virtuales tipo 2, ¿cuál de los siguientes elementos está más próximo al hardware?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="510" h="347" c="0.4628">8</b><c>00</c><d><o> 
+Hospedada (hosted, alojada) y bare metal (metal desnudo, hipervisor nativo) ambas mediante hipervisor (cada uno su tipo de hipervisor)
+ </o><o> 
+Paralela y mediante hipervisor (bare metal)
+ </o><o> 
+Balanceada y mediante SPM (Service Platform Manager)
+ </o><o> 
+Mediante hipervisor (bare metal) y mediante supervisor (full metal)
+ </o></d><r><o> 
+Los dos enfoques más habituales de la virtualización de servidores o estaciones de trabajo (a nivel de sistema operativo completo) son:
+ </o></r><h>platform management services is to start and maintain the running of the application processes</h></c><c><t>3</t><p>Asocia:
+ </p><c>00010203</c><d><o> 
+Portabilidad
+ </o><o> 
+Sencillez
+ </o><o> 
+Flexibilidad
+ </o><o> 
+Ligereza
+ </o><o> 
+altísima complejidad
+ </o><o> 
+solo vale para aplicaciones java
+ </o></d><r><o> 
+Ventajas del uso de contenedores software (hay 4 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Dockerfile
+ </o><o> 
+Dockertampering
+ </o><o> 
+DockerField
+ </o><o> 
+DockerTransient
+ </o></d><r><o> 
+un archivo de texto que describe cómo se construye la imagen de la aplicación que se ejecuta en un contenedor software de aplicaciones
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+receta
+ </o><o> 
+terminal de comandos de windows o gnu/linux
+ </o></d><r><o> 
+
+un Dockerfile es como una ... donde indicas cosas como estas:
+
+qué sistema base usar
+qué ficheros copiar dentro
+qué paquetes instalar
+qué comando se ejecutará al arrancar
+ 
+</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+Dockerfile
+ </o><o> 
+imagen dentro del contenedor
+ </o><o> 
+contenedor
+ </o></d><r><o> 
+define los pasos para crear la imagen
+ </o><o> 
+es la plantilla ya construida
+ </o><o> 
+es la imagen ejecutándose
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+Permite ratios de consolidación de 10 a 1 respecto a servidores de terminales
+ </o><o> 
+Está basado exclusivamente en la solución XenApp de Citrix
+ </o><o> 
+Aporta aislamiento sobre los recursos, y control sobre los puestos de trabajo gestionados
+ </o><o> 
+No está diseñado para soportar el perfil de desarrolladores, por el control limitado del entorno
+ </o></d><r><o> 
+La virtualización basada en VDI (Virtual Desktop Infrastructure):
+ </o></r><h>Aporta aislamiento sobre los recursos y control sobre los puestos de trabajo gestionados: el escritorio virtual es una sandbox una caja de arena controlada, no tienes acceso directo a los recursos, ni al registro de un sistema operativo ni a nada crítico, solo accedes como ellos quieren a las aplicaciones
+ 
+No está diseñado para soportar el perfil de desarrolladores, por el control limitado del entorno (tontería: hay vdi's especializadas en development)
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Virtual Box es propiedad de Oracle
+ </o><o> 
+Hyper-V es propiedad de Microsoft (tanto la versión bare metal [tipo 1] como la hosted [tipo 2])
+ </o><o> 
+Red Hat mantiene (porque la compró) una infraestructura de virtualización propia para GNU/Linux (KVM = Kernel-based Virtual Machine)
+ </o><o> 
+VMware Workstation Player es una solución de virtualización de escritorio (VDI = Virtual Desktop Infraestructure) gratuita que puede operar en cualquier sistema operativo
+ </o></d><r><o> 
+Señale la afirmación falsa:
+ </o></r><h>VMware Workstation Player es para máquinas virtuales tipo 2, no para escritorios virtuales
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+En servidor
+ </o><o> 
+En dispositivo de almacenamiento
+ </o><o> 
+En red (NAS con virtualización)
+ </o><o> 
+Virtualización tipo 1 bare metal o nativa (solo es virtualización de almacenamiento)
+ </o></d><r><o> 
+Tipos de virtualización de almacenamiento (Señale la FALSA):
+ </o></r><h>virtualización tipo 1 bare metal o nativa no es virtualización específica de almacenamiento, se virtualiza una máquina virtual en la que se ejecuta un sistema operativo completo, obviamente se virtualiza almacenamiento pero es mucho más es toda la máquina virtual con todos los recursos para una máquina
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>1102</c><d><o> 
+DVI
+ </o><o> 
+VNC
+ </o><o> 
+VDI
+ </o><o> 
+VMI
+ </o></d><r><o> 
+A la infraestructura que consiste en separar el escritorio que utiliza un usuario respecto del equipo sobre el que actúa físicamente se denomina:
+ </o><o> 
+Si yo quisiese algo como RDP (Remote Desktop Protocol) en GNU/Linux usaría...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Virtual Desktop Infraestructure
+ </o><o> 
+Virtual Network Computing
+ </o><o> 
+Virtual Desktop Installation
+ </o><o> 
+Virtual Network Constraint
+ </o></d><r><o> 
+VDI
+ </o><o> 
+VNC
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+si
+ </o></d><r><o> 
+Es lo mismo escritorio remoto que escritorio virtual?
+ </o></r><h>Escritorio Remoto
+
+Definición: Tecnología para conectarse y controlar un ordenador específico desde otro dispositivo a través de una red.
+Funcionamiento: Utiliza protocolos como RDP o VNC para mostrar la pantalla del ordenador remoto y permitir interacción.
+Ejemplos: Microsoft Remote Desktop, TeamViewer.
+
+
+Escritorio Virtual
+
+Definición: Entorno de escritorio completo alojado en servidores, accesible desde cualquier dispositivo a través de una red.
+Funcionamiento: Parte de una infraestructura de escritorio virtual (VDI) que ejecuta múltiples escritorios en servidores centralizados.
+
+Ejemplos: VMware Horizon, Citrix Virtual Apps and Desktops.</h></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+Intel Hyper-V
+ </o><o> 
+Intel VT (o Intel VT-x)
+ </o><o> 
+Intel Nitro
+ </o><o> 
+Intel Xe
+ </o></d><r><o> 
+Las extensiones para los procesadores con arquitectura Intel especialmente orientadas a facilitar la implementación de sistemas de virtualización son:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El incremento de rendimiento de las aplicaciones
+ </o><o> 
+La reducción de costes de administración
+ </o><o> 
+La eficiencia energética
+ </o><o> 
+Mayor aprovechamiento de los servidores
+ </o></d><r><o> 
+Entre las ventajas de la virtualización de hardware no se encuentra:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>010203</c><d><o> 
+El incremento de rendimiento de las aplicaciones
+ </o><o> 
+La reducción de costes de administración
+ </o><o> 
+La eficiencia energética
+ </o><o> 
+Mayor aprovechamiento de los servidores
+ </o></d><r><o> 
+Entre las ventajas de la virtualización de hardware se encuentra (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Infraestructura de escritorios virtuales
+ </o><o> 
+Índice de volatilidad de infraestructuras de almacenamiento
+ </o><o> 
+Desarrollo virtual de integraciones
+ </o><o> 
+Voz decodificada en Internet
+ </o></d><r><o> 
+¿Qué es VDI?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+Compatibilidad e interoperabilida
+ </o><o> 
+Rendimiento
+ </o><o> 
+Costes
+ </o><o> 
+Inteligencia artificial
+ </o></d><r><o> 
+La técnica de virtualización de infraestructura TIC denominada paravirtualización, pone énfasis (comparado con la virtualización normal) en:
+ </o></r><h>modificar los sistemas operativos invitados para que no hagan peticiones anillo 0 (ring 0)</h></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="494" h="400" c="0.5387">6</b><c>0011263243483828</c><d><o> 
+System Center Configuration Manager
+ </o><o> 
+Microsoft Endpoint Configuration Manager
+ </o><o> 
+eXtended Mark-Up Language
+ </o><o> 
+Java Script Object Notation
+ </o><o> 
+System Common Configuration Manager
+ </o><o> 
+Microsoft Endpoint Centralized Manager
+ </o><o> 
+YAML Ain't Markup Language
+ </o><o> 
+YAML Isn't not Markup Language
+ </o><o> 
+son lenguajes para compartir datos e información
+ </o></d><r><o> 
+cuál es el significado de SCCM?
+ </o><o> 
+cuál es el significado de MECM?
+ </o><o> 
+cuál es el significado de YAML y para qué sirve? (hay 2 correctas)
+ </o><o> 
+cuál es el significado de XML y para qué sirve? (hay 2 correctas)
+ </o><o> 
+cuál es el significado de JSON y para qué sirve? (hay 2 correctas)
+ </o></r><h> </h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Estrategia de almacenamiento secundario (habrá que saber cómo almacenamos los datos, y en virtualización también) [disco duro o SSD, o cabinas de discos duros o SSD's]
+ </o><o> 
+Ubicación física (se supone que con virtualización ocupamos menos espacio físico --&gt; consolidación de servidores (pasar de más a menos servidores, por lo tanto menos espacio)
+ </o><o> 
+Memoria RAM (almacenamiento primario)
+ </o><o> 
+Infraestructura LAN (la red local)
+ </o></d><r><o> 
+Indica la opción que no debería considerarse en la estimación del dimensionamiento de los servidores en una infraestructura virtualizada (es decir, señala el factor que no es crítico a la hora de hacer virtualización)
+ </o></r><h>no parece que para desplegar maquinas físicas con máquinas virtuales el tipo de red LAN que tengamos sea totalmente crítico, no necesitamos una red LAN especial, con que tenga un buen ancho de banda nos sirve, además muchas máquinas virtuales dentro de la misma máquina física no usan la LAN, se comunican internamente que para eso están en la misma máquina física</h></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+telnet
+ </o><o> 
+ssh
+ </o><o> 
+23
+ </o><o> 
+22
+ </o></d><r><o> 
+dime un protocolo de shell remoto inseguro
+ </o><o> 
+dime un protocolo de shell remoto seguro
+ </o><o>  
+dime el puerto de ese protocolo de shell remoto inseguro
+ </o><o>  
+dime el puerto de ese protocolo de shell remoto seguro
+ </o></r><h>telne es inseguro porque la información no viaja cifrada
+
+ssh (secure shell) es seguro porque la información viaja cifrada</h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Con telnet toda la información entre cliente y servidor viaja cifrada
+ </o><o> 
+X11 (sistema X Window System de GNU/Linux) dota de una interfaz gráfica a los sistemas de Microsoft
+ </o><o> 
+La infraestructura de escritorio virtual crea un entorno de sistema operativo independiente en el propio ordenador local
+ </o><o> 
+Citrix tiene un software comercial para virtualización de escritorio (VDI)
+ </o></d><r><o> 
+Señale la afirmación CORRECTA:
+ </o></r><h>La infraestructura de escritorio virtual crea un entorno de sistema operativo independiente en el propio escritorio, que no crea entorno de sistema operativo lo que crea son escritorios virutalizados</h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+Virtual Domain infrastructure
+ </o><o> 
+Virtual Desktop Interface
+ </o><o> 
+Virtual Domain Interface
+ </o><o> 
+Virtual Desktop Infrastructure
+ </o></d><r><o> 
+¿Qué significan las siglas VDI?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+La virtualización se utilizaba en el entorno de los mainframes antes de que se popularizara sobre arquitecturas como x86 o amd64
+ </o><o> 
+Una de las virtudes de la virtualización es su bajo requerimiento de memoria RAM
+ </o><o> 
+El ahorro de energía es una de las razones que impulsa el uso de la virtualización en entornos de servidor
+ </o><o> 
+Xen es una herramienta de virtualización de software libre que nació en el departamento de computación de la Universidad de Cambridge (en algún momento hubo una versión de pago)
+ </o></d><r><o> 
+Respecto a la virtualización, señale la afirmación falsa:
+ </o></r><h>el cuello de botella para poder crear más máquinas virtuales en una máquina física es la memoria RAM </h></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+VMware ESXi
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+VMware vSphere
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+Citrix Hypervisor
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+Oracle VirtualBox    (se puede encontrar como Oracle VM VirtualBox)
+ </p><r><o>2</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+Oracle VM
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+Xen
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+KVM
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+OpenStack
+ </p><r><o>1</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+VMware Workstation
+ </p><r><o>2</o></r></c><c><t>2</t><p>Escribe "1" (sin comillas) para hipervisor tipo 1 
+
+y "2" (sin comillas) para hipervisor tipo 2
+
+Si es tipo 1 y tipo 2 a la vez escribe "12" (sin comillas)
+
+
+Hyper-V
+ </p><r><o>12</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+virtualización alojada
+ </o><o> 
+Virtualización tipo mainframe topologico
+ </o><o> 
+virtualización parcial
+ </o><o> 
+virtualización tipo 1
+ </o><o>  
+virtualización bare metal
+ </o><o>  
+virtualización metal desnudo
+ </o></d><r><o> 
+dime un sinónimo de virtualización hosted o tipo 2
+ </o></r><h>En este tipo de virtualización, el hipervisor no se ejecuta directamente sobre el hardware físico, sino sobre un sistema operativo anfitrión (host OS)</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ 
+El núcleo del sistema operativo invitado se ejecuta en un anillo con menos privilegios de lo habitual (es decir, encima del anillo 0, que el anillo 0 lo puede tener un hipervisor en bare metal tipo 1, o lo puede tener el sistema operativo anfitrión/host en tipo 2 hosted/alojado), porque el sistema operativo invitado no está directamente sobre el hardware, hay más intermediarios
+
+La VMM o hipervisor se ejecuta en el anillo más privilegiado 0 cuando eres bare metal tipo 1, en hosted no, porque el anillo 0 lo tiene el sistema operativo anfitrión
+
+El objetivo de privar de privilegios a los anillos de los sistemas operativos virtualizados es evitar que el sistema operativo huésped (el guest):
+
+- Acceda a instrucciones/estados privilegiados
+
+- Modifique código y datos del VMM (del hipervisor)
+
+- Pueda manejar el hardware a bajo nivel
+ 
+ </o><o> 
+ 
+El núcleo del sistema operativo invitado se ejecuta en un anillo con menos privilegios de lo habitual (es decir, encima del anillo 0, que el anillo 0 lo puede tener un hipervisor en bare metal tipo 1, o lo puede tener el sistema operativo anfitrión/host en tipo 2 hosted/alojado), porque el sistema operativo invitado no está directamente sobre el hardware, hay más intermediarios
+
+La VMM o hipervisor se ejecuta en el anillo más privilegiado 0 cuando eres hosted tipo 2, bare metal no, porque el anillo 0 lo tiene el sistema operativo anfitrión
+
+El objetivo de privar de privilegios a los anillos de los sistemas operativos virtualizados es evitar que el sistema operativo huésped (el guest):
+
+- Acceda a instrucciones/estados privilegiados
+
+- Modifique código y datos del VMM (del hipervisor)
+
+- Pueda manejar el hardware a bajo nivel
+ 
+ </o></d><r><o> 
+Ring deprivileging (bajar a un anillo con menos privilegios)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="438" h="400" c="0.5387">6</b><c>1122230710141516</c><d><o> 
+Puppet
+ </o><o> 
+Ansible
+ </o><o> 
+antiguo SCCM
+ </o><o> 
+desde la versión 1910 se llama ECM
+ </o><o> 
+Chef
+ </o><o> 
+Terraform
+ </o><o> 
+Salt
+ </o><o> 
+Nix
+ </o></d><r><o> 
+herramienta de gestión de administración y configuración de computadores de código abierto (código fuente abierto y disponible) y software libre
+ </o><o> 
+plataformas con versión propietaria y también con versión de código abierto y software libre para configurar y administrar computadores [hay 5 correctas]
+ </o><o> 
+Software de administración de cambios y configuraciones de computadores, servidores, dispositivos móviles y software, desarrollado por microsoft. Actualmente con Intune permite la gestión de equipos informáticos que ejecuten Windows, macOS, Linux o UNIX, como también software de dispositivos móviles como android e iOS [hay 2 correctas]
+  </o></r><h>Todas las soluciones de gestión de la configuración y control de redes son modelos mixtos: ofrecen productos con software libre y productos con software propietario, por lo tanto la opción: "herramienta de gestión de administración y configuración de computadores código abierto (código fuente abierto y disponible) y software libre"
+
+Desde la versión 1910, SCCM (System Center Configuration Manager) pasó a llamarse Microsoft Endpoint Configuration Manager (MECM)
+
+System Center Configuration Manager
+
+Microsoft Endpoint Configuration Manager (ECM)</h></c></c></test>

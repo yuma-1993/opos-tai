@@ -1,0 +1,228 @@
+<test v="2.0"><p><t>libertades del software libre</t><d>libertades del software libre</d><a>algoritmo</a><c>15</c><o/><v/><p/><m/><e>268919463222079</e><r>19388257425071</r></p><f/><c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00010203</c><d><o> 
+La libertad de ejecutar el programa como se desee, con cualquier propósito (libertad 0)
+ </o><o> 
+La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee (libertad 1). El acceso al código fuente es una condición necesaria para ello
+ </o><o> 
+La libertad de redistribuir copias tal cual las has recibido para ayudar a otros (libertad 2)
+ </o><o> 
+La libertad de distribuir copias de sus versiones modificadas a terceros (libertad 3). Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello
+ </o><o> 
+La libertad de ejecutar el programa como se desee, con cualquier propósito salvo que sea un propósito prohibido (libertad 0)
+ </o><o> 
+La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee (libertad 1). El acceso al código fuente no tiene por qué ser una condición necesaria para ello
+ </o><o> 
+La libertad de redistribuir copias para ayudar a otros (libertad 1)
+ </o><o> 
+La libertad de distribuir copias de sus versiones modificadas a terceros (libertad 2). Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello
+ </o></d><r><o> 
+libertades del software libre
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0103</c><d><o> 
+La libertad de ejecutar el programa como se desee, con cualquier propósito
+ </o><o> 
+La libertad de estudiar cómo funciona el programa, y cambiarlo para que haga lo que se desee. El acceso al código fuente es una condición necesaria para ello
+ </o><o> 
+La libertad de redistribuir copias tal cual las has recibido para ayudar a otros
+ </o><o> 
+La libertad de distribuir copias de sus versiones modificadas a terceros. Esto le permite ofrecer a toda la comunidad la oportunidad de beneficiarse de las modificaciones. El acceso al código fuente es una condición necesaria para ello
+ </o></d><r><o> 
+cuáles de estas libertades del software libre necesitan tener el código fuente (que el software sea open source)
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0301</c><d><o> 
+libertad 0
+ </o><o> 
+libertad 1
+ </o><o> 
+libertad 2
+ </o><o> 
+libertad 3
+ </o></d><r><o> 
+cuáles de estas libertades del software libre necesitan tener el código fuente (que el software sea open source)
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0002</c><d><o> 
+La FSF (Free Software Foundation)
+ </o><o> 
+La FSF (Free Software Firmware)
+ </o><o> 
+El proyecto GNU
+ </o><o> 
+El proyecto Opera
+ </o></d><r><o> 
+cuál es la procedencia de las libertades del software libre? (hay 2 correctas)
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0011</c><d><o> 
+Richard Stallman
+ </o><o> 
+Linus Torvalds
+ </o></d><r><o> 
+el creado de:
+
+FSF (Free Software Foundation)
+
+El proyecto GNU
+
+es...
+ </o><o> 
+el creador de Linux es...
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+El software libre otorga cuatro libertades fundamentales (0, 1, 2 y 3) que permiten a los usuarios controlar sus dispositivos, garantizando privacidad, seguridad y transparencia, a diferencia del software privativo (como windows), que restringe el uso y mantiene el control sobre el usuario. Estas libertades son esenciales para evitar que la tecnología imponga limitaciones o espionaje
+ </o><o> 
+El software privativo otorga cuatro libertades fundamentales (0, 1, 2 y 3) que permiten a los usuarios controlar sus dispositivos, garantizando privacidad, seguridad y transparencia, a diferencia del software libre (como windows), que restringe el uso y mantiene el control sobre el usuario. Estas libertades son esenciales para evitar que la tecnología imponga limitaciones o espionaje
+ </o></d><r><o> 
+indica la correcta:
+ </o></r><h>acceso al código fuente = open source </h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+ 
+generalmente sí pero no tiene por qué, en el modelo de software libre el modelo de negocio es el concepto de SUSCRIPCIÓN que te da (y es por lo que pagas):
+
+* soporte técnico profesional
+
+* mantenimiento 
+
+* actualizaciones certificadas
+
+* funciones empresariales avanzadas
+
+* herramientas de gestión
+
+(en lugar de pagar por la licencia de uso, no pagas por usar el software)
+ 
+ </o><o> 
+ 
+generalmente sí pero no tiene por qué, en el modelo de software libre el modelo de negocio es el concepto de SUSCRIPCIÓN que te da (y es por lo que pagas):
+
+* soporte técnico profesional
+
+* mantenimiento 
+
+* actualizaciones no certificadas
+
+* funciones empresariales avanzadas o 
+
+* herramientas de gestión, 
+
+(en lugar de pagar por la licencia de uso, no pagas por usar el software)
+ 
+ </o></d><r><o> 
+software libre significa software gratis?
+ </o></r><h>el problema es que inglés free significa libre y también significa gratis</h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+No, no es exactamente lo mismo: software libre y open source suelen coincidir en que el código fuente está disponible y se permite usar, estudiar, modificar y redistribuir el programa, pero se diferencian en el enfoque; el software libre pone el acento en las libertades del usuario (un planteamiento ético y de derechos), mientras que el open source se centra más en las ventajas prácticas de tener el código fuente (con el código fuente mejoras calidad, seguridad, colaboración y eficiencia), por lo que pueden solaparse mucho en licencias, pero no son términos idénticos
+ </o><o> 
+No, no es exactamente lo mismo: software libre y open source suelen coincidir en que el código fuente está disponible y se permite usar, estudiar, modificar y redistribuir el programa, pero se diferencian en el enfoque; el open source pone el acento en las libertades del usuario (un planteamiento ético y de derechos), mientras que el software libre se centra más en las ventajas prácticas de tener el código fuente (con el código fuente mejoras calidad, seguridad, colaboración y eficiencia), por lo que pueden solaparse mucho en licencias, pero no son términos idénticos
+ </o></d><r><o> 
+es lo mismo software libre que software de código fuente abierto y accesible (open source)
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+en contextos empresariales se paga el software profesional con funciones avanzadas y después tienes la versión de la comunidad que esa es gratuita 
+ </o><o> 
+en contextos empresariales se paga el software de la comunidad con funciones avanzadas y después tienes la versión profesional  que esa es gratuita 
+ </o></d><r><o> 
+aunque es cierto que no se suele pagar por el sofware libre también es cierto que...
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+End User License Agreement
+ </o><o> 
+End User License Action
+ </o></d><r><o> 
+significado de EULA en inglés...
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+Acuerdo de Licencia de Usuario Final
+ </o><o> 
+Acuerdo de Licencia de Usuario Inicial
+ </o></d><r><o> 
+significado de EULA en español...
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+Un endpoint en informática es un dispositivo final (“computador final”) que está en el extremo de una red y que origina o recibe comunicaciones: por ejemplo un PC, un portátil, un móvil, una impresora, un servidor o incluso un sensor/IoT (Internet of Things). En redes suele equivaler a host o equipo terminal, el equipo donde acaba o empieza la comunicación.
+ </o><o> 
+Un endpoint en informática es un dispositivo final (“computador final”) que no está en el extremo de una red y que origina o recibe comunicaciones: por ejemplo un PC, un portátil, un móvil, una impresora, un servidor o incluso un sensor/IoT (Internet of Things). En redes suele equivaler a host o equipo terminal, el equipo donde acaba o empieza la comunicación.
+ </o></d><r><o> 
+en informática que es un endpoint?
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+La comunicación endpoint-to-endpoint (extremo a extremo) es cuando dos dispositivos finales de la red (por ejemplo, tu PC y un servidor, o dos móviles) intercambian datos entre sí, y los equipos intermedios (switches, routers, NAT, etc.) solo transportan los paquetes sin ser los participantes reales de la conversación (los elementos de red intermedios son meros intermediarios).
+ </o><o> 
+La comunicación endpoint-to-endpoint (extremo a extremo) es cuando dos dispositivos finales de la red (por ejemplo, tu PC y un servidor, o dos móviles) intercambian datos entre sí, y los equipos intermedios (switches, routers, NAT, etc.) transportan los paquetes y también son participantes reales de la conversación (los elementos de red intermedios no son meros intermediarios).
+ </o></d><r><o> 
+en informática que es una comunicación endpoint to endpoint (o extremo a extremo)?
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+El cifrado extremo a extremo (E2EE) significa que solo los endpoints (tu móvil/PC y el del destinatario) pueden leer el contenido del mensaje: se cifra en tu dispositivo y solo se descifra en el dispositivo del receptor. Los servidores intermedios (la propia app, la nube, el proveedor de Internet, routers…) pueden transportar los datos y ver metadatos (p. ej., quién habla con quién, cuándo, tamaño aproximado), pero no pueden descifrar los datos en claro porque no tienen las claves de descifrado. Esto es distinto de “cifrado en tránsito” (TLS), donde el servidor sí podría ver el contenido una vez le llega.
+ </o><o> 
+El cifrado extremo a extremo (E2EE) significa que solo los endpoints (tu móvil/PC y el del destinatario) pueden leer el contenido del mensaje: se cifra en tu dispositivo y solo se descifra en el dispositivo del receptor. Los servidores intermedios (la propia app, la nube, el proveedor de Internet, routers…) pueden transportar los datos y ver metadatos (p. ej., quién habla con quién, cuándo, tamaño aproximado), pero no pueden descifrar los datos en claro porque no tienen las claves de descifrado. Esto es igual que el “cifrado en tránsito” (TLS), donde el servidor sí podría ver el contenido una vez le llega.
+ </o></d><r><o> 
+en informática que es una comunicación con cifrado endpoint to endpoint (o extremo a extremo)?
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+“End-to-End Encryption”, es decir, “cifrado de extremo a extremo”.
+ </o><o> 
+“End-to-End Enhancement”, es decir, “mejora de extremo a extremo”.
+ </o></d><r><o> 
+E2EE significa...
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+algoritmo Diffie-Hellman
+ </o><o> 
+algoritmo AES
+ </o></d><r><o> 
+cuál es el protocolo asimétrico típico para compartir una clave de extremo a extremo
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+ 
+pues que viene como es, te lo comes como es y básicamente no puedes modificar nada:
+
+te lo dan “tal cual”, sin garantías: el proveedor no promete que funcione, que sirva para un propósito concreto, ni que esté libre de errores, y normalmente limita su responsabilidad si hay fallos o daños. Es la típica cláusula de licencias (muy común en software comercial)
+ 
+ </o><o> 
+ 
+pues que viene como es, te lo comes como es y básicamente no puedes modificar nada:
+
+te lo dan “tal cual”, pero con algunas garantías básicas: el proveedor no promete que funcione, que sirva para un propósito concreto, ni que esté libre de errores, y normalmente limita su responsabilidad si hay fallos o daños. Es la típica cláusula de licencias (muy común en software comercial)
+ 
+ </o></d><r><o> 
+principio de un EULA de windows:
+
+
+MICROSOFT SOFTWARE LICENSE TERMS
+Windows [Version]
+
+PLEASE READ CAREFULLY.
+
+This agreement is between you and Microsoft and governs your use of the software
+
+By installing or using the software, you agree to these terms. If you do not agree, do not install or use the software.
+
+THE SOFTWARE IS LICENSED, NOT SOLD.
+
+The software is provided “AS IS” and “WITH ALL FAULTS”, without warranty of any kind, to the maximum extent permitted by applicable law.
+
+¿a qué se refiere con que este software es AS IS?
+
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+licencia GPL
+ </o><o> 
+licencia LPGL
+ </o><o> 
+licencia MIT
+ </o></d><r><o> 
+la licencia más libre que existe es...
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+General Public License
+ </o><o> 
+General Private License
+ </o></d><r><o> 
+GPL
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+La GPL (GNU General Public License) es una licencia de software libre de la FSF de tipo copyleft fuerte: te permite usar, estudiar, modificar y redistribuir el programa, incluso comercialmente, pero si distribuyes el software (o una obra derivada) debes entregar también el código fuente (o una forma válida de obtenerlo), mantener los avisos de copyright/licencia y licenciar tu versión bajo la misma GPL (no puedes “cerrarla” ni añadir restricciones incompatibles)
+ </o><o> 
+La GPL (GNU General Public License) es una licencia de software libre de la FSF de tipo copyleft fuerte: te permite usar, estudiar, modificar y redistribuir el programa, pero no comercialmente, pero si distribuyes el software (o una obra derivada) debes entregar también el código fuente (o una forma válida de obtenerlo), mantener los avisos de copyright/licencia y licenciar tu versión bajo la misma GPL (no puedes “cerrarla” ni añadir restricciones incompatibles)
+ </o></d><r><o> 
+GPL
+ </o></r></c></c></test>

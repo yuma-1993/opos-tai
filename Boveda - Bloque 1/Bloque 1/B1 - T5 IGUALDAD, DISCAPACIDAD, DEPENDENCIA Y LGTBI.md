@@ -11,9 +11,11 @@ bloque: 1
 tema: 5
 titulo: Igualdad, discapacidad, dependencia y LGTBI
 estado: por-repasar
+importancia: 1
+preguntas_examen: 1.44
 ---
 
-# Tema 5 · Bloque 1 — Igualdad, discapacidad, dependencia y LGTBI
+# 🔥 Tema 5 · Bloque 1 — Igualdad, discapacidad, dependencia y LGTBI
 
 > [!abstract] De qué va este tema
 > Cinco normas sobre protección de colectivos e igualdad: la **LO 1/2004** contra la violencia de género, el **RDLeg 1/2013** de derechos de las personas con discapacidad, la **Ley 39/2006** de dependencia, la **Ley 15/2022** integral de igualdad de trato y no discriminación (con su Autoridad Independiente) y la **Ley 4/2023** de igualdad de las personas trans y garantía de derechos LGTBI. Todas comparten estructura: definiciones, principios, órganos de coordinación (Delegación/Observatorio/Consejo), catálogo de derechos o prestaciones, y un régimen de infracciones y sanciones graduado en leve/grave/muy grave.

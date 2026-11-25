@@ -10,9 +10,11 @@ bloque: 1
 tema: 7
 titulo: Protección de Datos (RGPD y Ley Orgánica 3/2018)
 estado: por-repasar
+importancia: 2
+preguntas_examen: 1.57
 ---
 
-# Tema 7 · Bloque 1 — Protección de Datos
+# 🔥🔥 Tema 7 · Bloque 1 — Protección de Datos
 
 > [!abstract] De qué va este tema
 > El marco de protección de datos personales en España se apoya en dos normas que se complementan: el **Reglamento (UE) 2016/679** ([[RGPD y LOPDGDD|RGPD]]), de aplicación directa en toda la UE, y la **Ley Orgánica 3/2018** (LOPDGDD), que lo adapta al ordenamiento español y añade un catálogo propio de "derechos digitales". El tema recorre los principios del tratamiento, los derechos del interesado, las obligaciones del responsable/encargado (incluida la figura del DPO), las multas, los derechos digitales del Título X de la LO 3/2018, la Agencia Española de Protección de Datos, las definiciones clave del art. 4 RGPD y las figuras que intervienen en el tratamiento.

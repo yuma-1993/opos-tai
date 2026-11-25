@@ -9,9 +9,11 @@ bloque: 1
 tema: 1
 titulo: La Constitución Española
 estado: por-repasar
+importancia: 2
+preguntas_examen: 2.21
 ---
 
-# Tema 1 · Bloque 1 — La Constitución
+# 🔥🔥 Tema 1 · Bloque 1 — La Constitución
 
 > [!abstract] De qué va este tema
 > La Constitución Española de 1978: su aprobación y naturaleza, la estructura en Títulos, el Título Preliminar (principios básicos del Estado), el Título I (derechos y deberes fundamentales, con sus niveles de protección judicial), el procedimiento de reforma constitucional (Título X) y una parte del Título II (la Corona: funciones del Rey, Regencia y Tutela). También los estados de alarma, excepción y sitio.
@@ -231,12 +233,12 @@ Capítulo V — Suspensión:
 
 ## Protección judicial de los derechos (artículo 53)
 
-| | Nivel MEDIO de protección (Art. 53.1) | Nivel ALTO de protección (Art. 53.2) | Nivel BAJO de protección (Art. 53.3) | Aplicabilidad | Desarrollo normativo |
-|---|---|---|---|---|---|
-| **Art. 14** | Vinculado a todos los poderes públicos | Recabar la tutela de las libertades y derechos ante los Tribunales ordinarios | — | Alegación directa | Por Ley |
-| **Sección I (Art. 15-29)** | Solo por Ley podrá regularse el ejercicio de tales derechos y libertades | Procedimiento basado en los principios de preferencia y sumariedad, [[Recurso de amparo]] + art. 30.2 | — | Alegación directa | Ley orgánica |
-| **Sección II (Art. 30-38)** | Tutelarán de acuerdo con lo previsto en el artículo 161.1.a) — [[Recurso de inconstitucionalidad]] — | — | — | Alegar la ley que lo desarrolla | Por Ley |
-| **Capítulo III (Art. 39-52)** | — | — | Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Principios orientadores de los poderes públicos | Alegar la ley que lo desarrolla | Por Ley |
+|                               | Nivel MEDIO de protección (Art. 53.1)                                                                | Nivel ALTO de protección (Art. 53.2)                                                                  | Nivel BAJO de protección (Art. 53.3)                                                                                                             | Aplicabilidad                   | Desarrollo normativo |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------- | -------------------- |
+| **Art. 14**                   | Vinculado a todos los poderes públicos                                                               | Recabar la tutela de las libertades y derechos ante los Tribunales ordinarios                         | —                                                                                                                                                | Alegación directa               | Por Ley              |
+| **Sección I (Art. 15-29)**    | Solo por Ley podrá regularse el ejercicio de tales derechos y libertades                             | Procedimiento basado en los principios de preferencia y sumariedad, [[Recurso de amparo]] + art. 30.2 | —                                                                                                                                                | Alegación directa               | Ley orgánica         |
+| **Sección II (Art. 30-38)**   | Tutelarán de acuerdo con lo previsto en el artículo 161.1.a) — [[Recurso de inconstitucionalidad]] — | —                                                                                                     | —                                                                                                                                                | Alegar la ley que lo desarrolla | Por Ley              |
+| **Capítulo III (Art. 39-52)** | —                                                                                                    | —                                                                                                     | Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Principios orientadores de los poderes públicos | Alegar la ley que lo desarrolla | Por Ley              |
 
 ---
 
@@ -263,13 +265,14 @@ Pasos: aprobación de 2/3 de cada Cámara → se disuelven las Cámaras → elec
 
 ### Reformas realizadas
 
-| Año | Motivo |
-|---|---|
-| 1992 | Tratado de Maastricht. Los europeos, en las elecciones municipales, pueden votar y ser votados (derecho activo y pasivo). |
-| 2011 | Para asegurar el principio de estabilidad presupuestaria. Incorporación de límites al déficit presupuestario. |
+| Año  | Motivo                                                                                                                                                                                                                                      |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1992 | Tratado de Maastricht. Los europeos, en las elecciones municipales, pueden votar y ser votados (derecho activo y pasivo).                                                                                                                   |
+| 2011 | Para asegurar el principio de estabilidad presupuestaria. Incorporación de límites al déficit presupuestario.                                                                                                                               |
 | 2024 | Título I, art. 49: las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas. Se regulará por ley la protección especial que sea necesaria para dicho ejercicio. |
+| 2026 | Art. 69.3: concedió un senador propio a Formentera; sancionada el 19 de mayo de 2026 y publicada en el BOE el día 20.                                                                                                                       |
 
-> [!tip] Solo 2 reformas por procedimiento ordinario y de calado menor (1992, 2011, 2024) frente al procedimiento agravado, mucho más exigente y nunca usado hasta ahora.
+> [!tip] Solo 2 reformas por procedimiento ordinario y de calado menor (1992, 2011, 2024, 2026) frente al procedimiento agravado, mucho más exigente y nunca usado hasta ahora.
 
 ---
 
@@ -356,3 +359,10 @@ La Constitución Española separa la función pública de la Regencia de la func
 - Regencia: minoría de edad o incapacidad; 1ª forma = familiar; 2ª forma = electiva por las Cortes. Suple, no sustituye.
 - Tutor: función privada (distinta de la Regencia); orden: designado en testamento → padre/madre viudo → Cortes.
 - Estados: Alarma (Gobierno, 15 días, sin suspender derechos) → Excepción (Gobierno + autorización Congreso, 30 días, suspende varios derechos) → Sitio (mayoría absoluta Congreso, sin plazo, máxima suspensión).
+
+<!-- fallos:inicio -->
+> [!warning] Fallos en simulacros (3)
+> - 2026-11-02_B1-B2-B3 · P8 (sin tipo): En el procedimiento ordinario de reforma constitucional, la modalidad primera consiste en: → Título X - Procedimiento ordinario
+> - 2026-11-02_B1-B2-B3 · P3 (sin tipo): Según la nota, el artículo 3 de la Constitución Española trata sobre: → Tabla resumen: Preámbulo, Título Preliminar y Título I completo
+> - 2026-11-02_B1-B2-B3 · P2 (sin tipo): En relación con la parte final de la Constitución, señale la respuesta INCORRECTA: → Estructura de la Constitución
+<!-- fallos:fin -->

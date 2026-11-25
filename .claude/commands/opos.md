@@ -174,11 +174,23 @@ con prioridad a las preguntas falladas o en blanco) y redacta cada lección
 a partir de `notas/<id>`, igual que haría `opos-curso`, y lo guarda en
 `cursos/` y `lecciones/`. Solo aparece si el tema aún no tiene curso.
 
+### Lo que me cuesta
+Cada lección del curso (y cada bloque, mini-test y pregunta fallada de un test) tiene el botón «⚑ Me cuesta» en la web. Las marcas viven en la colección `dificiles` y se ven en la pestaña «⚑ Lo que me cuesta» (niveles Muy difícil / Me cuesta / Casi lo tengo, nota del usuario, etiquetas de concepto, material extra y preguntas generadas por Claude). Las lecciones marcadas se repasan con intervalos más cortos en la propia web.
+Al empezar `/opos`, vuelca esa colección a `Boveda - Bloque 2/_dificiles.md`: `ArtifactData` `list` de `dificiles` (`query.limit` 1000, `out_dir` en una carpeta temporal del scratchpad) y luego `node .claude/scripts/opos_dificiles.mjs <carpeta>`. El archivo se reescribe entero y no se edita a mano; lo leen `/socratico`, `opos-dia` y `opos-memoriza`. No hay cola: la web es la fuente de verdad y marcar algo como resuelto se hace allí («Ya lo domino»).
+
+### Consultas a Claude (✨ en cualquier parte de la web)
+En cualquier pantalla de la web, al seleccionar un texto aparece la burbuja «✨ Explicar con Claude» (también hay un botón flotante y el atajo Ctrl+K para un chat libre) que abre un panel lateral con una explicación breve apoyada en las notas del tema y un chat de seguimiento (Sonnet 5.5). Cada consulta se guarda como hilo en la colección `consultas` (`texto`, `tema`, `msgs`, `nota`, `upd`…); desde el panel se puede marcar «⚑ Me cuesta», crear tarjetas «＋ Anki» o «Guardar como nota» (`nota: true`).
+Al empezar `/opos`, vuelca esa colección: `ArtifactData` `list` de `consultas` (`query.limit` 1000, `out_dir` en una carpeta temporal del scratchpad) y luego `node .claude/scripts/opos_consultas.mjs <carpeta>`. Reescribe entero `Boveda - Bloque 2/_consultas.md` (solo lectura; primero lo consultado varias veces, que es lo que no se fija) y crea/actualiza `Boveda - Bloque N/notas/Consulta - <texto>.md` por cada hilo marcado como nota. `opos-dia` y `opos-memoriza` pueden leer `_consultas.md` para priorizar igual que `_dificiles.md`.
+
+### Cuaderno de errores
+La pestaña «Cuaderno de errores» de la web guarda los fallos y preguntas en blanco de los simulacros (colección `fallos`; se pasan con «Pasar al cuaderno» en la corrección). Cada fallo lleva tipo de error (concepto / normativa / aplicación / lectura, propuesto por la IA y confirmado por el usuario), ayuda con el fragmento literal de la nota y un calendario de repaso 1, 3, 7, 15 días (luego 30 y 60; fallar vuelve a 1). **Nunca salen del cuaderno**, solo se espacian. Se marcan además solos en «⚑ Lo que me cuesta».
+Al empezar `/opos` (junto al volcado de `dificiles`): `ArtifactData` `list` de `fallos` (`query.limit` 1000, `out_dir` en una carpeta temporal del scratchpad) y luego `node .claude/scripts/opos_fallos.mjs <carpeta>`. Reescribe `Boveda - Bloque 2/_fallos.md` (registro único, solo lectura), crea/actualiza `Boveda - Bloque N/notas/Fallos <simulacro> (Bloque N).md` con enlaces al tema y los posibles huecos de la bóveda, añade un aviso `[!warning]` entre `<!-- fallos:inicio -->` y `<!-- fallos:fin -->` al final de cada nota de tema afectada y escribe `examenes/anki/fallos.txt` (importar en Anki: separador tabulador, permitir HTML). Los fallos que tocan hoy (`sig` ≤ hoy en `_fallos.md`) cuentan en el plan del día junto a los repasos de tema; `/socratico`, `opos-dia` y `opos-memoriza` pueden leer `_fallos.md` para priorizar. Si el usuario quiere crear un concepto suelto para un hueco detectado, delega en `opos-conceptos`.
+
 ### Cola de la web
 La plataforma permite registrar repasos y añadir o resolver dudas. Esos cambios llegan a `opos_cola`; al empezar `/opos`, vuelca esa cola a `_repasos.md`/`_dudas.md` (ver `opos-repaso`, «Cola de cambios hechos desde la web») antes de calcular la agenda.
 
 ### Respaldo de la plataforma
-Lo que solo vive en la base de datos de la web (banco de preguntas, intentos, cursos, lecciones, progreso del curso y simulacros) se copia a `respaldo-plataforma/<AAAA-MM-DD>/` con `ArtifactData` (`list` con `query.limit` 1000 y `out_dir`, una colección cada vez: `preguntas`, `intentos`, `lecciones`, `cursos`, `progreso_curso`, `simulacros`). No hace falta copiar `notas` (es copia de la bóveda) ni `opos_*` (espejo de los `.md`). Al empezar `/opos`, si el respaldo más reciente tiene más de 7 días, avisa al usuario y ofrécele hacerlo. Para restaurar tras una pérdida: `node .claude/scripts/opos_restaurar.mjs respaldo-plataforma/<fecha>` genera lotes `writes_N.json` para `ArtifactData` `batch`. El respaldo se commitea a git.
+Lo que solo vive en la base de datos de la web (banco de preguntas, intentos, cursos, lecciones, progreso del curso y simulacros) se copia a `respaldo-plataforma/<AAAA-MM-DD>/` con `ArtifactData` (`list` con `query.limit` 1000 y `out_dir`, una colección cada vez: `preguntas`, `intentos`, `lecciones`, `cursos`, `progreso_curso`, `simulacros`, `dificiles`, `fallos`, `daypo_res`, `anki_cards`, `anki_cfg`). `daypo_banco` (1.983 preguntas de Daypo) no hace falta copiarlo cada vez: se regenera de los XML o de `respaldo-plataforma/daypo_banco.json`. No hace falta copiar `notas` (es copia de la bóveda) ni `opos_*` (espejo de los `.md`). Al empezar `/opos`, si el respaldo más reciente tiene más de 7 días, avisa al usuario y ofrécele hacerlo. Para restaurar tras una pérdida: `node .claude/scripts/opos_restaurar.mjs respaldo-plataforma/<fecha>` genera lotes `writes_N.json` para `ArtifactData` `batch`. El respaldo se commitea a git.
 
 ## Paso 4 — Cierre
 
@@ -188,3 +200,7 @@ próxima vez que abra `/opos` — pero no lo decidas tú ni lo escribas en
 ningún archivo salvo los registros (`_repasos.md`, `_calibracion.md`,
 `_examenes.md`) que los propios subagentes ya mantienen según sus
 reglas.
+
+### Anki (plataforma web)
+
+La pestaña Anki de la web guarda las tarjetas en `anki_cards` (FSRS: `estado` nueva/apr/rev/reap, `dueDia` para las de repaso, `due` en ms para las que se están aprendiendo, `susp`). En «Plan de hoy», si el usuario tiene tarjetas, cuenta con `ArtifactData` `list` de `anki_cards` (`query.limit` 1000) las no suspendidas con `estado` rev y `dueDia` ≤ hoy, las apr/reap y las nuevas (máximo 20 al día, `anki_cfg/cfg`), y dile cuántas tocan y que las haga en la pestaña Anki de la web. Las preguntas Daypo están en `daypo_banco` (no hace falta copiarlas cada vez: se regeneran de los XML).

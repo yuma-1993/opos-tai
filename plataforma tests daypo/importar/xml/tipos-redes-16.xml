@@ -1,0 +1,683 @@
+<test v="2.0"><p><t>test de tipos de redes</t><d>informatica c1 c2</d><a>preparador</a><c>15</c><v/><p/><m/><e>403997586952498</e><r>34834895540620</r></p><f/><c><c><t>3</t><p>Asocia: Jerarquia de switchs (conmutadores)</p><b p="4" w="491" h="400" c="0.531">6</b><c>00</c><d><o> 
+jerarquía de conmutación o jerarquía de switchs
+ </o><o> 
+jerarquía de enrutamiento
+ </o></d><r><o>  
+Cómo se llama la imagen
+ </o></r></c><c><t>3</t><p>Asocia: Jerarquia de switchs (conmutadores)</p><b p="4" w="491" h="400" c="0.531">7</b><c>001122</c><d><o> 
+capa core (capa núcleo)
+ </o><o> 
+capa de distribución
+ </o><o> 
+capa de acceso
+ </o></d><r><o>  
+A
+ </o><o>  
+B
+ </o><o>  
+C
+ </o></r></c><c><t>3</t><p>Asocia: Jerarquia de switchs (conmutadores)</p><b p="4" w="490" h="400" c="0.531">6</b><c>00112223</c><d><o> 
+Se encarga del transporte rápido y eficiente del tráfico de datos entre los distintos segmentos de la red.
+Debe ser altamente disponible y optimizada para minimizar la latencia.
+Se conecta a Internet y a otros servicios externos.
+ </o><o> 
+Actúa como un intermediario entre la capa de acceso y la capa de núcleo.
+Implementa políticas de seguridad, enrutamiento y control del tráfico.
+Puede incluir funcionalidades como filtrado de tráfico, QoS (Calidad de Servicio) y segmentación de VLANs.
+ </o><o> 
+Es la capa más baja de la jerarquía y se encarga de conectar los dispositivos finales (PCs, impresoras, teléfonos IP, etc.).
+ </o><o> 
+Incluye switches de acceso y a veces puntos de acceso inalámbrico.
+ </o></d><r><o> 
+Capa core (capa núcleo)
+ </o><o> 
+Capa de distribución
+ </o><o>  
+Capa de Acceso (Access Layer) [hay 2 correctas]
+  </o></r></c><c><t>3</t><p>Asocia:</p><b p="4" w="394" h="391" c="0.6463">8</b><c>00112233445566</c><d><o> 
+física
+ </o><o> 
+enlace de datos
+ </o><o>  
+red
+ </o><o>  
+transporte
+ </o><o>  
+sesión
+ </o><o>  
+presentación
+ </o><o>  
+aplicación
+ </o></d><r><o>  
+capa 1 OSI
+ </o><o>  
+capa 2 OSI
+ </o><o>  
+capa 3 OSI
+ </o><o>  
+capa 4 OSI
+ </o><o>  
+capa 5 OSI
+ </o><o>  
+capa 6 OSI
+ </o><o>  
+capa 7 OSI
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="4" w="394" h="392" c="0.6463">8</b><c>00112233</c><d><o> 
+capa host o capa de acceso a la red
+ </o><o> 
+capa internet (o red)
+ </o><o>  
+transporte
+ </o><o>  
+aplicación
+ </o></d><r><o>  
+capa 1 TCP/IP
+ </o><o>  
+capa 2 TCP/IP
+ </o><o>  
+capa 3 TCP/IP
+ </o><o>  
+capa 4 TCP/IP
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Open Systems Interconnection
+ </o><o> 
+Transmission Control Protocol / Internet Protocol
+ </o><o> 
+Open Standards Interconnection
+ </o><o> 
+Transfer Control Protocol / Internet Protocol
+ </o></d><r><o> 
+OSI
+ </o><o> 
+TCP/IP
+ </o></r><h>la palabra transfer está en:
+
+ftp = file transfer protocol
+
+http = hypertext transfer protocol</h></c><c><t>3</t><p>Asocia:
+ </p><c>001326</c><d><o> 
+Local Area Network
+ </o><o> 
+Land Area Network
+ </o><o> 
+Local Address Network
+ </o><o> 
+Wide Area Network
+ </o><o> 
+Work Area Network
+ </o><o> 
+WPN Area Network
+ </o><o> 
+Metropolitan Area Network
+ </o><o> 
+Machine Area Network
+ </o><o> 
+Metadata Area Network
+ </o></d><r><o> 
+LAN
+ </o><o> 
+WAN
+ </o><o> 
+MAN
+ </o></r><h>WAN = Wide Area Network = Red de Area Extensa
+
+Internet es una WAN de WANS</h></c><c><t>3</t><p>Asocia:
+ </p><c>001326</c><d><o> 
+Virtual Local Area Network
+ </o><o> 
+VPN Local Area Network
+ </o><o> 
+Variable Local Area Network
+ </o><o> 
+Campus Area Network
+ </o><o> 
+Country Area Network
+ </o><o> 
+Center Area Network
+ </o><o> 
+Personal Area Network
+ </o><o> 
+Printing Area Network
+ </o><o> 
+Portal Area Network
+ </o></d><r><o> 
+VLAN
+ </o><o> 
+CAN
+ </o><o> 
+PAN
+ </o></r><h>Las redes PAN son redes bluetooth de proximidad, no suele llegar más lejos de un metro</h></c><c><t>3</t><p>Asocia:
+ </p><c>001326</c><d><o> 
+Storage Area Network
+ </o><o> 
+Stealth Area Network
+ </o><o> 
+Stream Area Network
+ </o><o> 
+Wireless Local Area Network
+ </o><o> 
+Work Local Area Network
+ </o><o> 
+Width Local Area Network
+ </o><o> 
+Global Area Network
+ </o><o> 
+Gain Area Network
+ </o><o> 
+Glide Area Network
+ </o></d><r><o> 
+SAN
+ </o><o> 
+WLAN
+ </o><o> 
+GAN
+ </o></r><h>SAN = Storage Area Network = Redes de Área de Almacenamiento
+
+ 
+WLAN = Wireless Local Area Network = Red de Área Local Inalámbrica
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>001325</c><d><o> 
+WLAN
+ </o><o> 
+VLAN
+ </o><o> 
+VPN
+ </o><o> 
+PAN
+ </o><o> 
+WAN
+ </o><o> 
+BAN
+ </o></d><r><o> 
+si hablo de una red wifi con que nomenclatura la nombramos?
+ </o><o> 
+si hablo de una red bluetooth de tu espacio personal (tú y un radio de más o menos un metro) con que nomenclatura la nombramos?
+ </o><o> 
+si hablo de una red bluetooth en tu cuerpo (corporal: lo que esté en red y lo lleves puesto) con que nomenclatura la nombramos?
+ </o></r><h>WLAN = Wireless Local Area Network = Red de Área Local Inalámbrica
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>001325142601</c><d><o> 
+Wireless LAN (WLAN)
+ </o><o> 
+Wireless Local Area Network
+ </o><o> 
+VPN
+ </o><o> 
+PAN
+ </o><o> 
+Personal Area Network
+ </o><o> 
+BAN
+ </o><o> 
+Body Area Network
+ </o></d><r><o> 
+si hablo de una red wifi con que nomenclatura la nombramos? (hay 2 correctas)
+ </o><o> 
+si hablo de una red bluetooth de tu espacio personal con que nomenclatura la nombramos? (hay 2 correctas)
+ </o><o> 
+si hablo de una red bluetooth corporal (en tu cuerpo) con que nomenclatura la nombramos? (hay 2 correctas)
+ </o></r><h>WLAN = Wireless Local Area Network = Red de Área Local Inalámbrica
+ </h></c><c><t>3</t><p>Asocia:
+ </p><c>0013</c><d><o> 
+Enterprise Private Network
+ </o><o> 
+Endpoint Private Network
+ </o><o> 
+Edge Area Network
+ </o><o> 
+Virtual Private Network
+ </o><o> 
+Voice Printing Network
+ </o><o> 
+Validation Private Network
+ </o></d><r><o> 
+EPN
+ </o><o> 
+VPN
+ </o></r><h>La EPN es un tipo de VPN sitio a sitio (site to site VPN)</h></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="458" h="351" c="0.4523">0</b><c>001415</c><d><o> 
+VPN de acceso remoto
+ </o><o> 
+VPN de acceso interesante
+ </o><o> 
+VPN de acceso intenso
+ </o><o> 
+VPN de acceso deslocalizado
+ </o><o> 
+VPN sitio a sitio
+ </o><o> 
+Site to site VPN
+ </o><o> 
+VPN torrezo a torrezno
+ </o></d><r><o> 
+una VPN para conectar a los trabajadores a la red del trabajo
+ </o><o> 
+una VPN para conectar las sedes entre ellas (hay 2 correctas)
+  </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+Es una red que conecta computadores y dispositivos en un área geográfica pequeña, como una oficina, una casa o un edificio. Se utiliza para compartir recursos como archivos (ficheros), impresoras, juegos, aplicaciones, etc
+ </o><o> 
+Es una red que cubre un área geográficamente amplia, como una ciudad, un país o un continente
+ </o><o> 
+Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio o incluso la de una ciudad entera
+ </o></d><r><o> 
+LAN
+ </o><o> 
+WAN
+ </o><o> 
+MAN
+ </o></r><h>[algunos autores dicen que internet al cubrir el mundo entero es una WAN, pero hay una definición mejor para Internet: WAN de WANS o GAN (Global Area Network)]
+
+WAN = Wide Area Network = Red de Area Extensa
+
+Internet es una WAN de WANS</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+Es una subred lógica que agrupa dispositivos de dentro de una red física. Ayuda a segmentar la red y a limitar el tráfico de red para mejorar el rendimiento y la seguridad. Ejemplo: En la red de casa podemos tener 5 ordenadores: 3 del trabajo y 2 para usar en el hogar, puedo crear dos redes de este tipo, una tendrá a los 3 del trabajo y la otra a los 2 del hogar, y esas redes estarán aisladas, los computadores de una y de la otra no se encuentran entre si.
+ </o><o> 
+Es una red que cubre un área específica como un campus universitario, una base militar o una corporación grande. Es más grande que una LAN pero más pequeña que una MAN
+ </o><o> 
+Es una red creada para la comunicación entre dispositivos utilizados por una sola persona, como un computador, un teléfono móvil, una impresora, una tableta y un smartphone (teléfono inteligente conectado a la red y a internet). Un ejemplo común es una red Bluetooth
+ </o><o> 
+Es una red creada para la comunicación entre dispositivos utilizados por una sola persona, como un computador, un teléfono móvil, una impresora, una tableta y un smartwatch (teléfono inteligente conectado a la red y a internet). Un ejemplo común es una red WiFi
+ </o></d><r><o> 
+VLAN
+ </o><o> 
+CAN
+ </o><o> 
+PAN
+ </o></r><h>En una VLAN todos los computadores están enchufados al mismo aparato (que se llama switch), pero el switch internamente los separa.</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011223344</c><d><o> 
+Es una red de alto rendimiento que proporciona acceso a dispositivos de almacenamiento (o discos duros [HDD = Hard Disk Drive] o SSD [Solid State Drive]). Se utiliza comúnmente en centros de datos para mejorar el almacenamiento y la recuperación de los datos
+ </o><o> 
+Es una red local que se basa en la tecnología inalámbrica para conectar dispositivos. Un ejemplo común es una red Wi-Fi en tu hogar o lugar de trabajo
+ </o><o> 
+Es una red que cubre un área geográfica muy grande, usualmente el mundo entero, utilizando satélites y redes globales y mundiales de telecomunicaciones. Internet es un ejemplo de este tipo de red
+ </o><o> 
+Es una red que conecta ubicaciones (sedes) de una organización usualmente una empresa (como oficinas y centros de datos) en varias áreas geográficas (esto es un tipo de VPN site to site, la diferencia es que hay más tipos de VPNs site to site que no son empresariales, por ejemplo las de la administración)
+ </o><o> 
+Es una red que utiliza Internet para proporcionar conexiones remotas seguras a una red privada. Puede ser utilizada para acceder a la red de una organización de manera segura mientras se trabaja de forma remota (también el tipo site to site conecta sedes de la misma organización)
+ </o></d><r><o> 
+SAN
+ </o><o> 
+WLAN
+ </o><o> 
+GAN
+ </o><o> 
+EPN
+ </o><o> 
+VPN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+EPN (Enterprise Virtual Network)
+ </o><o> 
+EPN (Environment Virtual Network)
+ </o></d><r><o> 
+Cómo se llama también una VPN sitio a sitio (Virtual Private Network sitio a sitio)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+bluetooth
+ </o><o> 
+Usa WiFi
+ </o></d><r><o> 
+PAN y BAN usan...
+ </o><o> 
+WLAN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+SOHO
+ </o><o> 
+DOHO
+ </o><o> 
+POHO
+ </o><o> 
+ZOHO
+ </o></d><r><o> 
+si hablamos de una red de una oficina pequeña o de una oficina en tu casa esto se llama...
+ </o></r><h>Small Office / Home Office</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Small Office / Home Office
+ </o><o> 
+Strong Office / Home Office
+ </o><o> 
+Small Office / Hard Office
+ </o><o> 
+Small Ordenation / Home Ordenation
+ </o></d><r><o> 
+SOHO
+ </o></r><h>Small Office / Home Office</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+NVMe
+ </o><o> 
+JVMe
+ </o></d><r><o> 
+La tecnología actual más avanzada para SSD's se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Non-Volatile Memory Express
+ </o><o> 
+Non-Virtual Memory Express
+ </o></d><r><o> 
+NVMe
+ </o></r><h>No volátil quiere decir que si le quitas la corriente al computador (al ordenador) los datos no se van</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Se refiere a un protocolo de comunicación diseñado específicamente para aprovechar al máximo el rendimiento de los dispositivos de almacenamiento basados en memoria flash, como las unidades de estado sólido (SSD). M.2 y U.2 no son el protocolo son factores de forma.
+ </o><o> 
+Se refiere a un protocolo de comunicación diseñado específicamente para aprovechar al máximo el rendimiento de los dispositivos de almacenamiento basados en memoria bluetooth, como las unidades de estado sólido (SSD). M.2 y U.2 no son el protocolo son factores de forma.
+ </o></d><r><o> 
+NVMe
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+flash
+ </o><o> 
+stop
+ </o><o> 
+run
+ </o></d><r><o> 
+al igual que un SSD los pendrives se construyen con tecnología...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Peripheral Component Interconnect Express
+ </o><o> 
+Physical Component Interconnect Express
+ </o><o> 
+Peripheral Center Interconnect Express
+ </o><o> 
+Peripheral Component Interconnect Expression
+ </o></d><r><o> 
+A diferencia de las interfaces tradicionales como SATA/IDE que fueron desarrolladas principalmente para discos duros mecánicos, NVMe se creó para aprovechar las ventajas de la tecnología de memoria no volátil y los SSD modernos. Utiliza un enfoque basado en PCIe, que es una tecnología de interconexión de componentes de computador de alta velocidad. Pero, qué significa PCIe?
+ </o></r></c><c><t>3</t><p>Asocia: Clasifica los elementos según si son volátiles o no (es decir si pierden los datos al quitar la corriente o no)
+ </p><c>1120314151617101</c><d><o> 
+volátil
+ </o><o> 
+no volátil
+ </o></d><r><o> 
+HDD (disco duro)
+ </o><o> 
+SSD (unidad de estado sólido)
+ </o><o> 
+RAM
+ </o><o> 
+ROM
+ </o><o> 
+CD
+ </o><o> 
+DVD
+ </o><o> 
+BLU-RAY
+ </o><o> 
+PENDRIVE
+ </o></r></c><c><t>3</t><p>Asocia: En caso de que un periférico sea de entrada y salida marca las dos opciones
+ </p><c>001021314050516160</c><d><o> 
+periférico de entrada
+ </o><o> 
+periférico de salida
+ </o></d><r><o> 
+teclado
+ </o><o> 
+ratón
+ </o><o> 
+monitor/pantalla corrientes
+ </o><o> 
+impresora
+ </o><o> 
+escáner
+ </o><o> 
+impresora multifunción
+ </o><o> 
+monitor/pantalla táctiles
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011223344</c><d><o> 
+Es un protocolo de red que te permite saber qué dirección MAC tiene un equipo a partir de su dirección IP en una red local
+ </o><o> 
+Un protocolo de red que permite la comunicación bidireccional de texto en una comunicación orientada a la conexión
+ </o><o> 
+Protocolo de red que permite a los servidores asignar automáticamente direcciones IP a dispositivos (y toda la configuración de red)
+ </o><o> 
+Es el protocolo utilizado para enviar correos electrónicos a través de Internet
+ </o><o> 
+Protocolo de Internet para la transferencia de archivos entre un cliente y un servidor
+ </o></d><r><o> 
+ARP
+ </o><o> 
+Telnet
+ </o><o> 
+DHCP
+ </o><o> 
+SMTP
+ </o><o> 
+FTP
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>001122334455</c><d><o> 
+Es un protocolo de redes que permite obtener la dirección MAC de una tarjeta de red de un computador pasándole la dirección IP correspondiente
+ </o><o> 
+Un protocolo de red que permite la comunicación bidireccional de texto en una conexión orientada a la conexión
+ </o><o> 
+Protocolo de red que permite a los servidores asignar automáticamente direcciones IP a dispositivos (y asignar todo tipo de configuración de red)
+ </o><o> 
+Es el protocolo utilizado para enviar correos electrónicos a través de Internet
+ </o><o> 
+Protocolo de Internet para la transferencia de archivos entre un cliente y un servidor
+ </o><o> 
+Protocolo para obtener ip's a partir de nombres de dominio (por ejemplo 182.3.2.1 a partir de google.com), y al revés, obtener nombres de dominio a partir de ip's
+ </o></d><r><o> 
+ARP
+ </o><o> 
+Telnet
+ </o><o> 
+DHCP
+ </o><o> 
+SMTP
+ </o><o> 
+FTP
+ </o><o> 
+DNS
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011223366554477</c><d><o> 
+Internet Service Provider = Proveedor de Servicios de Internet
+ </o><o> 
+Dynamic Host Configuration Protocol
+ </o><o> 
+File Transfer Protocol
+ </o><o> 
+Address Resolution Protocol
+ </o><o> 
+Terminal Virtual
+ </o><o> 
+Secure Shell o Terminal Virtual Seguro
+ </o><o> 
+Simple Mail Transfer Protocol
+ </o><o> 
+Domain Name System
+ </o></d><r><o> 
+ISP
+ </o><o> 
+DHCP
+ </o><o> 
+FTP
+ </o><o> 
+ARP
+ </o><o> 
+TELNET
+ </o><o> 
+SSH
+ </o><o> 
+SMTP
+ </o><o> 
+DNS
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00112031</c><d><o> 
+dirección MAC
+ </o><o> 
+dirección IP
+ </o></d><r><o> 
+usualmente salvo excepciones nunca cambia
+ </o><o> 
+es muy fácil de cambiar
+ </o><o> 
+dirección física del hardware (de la tarjeta de red)
+ </o><o> 
+dirección lógica del software
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="4" w="314" h="400" c="0.8293">1</b><c>00</c><d><o> 
+NIC (Network Interface Card)
+ </o><o> 
+NIC (Network Internet Connection)
+ </o><o> 
+NIC (Name Identification Card)
+ </o><o> 
+NIC (Netflix Interface Card)
+ </o></d><r><o> 
+la tarjeta de red se llama...
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="2" w="196" h="371" c="1.114">2</b><c>00</c><d><o> 
+RJ45
+ </o><o> 
+RJ49
+ </o><o> 
+RJ23
+ </o><o> 
+RJ15
+ </o></d><r><o> 
+el conector de la foto, fabricado en plástico, se llama..
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="1" w="209" h="400" c="1.1414">3</b><c>00</c><d><o> 
+RJ49
+ </o><o> 
+RJ45
+ </o><o> 
+RJ23
+ </o><o> 
+RJ15
+ </o></d><r><o> 
+el conector de la foto, fabricado parcialmente con metal, cobre o un baño de oro, se llama..
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="1" w="183" h="345" c="1">4</b><c>00</c><d><o> 
+cable ethernet de red local
+ </o><o> 
+cable internet de red local
+ </o><o> 
+cable eternal de red local
+ </o><o> 
+cable external de red local
+ </o></d><r><o> 
+y el cable que lleva el RJ45 o el RJ49 a cada lado se llama...
+ </o></r></c><c><t>3</t><p>Asocia:</p><b p="2" w="236" h="400" c="1">5</b><c>00</c><d><o> 
+8 pines
+ </o><o> 
+18 pines
+ </o><o> 
+9 pines
+ </o><o> 
+6 pines
+ </o></d><r><o> 
+un cable ethernet con RJ45 o RJ49 tiene...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+HTTP
+ </o><o> 
+HTTPS
+ </o><o> 
+DNS
+ </o><o> 
+FTP
+ </o></d><r><o> 
+como se llama la versión no segura del protcolo de la web (WWW = World Wide Web)
+ </o><o> 
+como se llama la versión segura del protocolo de la web (WWW = World Wide Web)
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+HyperText Transfer Protocol
+ </o><o> 
+HyperText Transfer Protocol over TLS (conocido popularmente como HyperText Transfer Protocol Secure)
+ </o><o> 
+HyperBlock Transfer Protocol
+ </o><o> 
+HyperBlock Transfer Protocol Secure
+ </o></d><r><o> 
+HTTP
+ </o><o> 
+HTTPS
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+hipertexto
+ </o><o> 
+hipervínculos o hiperenlaces (o enlaces, o links)
+ </o><o> 
+hiperbloque
+ </o><o> 
+hiperbasesdedatos o hipervariables (o variables, o constantes)
+ </o></d><r><o> 
+HTTP o HTTPS representan un contenido con texto e imágenes y enlaces ese contenido se llama...
+ </o><o> 
+El hipertexto tiene unas zonas de texto donde podemos pinchar podemos hacer clic para ir a otras páginas web dentro del sitio web, estas zonas se llaman...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+nombre de dominio
+ </o><o> 
+dirección ip (dirección internet protocol)
+ </o><o> 
+nombre de variable
+ </o><o> 
+dirección ip (dirección internet path)
+ </o></d><r><o> 
+www.google.es
+ </o><o> 
+142.250.201.67
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+mapear
+ </o><o> 
+clasificar
+ </o></d><r><o> 
+cada nombre de dominio tiene una ip asociada, asociar un nombre de dominio a una ip (el nombre de dominio es más fácil de recordar que la ip para humano, por eso no chapamos ip's directamente) se llama...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+retardo
+ </o><o> 
+ancho de banda (también se le suele llamar velocidad de la línea de comunicaciones)
+ </o></d><r><o> 
+el tiempo que tarda un paquete de datos (un paquete ip o datagrama ip, o el paquete o trama que sea) en llegar desde el emisor al receptor se llama...
+ </o><o> 
+el tamaño máximo que puedes meter en un segundo en el canal de comunicación por donde estás enviando (su cantidad de bits) se llama...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+segundos
+ </o><o> 
+bps (bits por segundo o múltiplos de bits/por segundo, por ejemplo megabits/segundo)
+ </o></d><r><o> 
+el retardo se mide en...
+ </o><o> 
+el ancho de banda se mide en...
+ </o></r><h>se usa bits por segundo en vez de bytes por segundo para que la línea de internet parezca más veloz
+
+vamos a suponer una línea de 80 bytes/segundo, son 640 bits/segundo</h></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+lag
+ </o><o> 
+pac
+ </o><o> 
+buffer
+ </o><o> 
+raj
+ </o></d><r><o> 
+cuando el retardo es muy grande se llama
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+CDN
+ </o><o> 
+CSS
+ </o><o> 
+broadcast
+ </o></d><r><o> 
+cómo se llama aquella estructura donde voy poniendo servidores distribuidos geográficamente para que el retardo no sea muy grande, ya que tendrás un servidor de contenidos más o menos cerca de ti?
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+Content Delivery Network (Red de Distribución de Contenidos)
+ </o><o> 
+Centered Delivery Network (Red de Entrega Centrada)
+ </o><o> 
+Content Data Network (Red de Datos de Contenido)
+ </o></d><r><o>  
+CDN significa...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+IrDA
+ </o><o> 
+IsDA
+ </o></d><r><o>  
+si usas un puerto por infrarrojos estás con la tecnología...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+Infrared Data Association
+ </o><o> 
+Infrared Drive Association
+ </o></d><r><o>  
+si usas un puerto por infrarrojos estás con la tecnología IrDA que significa...
+ </o></r></c><c><t>3</t><p>Asocia:</p><c>00</c><d><o> 
+5 a 60 centímetros
+ </o><o> 
+5 a 200 centímetros
+ </o></d><r><o>  
+La distancia típica para las comunicaciones IrDA es de ... de separación entre los transceptores, en el medio del cono
+ </o></r></c></c></test>

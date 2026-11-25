@@ -1,0 +1,78 @@
+<test v="2.0"><p><t>comandos windows 4</t><d>comandos windows</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>215242073270634</e><r>26598906954056</r></p><f/><c><c><t>3</t><p>Asocia:</p><c>00112233</c><d><o> 
+compmgmt.msc
+ </o><o> 
+azman.msc
+ </o><o> 
+certlm.msc
+ </o><o> 
+devmgmt.msc
+ </o></d><r><o> 
+Pone en pantalla la administración de equipos de Windows
+ </o><o> 
+Administrador de Autorización (Gestionar los almacenes de autorización)
+ </o><o> 
+Certificados del Equipo Local (Carga la lista de certificados del equipo local)
+ </o><o> 
+Administrador de Dispositivos (Abre el Administrador de dispositivos para administrar el hardware y los dispositivos)
+ </o></r></c><c><t>2</t><p>Pone en pantalla la administración de equipos de Windows</p><b p="1" w="136" h="307" c="1.2561">0</b><r><o>compmgmt.msc</o></r></c><c><t>2</t><p>Administrador de Autorización (Gestionar los almacenes de autorización)</p><b p="1" w="167" h="124" c="0.4141">1</b><r><o>azman.msc</o></r><h>El administrador de autorizaciones de Windows es una herramienta que permite gestionar permisos y accesos a recursos en un sistema operativo Windows, configurando quién puede realizar ciertas acciones o acceder a determinados datos
+
+AzMan, o Authorization Manager, es una herramienta de administración de autorizaciones desarrollada por Microsoft. </h></c><c><t>2</t><p>Certificados del Equipo Local (Carga la lista de certificados del equipo local)</p><b p="1" w="267" h="337" c="0.7026">2</b><r><o>certlm.msc</o></r><h>certificates local manager</h></c><c><t>2</t><p>Administrador de Dispositivos (Abre el Administrador de dispositivos para administrar el hardware y los dispositivos)</p><b p="1" w="249" h="337" c="0.7551">3</b><r><o>devmgmt.msc</o></r><h>devices management</h></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+eventvwr o eventvwr.msc
+ </o><o> 
+fsmgmt.msc
+ </o></d><r><o> 
+Mostrará el visor de eventos de Windows
+ </o><o> 
+Se activaran las carpetas compartidas con otros usuarios de Windows
+ </o></r></c><c><t>2</t><p>Mostrará el visor de eventos de Windows</p><b p="1" w="270" h="119" c="0.2609">4</b><r><o>eventvwr o eventvwr.msc</o><o>eventvwr.msc o eventvwr</o><o>eventvwr </o><o>eventvwr.msc</o></r></c><c><t>2</t><p>Se activaran las carpetas compartidas con otros usuarios de Windows</p><b p="1" w="268" h="322" c="0.6678">5</b><r><o>fsmgmt.msc</o></r></c><c><t>3</t><p>Asocia:</p><c>001122</c><d><o> 
+services.msc
+ </o><o> 
+control schedtasks
+ </o><o> 
+gpedit.msc
+ </o></d><r><o> 
+Se abrirán los servicios en segundo plano de Windows (daemons)
+ </o><o> 
+Se abrirá programador de tareas en Windows
+ </o><o> 
+Se abrirá el editor de directivas locales de Windows solo para versiones PRO superiores
+ </o></r></c><c><t>2</t><p>Se abrirá los servicios de Windows</p><b p="1" w="270" h="238" c="0.4898">6</b><r><o>services.msc</o></r></c><c><t>2</t><p>Se abrirá programador de tareas en Windows</p><b p="1" w="264" h="338" c="0.7097">7</b><r><o>control schedtasks</o></r><h>control de tareas programadas - scheduled=programadas</h></c><c><t>2</t><p>Se abrirá el editor de directivas locales de Windows solo para versiones PRO superiores</p><b p="1" w="270" h="289" c="0.5954">8</b><r><o>gpedit.msc</o></r><h>gpedit.msc abre el "Editor de directivas de grupo" (Group Policy Editor)</h></c><c><t>3</t><p>Asocia:</p><c>001122</c><d><o> 
+secpol.msc
+ </o><o> 
+rsop.msc
+ </o><o> 
+wmimgmt.msc
+ </o></d><r><o> 
+Se abrirán los ajustes de seguridad local de Windows
+ </o><o> 
+Se abrirá el conjunto resultante de directivas en Windows Pro o superior
+ </o><o> 
+Se abrirá la consola Raíz/control WMI de Windows
+ </o></r></c><c><t>2</t><p>Se abrirán los ajustes de seguridad local de Windows</p><b p="4" w="409" h="322" c="0.4444">9</b><r><o>secpol.msc</o></r><h>security policies</h></c><c><t>2</t><p>Se abrirá el conjunto resultante de directivas en Windows Pro o superior</p><b p="4" w="394" h="279" c="0.3935">10</b><r><o>rsop.msc</o></r><h>
+rsop.msc es un complemento de consola de administración de Microsoft Management Console (MMC) en sistemas operativos Windows que se utiliza para generar y ver el "Resultado de la Directiva de Grupo" (Resultant Set of Policy, RSOP). Este complemento permite a los administradores de sistemas verificar y diagnosticar las configuraciones de políticas de grupo efectivas aplicadas a usuarios y equipos dentro de un dominio.</h></c><c><t>2</t><p>Se abrirá la consola Raíz/control WMI de Windows</p><b p="4" w="510" h="212" c="0.2314">11</b><r><o>wmimgmt.msc</o></r><h>wmimgmt.msc es un complemento de consola de administración de Microsoft Management Console (MMC) en sistemas operativos Windows que se utiliza para gestionar los servicios de Instrumentos de administración de Windows (Windows Management Instrumentation, WMI)
+
+Windows Management Instrumentation (WMI) es una infraestructura de administración de Windows que proporciona un conjunto de interfaces y servicios para administrar y consultar información sobre los recursos y componentes de software en sistemas operativos Windows. Es una tecnología central para la administración de sistemas en entornos Windows.</h></c><c><t>3</t><p>Asocia:</p><c>0011223344</c><d><o> 
+tpm.msc
+ </o><o> 
+perfmon o perfmon.msc
+ </o><o> 
+mmc
+ </o><o> 
+mdsched
+ </o><o> 
+dxdiag
+ </o></d><r><o> 
+Se abrirá el administrador del módulo de plataforma segura en Windows
+ </o><o> 
+Se ejecuta el monitorizador de rendimiento de Windows
+ </o><o> 
+Se abrirá una nueva consola en blanco
+ </o><o> 
+Abre el comprobador de errores de memoria en Windows
+ </o><o> 
+Abre el diagnostico de DirectX de Windows
+ </o></r></c><c><t>2</t><p>Se abrirá el administrador del módulo de plataforma segura en Windows</p><b p="4" w="538" h="273" c="0.2821">16</b><r><o>tpm.msc</o></r><h>Trusted Platform Module
+
+El comando tpm.msc en Windows abre la consola de administración del Módulo de Plataforma Segura (TPM, por sus siglas en inglés), una característica de Windows que proporciona herramientas para gestionar y configurar el hardware de seguridad TPM
+
+El TPM es un microcontrolador seguro diseñado para proteger los componentes de hardware mediante la integración de claves criptográficas. Se encuentra generalmente en la placa base de un dispositivo.</h></c><c><t>2</t><p>Se ejecuta el monitorizador de rendimiento de Windows</p><b p="4" w="363" h="400" c="0.6514">15</b><r><o>perfmon o perfmon.msc</o><o>perfmon.msc o perfmon</o><o>perfmon</o><o>perfmon.msc</o></r><h>performance monitor</h></c><c><t>2</t><p>Se abrirá una nueva consola en blanco</p><b p="4" w="421" h="400" c="0.5362">12</b><r><o>mmc</o></r><h>microsoft management console</h></c><c><t>2</t><p>Abre el comprobador de errores de memoria en Windows</p><b p="1" w="270" h="284" c="0.5857">13</b><r><o>mdsched</o></r><h>memory diagnostics scheduled</h></c><c><t>2</t><p>Abre el diagnostico de DirectX de Windows</p><b p="4" w="328" h="388" c="0.667">14</b><r><o>dxdiag</o></r><h>directX diagnostic</h></c></c></test>

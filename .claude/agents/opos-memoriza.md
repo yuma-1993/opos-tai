@@ -49,6 +49,11 @@ Antes de preguntar nada:
    ver CLAUDE.md).
 3. Lee `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque 2\_dudas.md` si
    existe (registro compartido de dudas y puntos flojos).
+   También lee `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque 2\_dificiles.md`
+   si existe (lo marcado como «Me cuesta» en la web; no lo editas): sus
+   puntos **pendientes** cuentan como dudas a efectos de alcance y de
+   prioridad del banco de ítems, y su columna «Nota» dice qué
+   confusión concreta tiene el usuario.
 4. Determina el **alcance de la sesión** a partir de lo que pida el
    usuario:
    - **Tema(s) concreto(s)**: si da uno o varios nombres de tema o
@@ -81,7 +86,8 @@ Descarta lo argumentativo o explicativo: aquí no se pregunta "por qué",
 se pregunta "qué", "quién", "cuántos" y "en qué orden".
 
 Prioriza, por este orden:
-1. Dudas pendientes de `_dudas.md` para los temas del alcance.
+1. Dudas pendientes de `_dudas.md` y puntos pendientes de
+   `_dificiles.md` para los temas del alcance.
 2. Listas cerradas y enumeraciones — es donde más se pierde.
 3. Pares confundibles (figuras parecidas que se distinguen por un solo
    rasgo), especialmente si son de temas distintos del alcance —

@@ -1,0 +1,176 @@
+<test v="2.0"><p><t>tipos de cohesión y acoplamiento en desarrollo de software</t><d>tipos de cohesión en desarrollo de software</d><a>algoritmo</a><c>16</c><v/><p/><m/><e>716458150194016</e><r>82601189830965</r></p><f/><c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0200</c><d><o> 
+bajo acoplamiento
+ </o><o> 
+alto acoplamiento
+ </o><o> 
+alta cohesion
+ </o><o> 
+baja cohesion
+ </o></d><r><o> 
+Dimensiones que determinan la calidad de la programación modular (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>0011</c><d><o> 
+este módulo hace una sola cosa muy bien con total dedicación (alta cohesión)
+
+este módulo hace muchas cosas distintas que no tienen mucho que ver entre ellas (baja cohesión)
+ </o><o> 
+cuando los módulos o clases tienen poca dependencia entre sí, es decir, pueden funcionar de manera más independiente (no conocen detalles internos unos de otros: bajo acoplamiento
+
+cuando los módulos o clases conocen demasiados detalles de los demás modulos y usan esos detalles al llamarlos: alto acoplamiento
+ </o><o> 
+este módulo hace una sola cosa muy bien con total dedicación (baja cohesión)
+
+este módulo hace muchas cosas distintas que no tienen mucho que ver entre ellas (alta cohesión)
+ </o><o> 
+cuando los módulos o clases tienen poca dependencia entre sí, es decir, pueden funcionar de manera más independiente (no conocen detalles internos unos de otros: alto acoplamiento
+
+cuando los módulos o clases conocen demasiados detalles de los demás modulos y usan esos detalles al llamarlos: bajo acoplamiento
+ </o></d><r><o> 
+cohesión
+ </o><o> 
+acoplamiento
+ </o></r></c><c><t>3</t><p>Tipos de cohesión:</p><c>00112233445566</c><d><o> 
+cohesión coincidental o casual
+ </o><o> 
+cohesión lógica
+ </o><o> 
+cohesión temporal
+ </o><o> 
+cohesión procedimental
+ </o><o> 
+cohesión comunicación (se basa en la procedimental)
+ </o><o> 
+cohesión secuencial (a veces conocida como cohesión información) [evolucion de la procedimental y la comunicacion]
+ </o><o> 
+cohesión funcional
+ </o></d><r><o> 
+un módulo realiza múltiples tareas sin ninguna relación entre ellas
+ </o><o> 
+un módulo realiza múltiples tareas relacionadas con conexión lógica (de la misma categoría, típico en menús) pero en cada llamada solo se hace una de ellas
+ </o><o> 
+las tareas de un módulo tienen como única relación que tienen que ser ejecutadas al mismo tiempo
+ </o><o> 
+las tareas de un módulo tienen como relación que son unos pasos propios para crear un "producto" (producto = "algo que se hace", renderizar una página web, rellenar un formulario, hacer un pastel, etc). Es como hacer un receta.
+ </o><o> 
+las tareas de un módulo tienen como relación que son unos pasos propios para crear un producto y además las tareas afectan a los mismos datos (tienes datos comunes para todas las tareas)
+ </o><o> 
+las tareas de un módulo tienen su propio punto de arranque, codificación independiente, se hacen en serie (hasta que acaba una no hacemos la siguiente y además la salida de una fase es la entrada de la siguiente) y trabajan sobre los mismos datos (ejemplo: objetos)
+ </o><o> 
+el módulo ejecuta una y solo una tarea, con un único objetivo a cumplir (HAZME UNA SOLA COSA MUY BIEN)
+ </o></r><h>la cohexión lógica es como elegir una opción en un menú, pero son opciones los suficientemente complejas para que cada una tenga su clase y sus objetos
+
+la cohesión secuencial es por ejemplo montar un coche
+
+cohesión secuencial (a veces conocida como cohesión información) [evolucion de la procedimental y la comunicacion]: es como procedimental y comunicación pero hasta que acabo un paso del producto no se puede empezar el siguiente, ES SECUENCIAS NO PUEDES HACER COSAS EN PARALELO</h></c><c><t>3</t><p>Ordena los criterios de cohesión (de cohesión menos buena a cohesión más buena):
+ </p><c>00112233664455</c><d><o> 
+1º
+ </o><o> 
+2º
+ </o><o> 
+3º
+ </o><o> 
+4º
+ </o><o> 
+5º
+ </o><o> 
+6º
+ </o><o> 
+7º
+ </o></d><r><o> 
+cohesión coincidental o casual
+ </o><o> 
+cohesión lógica
+ </o><o> 
+cohesión temporal
+ </o><o> 
+cohesión procedimental
+ </o><o> 
+cohesión comunicación
+ </o><o> 
+cohesión secuencial o información
+ </o><o> 
+cohesión funcional
+ </o></r></c><c><t>3</t><p>Ordena los criterios de cohesión (de cohesión más buena a cohesión menos buena):
+ </p><c>60514233241506</c><d><o> 
+1º
+ </o><o> 
+2º
+ </o><o> 
+3º
+ </o><o> 
+4º
+ </o><o> 
+5º
+ </o><o> 
+6º
+ </o><o> 
+7º
+ </o></d><r><o> 
+cohesión coincidental o casual
+ </o><o> 
+cohesión lógica
+ </o><o> 
+cohesión temporal
+ </o><o> 
+cohesión procedimental
+ </o><o> 
+cohesión comunicación
+ </o><o> 
+cohesión secuencial o información
+ </o><o> 
+cohesión funcional
+ </o></r></c><c><t>3</t><p>Tipos de acoplamiento:
+ </p><c>0011223344</c><d><o> 
+acoplamiento normal (acoplamiento por mensajes)
+ </o><o> 
+acoplamiento por control
+ </o><o> 
+acoplamiento comun o global o por datos
+ </o><o> 
+acoplamiento por contenido
+ </o><o> 
+acoplamiento marca o estampado (también se llama acoplamiento por sellado o acoplamiento por estructura (compleja) de datos)
+ </o></d><r><o> 
+una unidad de software usa a otra unidad de software (estilo llamada a procedimiento, paso de mensaje, invocación de método) se pasan datos perfectamente, PERO NO DATOS COMUNES GLOBALES
+ </o><o> 
+un modulo le envia a otro un elemento de control que determina la logica de ejecucion del segundo modulo
+ </o><o> 
+dos modulos acceden a y modifican una misma variable global
+ </o><o> 
+un modulo referencia directamente el contenido de otro modulo (muy raro en lenguajes de alto nivel)
+ </o><o> 
+los módulos se pasan datos con estructura de registro
+ </o></r><h>E/S = Entrada/Salida</h></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>001415260312</c><d><o> 
+acoplamiento normal (paso de mensajes con datos) [pero tiene un subtipo no permitido]
+ </o><o> 
+acoplamiento janderclander
+ </o><o> 
+acoplamiento por control [es un tipo de acoplamiento normal PERO NO SE ADMITE PORQUE ES PATOLÓGICO]
+ </o><o> 
+acoplamiento de marca o estampado (pasar como parámetros registros de datos en vez de datos individuales)
+
+también se llama acoplamiento por sellado o acoplamiento por estructura (compleja) de datos
+
+[es un tipo de acoplamiento normal]
+ </o><o> 
+acoplamiento común o global o por datos (variables globales o zonas de memorias directas)
+ </o><o> 
+acoplamiento por contenido (conocer las intimidades del otro módulo)
+ </o><o> 
+acoplamiento externo (que varios módulos tengan en común el uso de elementos externos, por ejemplo escriben todos en el mismo fichero)
+ </o></d><r><o> 
+Tipos de acoplamientos aceptables, hay 2 correctas
+ </o><o> 
+Tipos de acoplamientos NO aceptables, hay 3 correctas
+ </o><o> 
+Tipo de acoplamiento intermedio entre aceptables y NO aceptables, hay una correcta
+  </o></r></c><c><t>3</t><p>Haz las asociaciones correctas:
+ </p><c>00</c><d><o> 
+Cuando dos módulos no se comunican entre sí de ninguna manera, ni comparten ningún elemento y ni siquiera se conocen entre sí (uno no sabe que existe el otro), por lo tanto si queremos que los módulos se puedan invocar entre ellos algo de acoplamiento necesitamos aunque sea poco (acoplamiento normal = acoplamiento por paso de mensajes de llamada)
+ </o><o> 
+Cuando dos módulos no se comunican entre sí de ninguna manera, ni comparten ningún elemento y ni siquiera se conocen entre sí (uno no sabe que existe el otro), por lo tanto si queremos que los módulos se puedan invocar entre ellos algo de acoplamiento necesitamos aunque sea poco (acoplamiento por contenido = acoplamiento por paso de mensajes de llamada)
+ </o></d><r><o> 
+Cuál es el único caso en que el acoplamiento entre dos módulos es cero?
+ </o></r></c></c></test>

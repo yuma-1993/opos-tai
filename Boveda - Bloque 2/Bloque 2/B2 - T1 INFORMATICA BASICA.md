@@ -10,9 +10,11 @@ bloque: 2
 tema: 1
 titulo: Informática básica
 estado: por-repasar
+importancia: 2
+preguntas_examen: 1.92
 ---
 
-# Tema 1 · Bloque 2 — Informática básica
+# 🔥🔥 Tema 1 · Bloque 2 — Informática básica
 
 > [!abstract] De qué va este tema
 > Tres bloques de contenido diferenciados: (1) sistemas de información empresariales y BI/OLAP, (2) representación de la información (sistemas de numeración, signo, coma flotante, errores, codificación de caracteres) y (3) arquitectura interna del computador (CPU, buses, memoria, placa base, rendimiento). No dependen unos de otros para entenderse, pero todos son muy preguntables por definiciones cruzadas (ej. "diferencia entre X e Y"). Contrastada con el PDF original de Carlos Velilla el 2026-10-19.
@@ -212,17 +214,17 @@ Lenguaje para consultar cubos OLAP, igual que SQL consulta tablas relacionales, 
 
 ### 6. Detección (y corrección) de errores
 
-| Técnica | Qué hace |
-|---|---|
-| **Bit de paridad** | Estrategia par o impar. Pasa de 7 a 8 bits añadiendo 1 bit al final. Busca que el conjunto final tenga un nº par o impar de 1s |
-| **CRC** | Verificación por redundancia cíclica |
-| **Golay** | Detección y corrección de errores |
-| **Gray** | Detección y corrección de errores. Se basa en que dos datos consecutivos solo se diferencian en **1 bit** |
-| **Reed-Solomon** | Detección y corrección de errores |
-| **Hadamard** | Detección y corrección de errores |
-| **Hamming** | Detección y corrección de errores |
-| **Checksum** | Suma de verificación. Función matemática de redundancia para detectar errores en una transmisión. **Asegura la integridad** |
-| **Hash** | Algoritmo matemático que transforma un bloque de datos en una nueva serie de caracteres de **longitud fija**. **Asegura la integridad** |
+| Técnica            | Qué hace                                                                                                                                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| **Bit de paridad** | Estrategia par o impar. Pasa de 7 a 8 bits añadiendo 1 bit al final. Busca que el conjunto final tenga un nº par o impar de 1s          |
+| **CRC**            | Verificación por redundancia cíclica                                                                                                    |
+| **Golay**          | Detección y corrección de errores                                                                                                       |
+| **Gray**           | Detección y corrección de errores. Se basa en que dos datos consecutivos solo se diferencian en **1 bit**                               |
+| **Reed-Solomon**   | Detección y corrección de errores                                                                                                       |
+| **Hadamard**       | Detección y corrección de errores                                                                                                       |
+| **Hamming**        | Detección y corrección de errores                                                                                                       |
+| **Checksum**       | Suma de verificación. Función matemática de redundancia para detectar errores en una transmisión. **Asegura la integridad**             |
+| **Hash**           | Algoritmo matemático que transforma un bloque de datos en una nueva serie de caracteres de **longitud fija**. **Asegura la integridad** |
 
 ### 7. Compresión de datos sin pérdida
 
@@ -242,12 +244,12 @@ Lenguaje para consultar cubos OLAP, igual que SQL consulta tablas relacionales, 
 
 ### 9. Operaciones lógicas
 
-| A | B | AND (A ∧ B) | OR (A ∨ B) | XOR (A ⊕ B) |
-|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 1 | 0 | 1 | 1 |
-| 1 | 0 | 0 | 1 | 1 |
-| 1 | 1 | 1 | 1 | 0 |
+| A   | B   | AND (A ∧ B) | OR (A ∨ B) | XOR (A ⊕ B) |
+| --- | --- | ----------- | ---------- | ----------- |
+| 0   | 0   | 0           | 0          | 0           |
+| 0   | 1   | 0           | 1          | 1           |
+| 1   | 0   | 0           | 1          | 1           |
+| 1   | 1   | 1           | 1          | 0           |
 
 ### 10. ISO 8601: fecha y hora
 
@@ -540,3 +542,10 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 - Von Neumann = memoria única. Harvard = datos e instrucciones separados. Cúbit = bit cuántico.
 - MIPS = millones de instrucciones/s (potencia). MFLOPS = millones de operaciones en coma flotante/s (rendimiento).
 - Flinn: SISD, SIMD, MISD, MIMD. MMU traduce virtual→física (TLB). Virtualización CPU: Intel VT-x, AMD-V.
+
+<!-- fallos:inicio -->
+> [!warning] Fallos en simulacros (3)
+> - 2026-11-02_B1-B2-B3 · P32 (sin tipo): Una memoria DDR SDRAM funciona con un bus de 200 MHz y un ancho de palabra de 64 bits. In… → Parte III, 12. Memoria (Cálculo DDR-400)
+> - 2026-11-02_B1-B2-B3 · P31 (sin tipo): Según la nota, ¿cuál de los siguientes registros guarda la dirección de la SIGUIENTE inst… → Parte III, 4. Registros clave
+> - 2026-11-02_B1-B2-B3 · P28 (sin tipo): Se codifica en Base64 la cadena «Ma», cuyos bits son `01001101 01100001`. Indique cuál es… → Parte II, 3. Base64
+<!-- fallos:fin -->

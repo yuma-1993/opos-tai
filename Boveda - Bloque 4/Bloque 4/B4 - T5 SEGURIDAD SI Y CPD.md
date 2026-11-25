@@ -13,9 +13,11 @@ bloque: 4
 tema: 5
 titulo: Seguridad en sistemas de información y CPD
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.81
 ---
 
-# Tema 5 · Bloque 4 — Seguridad en SI y CPD
+# 🔥🔥🔥 Tema 5 · Bloque 4 — Seguridad en SI y CPD
 
 > [!abstract] De qué va este tema
 > Cuatro partes: (1) seguridad de los sistemas de información: metodologías (SGSI, ENS, Common Criteria), tríada CIA, conceptos de riesgo, seguridad física y lógica (autenticación, MFA), actores, herramientas, malware y ataques, equipos Red/Blue/Purple; (2) las herramientas del CCN (Centro Criptológico Nacional); (3) el CPD: racks, climatización, energía, norma TIA-942 (Tier I a IV) y métricas de eficiencia (PUE, CUE, WUE, ERE, OCE); (4) herramientas de ticketing y de control remoto de puestos.

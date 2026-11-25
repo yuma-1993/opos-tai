@@ -11,9 +11,11 @@ bloque: 4
 tema: 10
 titulo: Redes LAN (técnicas de acceso al medio, Ethernet 802.3, dispositivos de interconexión, DHCP, VLAN y estándares IEEE 802)
 estado: por-repasar
+importancia: 3
+preguntas_examen: 3.12
 ---
 
-# Tema 10 · Bloque 4 — Redes LAN
+# 🔥🔥🔥 Tema 10 · Bloque 4 — Redes LAN
 
 > [!abstract] De qué va este tema
 > Clasifica los tipos de redes y las técnicas de acceso al medio (MAC), define qué es una LAN y su arquitectura IEEE (LLC y MAC), detalla Ethernet 802.3 (trama, medios, direcciones MAC), recorre los dispositivos de interconexión (repetidores, hubs, bridges, switches, routers, gateways, firewalls, proxies, DMZ) con sus dominios de colisión y difusión, y termina con DHCP, VLAN 802.1q (con la configuración VTP) y el catálogo de estándares IEEE 802.

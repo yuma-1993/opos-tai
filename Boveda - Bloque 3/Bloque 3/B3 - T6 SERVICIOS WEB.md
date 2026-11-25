@@ -19,9 +19,11 @@ bloque: 3
 tema: "6"
 titulo: "Servicios web: SOAP/WSDL/UDDI, WS-Security, REST (HATEOAS, JWT, JAX-RS), GraphQL, gRPC, SOA y ESB"
 estado: por-repasar
+importancia: 2
+preguntas_examen: 2.12
 ---
 
-# Tema 6 · Bloque 3 — Servicios web
+# 🔥🔥 Tema 6 · Bloque 3 — Servicios web
 
 > [!abstract] De qué va este tema
 > Cuando las funcionalidades de una aplicación se reparten entre máquinas, hacen falta mecanismos para invocarlas a distancia: primero RPC/CORBA/RMI/DCOM, hoy los servicios web. El tema compara los estilos actuales (SOAP+WSDL con estándares W3C/OASIS, REST, GraphQL y gRPC), detalla SOAP/WSDL/WS-Security y las anotaciones de JAX-WS y JAX-RS, la seguridad REST (OAuth, JWT) y cierra con la arquitectura SOA y el bus ESB que integran servicios.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold">Forward Proxy frente a Reverse Proxy</text>
+<text x="400" y="50" text-anchor="middle">Ambos: cortafuegos de nivel de aplicación (ej. HTTP)</text>
+
+<text x="200" y="85" text-anchor="middle" font-weight="bold" font-size="16">Forward proxy</text>
+<rect x="30" y="100" width="110" height="60" rx="6" fill="#e8f1fa" stroke="#16222e"/>
+<text x="85" y="127" text-anchor="middle">Usuarios /</text>
+<text x="85" y="147" text-anchor="middle">clientes</text>
+<rect x="165" y="100" width="100" height="60" rx="6" fill="#d9f2e0" stroke="#1b7a3a" stroke-width="3"/>
+<text x="215" y="136" text-anchor="middle" font-weight="bold">Proxy</text>
+<rect x="295" y="100" width="90" height="60" rx="6" fill="#e8f1fa" stroke="#16222e"/>
+<text x="340" y="136" text-anchor="middle">Internet</text>
+<line x1="140" y1="130" x2="163" y2="130" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="265" y1="130" x2="293" y2="130" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="200" y="195" text-anchor="middle">Se sitúa entre</text>
+<text x="200" y="215" text-anchor="middle" font-weight="bold">usuarios/clientes e Internet</text>
+
+<line x1="400" y1="75" x2="400" y2="300" stroke="#16222e" stroke-dasharray="5,5"/>
+
+<text x="600" y="85" text-anchor="middle" font-weight="bold" font-size="16">Reverse proxy</text>
+<rect x="415" y="100" width="90" height="60" rx="6" fill="#e8f1fa" stroke="#16222e"/>
+<text x="460" y="136" text-anchor="middle">Internet</text>
+<rect x="535" y="100" width="100" height="60" rx="6" fill="#d9f2e0" stroke="#1b7a3a" stroke-width="3"/>
+<text x="585" y="136" text-anchor="middle" font-weight="bold">Proxy</text>
+<rect x="665" y="100" width="120" height="60" rx="6" fill="#e8f1fa" stroke="#16222e"/>
+<text x="725" y="127" text-anchor="middle">Servidores de</text>
+<text x="725" y="147" text-anchor="middle">origen</text>
+<line x1="505" y1="130" x2="533" y2="130" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="635" y1="130" x2="663" y2="130" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="600" y="195" text-anchor="middle">Se sitúa entre</text>
+<text x="600" y="215" text-anchor="middle" font-weight="bold">Internet y los servidores de origen</text>
+
+<rect x="30" y="250" width="740" height="80" rx="8" fill="#fff6e0" stroke="#16222e"/>
+<text x="400" y="278" text-anchor="middle" font-weight="bold">Lo que cambia es la posición, no el nivel</text>
+<text x="400" y="300" text-anchor="middle">Productos de la nota (nivel aplicación): Squid, Nginx, Varnish, HAProxy</text>
+<text x="400" y="320" text-anchor="middle">La nota no asigna cada producto a forward o reverse</text>
+
+<rect x="30" y="350" width="740" height="85" rx="8" fill="#ffffff" stroke="#16222e"/>
+<text x="400" y="375" text-anchor="middle" font-weight="bold">Ojo: no lo confundas con Netfilter</text>
+<text x="400" y="397" text-anchor="middle">Netfilter es el firewall de Linux, no el proxy</text>
+<text x="400" y="419" text-anchor="middle">(frontends: iptables, firewalld, nftables, ufw)</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#16222e" font-size="14">
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold">Firewall Next Generation: ¿cuál unifica todo?</text>
+<text x="400" y="50" text-anchor="middle">Pregunta: firewall con antivirus, IPS y otras funciones = ?</text>
+
+<rect x="290" y="70" width="220" height="50" rx="8" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="400" y="92" text-anchor="middle" font-weight="bold">Next Generation</text>
+<text x="400" y="110" text-anchor="middle">(rama del firewall en la nota)</text>
+
+<line x1="340" y1="120" x2="140" y2="170" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="400" y1="120" x2="400" y2="170" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="120" x2="660" y2="170" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+
+<rect x="30" y="172" width="220" height="120" rx="8" fill="#f4f4f4" stroke="#16222e" stroke-width="2"/>
+<text x="140" y="198" text-anchor="middle" font-weight="bold">IPS</text>
+<text x="140" y="224" text-anchor="middle">Prevención de intrusos:</text>
+<text x="140" y="244" text-anchor="middle">IDS + acción (bloquea</text>
+<text x="140" y="264" text-anchor="middle">o descarta). Una sola</text>
+<text x="140" y="284" text-anchor="middle">función</text>
+
+<rect x="290" y="172" width="220" height="120" rx="8" fill="#e3f5e6" stroke="#1b7f3b" stroke-width="4"/>
+<text x="400" y="198" text-anchor="middle" font-weight="bold" fill="#1b7f3b">B) UTM  ✔</text>
+<text x="400" y="224" text-anchor="middle">Gestión Unificada</text>
+<text x="400" y="244" text-anchor="middle">de Amenazas: firewall</text>
+<text x="400" y="264" text-anchor="middle">con antivirus, IPS, etc.</text>
+<text x="400" y="284" text-anchor="middle">= TODO EN UNO</text>
+
+<rect x="550" y="172" width="220" height="120" rx="8" fill="#f4f4f4" stroke="#16222e" stroke-width="2"/>
+<text x="660" y="198" text-anchor="middle" font-weight="bold">WAF</text>
+<text x="660" y="224" text-anchor="middle">Web Application Firewall:</text>
+<text x="660" y="244" text-anchor="middle">vulnerabilidades web ya</text>
+<text x="660" y="264" text-anchor="middle">detectadas, OWASP</text>
+<text x="660" y="284" text-anchor="middle">(ModSecurity). Solo web</text>
+
+<text x="400" y="326" text-anchor="middle" font-weight="bold">Distractores (A y D) son otras ramas del tema, no Next Generation</text>
+
+<rect x="30" y="340" width="360" height="90" rx="8" fill="#fdeaea" stroke="#b3261e" stroke-width="2"/>
+<text x="210" y="362" text-anchor="middle" font-weight="bold" fill="#b3261e">A) Screening Router ✘</text>
+<text x="210" y="384" text-anchor="middle">Arquitectura: filtrado de paquetes,</text>
+<text x="210" y="402" text-anchor="middle">un único router entre red externa e interna</text>
+<text x="210" y="420" text-anchor="middle">(router expuesto)</text>
+
+<rect x="410" y="340" width="360" height="90" rx="8" fill="#fdeaea" stroke="#b3261e" stroke-width="2"/>
+<text x="590" y="362" text-anchor="middle" font-weight="bold" fill="#b3261e">D) Circuit-Level Gateway ✘</text>
+<text x="590" y="384" text-anchor="middle">Tipo de firewall de nivel de sesión:</text>
+<text x="590" y="402" text-anchor="middle">controla que el handshake TCP</text>
+<text x="590" y="420" text-anchor="middle">se haga correctamente</text>
+</g>
+</svg>

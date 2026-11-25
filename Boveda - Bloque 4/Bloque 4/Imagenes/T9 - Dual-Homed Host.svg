@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="ag" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b7a3a"/></marker>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold">Dual-Homed Host: un equipo, dos tarjetas, sin routing</text>
+
+<rect x="20" y="60" width="130" height="90" rx="8" fill="#eaf2fb" stroke="#16222e" stroke-width="2"/>
+<text x="85" y="100" text-anchor="middle">Red externa</text>
+<text x="85" y="120" text-anchor="middle">(Internet)</text>
+
+<rect x="300" y="50" width="200" height="110" rx="8" fill="#fff4d6" stroke="#16222e" stroke-width="3"/>
+<text x="400" y="78" text-anchor="middle" font-weight="bold">Dual-Homed Host</text>
+<text x="400" y="100" text-anchor="middle">Nivel de aplicación</text>
+<text x="400" y="120" text-anchor="middle">Decide de dónde a dónde</text>
+<text x="400" y="140" text-anchor="middle">se permite dialogar</text>
+
+<rect x="650" y="60" width="130" height="90" rx="8" fill="#eaf2fb" stroke="#16222e" stroke-width="2"/>
+<text x="715" y="100" text-anchor="middle">Red interna</text>
+<text x="715" y="120" text-anchor="middle">(servidor XX)</text>
+
+<rect x="270" y="95" width="30" height="20" fill="#16222e"/>
+<rect x="500" y="95" width="30" height="20" fill="#16222e"/>
+<text x="285" y="175" text-anchor="middle">Tarjeta 1</text>
+<text x="515" y="175" text-anchor="middle">Tarjeta 2</text>
+
+<line x1="150" y1="105" x2="268" y2="105" stroke="#1b7a3a" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="532" y1="105" x2="648" y2="105" stroke="#1b7a3a" stroke-width="3" marker-end="url(#ag)"/>
+<text x="400" y="200" text-anchor="middle" fill="#1b7a3a" font-weight="bold">Todo pasa por sus manos</text>
+
+<line x1="85" y1="150" x2="85" y2="235" stroke="#c0392b" stroke-width="3" stroke-dasharray="6,4"/>
+<line x1="85" y1="235" x2="715" y2="235" stroke="#c0392b" stroke-width="3" stroke-dasharray="6,4"/>
+<line x1="715" y1="235" x2="715" y2="152" stroke="#c0392b" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#ar)"/>
+<text x="400" y="228" text-anchor="middle" fill="#c0392b" font-weight="bold">Sin atajo: no hay routing directo</text>
+
+<rect x="20" y="265" width="370" height="175" rx="8" fill="#eaf7ee" stroke="#1b7a3a" stroke-width="2"/>
+<text x="205" y="292" text-anchor="middle" font-weight="bold" fill="#1b7a3a">Qué hace (mi nota)</text>
+<text x="40" y="320">- No hay routing, solo «reparto»</text>
+<text x="40" y="345">- Si llega algo al puerto 80,</text>
+<text x="52" y="365">se lo entrega al host XX</text>
+<text x="40" y="390">- Intercambio a nivel de aplicación</text>
+<text x="40" y="415">- 2 tarjetas: interna y externa</text>
+
+<rect x="410" y="265" width="370" height="175" rx="8" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+<text x="595" y="292" text-anchor="middle" font-weight="bold" fill="#c0392b">No confundir con</text>
+<text x="430" y="320" font-weight="bold">Screened Host:</text>
+<text x="430" y="340">router con filtrado de paquetes</text>
+<text x="430" y="360">+ Bastion Host; router expuesto</text>
+<text x="430" y="390" font-weight="bold">Screening Router:</text>
+<text x="430" y="410">un único router filtra, expuesto</text>
+</svg>

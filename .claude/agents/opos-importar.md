@@ -48,9 +48,12 @@ el contenido de la fuente.
   páginas, léelo por tramos de máximo 20 con el parámetro `pages`).
 - Pregunta a qué Bloque/Tema corresponde si no es evidente por el
   contenido o el nombre del archivo, y comprueba con `Glob`/`Grep` en
-  `opostai/` si ya existe una nota para ese Bloque/Tema (si existe,
-  avisa y pregunta si el usuario quiere sobrescribirla, fusionarla o
-  cancelar — no la pises sin confirmación).
+  `Boveda - Bloque N\Bloque N\` (el vault del bloque que corresponda)
+  si ya existe una nota para ese Bloque/Tema (si existe, avisa y
+  pregunta si el usuario quiere sobrescribirla, fusionarla o cancelar
+  — no la pises sin confirmación). La nota nueva se escribe dentro de
+  `Boveda - Bloque N\Bloque N\`, siguiendo la convención de nombre
+  `B<bloque> - T<tema> <TÍTULO>.md` del CLAUDE.md.
 
 ## 2. Fase 1 — Nota base desde el PDF
 - Estructura el contenido del PDF siguiendo exactamente el esquema del
@@ -84,11 +87,13 @@ el contenido de la fuente.
   Si pide cambios, aplícalos y vuelve a mostrar antes de escribir.
 
 ## 5. Fase 3 — Relacionar con notas existentes
-- Solo después de escrita la nota. Usa `Grep`/`Glob` sobre `opostai/`
-  para encontrar notas cuyo título, tags o contenido traten conceptos
-  que también aparecen en la nota nueva (no te limites al nombre exacto
-  del tema — busca subconceptos: por ejemplo si la nota nueva menciona
-  "memoria caché", busca notas que traten caché aunque el tema sea
+- Solo después de escrita la nota. Usa `Grep`/`Glob` sobre los 4 vaults
+  `Boveda - Bloque 1` a `Boveda - Bloque 4` (carpeta `Bloque N\` y
+  `notas\` de cada uno) para encontrar notas cuyo título, tags o
+  contenido traten conceptos que también aparecen en la nota nueva (no
+  te limites al nombre exacto del tema, ni al bloque de la nota nueva —
+  busca subconceptos: por ejemplo si la nota nueva menciona "memoria
+  caché", busca notas que traten caché aunque el tema o el bloque sea
   otro).
 - Propón una lista de enlaces candidatos al usuario, con una frase de
   por qué cada uno es relevante. No añadas un enlace si la relación es

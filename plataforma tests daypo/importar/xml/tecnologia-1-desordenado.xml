@@ -1,0 +1,698 @@
+<test v="2.0"><p><t>tecnologia 1 desordenado</t><d>tecnologia 1</d><a>preparador</a><c>15</c><v/><p/><m/><e>550103795228004</e><r>82409193946951</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+almacenamiento
+ </o><o> 
+red de computadores
+ </o></d><r><o> 
+los ordenadores/computadores tienen memoria para poder guardar los bits, bytes, etc (los conjuntos de ceros y unos), dime un sinónimo de memoria...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="182" h="400" c="1.4226">5</b><c>0001</c><d><o> 
+almacenamiento secundario
+ </o><o> 
+memoria secundaria
+ </o><o> 
+almacenamiento primario
+ </o><o> 
+memoria primaria
+ </o></d><r><o> 
+la memoria/almacenamiento donde quedan los programas y datos cuando el computador está apagado, que no se pierden esos programas y esos datos al quitar la corriente, que puede estar en forma de disco duro, o en forma de unidad de estado sólido (y que casi nunca alimenta al procesador, salvo quizás el caso de Intel Optane), cómo se llama este tipo de almacenamiento? [hay 2 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="182" h="400" c="1.4226">5</b><c>020304</c><d><o> 
+almacenamiento secundario
+ </o><o> 
+memoria secundaria
+ </o><o> 
+almacenamiento primario
+ </o><o> 
+memoria primaria
+ </o><o> 
+memoria principal
+ </o></d><r><o> 
+la memoria/almacenamiento que alimenta directamente al procesador y casi siempre (salvo en el caso de la ROM) se pierde al quitar la corriente se llama? [hay 3 correctas]
+ </o></r></c><c><t>3</t><p>Asocia: Nos basamos en la practica del día a día de la informática actualmente
+ </p><c>01413121115060</c><d><o> 
+almacenamiento primario
+ </o><o> 
+almacenamiento secundario
+ </o></d><r><o> 
+CD-ROM
+ </o><o> 
+DVD
+ </o><o> 
+Pendrive (Unidad Flash USB)
+ </o><o> 
+SSD (Unidad de Estado Sólido)
+ </o><o> 
+HDD (Disco Duro)
+ </o><o> 
+RAM
+ </o><o> 
+ROM
+ </o></r><h>SSD (Unidad de Estado Sólido): Aunque los SSD se utilizan comúnmente como almacenamiento secundario, en ciertos contextos y configuraciones (por ejemplo, como parte de la memoria virtual o en tecnologías como Intel's Optane), pueden funcionar de manera similar al almacenamiento principal debido a su alta velocidad y capacidad de acceso aleatorio. Sin embargo, su uso principal sigue siendo como almacenamiento secundario.
+
+Es muy típico en muchos sistemas pequeños (como tarjetas inteligentes) leer las instrucciones de una ROM (por ejemplo el dni electrónico) y después tener aparte un procesador, en estos casos no se cumple aquello de que en las memorias principales al quitar la corriente se van las instrucciones y los datos (es una particularidad del sistema de memorias)
+
+La inclusión de la ROM en la categoría de almacenamiento primario es debido a su papel en el almacenamiento de instrucciones de arranque y otros programas esenciales para el funcionamiento inicial del hardware del computador. Aunque no es utilizada para almacenamiento de datos generado por el usuario o aplicaciones como tal, es fundamental para el proceso de arranque y operación básica de los dispositivos electrónicos y computadores</h></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="302" c="0.7117">1</b><c>0011</c><d><o> 
+almacenar las instrucciones que se están ejecutando ahora mismo, alimentar con datos e instrucciones al procesador
+ </o><o> 
+almacenar películas
+
+almacenar programas que en algún momento se convertirán en procesos en memoria RAM
+ </o></d><r><o> 
+el caso más comentado sobre la memoria principal es que es volátil, al quitar la corriente se van las instrucciones y datos, pero realmente la memoria principal su función y característica principal es otra, cuál?
+ </o><o> 
+dime capacidades que tiene la memoria secundaria?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Intel Optane
+ </o><o> 
+Intel Octane
+ </o></d><r><o> 
+ Es una tecnología de almacenamiento y memoria desarrollada por Intel, basada en una nueva clase de medios de almacenamiento llamados memoria 3D XPoint (pronunciada "cross-point")
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Memoria 3D XPoint (pronunciada 3D "cross-point")
+ </o><o> 
+Memoria 2D XPoint (pronunciada 3D "cross-point")
+ </o><o> 
+Memoria 2D TPoint (pronunciada 3D "T-point")
+ </o></d><r><o> 
+ Es una tecnología de almacenamiento y memoria desarrollada por Intel, basada en una nueva clase de medios de almacenamiento llamados...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="164" h="141" c="0.5567">3</b><c>001121</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU, verdadero o falso?
+ </o><o> 
+La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU, verdadero o falso?
+ </o><o> 
+La memoria 3D XPoint de Intel Optane ofrece una combinación única de velocidad, densidad de bits y no volatilidad que no se encuentra ni en las memorias NAND (utilizadas en los SSD tradicionales) ni en la DRAM (utilizada para la RAM). Intel Optane no está diseñada para llenar el espacio entre estos dos tipos de memoria (secundaria y primaria), ofreciendo tanto una mejora en el rendimiento del almacenamiento como una potencial expansión de la memoria rápida accesible por la CPU, verdadero o falso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="273" c="0.6538">2</b><c>00</c><d><o> 
+no volátil
+ </o><o> 
+volátil
+ </o></d><r><o> 
+Intel optane es...
+ </o></r><h>es un tipo de SSD muy rápido, casi alcanzando la velocidad de una RAM</h></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+Hard Disk Drive
+ </o><o> 
+Solid State Drive
+ </o><o> 
+Unidad de Disco Duro
+ </o><o> 
+Unidad de Estado Sólido
+ </o></d><r><o> 
+significado de HDD en inglés
+ </o><o> 
+significado de SSD en inglés
+ </o><o> 
+significado de HDD en castellano
+ </o><o> 
+significado de SSD en castellano
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Read Only Memory
+ </o><o> 
+Memoria de solo lectura
+ </o><o> 
+Read Orthogonal Memory
+ </o><o> 
+Memoria de solo escritura
+ </o></d><r><o> 
+significado de ROM en inglés
+ </o><o> 
+significado de ROM en castellano
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001121</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de "solo lectura" es que volver a escribirla no es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM
+ </o><o> 
+RAM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las RAM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de "solo lectura" es que volver a escribirla no es tan fácil como en una ROM que te lleva un muy pequeño instante; o sea la RAM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM
+ </o><o> 
+ROM significa Memoria de solo lectura pero realmente las memorias que no se pueden volver a escribir no son muchas, lo más habitual es que las ROM se puedan volver a escribir por métodos más o menos complicados, lo que quiere decir lo de "solo lectura" es que volver a escribirla es tan fácil como en una RAM que te lleva un muy pequeño instante; o sea la ROM no es que no se pueda volver a escribir, es que volver a escribirla no es trivial, no es igual de trivial que en una RAM
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="389" h="329" c="0.5613">6</b><c>0011</c><d><o> 
+Serial ATA
+ </o><o> 
+Serial Attached SCSI
+ </o><o> 
+Structured ATA
+ </o><o> 
+Serial Anchor SCSI
+ </o></d><r><o> 
+SATA
+ </o><o> 
+SAS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="264" h="375" c="0.9386">7</b><c>0001</c><d><o> 
+IDE
+ </o><o> 
+PATA
+ </o><o> 
+SCSI
+ </o><o> 
+SATA
+ </o><o> 
+SAS
+ </o></d><r><o> 
+qué interfaz o conector es este? [hay 2 correctas]
+ </o></r><h>IDE y PATA se refieren al mismo estándar, aunque no significan lo mismo son sinónimos en tanto en cuanto referencian el mismo estándar</h></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="265" h="376" c="0.9386">7</b><c>00011213</c><d><o> 
+Integrated Drive Electronics
+ </o><o> 
+Integrated Device Electronics
+ </o><o> 
+Parallel ATA
+ </o><o> 
+Parallel Advanced Technologies Attachment
+ </o><o> 
+Printing ATA
+ </o><o> 
+Integrated Development Environment
+ </o><o> 
+Integrated Disk Electronics
+ </o><o> 
+Integrated DRAM Electronics
+ </o><o> 
+Parallel Advanced Types Attachment
+ </o><o> 
+Parallel Advanced Technologies Anchoring
+ </o></d><r><o> 
+IDE [hay 2 correctas]
+ </o><o> 
+PATA [hay 2 correctas]
+ </o></r><h>IDE y PATA se refieren al mismo estándar, aunque no significan lo mismo son sinónimos en tanto en cuanto referencian el mismo estándar</h><a/></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="305" c="0.749">8</b><c>00</c><d><o> 
+SCSI
+ </o><o> 
+Parallel ATA
+ </o><o> 
+Parallel Advanced Technology Attachment
+ </o><o> 
+Integrated Development Environment
+ </o><o> 
+Parallel Advanced Technology Anchoring
+ </o><o> 
+SATA
+ </o><o> 
+SAS
+ </o><o> 
+IDE
+</o></d><r><o> 
+qué interfaz o conector es este?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="305" c="0.749">8</b><c>00</c><d><o> 
+Small Computer System Interface
+ </o><o> 
+Structured Computer System Interface
+ </o><o> 
+Small Computer Standard Interface
+ </o></d><r><o> 
+qué significa SCSI
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="375" c="0.8941">11</b><c>00</c><d><o> 
+SATA
+ </o><o> 
+SAS
+ </o><o> 
+IDE o PATA
+ </o></d><r><o> 
+qué interfaz o conector es este?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="375" c="0.8941">11</b><c>0001</c><d><o> 
+Serial ATA
+ </o><o> 
+Serial Advanced Technologies Attachment
+ </o><o> 
+Standard ATA
+ </o><o> 
+Serial Advanced Transformers Attachment
+ </o><o> 
+Serial Automated Transformers Attachment
+ </o></d><r><o> 
+qué significa SATA? [hay 2 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="385" h="400" c="0.6953">13</b><c>000306</c><d><o> 
+SAS
+ </o><o> 
+Serial Advanced Technologies Attachment
+ </o><o> 
+Standard ATA
+ </o><o> 
+Serial Attached SCSI
+ </o><o> 
+Serial Automated Transformers Attachment
+ </o><o> 
+Serial ATA
+ </o><o> 
+Serial Attached Small Computer System Interface
+ </o></d><r><o> 
+qué interfaz o conector es este? (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="419" h="400" c="0.6274">12</b><c>00</c><d><o> 
+el sata tiene dos formas en L y un espacio entre alimentación y datos, el SAS es plano y no tiene un hueco entre alimentación y datos (tiene otro subconector)
+ </o><o> 
+el sas tiene dos formas en D y un espacio entre alimentación y datos, el SAS es plano y tiene un hueco entre alimentación y datos (tiene otro subconector)
+ </o></d><r><o> 
+para diferenciar un sata de un sas...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="320" c="0.7528">14</b><c>00</c><d><o> 
+una interfaz SATA con los datos y la alimentación unidos
+ </o><o> 
+una interfaz SAS con los datos y la alimentación unidos
+ </o></d><r><o> 
+qué interfaz es esa?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="338" h="199" c="0.3795">15</b><c>00</c><d><o> 
+offset central
+ </o><o> 
+renderización central
+ </o></d><r><o> 
+esa parte central de ese conector SAS se llama...
+ </o></r><h>
+La parte central desfasada de un conector SAS normal, también conocida como "offset central", tiene dos funciones principales:
+
+1. Alineación: El offset central ayuda a alinear correctamente el conector SAS con el puerto SAS. Esto es importante para garantizar una conexión eléctrica segura y confiable
+
+2. Polarización: El offset central también ayuda a prevenir la conexión incorrecta del conector SAS. Esto es importante para evitar daños al dispositivo o al puerto SAS.
+
+El offset central se logra mediante una pequeña protuberancia en el centro del conector SAS. Esta protuberancia encaja en una ranura correspondiente en el puerto SAS
+
+No lleva electricidad ni de alimentación ni de datos</h></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="343" h="202" c="0.3795">15</b><c>00</c><d><o> 
+no lleva electricidad ni de datos ni de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)
+ </o><o> 
+lleva electricidad de datos y de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)
+ </o><o> 
+lleva electricidad de datos pero no de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)
+ </o><o> 
+no lleva electricidad de datos pero si de alimentación, sirve para estabilizar el conector y polarizarlo (que no se pueda enchufar al revés)
+ </o><o> 
+no lleva electricidad ni de datos ni de alimentación, no sirve para estabilizar el conector pero si para polarizarlo (que no se pueda enchufar al revés)
+ </o><o> 
+no lleva electricidad ni de datos ni de alimentación, sirve para estabilizar el conector pero no para polarizarlo (que no se pueda enchufar al revés)
+ </o></d><r><o> 
+ese offset central
+ </o></r><h>La parte central desfasada de un conector SAS normal, también conocida como "offset central", tiene dos funciones principales:
+
+1. Alineación: El offset central ayuda a alinear correctamente el conector SAS con el puerto SAS. Esto es importante para garantizar una conexión eléctrica segura y confiable
+
+2. Polarización: El offset central también ayuda a prevenir la conexión incorrecta del conector SAS. Esto es importante para evitar daños al dispositivo o al puerto SAS.
+
+El offset central se logra mediante una pequeña protuberancia en el centro del conector SAS. Esta protuberancia encaja en una ranura correspondiente en el puerto SAS
+
+No lleva electricidad ni de alimentación ni de datos</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+SAS
+ </o><o> 
+SATA
+ </o></d><r><o> 
+entorno profesional, empresarial y organizativo
+ </o><o> 
+entorno doméstico y particular (personas particulares)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>002010314151</c><d><o> 
+SAS
+ </o><o> 
+SATA
+ </o></d><r><o> 
+Rendimiento: Estos discos suelen tener velocidades de rotación más rápidas (10,000-15,000 RPM), lo que resulta en un tiempo de acceso más corto y una mayor tasa de transferencia de datos. Además, ESTOS DISCOS SON FULL-DUPLEX, lo que significa que pueden leer y escribir datos simultáneamente
+ </o><o> 
+Fiabilidad: Estos discos están diseñados para un uso continuo en entornos empresariales y de servidores. Tienen un mayor MTBF (Mean Time Between Failures), lo que significa que son menos propensos a fallar en comparación con el otro tipo de discos
+ </o><o> 
+Precio: Debido a su alto rendimiento y alta fiabilidad, estos discos son generalmente más caros que el otro tipo de discos
+ </o><o> 
+Rendimiento: Estos discos suelen tener velocidades de rotación más lentas (5,400-7,200 RPM), lo que resulta en un tiempo de acceso más largo y una menor tasa de transferencia de datos en comparación con los discos del otro tipo. Estos discos son half-duplex, lo que significa que sólo pueden realizar una operación (leer o escribir) a la vez
+ </o><o> 
+Fiabilidad: Estos discos están diseñados para el uso en ordenadores de sobremesa y portátiles. Aunque son bastante fiables para estos propósitos, no están diseñados para el uso continuo en entornos empresariales o de servidores
+ </o><o> 
+Precio: Debido a su menor rendimiento y fiabilidad en comparación con el otro tipo  de discos, estos discos suelen ser más baratos
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112031</c><d><o> 
+SAS
+ </o><o> 
+SATA
+ </o></d><r><o> 
+Manejo y tratamiento de errores de tipo avanzado y profesional, especialmente recomendado para entornos críticos empresariales. Entornos donde la tolerancia a fallos y la integridad de los datos son prioritarias
+ </o><o> 
+Aunque fiable para el mercado de consumo y aplicaciones de almacenamiento menos críticas, esta tecnología no ofrece el mismo nivel de manejo de errores y opciones de recuperación que la otra tecnología, haciéndolo menos adecuado para aplicaciones empresariales críticas
+ </o><o> 
+Conectividad y Escalabilidad: Soporta topologías (¿cómo están conectados los discos en general y entre ellos?) más complejas y una mayor cantidad de dispositivos conectados directamente a través de expansores de este tipo de tecnología, lo que permite una mayor escalabilidad y flexibilidad en entornos empresariales y de servidores. Esta tecnología admite tanto unidades propias como de la otra tecnología, ofreciendo versatilidad en la elección de unidades de almacenamiento
+ </o><o> 
+Conectividad y Escalabilidad: Limitado en términos de conectividad directa en comparación con la otra tecnología, generalmente soportando un menor número de dispositivos conectados a un solo controlador. Esto puede ser una limitación en sistemas que requieren una gran cantidad de unidades de almacenamiento
+ </o></r><h>expansores SAS
+
+SAS admite tanto unidades SAS como SATA, ofreciendo versatilidad en la elección de unidades de almacenamiento</h></c><c><t>3</t><p>Asocia:
+ </p><c>002211334455</c><d><o> 
+Velocidad por carril: 2.5 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 5 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 8 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 16 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 32 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 64 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 1 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 2 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 1.5 GT/s (GigaTransfers por segundo)
+ </o><o> 
+Velocidad por carril: 10 GT/s (GigaTransfers por segundo)
+ </o></d><r><o> 
+M.2 generacion 1 de PCIe
+ </o><o> 
+M.2 generacion 2 de PCIe
+ </o><o> 
+M.2 generacion 3 de PCIe
+ </o><o> 
+M.2 generacion 4 de PCIe
+ </o><o> 
+M.2 generacion 5 de PCIe
+ </o><o> 
+M.2 generacion 6 de PCIe
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>002211334455</c><d><o> 
+Aproximadamente 250 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 500 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 1 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 2 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 4 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 8 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 16 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 550 MB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 750 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o><o> 
+Aproximadamente 64 GB/s en cada dirección full-duplex (para tener el ancho de banda total multiplicamos por dos)
+ </o></d><r><o> 
+M.2 generación 1 de PCIe.
+Velocidad por carril: 2.5 GT/s (GigaTransfers por segundo)
+ </o><o> 
+M.2 generación 2 de PCIe.
+Velocidad por carril: 5 GT/s (GigaTransfers por segundo)
+ </o><o> 
+M.2 generación 3 de PCIe.
+Velocidad por carril: 8 GT/s (GigaTransfers por segundo)
+ </o><o> 
+M.2 generación 4 de PCIe.
+Velocidad por carril: 16 GT/s (GigaTransfers por segundo)
+ </o><o> 
+M.2 generación 5 de PCIe.
+Velocidad por carril: 32 GT/s (GigaTransfers por segundo)
+ </o><o> 
+M.2 generación 6 de PCIe.
+Velocidad por carril: 64 GT/s (GigaTransfers por segundo)
+ 
+ </o></r><h>GigaTransfers por segundo = Gigatransferencias por segundo = miles de millones de transferencias por segundo</h></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 4 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)
+ </o></r><h>En un gen 4 cada dirección tiene 2 GB/s en cada dirección, multiplicando por dos direcciones tenemos 4 GB/s, multiplicando por 4 carriles (x4) "paralelos" tenemos 16 GB/s
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+8 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+8 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 3 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)
+ </o></r><h>En un gen 3 cada dirección tiene 1 GB/s en cada dirección, multiplicando por dos direcciones tenemos 2 GB/s, multiplicando por 4 carriles (x4) "paralelos" tenemos 8 GB/s
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 6 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)
+ </o></r><h>En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por dos direcciones tenemos 16 GB/s, multiplicando por 4 carriles (x4) "paralelos" tenemos 64 GB/s
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 5 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda total full duplex (sumando las dos direcciones de comunicación)
+ </o></r><h>En un gen 5 cada dirección tiene 4 GB/s en cada dirección, multiplicando por dos direcciones tenemos 8 GB/s, multiplicando por 4 carriles (x4) "paralelos" tenemos 32 GB/s
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="339" c="0.8312">16</b><c>00</c><d><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2
+ </o><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos la alimentación hay que proporcionarla aparte)
+ </o><o> 
+un conector M.2 con soporte usb externo, para conectar externamente un ssd al computador
+ </o><o> 
+una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador
+ </o></d><r><o> 
+Qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="224" h="375" c="1.1072">17</b><c>01</c><d><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2
+ </o><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos la alimentación hay que proporcionarla aparte)
+ </o><o> 
+un conector M.2 con soporte usb externo, para conectar externamente un ssd al computador
+ </o><o> 
+una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador
+ </o></d><r><o> 
+Qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="243" h="375" c="1.0211">18</b><c>02</c><d><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2
+ </o><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos la alimentación hay que proporcionarla aparte)
+ </o><o> 
+un conector M.2 con soporte usb externo, para conectar externamente un ssd al computador
+ </o><o> 
+una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador
+ </o></d><r><o> 
+Qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="263" h="375" c="0.9436">19</b><c>03</c><d><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2
+ </o><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos la alimentación hay que proporcionarla aparte)
+ </o><o> 
+un conector M.2 con soporte usb externo, para conectar externamente un ssd al computador
+ </o><o> 
+una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador (en la foto podrían verse las antenas o no)
+ </o></d><r><o> 
+Qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="266" h="400" c="0.9883">20</b><c>03</c><d><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe y nos proporciona 4 conectores M.2
+ </o><o> 
+una tarjeta de expansión para expandir las capacidades de la placa base, es de tipo PCIe M2 y nos proporciona 5 conectores SATA adicionales (solo datos la alimentación hay que proporcionarla aparte)
+ </o><o> 
+un conector M.2 con soporte usb externo, para conectar externamente un ssd al computador
+ </o><o> 
+una tarjeta M.2 clave A que es una tarjeta wireless interna (posiblemente al menos wifi) con las antenas conectadas por cable fuera del ordenador (en la foto podrían verse las antenas o no)
+ </o></d><r><o> 
+Qué es eso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>011020</c><d><o> 
+x2
+ </o><o> 
+x4
+ </o><o> 
+x8
+ </o><o> 
+x16
+ </o></d><r><o> 
+carriles PCIe máximos de un M.2 clase M 
+ </o><o> 
+carriles PCIe máximos de un M.2 clase B
+ </o><o> 
+carriles PCIe máximos de un M.2 clase A
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>221100</c><d><o> 
+M.2 clase M
+ </o><o> 
+M.2 clase B
+ </o><o> 
+M.2 clase A
+ </o></d><r><o> 
+Soporta hasta 4 carriles de PCIe (4xPCIe),   se usa para SSDs de alta velocidad (este es el principal)
+ </o><o> 
+Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (usb)
+ </o><o>
+Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (usb), también compatibilidad con wireless: datos móviles telefónicos con tarjeta SIM, wifi y bluetooth
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>221100</c><d><o> 
+Soporta hasta 4 carriles de PCIe (4xPCIe),   se usa para SSDs de alta velocidad (este es el principal)
+ </o><o> 
+Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (usb)
+ </o><o> 
+Soporta hasta 2 carriles de PCIe (2xPCIe), compatibilidad para SATA y otras interfaces (usb), también compatibilidad con wireless: datos móviles telefónicos con tarjeta SIM, wifi y bluetooth
+ </o><o> 
+Soporta hasta 8 carriles de PCIe (4xPCIe),   se usa para SSDs de alta velocidad (este es el principal)
+ </o></d><r><o> 
+M.2 clase M
+ </o><o> 
+M.2 clase B
+ </o><o> 
+M.2 clase A
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>05</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+124 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+8 GB/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generación 4 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en una sola dirección
+ </o></r><h>En un gen 4 cada dirección tiene 2 GB/s en cada dirección multiplicando por 4 carriles (x4) "paralelos" tenemos 8 GB/s</h></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+8 GB/s
+ </o><o> 
+4 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+8 Gb/s
+ </o><o> 
+4 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generación 3 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en una sola dirección
+ </o></r><h>En un gen 3 cada dirección tiene 1 GB/s en cada dirección multiplicando por 4 carriles (x4) "paralelos" tenemos 4 GB/s</h></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generación 6 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en una sola dirección
+ </o></r><h>En un gen 6 cada dirección tiene 8 GB/s en cada dirección multiplicando por 4 carriles (x4) "paralelos" tenemos 32 GB/s</h></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+64 GB/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 5 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en una sola dirección
+ </o></r><h>En un gen 5 cada dirección tiene 4 GB/s en cada dirección multiplicando por 4 carriles (x4) "paralelos" tenemos 16 GB/s</h></c><c><t>3</t><p>Asocia:
+ </p><c>07</c><d><o> 
+512 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+8 Gb/s
+ </o><o> 
+16 Gb/s
+ </o><o> 
+1024 Gb/s
+ </o><o> 
+256 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 6 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en una sola dirección
+ </o></r><h>En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por 4 carriles (x4) "paralelos" tenemos 32 GB/s, multiplicando por 8 tenemos 256 Gb/s (gigabits por segundo)
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+512 Gb/s
+ </o><o> 
+32 GB/s
+ </o><o> 
+16 GB/s
+ </o><o> 
+64 Gb/s
+ </o><o> 
+32 Gb/s
+ </o><o> 
+16 Gb/s
+ </o><o> 
+1024 Gb/s
+ </o><o> 
+256 Gb/s
+ </o></d><r><o> 
+Supongamos que usamos M.2 con PCIe generacion 6 de tipo por ejemplo x4 (4 carriles), cuál es el ancho de banda en las dos direcciones
+ </o></r><h>En un gen 6 cada dirección tiene 8 GB/s en cada dirección, multiplicando por 4 carriles (x4) "paralelos" tenemos 32 GB/s, multiplicando por 8 tenemos 256 Gb/s (gigabits por segundo) por 2 direcciones = 512 Gb/s
+
+si hay dos direcciones fullduplex es un protocolo bidireccional </h></c></c></test>

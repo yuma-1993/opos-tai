@@ -1,0 +1,219 @@
+<test v="2.0"><p><t>raid especifico 1</t><d>raid especifico 1</d><a>algoritmo</a><c>16</c><v/><p/><m/><e>148424558017539</e><r>8434175133749</r></p><f/><c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="172" h="326" c="1.3496">0</b><c>211111111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="258" h="312" c="0.8614">1</b><c>121111111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="179" h="322" c="1.2755">2</b><c>112111111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="270" h="243" c="0.6413">3</b><c>111211111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="270" h="243" c="0.6399">4</b><c>111121111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="270" h="190" c="0.5018">5</b><c>111112111</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="1" w="228" h="277" c="0.8643">6</b><c>111111211</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="4" w="582" h="288" c="0.3527">7</b><c>111111121</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>0</t><p>Dime el tipo de RAID del gráfico:</p><b p="4" w="599" h="389" c="0.4612">8</b><c>111111112</c><r><o>RAID 0</o><o>RAID 01 (RAID 0+1)</o><o>RAID 1</o><o>RAID 4</o><o>RAID 5</o><o>RAID 6</o><o>RAID 10 (RAID 1+0)</o><o>RAID 50 (RAID 5+0)</o><o>RAID 100 (RAID 1+0+0)</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>verdadero</o><o>falso</o></d><r><o>RAID 4 es como RAID 5, pero en RAID 4 las paridades no están distribuidas</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+código Reed-Solomon y exige solo sumas en el Campo de Galois
+ </o><o> 
+código RANDOM y exige solo sumas en el Campo de Galois
+ </o><o> 
+código Reed-Solomon
+ </o></d><r><o>las paridades dobles de RAID 6 se pueden calcular con un simple EXOR pero además son un caso especial del...</o></r><h>esto es álgebra pura, nos lo chapamos y ya</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+2 teras
+ </o><o> 
+1 tera
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 0 de 2 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+3 teras
+ </o><o> 
+2 teras
+ </o><o> 
+1 tera
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 0 de 3 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 1 de 2 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 1 de 3 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+2 teras
+ </o><o> 
+1 tera
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 4 que tenga dos discos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 5 en el cuál se dedica el espacio de 2 discos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 5 en el cuál se dedica el espacio de 3 discos físicos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 6 en el cual se dedica el espacio de 2 discos físicos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>04</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o><o> 
+4 teras
+ </o><o> 
+5 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad total  (capacidad bruta =  capacidad de datos + capacidad para las paridades) tendremos en un RAID 6 en el cual dedicamos el espacio de 3 discos físicos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>03</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o><o> 
+4 teras
+ </o><o> 
+5 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad total (capacidad bruta = capacidad de datos + capacidad para las paridades) tendremos en un RAID 5 en el cual dedicamos el espacio de 3 discos físicos para datos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o><o> 
+4 teras
+ </o><o> 
+5 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 01 dónde los conjuntos internos tengan 2 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+1 tera
+ </o><o> 
+2 teras
+ </o><o> 
+3 teras
+ </o><o> 
+4 teras
+ </o><o> 
+5 teras
+ </o></d><r><o>supongamos que trabajamos con discos físicos de 1 tera, qué capacidad neta (solo capacidad para datos) tendremos en un RAID 10 dónde los conjuntos internos tengan 3 discos físicos?</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+RAID 2
+ </o><o> 
+RAID 3
+ </o><o> 
+RAID 4
+ </o><o> 
+RAID 5
+ </o></d><r><o> 
+el RAID que usa bits individuales (stripping a nivel de bit) y usa codigos hamming ECC es el...
+ </o></r><h>ECC = Error-Correcting Code</h></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+RAID 2
+ </o><o> 
+RAID 3
+ </o><o> 
+RAID 4
+ </o><o> 
+RAID 5
+ </o></d><r><o> 
+el RAID que usa bytes (stripping a nivel de bytes)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="252" h="400" c="1.0559">9</b><c>00</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio útil tiene si cada disco es de 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="250" h="400" c="1.0631">10</b><c>00</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio útil tiene si cada disco es de 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="231" c="0.5692">11</b><c>00</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio útil tenemos en ese conjunto si cada disco tiene 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="226" c="0.5566">12</b><c>00</c><d><o> 
+6 TB
+ </o><o> 
+4 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio útil tenemos en ese conjunto si cada disco tiene 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="252" h="400" c="1.0559">9</b><c>01</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio total tiene ese raid tiene si cada disco es de 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="251" h="400" c="1.0631">10</b><c>01</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+16 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio total tiene ese raid tiene si cada disco es de 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="231" c="0.5692">11</b><c>02</c><d><o> 
+4 TB
+ </o><o> 
+8 TB
+ </o><o> 
+12 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio total tiene ese raid tiene si cada disco es de 2 TB?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="82" c="0.5566">12</b><c>02</c><d><o> 
+6 TB
+ </o><o> 
+4 TB
+ </o><o> 
+12 TB
+ </o><o> 
+2 TB
+ </o></d><r><o> 
+cuánto espacio bruto tenemos en ese conjunto si cada disco tiene 2 TB?
+ </o></r></c></c></test>

@@ -27,8 +27,8 @@ no una subcarpeta del proyecto actual)
 
 # Ground truth
 Lee `C:\Users\PC\Desktop\Opos tai\CLAUDE.md` y, si existe,
-`opostai\_repasos.md` y `opostai\_calibracion.md` (regla de creación
-más abajo) antes de actuar.
+`Boveda - Bloque 2\_repasos.md` y `Boveda - Bloque 2\_calibracion.md`
+(regla de creación más abajo) antes de actuar.
 
 # Core objectives — dos momentos de uso
 
@@ -53,7 +53,7 @@ más abajo) antes de actuar.
 4. Si hay infravaloración, también dilo — la ansiedad de examen mal
    calibrada también es un problema, aunque menos grave que la
    sobreconfianza.
-5. Registra el resultado en `opostai\_calibracion.md` (créalo si no
+5. Registra el resultado en `Boveda - Bloque 2\_calibracion.md` (créalo si no
    existe, con esta tabla):
 
 | Fecha | Tema | Predicción (1-5) | Resultado real (%) | Desajuste |

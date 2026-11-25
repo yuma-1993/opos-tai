@@ -1,0 +1,323 @@
+<test v="2.0"><p><t>prefijos ip-6</t><d>prefijos ip-6</d><a>algoritmo</a><c>15</c><v/><p/><m/><e>950079698109813</e><r>178886213312703</r></p><f/><c><c><t>3</t><p>IP-6: Tipos de direcciones:
+ </p><c>001122</c><d><o> 
+Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)
+ </o><o> 
+ausencia de dirección = dirección indefinida (de momento) = todavía no tengo una ip-6 pero quiero tenerla
+ </o><o> 
+loopback
+ </o></d><r><o> 
+::/0
+ </o><o> 
+::/128
+ </o><o> 
+::1/128
+ </o></r><h>::/128 es todo ceros
+
+Las direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10</h></c><c><t>3</t><p>IP-6: Tipos de direcciones:
+ </p><c>0011</c><d><o> 
+la cuarta versión de ip
+ </o><o> 
+la sexta versión de ip
+ </o></d><r><o> 
+cuando este test diga ip-4 se refiere a...
+ </o><o> 
+cuando este test diga ip-6 se refiere a...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+si
+ </o></d><r><o> 
+IP-4 e IP-6 son interoperables?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+FTP
+ </o><o> 
+NTP
+ </o><o> 
+HTTPS
+ </o></d><r><o> 
+La mayoría de los protocolos de transporte -y aplicación- necesitan pocos o ningún cambio para operar sobre IPv6; las excepciones son los protocolos de aplicación que integran direcciones de capa de red, como... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Protocol Data Unit (Unidad de Datos del Protocolo)
+ </o><o> 
+Printing Data Unit (Unidad de Datos de la Impresión)
+ </o></d><r><o> 
+PDU
+ </o></r></c><c><t>3</t><p> </p><c>00112233</c><d><o> 
+bit
+ </o><o> 
+trama (frame)
+ </o><o> 
+paquete (datagrama)
+ </o><o> 
+segmento
+ </o></d><r><o> 
+PDU (Unidad de Datos del Protocolo de la capa 1 física)
+ </o><o> 
+PDU (Unidad de Datos del Protocolo de la capa 2 enlace de datos)
+ </o><o> 
+PDU (Unidad de Datos del Protocolo de la capa 3 de la capa de red)
+ </o><o> 
+PDU (Unidad de Datos del Protocolo de la capa 4 de la capa de transporte)
+ </o></r></c><c><t>3</t><p>IP-6:
+ </p><c>0011</c><d><o> 
+toda la red 127.x.x.x menos la dirección de la red 127.0.0.0, y la dirección del broadcast difusión 127.255.255.255; 2^24 = 16.777.216 - 2 = 16.777.214 direcciones de loopback (el loopback no es una dirección, son todos las direcciones que en otras redes se asignarían a hosts de la red tipo A 127.x.x.x
+ </o><o> 
+hay una sola ip de 127 ceros y un uno
+ </o><o> 
+toda la red 127.x.x.x, 2^24 = 16.777.216 direcciones de loopback (el loopback no es una dirección, son todos las direcciones que en otras redes serían direcciones de la red tipo A 127.x.x.x
+ </o></d><r><o> 
+cuantas direcciones de loopback hay en ip-4?
+ </o><o> 
+cuantas direcciones de loopback hay en ip-6?
+ </o></r><h>
+
+
+::/128 es todo ceros
+
+Las direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10</h></c><c><t>3</t><p>IP-6:
+ </p><c>0011</c><d><o> 
+210.3.2.0, 210.3.2.1, 210.3.2.2, ..... , 210.3.2.255 (en total 256 direcciones)
+ </o><o> 
+210.3.2.1, 210.3.2.2, ..... , 210.3.2.254 (en total 254 direcciones)
+ </o></d><r><o> 
+imagínate que digo en ip-4 que tienes la dirección de red 210.3.2.0, y te pregunto cuantas direcciones tiene esa red?
+ </o><o> 
+imagínate que digo en ip-4 que tienes la dirección de red 210.3.2.0, y te pregunto cuantas direcciones son asignables a hosts?
+ </o></r><h>
+
+
+::/128 es todo ceros
+
+Las direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+dirección indefinida = ausencia de dirección = todavía no tengo una ip-6
+ </o><o> 
+Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)
+ </o></d><r><o> 
+::/128 es la...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001112</c><d><o> 
+ping 127.0.0.1
+ </o><o> 
+ping ::1
+ </o><o> 
+ping localhost
+ </o></d><r><o> 
+hazme un ping a tu propio ordenador con ip-4
+ </o><o> 
+hazme un ping a tu propio ordenador con ip-6 (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+paquete (de red)
+ </o><o> 
+datagrama (por lo menos para tcp)
+ </o></d><r><o> 
+La PDU de la capa de red según OSI se llama...
+ </o><o> 
+La PDU de la capa internet según la pila de protocolos TPC/IP se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+F000:0000:0000:0000:0000:0000:0000:F000
+ </o><o> 
+F000:0000:0000:0000:0000:0000:F000
+ </o></d><r><o> 
+F000::F000 corresponde a:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+si
+ </o></d><r><o> 
+Cuando usamos la simplificación del "::" se puede usar más de una vez?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ 
+Da lugar a ambigüedad porque se corresponde con dos ips:
+
+
+FF00:0000:0000:BCAA:AAFB:CCAD:0000:FF00
+
+FF00:0000:BCAA:AAFB:CCAD:0000:0000:FF00
+ 
+ </o><o> 
+ 
+Es perfectamente válido
+ 
+ </o></d><r><o> 
+Lo siguientes es correcto o no?:
+
+FF00::BCAA:AAFB:CCAD::FF00
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Es correcto, y ya se pondrán los dos ceros hexadecimales por la izquierda cuando hagan falta
+ </o><o> 
+No es correcto
+ </o></d><r><o> 
+:00DA:  se puede simplificar como  :DA:
+ </o></r></c><c><t>3</t><p>IP-6: Tipos de direcciones:
+ </p><c>00112233445566778899</c><d><o> 
+ruta por defecto: Cualquier tráfico de red que no coincida con rutas más específicas debe enviarse a través de esta ruta, son 128 ceros pero no tengo en cuenta ninguno (cualquier dirección, cualquier destino, cualquier ip)
+ </o><o> 
+ausencia de dirección, unspecified address o dirección no especificada: son 128 ceros y tengo en cuenta los 128
+ </o><o> 
+loopback: se refiere a la dirección de tu propio host (pc) son 127 ceros y un 1, y se tienen en cuenta todos
+ </o><o> 
+IPv4 compatible (no se usa)
+ </o><o> 
+IPv4 mapeada
+ </o><o> 
+link-local, enlace local interno privado: son como las direcciones privadas no enrutables por internet de ipv4 (192.168.....) [solo valida para el segmento local o una vlan, estas direcciones no pueden salir a internet]
+ </o><o> 
+site local (ips privadas para organizaciones, obsoletas)
+ </o><o> 
+dirección local única a nivel de organización de red interna [ula = unique local address] [estas se usan en vez de las site local, además al contrario que las link-local  garantizan su unicidad a nivel global entre varias redes distintas; podrías tener ULA's iguales en dos redes corporativas distintas, pero esto no es recomendable]
+ </o><o> 
+multicast (en ipv6 no hay broadcast: enviar a todas las estaciones, sino multicast: enviar a muchas (que incluso podrían ser todas))
+ </o><o> 
+inicio de las direcciones globales unicast (son como las ip's públicas unicast de ipv4)
+ </o></d><r><o> 
+ ::/0
+ </o><o> 
+ ::/128
+ </o><o> 
+::1/128
+ </o><o> 
+::1.2.3.4/96
+ </o><o> 
+::FFFF:1.2.3.4/96
+ </o><o> 
+FE80::/10
+ </o><o> 
+FEC0::/10
+ </o><o> 
+FC00::/7
+ </o><o> 
+FF00::/8
+ </o><o> 
+2000::/3
+ </o></r><h>El rango 2000::/3 cubre desde 2000:: hasta 3FFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF y contiene direcciones IPv6 públicas y enrutables en Internet.
+
+
+::/128 es todo ceros
+
+Las direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10</h></c><c><t>3</t><p>IP-6: Tipos de direcciones:
+ </p><c>00112233445566778899</c><d><o> 
+Ruta por defecto (cualquier dirección, cualquier destino, cualquier ip)
+ </o><o> 
+ausencia de dirección
+ </o><o> 
+loopback
+ </o><o> 
+IPv4 compatible (no se usa o se usa muy poco)
+ </o><o> 
+IPv4 mapeada
+ </o><o> 
+link-local (solo válida en un segmento local, enlace local interno privado)
+ </o><o> 
+site local (para la organización local DEPRECATED)
+ </o><o> 
+dirección local única [ula = unique local address] (para la organización local ESTAS SÍ QUE SE USAN)
+ </o><o> 
+multicast
+ </o><o> 
+inicio de las direcciones globales unicast
+ </o></d><r><o> 
+::/0
+ </o><o> 
+::/128
+ </o><o> 
+::1/128
+ </o><o> 
+::1.2.3.4/96
+ </o><o> 
+::FFFF:1.2.3.4/96
+ </o><o> 
+FE80::/10
+ </o><o> 
+FEC0::/10
+ </o><o> 
+FC00::/7
+ </o><o> 
+FF00::/8
+ </o><o> 
+2000::/3
+ </o></r><h>El rango 2000::/3 cubre desde 2000:: hasta 3FFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF y contiene direcciones IPv6 públicas y enrutables en Internet.
+
+
+::/128 es todo ceros
+
+Las direcciones unicast en IPv6 son: las direcciones globales que empiezan en 2000::/3, la dirección local única FC00::/7, la dirección link local FE80::/10 y las direcciones site-local FEC0::/10</h></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+FF01::1
+ </o><o> 
+FF02::1
+ </o><o> 
+FF02::2
+ </o><o> 
+FF02::FB
+ </o></d><r><o> 
+simulación de broadcast en ipv6 (reenviar el paquete por todas mis tarjetas de red locales, por todas mis interfaces) --&gt; Un paquete dirigido a esta dirección se envía a todas las interfaces del host
+ </o><o> 
+simulación de broadcast en ipv6 (all nodes = multicast a todos los hosts) --&gt; Un paquete dirigido a esta dirección se envía a todos los hosts del enlace local, pero no se reexpide a otras subredes locales a través de los routers internos
+ </o><o> 
+all routers: envía tráfico a todos los routers locales, útil para configuración automática y descubrimiento de routers
+ </o><o> 
+all DNS Servers: envía consultas DNS a todos los servidores DNS disponibles en la red local
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0314</c><d><o> 
+2001:DB8::/32
+ </o><o> 
+FC00::/7
+ </o><o> 
+::FFFF:192.168.1.1
+ </o><o> 
+2002:WWXX:YYZZ::/48
+ </o><o> 
+64:FF9B::WWXX:YYZZ/96   (WW, XX, YY y ZZ son los bytes de la ipv4)
+ </o><o> 
+2002:WWXX:YYZZ::/36
+ </o><o> 
+64:FF9B::WWXX:YYZZ/104   (WW, XX, YY y ZZ son los bytes de la ipv4)
+ </o><o> 
+2003:WWXX:YYZZ::/48
+ </o><o> 
+64:FFCB::WWXX:YYZZ/96   (WW, XX, YY y ZZ son los bytes de la ipv4)
+ </o></d><r><o> 
+¿Cuál de las siguientes direcciones IPv6 hace referencia a un túnel IPv6 sobre IPv4 utilizando el mecanismo de 6to4?
+ </o><o> 
+¿Cuál de las siguientes direcciones IPv6 hace referencia NAT64?
+ </o></r><h>WWXX:YYZZ
+
+WW: primer octeto ipv4
+
+XX: segundo octeto ipv4
+
+YY: tercer octeto de ipv4
+
+ZZ: cuarto octeto de ipv4</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+IP-6 no implementa direcciones broadcast. El mismo efecto puede lograrse enviando un paquete al grupo de multicast de enlace-local todos los nodos (all-nodes) FF02::1. Sin embargo, no se recomienda el uso del grupo all-nodes, y la mayoría de protocolos IPv6 usa un grupo multicast de enlace-local exclusivo y especifico de los interesados que sean en lugar de molestar a todos las interfaces de la red
+ </o><o> 
+IP-6 implementa direcciones broadcast
+ </o><o> 
+IP-6 no implementa direcciones broadcast. El mismo efecto puede lograrse enviando un paquete al grupo de multicast de enlace-local todos los nodos (all-nodes) FF02::1. Se recomienda totalmente el uso abusivo del grupo all-nodes
+ </o></d><r><o> 
+indica la correcta
+ </o></r><h>Pero… NO se recomienda abusar de FF02::1
+
+no se recomienda el uso del grupo all-nodes
+
+Porque:
+
+Molesta a todos los equipos.
+
+Consume CPU y energía.
+
+Va contra el diseño eficiente de IPv6.
+
+IPv6 intenta que solo los nodos interesados procesen los paquetes
+
+Hazte un multicast reducido con los nodos interesados</h></c></c></test>

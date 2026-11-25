@@ -12,9 +12,11 @@ bloque: 2
 tema: 2
 titulo: Periféricos, almacenamiento y conectividad
 estado: por-repasar
+importancia: 3
+preguntas_examen: 3.47
 ---
 
-# Tema 2 · Bloque 2 — Periféricos, almacenamiento y conectividad
+# 🔥🔥🔥 Tema 2 · Bloque 2 — Periféricos, almacenamiento y conectividad
 
 > [!abstract] De qué va este tema
 > Cubre cómo la CPU se comunica con el resto del sistema: el mecanismo de interrupciones y las técnicas de entrada/salida (polling, interrupciones, DMA), las distintas tecnologías de almacenamiento secundario (óptico, HDD, SSD) y cómo se combinan en RAID, y finalmente los periféricos de visualización/impresión/escaneo y los buses de conectividad externa (USB, Thunderbolt, FireWire).
@@ -71,15 +73,15 @@ El ejemplo de pulsar una tecla es el caso de manual de este mecanismo. Se diseca
 
 ### 3. El flujo completo, ya con las piezas identificadas
 
-| Paso | Elemento | Acción |
-|---|---|---|
-| 1 | Controlador del teclado | Detecta la tecla, la pone en su registro de datos |
-| 2 | Controlador → PIC | Lanza la IRQ |
-| 3 | PIC | Traduce la IRQ a offset 09H (índice en tabla de RAM) |
-| 4 | PIC → CPU | Le dice a la CPU: "para, hay algo urgente" |
-| 5 | CPU | Guarda su estado actual, busca en RAM (usando el offset) la dirección de la ISR |
-| 6 | CPU | Ejecuta la ISR (el driver) |
-| 7 | CPU | Termina la ISR, recupera su estado anterior y sigue donde estaba |
+| Paso | Elemento                | Acción                                                                          |
+| ---- | ----------------------- | ------------------------------------------------------------------------------- |
+| 1    | Controlador del teclado | Detecta la tecla, la pone en su registro de datos                               |
+| 2    | Controlador → PIC       | Lanza la IRQ                                                                    |
+| 3    | PIC                     | Traduce la IRQ a offset 09H (índice en tabla de RAM)                            |
+| 4    | PIC → CPU               | Le dice a la CPU: "para, hay algo urgente"                                      |
+| 5    | CPU                     | Guarda su estado actual, busca en RAM (usando el offset) la dirección de la ISR |
+| 6    | CPU                     | Ejecuta la ISR (el driver)                                                      |
+| 7    | CPU                     | Termina la ISR, recupera su estado anterior y sigue donde estaba                |
 
 ### 4. El flujo, paso a paso (versión detallada con ejemplo)
 

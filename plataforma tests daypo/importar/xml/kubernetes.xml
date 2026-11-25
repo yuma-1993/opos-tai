@@ -1,0 +1,84 @@
+<test v="2.0"><p><t>kubernetes</t><d>kubernetes repaso</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>531713872696756</e><r>59508155143807</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl version --client
+ </o><o> 
+kubectl idversion --client
+ </o></d><r><o> 
+Ver la versión de Kubernetes
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl get nodes
+ </o><o> 
+kubectl push nodes
+ </o></d><r><o> 
+Obtener el estado general de los nodos
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl cluster-info
+ </o><o> 
+kubectl info-cluster
+ </o></d><r><o> 
+Ver información del clúster
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl get pods
+ </o><o> 
+kubectl list pods
+ </o></d><r><o> 
+Listar todos los Pods
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl describe pod &lt;nombre-del-pod&gt;
+ </o><o> 
+kubectl desc pod &lt;nombre-del-pod&gt;
+ </o></d><r><o> 
+Describir un Pod específico
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl delete pod &lt;nombre-del-pod&gt;
+ </o><o> 
+kubectl erase pod &lt;nombre-del-pod&gt;
+ </o></d><r><o> 
+Eliminar un Pod
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl logs &lt;nombre-del-pod&gt;
+ </o><o> 
+kubectl traceroute &lt;nombre-del-pod&gt;
+ </o><o> 
+kubectl traceability &lt;nombre-del-pod&gt;
+ </o></d><r><o> 
+Obtener logs de un Pod
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl exec -it &lt;nombre-del-pod&gt; -- /bin/bash
+ </o><o> 
+kubectl run -it &lt;nombre-del-pod&gt; -- /bin/bash
+ </o></d><r><o> 
+Acceder a un Pod en modo interactivo
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl get deployments
+ </o><o> 
+kubectl start deployments
+ </o></d><r><o> 
+Listar todos los deployments
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+kubectl apply -f &lt;archivo.yaml&gt;
+ </o><o> 
+kubectl translate -f &lt;archivo.yaml&gt;
+ </o></d><r><o> 
+Aplicar cambios desde un archivo de configuración
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Cultura/metodología centrada en entregar software rápidamente mediante CI/CD/CD.
+ </o><o> 
+Disciplina enfocada en la fiabilidad y escalabilidad, aplicando ingeniería a las operaciones con métricas como SLOs y SLIs
+ </o></d><r><o> 
+DevOps
+ </o><o> 
+SRE (Site Reliability Engineering)
+ </o><o> 
+SRE (Sandbox Reliability Engineering)
+ </o></r><h>CI/CD/CD = integración continua, entrega continua, despliegue continuo</h></c></c></test>

@@ -1,0 +1,174 @@
+<test v="2.0"><p><t>comandos net</t><d>comandos net</d><a>algoritmo</a><c>15</c><v/><p/><m/><e>536606577098098</e><r>48095794555180</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+En Windows para realizar tareas administrativas relacionadas con la gestión de la red existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio
+ </o><o> 
+En Unix para realizar tareas administrativas relacionadas con la gestión de la red existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio
+ </o><o> 
+En Windows para realizar tareas administrativas relacionadas con la gestión de la red, inteligencia artificial y macrodatos (big data) existen una serie de comandos que todos empiezan por la palabra net. Con estos comandos podemos gestionar usuarios, grupos, recursos compartidos, etc., dentro de una red de grupo de trabajo o de un dominio
+ </o></d><r><o> 
+qué son los comandos net?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233445566778899</c><d><o> 
+Net Accounts
+ </o><o> 
+Net Computer
+ </o><o> 
+Net Config
+ </o><o> 
+Net Config Server
+ </o><o> 
+Net Continue
+ </o><o> 
+Net File
+ </o><o> 
+Net Group
+ </o><o> 
+Net Help
+ </o><o> 
+Net Helpmsg 
+ </o><o> 
+Net Localgroup
+ </o></d><r><o> 
+Actualiza la base de datos y modifica las directivas de seguridad de contraseñas de los usuarios
+ </o><o> 
+Agrega o quita equipos en una base de datos de dominios.
+Nos va a permitir eliminar o añadir equipos al dominio
+ </o><o> 
+Muestra los servicios configurables que están en ejecución. También se pueden modificar
+ </o><o> 
+Muestra o cambia la configuración para el servicio servidor mientras este está en ejecución
+ </o><o> 
+Inicia de nuevo un servicio interrumpido
+ </o><o> 
+Muestra los nombres de todos los archivos compartidos abiertos en un servidor
+ </o><o> 
+Agrega o elimina grupos globales en un dominio
+ </o><o> 
+Muestra la ayuda de un comando net
+ </o><o> 
+Muestra la ayuda de un número de error, para un número de error te devuelve su mensaje descriptivo
+ </o><o> 
+Agrega o elimina grupos locales
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001112</c><d><o> 
+net start
+ </o><o> 
+ejecutando: services.msc
+ </o><o> 
+wmic service get name
+ </o><o> 
+ejecutando services.jhk
+ </o></d><r><o> 
+cómo podemos sacar por pantalla la lista de daemons (démones = servicios en background) en ejecución (es decir los que están arrancados y funcionando)
+ </o><o> 
+cómo podemos sacar por pantalla la lista de daemons (démones = servicios en background) total, los que se están ejecutando y los que no se están ejecutando (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+spooler (carrete)
+ </o><o> 
+cooler (refrigerador)
+ </o></d><r><o> 
+como se llama la cola de impresión?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+crasheo
+ </o><o> 
+picnic
+ </o></d><r><o> 
+cómo se llama cuando se detiene de forma anómala el ordenador o una aplicación?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233445566778899</c><d><o> 
+Net name
+ </o><o> 
+Net Pause
+ </o><o> 
+Net Print
+ </o><o> 
+wmic service get name
+ </o><o> 
+Net Send
+ </o><o> 
+Net Session
+ </o><o> 
+Net Share
+ </o><o> 
+Net Start (nombre_servicio)
+ </o><o> 
+Net Statistics
+ </o><o> 
+Net Stop
+ </o></d><r><o> 
+Agrega o elimina un nombre (a veces llamado alias) para mensajes, o muestra la lista de nombres para los que el equipo aceptará mensajes. Para poder usar este comando, el servicio de Mensajería debe estar en ejecución
+ </o><o> 
+Pausa un servicio que se encuentra en ejecución
+ </o><o> 
+Muestra la cola de impresión
+ </o><o> 
+Nos lista todos los servicios iniciados o no
+ </o><o> 
+enviar mensajes de un ordenador a otro de la red
+ </o><o> 
+Muestra una lista con las sesiones abiertas conectadas a un equipo local. También podemos cerrarlas
+ </o><o> 
+Comparte carpetas o impresoras (recurso compartido) para ser utilizadas en red
+ </o><o> 
+Inicializa un servicio
+ </o><o> 
+Muestra las estadísticas del servicio local o servidor
+ </o><o> 
+Detiene un servicio que se encuentra en ejecución
+ </o></r></c><c><t>3</t><p>Asocia: Son todos comandos de windows
+ </p><c>00112233445566</c><d><o> 
+Net Use
+ </o><o> 
+Net User
+ </o><o> 
+Net View
+ </o><o> 
+wmic csproduct get name
+ </o><o> 
+wmic product get name
+ </o><o> 
+Net Time
+ </o><o> 
+Net User osito
+ </o><o> 
+Net Help osito
+ </o></d><r><o> 
+Crea unidades de red conectando un recurso compartido en él (y también las desconecta)
+ </o><o> 
+Gestión de usuarios
+ </o><o> 
+Muestra un listado de los recursos compartidos de un equipo
+ </o><o> 
+nombre del modelo del pc
+ </o><o> 
+muestra todos los programas instalados
+ </o><o> 
+administra el tiempo de trabajos de impresión en red y el tiempo de la red
+ </o><o> 
+da información sobre el usuario osito
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+netsh firewall set opmode enable
+ </o><o> 
+netsh firewall set opmode disable
+ </o><o> 
+netsh advfirewall show currentprofile
+ </o><o> 
+netsh firewall set operatormode activate
+ </o><o> 
+netsh fw set opmode enable
+ </o><o> 
+netsh fw set opmode disable
+ </o><o> 
+netsh firewall set opmode on
+ </o><o> 
+netsh firewall set opmode off
+ </o></d><r><o> 
+como activo el firewall de windows con netsh
+ </o><o> 
+como desactivo el firewall de windows con netsh
+ </o><o> 
+como comprobamos si el firewall está activado o desactivado en windows con netsh
+ </o></r></c></c></test>

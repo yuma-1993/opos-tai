@@ -1,0 +1,170 @@
+<test v="2.0"><p><t>chicas del CCN-CERT</t><d>chicas del CCN-CERT</d><a>algoritmo</a><c>16</c><o/><v/><p/><m/><e>410812917251573</e><r>71032857141055</r></p><f/><c><c><t>2</t><p>Es una solución desarrollada por el CCN para la gobernanza de la ciberseguridad, que permite la implantación (GOBERNANZA INICIAL DE SEGURIDAD) y gestión de la seguridad en entidades y organismos (según el ENS = Esquema Nacional de Seguridad). Incorpora diversas funcionalidades para facilitar estos procesos sirviendo de asistente para los mismos, evaluando automáticamente la conformidad del sistema y orientando al usuario en las fases de certificación y gestión continua de la seguridad
+ </p><r><o>AMPARO</o></r><h>amparo es un starter, permite empezar; para seguimiento continuo está ines</h></c><c><t>2</t><p>Es un sistema de auditoría continua desarrollado por el CCN-CERT que tiene por objetivo incrementar la capacidad de vigilancia y conocer la superficie de exposición. Con esta herramienta se pretende reducir los tiempos en la gestión de la seguridad, mediante una gestión eficiente de la detección de vulnerabilidades y de la notificación de alertas, así como ofreciendo recomendaciones para un tratamiento oportuno de las mismas.
+ </p><r><o>ANA</o></r><h>ANA = Automatización y Normalización de Auditorías</h></c><c><t>2</t><p>Plataforma del CCN-CERT en la que podrás demostrar tu conocimiento y destreza ante diferentes desafíos de seguridad. Aquí encontrarás retos de distinta dificultad y de muy diversas temáticas: Criptografía y Esteganografía; Exploiting, Forense, Análisis de tráfico, Reversing, etc
+ </p><r><o>ATENEA</o></r></c><c><t>2</t><p>Simulador de Técnicas de Cibervigilancia. Simulación de entornos autocontenidos para practicar de forma segura el trabajo desempeñado por un analista o investigador. Es un simulador que permite a los usuarios tomar el rol del analista en un entorno simulado de investigación basado en situaciones reales, que posibilita desarrollar y poner en práctica las técnicas, tácticas y procedimientos necesarios para realizar labores de ciberinvestigación
+ </p><r><o>ELENA</o></r><h>autocontenido = sandbox</h></c><c><t>2</t><p>Solución desarrollada con el objetivo de identificar el compromiso de la red de una organización por parte de amenazas persistentes avanzadas (APT = Advanced Permanent Threat). En este sentido, constituye la primera capacidad española, basada en conocimiento y tecnología nacionales.
+ </p><r><o>CARMEN</o></r></c><c><t>2</t><p>Es una solución de endpoint integrada con la herramienta Carmen que permite tener una visión más completa de lo que ocurre dentro de una red, siendo su objetivo principal la detección de malware complejo y movimiento lateral relacionado con APT.
+
+La flexibilidad de los denominados “sensores” permite tener un control total de la red, aumentando de manera considerable la rapidez y eficiencia en la resolución de un incidente de seguridad.
+ </p><r><o>CLAUDIA</o></r></c><c><t>2</t><p>Protección contra código dañino de tipo ransomware a los equipos de un organismo. Para ello, hace uso de un agente ligero para sistemas Windows que se encarga del despliegue y ejecución de vacunas.
+ </p><r><o>microCLAUDIA</o></r></c><c><t>2</t><p>Almacenamiento de archivos en la nube (algo parecido a un google drive)
+ </p><r><o>LORETO</o></r></c><c><t>2</t><p>Borrado seguro de datos (a nivel de ficheros, de discos, de clusters, etc, etc, etc) (solo para windows)
+ </p><r><o>OLVIDO</o></r></c><c><t>2</t><p>Portal web de formación y cultura de ciberseguridad (no es una solución de ciberseguridad)
+ </p><r><o>ANGELES</o></r></c><c><t>2</t><p>Análisis y gestión de riesgos en base a la metodología Magerit
+ </p><r><o>PILAR</o></r></c><c><t>2</t><p>Versión de PILAR para PYMES y Administración Local
+ </p><r><o>PILAR BASIC</o><o>BASIC</o></r></c><c><t>2</t><p>Versión minima de PILAR
+ </p><r><o>MICRO PILAR</o><o>MICROPILAR</o><o>MICRO</o></r></c><c><t>2</t><p>Dentro del Portal de Gobernanza, se permite la elaboración de la Documentación de Seguridad necesaria para la solicitud de la Acreditación de Seguridad de los sistemas que manejan información clasificada. Dime el nombre de esta solución de seguridad.
+ </p><r><o>MARGA</o></r></c><c><t>2</t><p>Permite aplicar políticas de seguridad corporativas de prevención de fugas de información, limpiando los metadatos e información sensible oculta en los ficheros ofimáticos generados en una organización, reduciendo así los riesgos derivados del uso malintencionado de los metadatos (limpiar, olvidar metadados), también gestión de metadatos
+ </p><r><o>METAOLVIDO</o></r></c><c><t>2</t><p>Gestión de Ciberincidentes en las entidades del ámbito de aplicación del Esquema Nacional de Seguridad. Con ella se pretende mejorar la coordinación entre el CERT Gubernamental Nacional y los distintos organismos y organizaciones con las que colabora, gestión de tickets hacia el CCN-CERT
+ </p><r><o>LUCIA</o></r></c><c><t>2</t><p>Plataforma de retransmisión de sesiones formativas en directo y en diferido (algo parecido a zoom)
+ </p><r><o>VANESA</o></r></c><c><t>2</t><p>Informe de Estado de Seguridad en el ENS a partir de los datos que le cargas. ¿Cumple tu entidad con el ENS?
+
+Permite evaluar regularmente el estado de la seguridad de los sistemas TIC de las entidades y su adecuación al Esquema Nacional de Seguridad (ENS) adaptándose a otros estándares o normas reguladoras en caso necesario; ¿somos seguros, soy el responsable de seguridad, el data center que yo gestiono es seguro?  GOBERNANZA Y SEGUIMIENTO DE SEGURIDAD (DEL ENS) EN EL DIA A DIA
+
+Es otra solución desarrollada por el CCN para la gobernanza de la ciberseguridad, que permite evaluar regularmente el estado de la seguridad de los sistemas TIC de las entidades, organismos y organizaciones, además de su adecuación e implantación al Esquema Nacional de Seguridad (ENS) adaptándose a otros estándares o normas reguladoras en caso necesario.
+
+La plataforma permite la recogida de información organizada, delegada y supervisada de forma continua a lo largo de todo el año. De tal manera, que cada organización puede acceder, completar o consultar sus datos, en cualquier momento y ver su evolución.
+ </p><r><o>INES</o></r><h>amparo es un starter, permite empezar; para seguimiento continuo está ines</h></c><c><t>2</t><p>Es una plataforma de análisis avanzado de malware, capaz de conseguir un análisis en profundidad similar al resultante de un proceso de investigación en detalle. Evolución natural de las capacidades de análisis dinámico (MARTA) y las capacidades de análisis estático (MARÍA), incluye capacidades adicionales orientadas al enriquecimiento de los resultados obtenidos. De esta forma, la solución permite controlar, gestionar y acceder a los resultados de todas las tecnologías de análisis que integra desde un solo interfaz unificado. ANTIMALWARE ESTÁTICO Y DINÁMICO
+ </p><r><o>ADA</o></r></c><c><t>2</t><p>Conocer en tiempo real el estado de la ciberseguridad del sector público en españa, sale un mapa con las ciberincidencias y más información
+ </p><r><o>IRIS</o></r></c><c><t>2</t><p>Portal centralizado que facilita la labor de análisis de ciberincidentes y compartir información de ciberamenazas, investigaciones + informes
+ </p><r><o>REYES</o></r></c><c><t>2</t><p>Herramienta para analizar las características de seguridad técnicas definidas en el Esquema Nacional de Seguridad en el ámbito de la Administración Electrónica. El análisis del cumplimiento SOLO PARA CATEGORIA BÁSICA está basado en normas proporcionadas a través de plantillas de seguridad. Las plantillas de cumplimiento son para endpoints, equipos finales windows o gnu/linux, da una pista sobre la seguridad pero no es una auditoría como tal (como sabemos las auditorias externas solo se hacen en categoria media y alta, esta solución es para hacer la autoauditoría de categoría básica)
+ </p><r><o>CLARA</o></r></c><c><t>2</t><p>Antes esto era un SIEM (Security Information and Event Management) [una centralita de seguridad], pero después fue sustituido como SIEM por MONICA, por lo tanto ahora mismo solo es un gestor de logs para responder ante incidentes y amenazas
+ </p><r><o>GLORIA</o></r><h>Es el SIEM más antiguo
+
+SIEM (Security Information and Event Management)</h></c><c><t>2</t><p>Sistema automatizado de gestión de información y eventos de seguridad (SIEM: Security Information and Event Management) que recoge en una única plataforma toda la información existente sobre amenazas potenciales, permitiendo no solo reaccionar ante los ataques, sino adelantarse a ellos para remediarlos antes de que sucedan. 
+ </p><r><o>MONICA</o></r><h>Es el SIEM de próxima generación (Next Generation SIEM, NG SIEM)
+
+SIEM (Security Information and Event Management)</h></c><c><t>2</t><p>Plataforma avanzada de multi-sandboxing dedicada al análisis dinámico automatizado de múltiples tipos de ficheros que pudieran tener un comportamiento malicioso. A partir de esta información recogida un analista podrá determinar qué tipo de funcionalidad y qué implicaciones tiene para su organización. Mete el programa en una sandbox (una máquina virtual) y lo ejecuta buscando comportamientos de ataque, o cualquier comportamiento no esperado
+ </p><r><o>MARTA</o></r></c><c><t>2</t><p>Es la solución de análisis de exposición desarrollada por el CCN-CERT que permite la monitorización a nivel nacional de todos los activos conectados a Internet para detectar posibles vectores de ataque y vulnerabilidades de todo organismo o entidad de la administración pública, con el objetivo de mejorar la capacidad de respuesta ante incidentes gubernamental.
+
+Esta solución de seguridad se usa para ayudar a las entidades públicas a conocer su superficie de exposición y ataque en los entornos dinámicos, distribuidos y compartidos de hoy en día.
+ </p><r><o>ELSA</o></r></c><c><t>2</t><p>Es la solución de análisis de exposición desarrollada por el CCN-CERT que permite la monitorización a nivel nacional de todos los activos conectados a Internet para detectar posibles vectores de ataque y vulnerabilidades de todo organismo o entidad de la administración pública, con el objetivo de mejorar la capacidad de respuesta ante incidentes gubernamental.
+
+La misión de ELSA es ayudar a las entidades públicas a conocer su superficie de exposición y ataque en los entornos dinámicos, distribuidos y compartidos de hoy en día.
+
+Significa:
+ </p><r><o>Exposicion Local y Superficie de Ataque</o></r></c><c><t>3</t><p>Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA o se van a integrar:
+ </p><c>00110213</c><d><o> 
+Análisis estático
+ </o><o> 
+Análisis dinámico
+ </o><o> 
+EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)
+ </o><o> 
+el multisandboxing de esta solución forma parte de los EDR (Endpoint Detection and Response = Detección y Respuesta de Equipo final)
+ </o></d><r><o> 
+María (que ahora está dentro de ADA) [hay 2 correctas]
+ </o><o> 
+Marta (que ahora está dentro de ADA pero también sigue autónoma) [hay 2 correctas]
+ </o></r><h>Análisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)
+
+Análisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))</h></c><c><t>3</t><p>Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA:
+ </p><c>00</c><d><o> 
+XDR (eXtended Detection and Response)
+ </o><o> 
+Se llama antivirus
+ </o><o> 
+En realidad se trata de un firewall que realiza seguridad perimetral filtrando paquetes y aplicaciones
+ </o></d><r><o> 
+Cuando un EDR tiene funcionalidades extendidas se llama...
+ </o></r><h>Mientras que el EDR recopila y correlaciona las actividades que se suceden en varios endpoints, el XDR amplía el alcance de la detección con el fin de proporcionar detección, análisis y respuesta no solo en los endpoints, sino también en las redes, servidores, cargas de trabajo en la nube, SIEM y mucho más
+
+Análisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)
+
+Análisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))</h></c><c><t>3</t><p>Asocia: Las versiones Next Gen = Next Generation (NG) de Marta y María están integradas en ADA o se van a integrar:
+ </p><c>0011</c><d><o> 
+Endpoint Protection Platform [Plataforma de Protección de Equipo final (del extremo)]
+ </o><o> 
+Endpoint Detection and Response [Deteccion y Respuesta de Equipo final]
+ </o><o> 
+Endpoint Planning Platform [Plataforma de Planificacion de Equipo final (del extremo)]
+ </o><o> 
+Endpoint Delete and Response [Borrado y Respuesta de Equipo final]
+ </o></d><r><o> 
+EPP
+ </o><o> 
+EDR
+ </o></r><h>extremo a extremo = end to end
+
+Análisis estático es lo que hace un antivirus, analiza el código ejecutable del fichero para intentar encontrar alguna firma (trozo de código) de virus, los antivirus también se llaman EPP (Endpoint Protection Platform = Plataforma de Protección de Equipo final)
+
+Análisis dinámico es ejecutar en una sandbox el fichero (si es que es ejecutable) para observar el comportamiento (esto lo hace un EDR (Endpoint Detection and Response))</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+EMMA-VAR (Vigilancia en los Accesos Remotos)
+ </o><o> 
+EMMA-VAR (Validación en los Accesos Remotos)
+ </o><o> 
+EMMA-ZIP (Zero Intense Protection)
+ </o><o> 
+EMMA-INT (Interaction Natural Trust)
+ </o></d><r><o> 
+Es un módulo relacionado con la solución EMMA (la propia solución EMMA está discontinuada)
+
+ Establece una conexión segura y verificada de manera robusta, entre el usuario remoto y los sistemas corporativos, monitorizando de manera continua el comportamiento de la conexión (es decir chequea la postura de seguridad de los hosts cliente que se conecta a nuestra red por VPN, si esta solución no concluye que el host es seguro no dejamos que se conecte a la red)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00011213</c><d><o> 
+Computer Security Incident Response Team
+ </o><o> 
+Computer Security Incident Reaction Team
+ </o><o> 
+Computer Emergency Response Team
+ </o><o> 
+Computer Emergency Reaction Team
+ </o><o> 
+Center Security Incident Response Team
+ </o><o> 
+Computer Emergency Response Transport
+ </o></d><r><o> 
+CSIRT (hay 2 correctas)
+ </o><o> 
+CERT (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es el extintor, el equipo humano de gestión de ciberincidentes de dentro de tu ministerio u organismo
+ </o><o> 
+cuando el extintor no es suficiente llamamos a los bomberos, al equipo estatal de ciberseguridad
+ </o></d><r><o> 
+CSIRT
+ </o><o> 
+CERT
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es un equipo especializado que gestiona y responde a incidentes de seguridad informática dentro de una organización (ministerio u organismo)
+ </o><o> 
+es un equipo a nivel de país centrado en la respuesta a emergencias informáticas, normalmente con alcance nacional, gubernamental o sectorial (les llamamos cuando el otro tipo local no da abasto, cuando el otro tipo es sobrepasado)
+ </o></d><r><o> 
+CSIRT
+ </o><o> 
+CERT
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+CCN - CERT (Centro Criptológico Nacional - Computer Emergency Response Team)
+ </o><o> 
+INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team)
+ </o><o> 
+CCN - CERT (Centro Criptológico Nacional - Center Emergency Response Team)
+ </o><o> 
+INCIBE - CERT (Intensidad de Ciberseguridad Español - Computer Emergency Response Team)
+ </o></d><r><o> 
+dime dos certs de este país:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+atiende ciberincidentes del sector público y las administraciones públicas
+ </o><o> 
+atiende ciberincidentes de ciudadanos privados y empresas privadas
+ </o></d><r><o> 
+CCN - CERT (Centro Cripotológico Nacional - Computer Emergency Response Team)
+ </o><o> 
+INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+016
+ </o><o> 
+017
+ </o><o> 
+018
+ </o><o> 
+019
+ </o></d><r><o> 
+INCIBE - CERT (Instituto de Ciberseguridad Español - Computer Emergency Response Team), posee un teléfono para atender ciberincidencias de ciudadanos y empresas
+ </o></r></c></c></test>

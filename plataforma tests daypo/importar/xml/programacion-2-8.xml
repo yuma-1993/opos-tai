@@ -1,0 +1,161 @@
+<test v="2.0"><p><t>programacion 2</t><d>programacion 2</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>DG79dO6t5sIoStM</e><r>1611540526609</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>0001020506</c><d><o> 
+sentencia
+ </o><o> 
+instrucción
+ </o><o> 
+orden
+ </o><o> 
+factorización
+ </o><o> 
+renderización
+ </o><o> 
+declaración
+ </o><o> 
+statement
+ </o></d><r><o> 
+las distintas líneas que contiene un programa que hacen cosas, por ejemplo:
+
+
+System.out.println("holaaaaaaaaaaaaaaaaaaa");
+
+miVehiculo.cambiarUnaRueda();
+
+
+se les puede llamar "comandos", pero en general reciben cinco nombres...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+equipo informático
+ </o><o> 
+equipo
+ </o><o> 
+dibujo
+ </o><o> 
+carretera
+ </o></d><r><o> 
+si tenemos un hardware con un software para ejecutar programas le podemos llamar... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00010203</c><d><o> 
+PC (Personal Computer)
+ </o><o> 
+Teléfono móvil
+ </o><o> 
+Tableta
+ </o><o> 
+Impresora
+ </o><o> 
+Escultura de madera
+ </o></d><r><o> 
+dime ejemplos de equipos informáticos...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001020304051617181</c><d><o> 
+firmware
+ </o><o> 
+software típico no acoplado al hardware, el que cargas tú
+ </o></d><r><o> 
+Es un tipo especial de software que está grabado directamente en memoria no volátil (ROM, EEPROM, Flash) de un dispositivo [NO SE ALMACENA EN RAM PORQUE SE IRÍA AL APAGAR EL EQUIPO]
+ </o><o> 
+Es un tipo especial de software que posee vocación de permanencia
+ </o><o> 
+Se ejecuta en un nivel muy cercano al hardware (casi pegado a los circuitos electrónicos) y sirve para controlar funciones básicas del dispositivo (arranque, comunicación con periféricos, manejo de sensores, etc.)
+ </o><o> 
+Su función es hacer de puente entre el hardware y el software de más alto nivel (como el sistema operativo o aplicaciones)
+ </o><o> 
+BIOS/UEFI de un PC, el firmware de un router o el microcódigo de un disco duro
+ </o><o> 
+Un videojuego
+ </o><o> 
+Cuando quitas la corriente eléctrica el proceso se va porque estaba en memoria volátil RAM
+ </o><o> 
+Son programas que se ejecutan en un entorno de más alto nivel, normalmente sobre un sistema operativo
+ </o><o> 
+Puede instalarse, actualizarse o desinstalarse de manera relativamente simple por el usuario
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+programa
+ </o><o> 
+proceso
+ </o></d><r><o> 
+Cuando el software está en un disco duro (HDD = Hard Disk Drive) o una unidad de estado sólido (SSD = Solid State Drive), esperando a pasar a RAM para ejecutarse se llama...
+ </o><o> 
+Cuando el programa se carga desde memoria secundaria (HDD; SSD) a memoria principal (RAM) ahora se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="178" h="400" c="1.242">0</b><c>0011</c><d><o> 
+Hard Disk Drive
+ </o><o> 
+Solid State Drive
+ </o><o> 
+Hard Disk Dump
+ </o><o> 
+Solid State Disk
+ </o></d><r><o>  
+HDD 
+ </o><o>  
+SSD
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Son las tecnologías que controlan el hardware de tu ordenador cuando arrancas dicho ordenador
+ </o><o> 
+Son videojuegos
+ </o></d><r><o> 
+Qué es ese programa al arrancar llamado BIOS (más antiguo) o UEFI (más moderno) que me permite configurar el computador?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+si
+ </o></d><r><o> 
+Cuando ejeutas BIOS o UEFI está ya el sistema operativo cargado?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Basic Input Output System
+ </o><o> 
+Unified Extensible Firmware Interface
+ </o><o> 
+Basic Input Output Streaming
+ </o><o> 
+Unified Extensible Field Interface
+ </o></d><r><o> 
+BIOS
+ </o><o> 
+UEFI
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Permite iniciar los componentes de hardware y lanzar el sistema operativo de un ordenador cuando lo encendemos. También carga las funciones de gestión de energía y temperatura del ordenador. Es configurable, podemos tocar ahí y cambiar parámetros
+ </o><o> 
+Permite iniciar los componentes de hardware y lanzar el sistema operativo de un ordenador cuando lo encendemos. También carga las funciones de gestión de energía y temperatura del ordenador. No es configurable, no podemos tocar ahí y cambiar parámetros
+ </o></d><r><o> 
+BIOS y/o UEFI
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+software de base
+ </o><o> 
+software de Rambo
+ </o></d><r><o> 
+sinónimo de sistema operativo
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Windows Server Update Services
+ </o><o> 
+Windows Signal Update Services
+ </o><o> 
+Windows Server Update Sandbox
+ </o></d><r><o> 
+qué es WSUS?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+es un rol de servidor de Microsoft que permite a los administradores de sistemas gestionar y distribuir actualizaciones de productos Microsoft (Windows, Office) de forma centralizada en una red, controlando qué se instala, cuándo y asegurando la seguridad de los sistemas
+ </o><o> 
+es un software que permite crear, gestionar y administrar bases de datos, actuando como una interfaz entre los usuarios/aplicaciones y los datos para almacenar, modificar, consultar y proteger la información de forma organizada y eficiente, facilitando el acceso simultáneo y la seguridad.
+ </o></d><r><o> 
+para que sirve WSUS?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+secure boot
+ </o><o> 
+secure Rambo
+ </o><o> 
+secure windows
+ </o></d><r><o> 
+cómo se llama la polémica funcionalidad de UEFI que es un arranque seguro que empezó a utilizarse en Windows 8 que evita que la instalación de un sistema operativo arranque si no está firmada?
+ </o></r></c></c></test>

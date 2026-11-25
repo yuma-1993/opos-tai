@@ -1,0 +1,308 @@
+<test v="2.0"><p><t>networking 7</t><d>caracterizacion aes des y mas algoritmos de cifrado</d><a>preparador</a><c>15</c><v/><p/><m/><e>607857593570702</e><r>138052240506102</r></p><f/><c><c><t>3</t><p>Di para cada algoritmo si es simétrico o asimétrico:
+ </p><c>001021314150</c><d><o> 
+simétrico
+ </o><o> 
+asimétrico
+ </o></d><r><o> 
+DES
+ </o><o> 
+AES
+ </o><o> 
+RSA
+ </o><o> 
+DSA
+ </o><o> 
+ElGamal
+ </o><o> 
+IDEA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011223344</c><d><o> 
+Data Encryption Standard
+ </o><o> 
+Advanced Encryption Standard
+ </o><o> 
+Rivest, Shamir y Adleman
+ </o><o> 
+Digital Signature Algorithm
+ </o><o> 
+International Data Encryption Algorithm
+ </o><o> 
+Datastream Encryption Standard
+ </o><o> 
+Advanced Enhanced Standard
+ </o><o> 
+Randomize, Shannon y Anchor
+ </o><o> 
+Digital Stream Algorithm
+ </o><o> 
+International Data Environment Algorithm
+ </o></d><r><o> 
+DES
+ </o><o> 
+AES
+ </o><o> 
+RSA
+ </o><o> 
+DSA
+ </o><o> 
+ IDEA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Rijndael
+ </o><o> 
+RambRijn
+ </o><o> 
+Rambdael
+ </o></d><r><o> 
+AES es una versión simplificada del algoritmo de cifrado que ganó el concurso AES que se llama...
+ </o></r><h>El cifrado AES fue desarrollado por dos criptólogos belgas, Joan Daemen y Vincent Rijmen, ambos estudiantes de la Katholieke Universiteit Leuven, y fue enviado al proceso de selección AES bajo el nombre "Rijndael", como parte de un concurso.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+estudio científico de los códigos y cifrados
+ </o><o> 
+estudio científico de la información y la entropía
+ </o></d><r><o> 
+La criptología se refiere al...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+criptografía
+ </o><o> 
+criptoanálisis
+ </o><o> 
+criptostreaming
+ </o></d><r><o> 
+La criptología se compone de dos subramas...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000112</c><d><o> 
+estudio y aplicación de técnicas para asegurar la comunicación en la presencia de terceros (adversarios). El objetivo principal de la criptografía es proteger la información, asegurando su confidencialidad, integridad, autenticidad y, en algunos casos, el anonimato
+ </o><o> 
+creación de códigos y cifrados para asegurar la información
+ </o><o> 
+el estudio y la práctica de descifrar información sin conocer la clave o claves utilizada/s en el cifrado
+ </o></d><r><o> 
+criptografía (hay 2 correctas)
+ </o><o> 
+criptoanálisis
+ </o></r></c><c><t>3</t><p>Asocia: En cifrado:
+ </p><c>0011</c><d><o> 
+se refiere a la cantidad de bits que el algoritmo de cifrado procesa en un solo ciclo de su operación (los bits que se cifran de un solo golpe)
+ </o><o> 
+es la longitud en bits de la clave utilizada para cifrar los datos
+ </o></d><r><o> 
+ tamaño del bloque
+ </o><o> 
+tamaño de la clave
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cuanto mayor es el tamaño de la clave, mayor es la seguridad teórica del cifrado, ya que hay más combinaciones posibles de claves, haciendo que sea más difícil descifrar el mensaje sin la clave correcta
+ </o><o> 
+cuanto menor es el tamaño de la clave, mayor es la seguridad teórica del cifrado, ya que hay más combinaciones posibles de claves, haciendo que sea más difícil descifrar el mensaje sin la clave correcta
+ </o></d><r><o> 
+ indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012</c><d><o> 
+64 bits teóricos (pero solo tiene 56 bits de clave reales, los otros 8 son para paridad)
+ </o><o> 
+128 bits teóricos (pero solo tiene 120 bits de clave reales, los otros 8 son para paridad)
+ </o><o> 
+64 bits
+ </o><o> 
+128 bits
+ </o></d><r><o> 
+tamaño de clave de DES
+ </o><o> 
+tamaño de bloque de DES
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+esquema Feistel
+ </o><o> 
+esquema Xades
+ </o></d><r><o> 
+en DES hay 16 fases idénticas de proceso, denominadas rondas. También hay permutaciones. Antes de las rondas, el bloque de 64 bits es dividido en dos mitades de 32 bits y procesadas alternativamente. Este entrecruzamiento se conoce como...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+S-cajas, o cajas de sustitución, de 6 bits
+ </o><o> 
+S-cajas, o cajas de sustitución, de 10 bits
+ </o><o> 
+S-cajas, o cajas de trituración, de 6 bits
+ </o><o> 
+S-cajas, o cajas de trituración, de 10 bits
+ </o></d><r><o> 
+internamente el bloque DES se divide en... (hacemos grupitos de bits)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Cada una de las ocho S-cajas reemplaza sus seis bits de entrada con cuatro bits de salida, de acuerdo con una trasformación no lineal, especificada por una tabla de búsqueda. Las S-cajas constituyen el núcleo de la seguridad de DES — sin ellas, el cifrado sería lineal, y fácil de romper
+ </o><o> 
+Cada una de las diez S-cajas reemplaza sus seis bits de entrada con cuatro bits de salida, de acuerdo con una trasformación no lineal, especificada por una tabla de búsqueda. Las S-cajas constituyen el núcleo de la seguridad de DES — sin ellas, el cifrado sería lineal, y fácil de romper
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r><h>8 x 6 = 48 bits, porque el bloque de 64 bits se habia dividido en dos subbloques de 32 bits y cada uno expandido a 48 bits</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+DEA (Data Encryption Algorithm)
+ </o><o> 
+DEO (Data Encryption Organization)
+ </o><o> 
+DSA (Digital Signature Algorithm)
+ </o></d><r><o> 
+DES tiene un sinónimo...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Se cree que el algoritmo es seguro en la práctica en su variante de Triple DES, aunque existan ataques teóricos (y en la práctica se usa Triple DES)
+ </o><o> 
+Se cree que el algoritmo es seguro en la práctica en su variante de Triple DES, aunque existan ataques teóricos (y en la práctica no se usa Triple DES)
+ </o></d><r><o> 
+Indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+criptoanálisis diferencial
+ </o><o> 
+criptoanálisis cuadrático lineal
+ </o></d><r><o> 
+un método general para romper cifrados de bloque (y por lo tanto DES) se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+criptoanálisis lineal
+ </o><o> 
+criptoanálisis exponencial lineal
+ </o></d><r><o> 
+otro ataque teórico contra DES se llama
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ataque boomerang
+ </o><o> 
+ataque John Rambo
+ </o></d><r><o> 
+di un método para reforzar el criptoanálisis de cifrados de bloque basado en el criptoanálisis diferencial
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ataque mejorado de Davies
+ </o><o> 
+ataque mejorado de Smith
+ </o></d><r><o> 
+otro ataque teórico contra DES se llama
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+claves débiles
+ </o><o> 
+claves crackeables lineales
+ </o></d><r><o> 
+las claves criptográficas que facilitan el criptoanálisis o directamente dejan el texto cifrado igual que el texto en claro inicial se llaman...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+sabemos que AES es una simplificación de Rijndael, verdadero o falso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0002041011121314203031323334</c><d><o> 
+128 bits
+ </o><o> 
+160 bits
+ </o><o> 
+192 bits
+ </o><o> 
+224 bits
+ </o><o> 
+256 bits
+ </o><o> 
+64 bits
+ </o><o> 
+96 bits
+ </o><o> 
+288 bits
+ </o><o> 
+300 bits
+ </o></d><r><o> 
+tamaño/s de clave AES
+ </o><o> 
+tamaño/s de clave Rijndael
+ </o><o> 
+tamaño/s de bloque AES
+ </o><o> 
+tamaño/s de bloque Rijndael
+ </o></r></c><c><t>3</t><p>Asocia: Rondas para AES (Rijndael es muy flexible en combinaciones de bits de clave y rondas, no lo especificamos)
+ </p><c>001122</c><d><o> 
+10 rondas
+ </o><o> 
+12 rondas
+ </o><o> 
+14 rondas
+ </o><o> 
+8 rondas
+ </o><o> 
+16 rondas
+ </o><o> 
+18 rondas
+ </o></d><r><o> 
+    AES con 128 bits de clave
+ </o><o> 
+  AES con 192 bits de clave
+ </o><o> 
+  AES con 256 bits de clave
+ </o><o> 
+  AES con 224 bits de clave
+ </o><o> 
+  AES con 160 bits de clave
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>110020</c><d><o> 
+si
+ </o><o> 
+no
+ </o></d><r><o> 
+    AES se considera seguro a día de hoy?
+ </o><o> 
+    DES se considera seguro a día de hoy?
+ </o><o> 
+   TRIPLE DES se considera seguro a día de hoy?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00102030405060718191</c><d><o> 
+simétrico
+ </o><o> 
+asimétrico
+ </o></d><r><o> 
+RC-5
+ </o><o> 
+CAST
+ </o><o> 
+Serpent
+ </o><o> 
+Kasumi
+ </o><o> 
+Blowfish
+ </o><o> 
+Camellia
+ </o><o> 
+Twofish
+ </o><o> 
+Merkle-Hellman
+ </o><o> 
+Criptografía de curva elíptica
+ </o><o> 
+Goldwasser-Micali-Rivest
+ </o></r><h>los que son RCx son simétricos</h></c><c><t>3</t><p>Asocia:
+ </p><c>71819100102030415161</c><d><o> 
+simétrico
+ </o><o> 
+asimétrico
+ </o></d><r><o> 
+RC-5
+ </o><o> 
+CAST
+ </o><o> 
+Serpent
+ </o><o> 
+Kasumi
+ </o><o> 
+Cramer–Shoup
+ </o><o> 
+YAK
+ </o><o> 
+Diffie-Hellman
+ </o><o> 
+Merkle-Hellman
+ </o><o> 
+criptosistema Paillier
+ </o><o> 
+Goldwasser-Micali-Rivest
+ </o></r><h>los que son RCx son simétricos</h></c></c></test>

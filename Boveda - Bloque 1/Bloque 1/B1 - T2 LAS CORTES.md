@@ -10,9 +10,11 @@ bloque: 1
 tema: 2
 titulo: Las Cortes Generales, el Tribunal Constitucional y las Fuentes del Derecho
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.92
 ---
 
-# Tema 2 · Bloque 1 — Las Cortes
+# 🔥🔥🔥 Tema 2 · Bloque 1 — Las Cortes
 
 > [!abstract] De qué va este tema
 > Las Cortes Generales (Congreso y Senado): composición, elección y funciones, incluidas las relacionadas con la Corona. El procedimiento de elaboración de las leyes. El Tribunal Constitucional: composición, presidencia, incompatibilidades y competencias (control de constitucionalidad, recurso de amparo, conflictos de competencia). El Defensor del Pueblo. Y, por último, las fuentes del Derecho español: la ley, la costumbre, los principios generales del derecho, la jerarquía normativa y las disposiciones del ejecutivo con fuerza de ley.
@@ -374,3 +376,8 @@ Los reglamentos propiamente dichos se ordenan según esta jerarquía:
 - Ley ordinaria: mayoría simple ambas Cámaras. Ley orgánica: mayoría absoluta Congreso + mayoría simple Senado.
 - Decreto-Ley: urgencia, provisional, convalidación en 30 días hábiles. Decreto Legislativo: delegación de las Cortes (Ley de Bases→Texto Articulado; Ley Ordinaria→Texto Refundido).
 - UE: Reglamento (directamente aplicable) / Directiva (obliga al fin, no a la forma) / Decisión (obligatoria para destinatarios concretos) / Recomendación (no vinculante).
+
+<!-- fallos:inicio -->
+> [!warning] Fallos en simulacros (1)
+> - 2026-11-02_B1-B2-B3 · P11 (sin tipo): Indique cuál de los siguientes cargos NO figura entre las causas de inelegibilidad e inco… → Causas de inelegibilidad e incompatibilidad (artículo 70 CE)
+<!-- fallos:fin -->

@@ -45,6 +45,18 @@ Antes de cualquier tarea, lee en este orden:
    | Fecha | Tema | Bloque | Duda / punto flojo | Resuelta |
    |---|---|---|---|---|
    ```
+4. `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque 2\_dificiles.md` si
+   existe — lo que el usuario ha marcado como «Me cuesta» en la
+   plataforma web (volcado de la colección `dificiles`; no lo editas).
+   Al calcular el plan:
+   - Los temas con puntos **pendientes** de nivel «Muy difícil» o «Me
+     cuesta» suben de prioridad dentro de su fase de repaso, y se
+     mencionan junto al tema («3 puntos que te cuestan»).
+   - Avisa aparte de los puntos **estancados**: pendientes con 14 días
+     o más desde su fecha de marca. Propón `/socratico <tema · título>`
+     para ellos.
+   - Si el archivo tiene más de unos días, dilo y ofrece actualizarlo
+     (ver «Lo que me cuesta» en `.claude/commands/opos.md`).
 
 # Los minutos son orientativos
 Todas las duraciones que aparecen abajo son las que dio el usuario como

@@ -1,0 +1,232 @@
+<test v="2.0"><p><t>supuesto practico tai bloque 3</t><d>supuesto practico tai bloque 3</d><a>preparador</a><c>15</c><v/><p/><m/><e>HuCastNP81Mgjit</e><r>44432939664958</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Se usará el modificador "public"
+ </o><o>
+Se usará el modificador "protected"
+ </o><o> 
+No se usará ningún modificador (friendly)
+ </o><o> 
+Se usará el modificador "private"
+ </o></d><r><o> 
+En Java SE 17, ¿con qué visibilidad se deben generar los atributos de la clase Data Access Object Solicitudes si se quiere  tener acceso directamente desde cualquier otro objeto, sin mediación de métodos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Se usará el modificador "public"
+ </o><o> 
+Se usará el modificador "protected"
+ </o><o> 
+No se usará ningún modificador (friendly)
+ </o><o> 
+Se usará el modificador "private"
+ </o></d><r><o> 
+En Java si quiero que un objeto vea y manipule directamente a otro objeto, cuando los dos no tienen ningún tipo de relación, ni están en el mismo paquete, ni uno es de clase hija y el otro es de clase padre, ni nada, qué modificador usamos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>031011151422</c><d><o> 
+List
+ </o><o> 
+Stack
+ </o><o> 
+Collection
+ </o><o> 
+Set
+ </o><o> 
+Queue
+ </o><o> 
+Deque
+ </o></d><r><o> 
+En Java SE 17, ¿cuál de los siguientes tipos de colección no admite duplicados?
+ </o><o> 
+En Java SE 17, ¿cuales de los siguientes tipos de colección admite duplicados? (hay 4 correctas)
+ </o><o>En Java SE 17, ¿cuál de los siguientes tipos de colección admite duplicados a veces sí y a veces no, dependiendo de su implementación? (porque es genérico)</o></r><h>el Collection podría materializarse en un Set que no admite duplicados, o en una Lista que sí admite duplicados</h></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+cola “normal” → trabajas por un extremo (normalmente FIFO)
+ </o><o> 
+double-ended queue (cola de doble terminación) → puedes insertar y extraer por ambos extremos (sirve como cola (FIFO) y como pila (LIFO), es una estructura avanzada dual)
+ </o></d><r><o> 
+Queue
+ </o><o> 
+Deque
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+LIFO
+ </o><o> 
+FIFO
+ </o></d><r><o> 
+pila
+ </o><o> 
+cola
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+lo ultimo en entrar en la estructura es lo primero en salir
+ </o><o> 
+lo primero en entrar es lo primero en salir
+ </o></d><r><o> 
+pila
+ </o><o> 
+cola
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+LIFO
+ </o><o> 
+FIFO
+ </o></d><r><o> 
+lo ultimo en entrar en la estructura es lo primero en salir
+ </o><o> 
+lo primero en entrar es lo primero en salir
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>1100</c><d><o> 
+pila
+ </o><o> 
+cola
+ </o></d><r><o> 
+lo ultimo en entrar en la estructura es lo primero en salir
+ </o><o> 
+lo primero en entrar es lo primero en salir
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+NuGet
+ </o><o> 
+Nocilla
+ </o></d><r><o> 
+cómo se llama el gestor de paquetes oficial del ecosistema .NET, que sirve para instalar, actualizar, restaurar y publicar bibliotecas en .NET?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+60 meses (5 años)
+ </o><o> 
+24 meses (2 años)
+ </o></d><r><o> 
+los certificados digitales tienen una vigencia máxima de...
+ </o><o> 
+los certificados digitales del dnie tienen una vigencia máxima concreta de...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES
+ </o><o> 
+RSA, PGP y Blowfish
+ </o><o> 
+RC5 y algoritmo de hash MD5
+ </o><o> 
+ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES
+ </o></d><r><o> 
+¿Qué algoritmos criptográficos soporta el DNIe v3.0?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cifrado asimetrico
+ </o><o> 
+cifrado simetrico
+ </o></d><r><o> 
+ElGamal
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o> 
+TRANSACT SQL
+ </o><o> 
+PL/SQL
+ </o><o> 
+FORTRAN
+ </o><o> 
+COBOL
+ </o></d><r><o> 
+Si usásemos el motor de Base de Datos ORACLE, indique cuál de los siguientes es un lenguaje de procedimiento cuya sintaxis permite insertar sentencias SQL y se almacena compilado dentro de la base de datos (lenguaje incrustado dentro de Oracle):
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+FORmula TRANslation
+ </o><o> 
+FORmula TRANsport
+ </o></d><r><o> 
+FORTRAN (uno de los primeros lenguajes de alto nivel y de tipo matemático), qué significa FORTRAN?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Procedural Language/Structured Query Language
+ </o><o> 
+Printing Language/Structured Query Language
+ </o></d><r><o> 
+PL/SQL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+PL/SQL (Procedural Language/SQL) es la extensión procedimental de SQL de Oracle: permite combinar sentencias SQL con lógica de programación (variables, condiciones, bucles y manejo de excepciones) para ejecutar código en el servidor de base de datos (es meterle a SQL incrustado un lenguaje de programación, es SQL potenciado)
+ </o><o> 
+PL/SQL (Procedural Language/SQL) es la extensión procedimental de SQL de Oracle: no permite combinar sentencias SQL con lógica de programación (variables, condiciones, bucles y manejo de excepciones) para ejecutar código en el servidor de base de datos (es meterle a SQL incrustado un lenguaje de programación, es SQL potenciado)
+ </o></d><r><o> 
+PL/SQL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+DSL (Domain Specific Language)
+ </o><o> 
+lenguaje de propósito general
+ </o></d><r><o> 
+SQL es un lenguaje específico de dominio, solo vale para bases de datos, no puedes programar un videojuego en SQL, por lo tanto SQL es un..
+ </o><o> 
+Java es un lenguaje que vale un poco para todo lo que quieras hacer, no se circunscribe al dominio de las bases de datos, ni a ningún dominio en particular, puedes hacer un poco de todo (puedes programar un videojuego en Java, etc.), por lo tanto Java es un... 
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+C# (C Sharp = C Sostenido)
+ </o><o> 
+Visual C++
+ </o></d><r><o> 
+el lenguaje de propósito general más famoso de .NET de Microsoft se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+El objetivo de haber creado en Oracle a PL/SQL es cubrir las limitaciones del SQL “puro” (que no tiene carácter procedimental, no es un lenguaje de programación de propósito general el SQL) incorporando control de flujo, modularidad y gestión de errores (es decir incorporamos un lenguaje de programación de propósito general para complementar a SQL)
+ </o><o> 
+El objetivo de haber creado en Oracle a PL/SQL es cubrir las limitaciones del SQL “puro” (que tiene carácter procedimental, no es un lenguaje de programación de propósito general el SQL) incorporando control de flujo, modularidad y gestión de errores (es decir incorporamos un lenguaje de programación de propósito general para complementar a SQL)
+ </o></d><r><o> 
+Indica la correcta...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Unidades de programa o program units
+ </o><o> 
+Unidades de John Rambo o John Rambo's units
+ </o></d><r><o> 
+En PL/SQL hay unas unidades específicas que se desarrollan como código fuente, se compilan y se ejecutan en la base de datos (son como programitas), cómo se llaman estos programitas?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+bloques
+ </o><o> 
+vigas
+ </o></d><r><o> 
+las unidades de programa, los programitas pl/sql, están compuestos por...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+En pl/sql todo se construye con bloques y los bloques se agrupan en unidades de programa
+ </o><o> 
+En pl/sql todo se construye con unidades de programa y las unidades de programa se agrupan en bloques
+ </o></r></c><c><t>3</t><p>Asocia: Un bloque PL/SQL se compone de 3 partes:
+ </p><c>001122</c><d><o> 
+parte declarativa
+ </o><o>  
+parte ejecutable
+</o><o>  
+parte de gestión de errores, incidencias, fallos, todo lo que no va como tiene que ir
+  </o></d><r><o> 
+DECLARE (declaraciones, opcional)
+ </o><o> 
+BEGIN ... END (parte ejecutable, obligatorio)
+ </o><o> 
+EXCEPTION (manejo de errores, opcional)
+ </o></r></c><c><t>3</t><p>Asocia: 
+ </p><c>0001</c><d><o> 
+Double-Ended Queue
+ </o><o> 
+Cola doblemente terminada
+ </o><o> 
+Driven-Ended Queue
+ </o><o> 
+Cola doblemente iniciada
+ </o></d><r><o> 
+Deque (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia: Un bloque PL/SQL se compone de 3 partes:
+ </p><c>100121</c><d><o> 
+obligatorio
+ </o><o>  
+opcional
+</o></d><r><o> 
+DECLARE (declaraciones)
+ </o><o> 
+BEGIN ... END (parte ejecutable)
+ </o><o> 
+EXCEPTION (manejo de errores)
+ </o></r></c></c></test>

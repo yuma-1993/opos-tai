@@ -58,6 +58,14 @@ hace **en papel o en el visor de PDF**, con el reloj en marcha.
      `2018_TAI-LI_segundo-ejercicio-supuestos_OCR.txt`.
    - Los ficheros `*_TAI-PI*` son de promoción interna: úsalos solo como
      ejemplos extra de estilo, **nunca** como formato.
+   - **Ejemplos por tema (obligatorio)**: para cada nota elegida lee
+     `C:\Users\PC\Desktop\Opos tai\examenes\_banco\web\estilo\<TEMA>.json`
+     (por ejemplo `B3-T3.json`). Son las preguntas reales de 2018–2025
+     clasificadas en ese tema, con la respuesta oficial (`ok`: 0=a … 3=d).
+     Son el modelo de forma, de distractores y de nivel para ese tema:
+     imítalas, **no** las copies. Si un tema no tiene fichero, usa los
+     del mismo bloque. Se regeneran con
+     `python -X utf8 examenes\_banco\clasificacion\banco_web.py examenes\_banco\web`.
 4. **Las notas de los temas elegidos, completas**. Están en
    `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque N\Bloque N\`. Lee
    también las notas de `Boveda - Bloque N\notas\` que enlazan con
@@ -148,6 +156,39 @@ Escribe **cada pregunta nueva**, al estilo INAP de la guía del README.
   exacta** de la nota que la sostiene, y la `fuente` indica la nota y
   la sección (`[[B1 - T1 CONSTITUCION]] § La Corona`).
 
+**Excepción: Bloque I (legislación), decidida por el usuario el
+24-11-2026.**
+- En el examen real, las preguntas de este bloque se responden con la
+  **letra de la ley**, no con apuntes. Por eso, en los temas B1 la
+  fuente de la respuesta correcta es el texto consolidado de la norma.
+- Ese texto está en `C:\Users\PC\Desktop\Opos tai\examenes\_banco\leyes\<CÓDIGO>.txt`.
+- Qué normas (y qué artículos) entran en cada tema lo dice
+  `leyes\temas.json`.
+- Las leyes se actualizan con
+  `python -X utf8 examenes\_banco\leyes\descargar_leyes.py`.
+
+Cómo se redacta en el Bloque I:
+- Usa la nota para saber qué estudia el usuario y para priorizar, pero
+  si la nota no trae un dato o dice otra cosa, **manda la ley**.
+- Enunciados como los del INAP: «Según el artículo 159 de la
+  Constitución Española, …», «De conformidad con el artículo 4 de la
+  Ley Orgánica 1/2004, de 28 de diciembre, …», «Conforme a la Ley
+  19/2013, …».
+- **Nunca** casos inventados con personajes («Fallece el Rey…», «Un
+  ciudadano solicita…»).
+- La correcta reproduce el artículo, literal o casi literal. Los
+  distractores son el mismo texto con una pieza cambiada: cifra, plazo,
+  mayoría, órgano, sujeto, «podrá» por «deberá», o un elemento de otro
+  artículo.
+
+Qué va en cada campo:
+- La `justificacion` copia **literalmente** el fragmento del artículo
+  que da la respuesta.
+- La `fuente` dice la norma y el artículo (`CE art. 159.1`). Si el dato
+  no está en la nota, añade «(no está en tu nota)».
+- Comprueba con `Select-String` que la cita aparece tal cual en el
+  `.txt` de la ley.
+
 **Cobertura**
 - Reparte las preguntas por todos los apartados de cada nota. Prioriza
   los callouts `[!important]` y las tablas comparativas, que es donde
@@ -159,9 +200,19 @@ Escribe **cada pregunta nueva**, al estilo INAP de la guía del README.
 - Usa las 6 técnicas reales del README: término cambiado, órgano o
   capa vecina, cifra desplazada, flag o sintaxis de otro sistema,
   nombre inventado verosímil, enumeración con un intruso.
-- Los distractores pueden inventarse, pero deben poder descartarse
-  **con lo que dice la nota**. Si para descartar uno hace falta un dato
-  que la nota no tiene, cámbialo.
+- Las 4 opciones son de la **misma categoría** y con la misma estructura
+  (cuatro comandos, cuatro órganos, cuatro cifras, cuatro definiciones
+  del mismo ámbito). Aplica los moldes de la sección «Moldes y
+  anti-adivinanza» del README: cuatro elementos reales de la misma
+  familia, cifras escalonadas, matriz 2×2, tronco común con una pieza
+  cambiada, sintaxis casi igual, un nombre inventado entre reales,
+  negativa con intruso.
+- Los distractores **pueden ser términos reales del dominio aunque no
+  estén en la nota** (otros comandos, productos, órganos, siglas), como
+  hace el INAP, siempre que sean claramente falsos para lo que se
+  pregunta. La correcta, en cambio, sale siempre de la nota. Cuando
+  uses uno que no está en la nota, añade en la `justificacion`
+  «(distractor de conocimiento general: …)».
 - Las 4 opciones tienen la misma forma y una longitud similar.
 - Nada de «todas/ninguna de las anteriores».
 
@@ -205,8 +256,14 @@ Repasa **cada** pregunta, una por una:
 2. ¿La correcta está respaldada por la cita de la `justificacion`?
 3. ¿El enunciado delata la respuesta (palabras repetidas solo en la
    correcta, o la correcta claramente más larga)?
-4. ¿Hay datos repetidos entre preguntas?
-5. ¿La letra correcta está bien repartida?
+4. **Prueba del opositor listillo**: tapa la respuesta y pregúntate si
+   alguien que **no ha estudiado** el tema la acertaría solo por la
+   forma: eco del enunciado, única opción del ámbito preguntado, la más
+   matizada o completa, distractores absurdos, absolutos solo en los
+   distractores, concordancia gramatical. Si sí, reescribe los
+   distractores (o el enunciado) manteniendo el dato correcto.
+5. ¿Hay datos repetidos entre preguntas?
+6. ¿La letra correcta está bien repartida?
 Corrige lo que falle. Esta revisión es lo que separa un simulacro útil
 de uno que enseña errores.
 

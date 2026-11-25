@@ -1,0 +1,239 @@
+<test v="2.0"><p><t>preparacion tai bloque 3 numero 2</t><d>preparacion tai bloque 3 numero 2</d><a>algoritmo</a><c>15</c><v/><p/><m/><e>yqmQDbYLZCMhRIQ</e><r>59130310290031</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+2.5.1
+ </o><o> 
+16 (y actualmente está en desarrollo la 17)
+ </o><o> 
+Tahoe 26.2
+ </o><o> 
+26.2
+ </o></d><r><o> 
+ultima version de UML
+ </o><o> 
+ultima version de Android
+ </o><o> 
+ultima version de MacOS
+ </o><o> 
+ultima version de iOS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Unified Modelling Language
+ </o><o> 
+Unicorn Modelling Language
+ </o></d><r><o> 
+UML
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Lenguaje Unificado de Modelado
+ </o><o> 
+Lenguaje Unificado de Mantenimiento
+ </o></d><r><o> 
+UML en castellano
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+marco de trabajo
+ </o><o> 
+marco de transacciones
+ </o></d><r><o> 
+Un framework (o m.. de tra..o) es un conjunto de herramientas, librerías y reglas ya programadas que sirven como "esqueleto" para construir una aplicación
+
+Imagina que quieres construir una casa:
+
+Sin framework: Tendrías que fabricar tus propios ladrillos, mezclar el cemento desde cero y diseñar las tuberías.
+
+Con framework: Ya tienes la estructura metálica y las conexiones listas. Tú solo te encargas de elegir el color de las paredes, los muebles y la distribución de las habitaciones.
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+.NET MAUI
+ </o><o> 
+Blazor Hybrid
+ </o><o> 
+JavaFX
+ </o><o> 
+WebView
+ </o></d><r><o> 
+¿Qué framework se puede usar para aplicaciones de escritorio nativas .NET?
+ </o><o> 
+Es una tecnología de Microsoft que te permite usar tus conocimientos de desarrollo web (HTML, CSS y C#) para crear aplicaciones nativas para móvil y escritorio
+
+En lugar de que tu código corra en un navegador (como Chrome o Edge), el código se ejecuta directamente en el dispositivo del usuario, pero se muestra a través de una ventana especial llamada WebView
+ </o><o> 
+Es una biblioteca de software diseñada para crear aplicaciones de escritorio con interfaces de usuario modernas, ricas y visualmente atractivas
+ </o><o> 
+ es un mini-navegador de internet que vive dentro de una aplicación móvil o de escritorio, que muestra páginas web
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+es el navegador web del usuario (chrome, firefox, etc.)
+ </o><o> 
+es un tipo de planeta
+ </o></d><r><o> 
+qué es un browser (hojeador) o user-agent?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+apps híbridas
+ </o><o> 
+apps desnaturalizadas
+ </o></d><r><o> 
+Imagina que estás construyendo una app nativa (para Android o iPhone) y, en lugar de programar una pantalla entera desde cero con el código nativo del teléfono, simplemente abres una "ventana" que carga una página web. Esa ventana es el WebView. Estas apps que se hacen con páginas web incrustadas se llaman...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+renderizar
+ </o><o> 
+factorizar
+ </o></d><r><o> 
+a partir de unas instrucciones que se vea una página web, o a partir de unas instrucciones que se cree un vídeo por ejemplo .mp4 se llama...
+ </o></r></c><c><t>3</t><p>Asocia: Tecnología web
+ </p><c>001122</c><d><o> 
+HTML5
+ </o><o> 
+CSS3
+ </o><o> 
+JavaScript
+ </o></d><r><o> 
+Es el estándar que define la estructura y el contenido de una página web
+ </o><o> 
+Es el lenguaje de gestión de la apariencia que se utiliza para definir el aspecto visual de un documento estructurado (como una página web escrita en HTML5)
+ </o><o> 
+Es el lenguaje de programación que se encarga de dar interactividad y dinamismo a las páginas web
+ </o></r></c><c><t>3</t><p>Asocia: Tecnología web
+ </p><c>001122</c><d><o> 
+Es el estándar que define la estructura y el contenido de una página web
+ </o><o> 
+Es el lenguaje de gestión de la apariencia que se utiliza para definir el aspecto visual de un documento estructurado (como una página web escrita en HTML5)
+ </o><o> 
+Es el lenguaje de programación que se encarga de dar interactividad y dinamismo a las páginas web
+ </o></d><r><o> 
+HTML5
+ </o><o> 
+CSS3
+ </o><o> 
+JavaScript
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Hypertext Markup Language
+ </o><o> 
+Cascading Style Sheets
+ </o><o> 
+Hypertext Markup Linking
+ </o><o> 
+Cascading Style Shapes
+ </o></d><r><o> 
+HTML
+ </o><o> 
+CSS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Ni una. A pesar de la similitud en el nombre, son lenguajes totalmente distintos, creados por diferentes personas y con propósitos diferentes.
+
+Como dice el famoso dicho en el mundo de la programación:
+
+"Java es a JavaScript lo que el coche es a la escoba" (o en inglés, "Java is to JavaScript as Ham (Jamón) is to Hamster")
+ </o><o> 
+Ni una. A pesar de la similitud en el nombre, son lenguajes totalmente distintos, aunque creados por las mismas personas y con propósitos diferentes.
+
+Como dice el famoso dicho en el mundo de la programación:
+
+"Java es a JavaScript lo que el coche es a la escoba" (o en inglés, "Java is to JavaScript as Ham (Jamón) is to Hamster")
+ </o></d><r><o> 
+Java y JavaScript tienen alguna relación?
+ </o></r><h>tienen nombres parecidos porque cuando salió JavaScript Java estaba muy de modo</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+2016/2102
+ </o><o> 
+1112/2018
+ </o><o> 
+1494/2007
+ </o></d><r><o> 
+Directiva (UE) ----/---- del Parlamento Europeo y del Consejo, de 26 de octubre de 2016, sobre la accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público
+ </o><o> 
+Real Decreto ----/----, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público
+ </o><o> 
+Real Decreto ----/----, de 12 de noviembre, por el que se aprueba el Reglamento sobre las condiciones básicas para el acceso de las personas con discapacidad a las tecnologías, productos y servicios relacionados con la sociedad de la información y medios de comunicación social.
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Usabilidad
+ </o><o> 
+Accesibilidad
+ </o></d><r><o> 
+La ... se centra en qué tan fácil, eficaz, eficiente y satisfactorio es para un usuario específico utilizar un producto software para lograr un objetivo concreto
+ </o><o> 
+La usabilidad para personas mayores y discapacitados se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Jakob Nielsen
+ </o><o> 
+Linus Torvalds
+ </o></d><r><o> 
+Los principales principios de usabilidad son de...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+User Interface
+ </o><o> 
+User eXperience
+ </o></d><r><o> 
+UI
+ </o><o> 
+UX
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+UI
+ </o><o> 
+UX
+ </o></d><r><o> 
+User Interface
+ </o><o> 
+User eXperience
+ </o></r></c><c><t>3</t><p>Asocia: Cuando una ...(1)... es fácil de usar y es fácil de conseguir los objetivos que tenemos en ese sistema, resulta que hay muy buena ...(2).. y por lo tanto tenemos una adecuada usabilidad
+ </p><c>0011</c><d><o> 
+User Interface (UI) 
+ </o><o> 
+User eXperience (UX)
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+User Interface (UI) 
+ </o><o> 
+User eXperience (UX)
+ </o></d><r><o> 
+es el aspecto y la interactividad
+ </o><o> 
+la sensación y la lógica de que todo funciona bien
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Hedy Lamarr
+ </o><o> 
+George Antheil
+ </o><o> 
+Richard Stallman
+ </o></d><r><o> 
+creadores del espectro expandido y por lo tanto dieron las bases de la tecnología Wifi (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+EN 301549
+ </o><o> 
+UNE 139803
+ </o><o> 
+EN 801549
+ </o><o> 
+UNE 339803
+ </o></d><r><o> 
+norma UE de accesibilidad técnica
+ </o><o> 
+norma española de accesibilidad técnica
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+European Norm
+ </o><o> 
+Una Norma Española 
+ </o><o> 
+European Native
+ </o><o> 
+Una Norma Escondida
+ </o></d><r><o> 
+EN
+ </o><o> 
+UNE
+ </o></r></c></c></test>

@@ -1,0 +1,184 @@
+<test v="2.0"><p><t>comandos windows 2</t><d>comandos windows 2</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>404195253432267</e><r>38727402431774</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+EUDCEDIT
+ </o><o> 
+EDUCEDIT
+ </o><o> 
+ECUDEDIT
+ </o><o> 
+EDCUEDIT
+ </o></d><r><o> 
+ Muestra en pantalla el editor de caracteres privados de windows, ahí podrás crear y editar tus propios caracteres customizados (personalizados)
+ </o></r></c><c><t>2</t><p>Muestra en pantalla el editor de caracteres privados de windows, ahí podrás crear y editar tus propios caracteres customizados (personalizados)
+ </p><r><o>EUDCEDIT</o></r></c><c><t>2</t><p>En EUDCEDIT, EUDC significa en inglés... 
+ </p><r><o>End User Defined Characters</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122334456677889</c><d><o> 
+DIALER
+ </o><o> 
+MAGNIFY
+ </o><o> 
+TABTIP
+ </o><o> 
+OSK
+ </o><o> 
+WMPLAYER
+ </o><o> 
+WNPLAYER
+ </o><o> 
+CALC
+ </o><o> 
+SNIPPINGTOOL
+ </o><o> 
+NOTEPAD
+ </o><o> 
+MSPAINT
+ </o></d><r><o> 
+marcador de teléfono de windows
+ </o><o> 
+lupa de windows
+ </o><o> 
+panel de escritura de windows
+ </o><o> 
+teclado en pantalla
+ </o><o> 
+ejecutara windows media player
+ </o><o> 
+calculadora de windows
+ </o><o> 
+se abrirá la herramienta de captura de pantallas y recortes de windows
+ </o><o> 
+bloc de notas
+ </o><o> 
+paint
+ </o></r></c><c><t>2</t><p>Teclado en pantalla
+ </p><r><o>OSK</o></r></c><c><t>2</t><p>Significado de OSK en inglés
+ </p><r><o>On Screen Keyboard</o></r></c><c><t>2</t><p>Panel de escritura de windows
+ </p><r><o>TabTip</o></r></c><c><t>2</t><p>Significado de TabTip en inglés
+ </p><r><o>Tablet Text Input Panel</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00011213</c><d><o> 
+OSK
+ </o><o> 
+Teclado en pantalla
+ </o><o> 
+TabTip
+ </o><o> 
+Panel de escritura de windows
+ </o></d><r><o> 
+ Es un teclado virtual más básico y estático. Proporciona un teclado completo en pantalla que imita un teclado físico estándar. Es accesible desde la sección de Accesibilidad de Windows y se puede usar en cualquier versión de Windows
+ </o><o> 
+Es más avanzado y dinámico, diseñado específicamente para dispositivos Tablet PC. Ofrece no solo un teclado en pantalla, sino también funcionalidades para reconocimiento de escritura a mano y entrada de voz. Se adapta mejor a la interacción con un lápiz óptico y puede convertir la escritura a mano alzada en texto tipográfico
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="347" c="0.8531">0</b><c>00011213</c><d><o> 
+OSK
+ </o><o> 
+Teclado en pantalla
+ </o><o> 
+TabTip
+ </o><o> 
+Panel de escritura de windows
+ </o></d><r><o> 
+ 1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+CHARMAP
+ </o><o> 
+WAB
+ </o><o> 
+IEXPLORE	
+ </o><o> 
+EXPLORER	
+ </o></d><r><o> 
+Se abrirá el mapa de caracteres de windows
+ </o><o> 
+Muestra los contactos de windows
+ </o><o> 
+Abrirá el navegador internet explorer de windows
+ </o><o> 
+Activa el explorador de archivos de windows
+ </o></r></c><c><t>2</t><p>WAB abre los contactos de windows y significa:
+ </p><r><o>Windows Address Book</o></r></c><c><t>2</t><p>Muestra la versión de windows
+ </p><r><o>winver</o></r></c><c><t>2</t><p>Abre el wordpad
+ </p><r><o>write</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011223344</c><d><o> 
+appwiz.cpl
+ </o><o> 
+timedate.cpl
+ </o><o> 
+hdwwiz.cpl
+ </o><o> 
+desk.cpl
+ </o><o> 
+firewall.cpl
+ </o><o> 
+applicationwiz.cpl
+ </o><o> 
+time_date.cpl
+ </o><o> 
+hardwarewizard.cpl
+ </o><o> 
+monitor.cpl
+ </o><o> 
+launcherfirewall.cpl
+ </o></d><r><o> 
+Programas y características (lo que se llamaba en versiones previas de windows agregar y quitar programas)
+ </o><o> 
+Configuración de fecha y hora
+ </o><o> 
+Administrador de dispositivos (administrador de hardware)
+ </o><o> 
+Configuración del monitor o monitores
+ </o><o> 
+Abre la interfaz (la ventana) del firewall de windows
+ </o></r><h>appwiz.cpl = applications wizard control panel
+
+hdw = hardware
+
+desk.cpl se refiere al escritorio el desktop que se presenta en el monitor, lo de monitor se usa para monitorizacion de procesos, no va aquí</h></c><c><t>2</t><p>Programas y características (lo que se llamaba en versiones previas de windows agregar y quitar programas)
+ </p><r><o>appwiz.cpl</o></r></c><c><t>2</t><p>Configuración de fecha y hora
+ </p><r><o>timedate.cpl</o></r></c><c><t>2</t><p>Administrador de dispositivos (administrador de hardware)
+ </p><r><o>hdwwiz.cpl</o></r></c><c><t>2</t><p>Configuración del monitor o monitores
+ </p><r><o>desk.cpl</o></r></c><c><t>2</t><p>Cortana va a ser sustituida como asistente de windows por...
+ </p><r><o>copilot</o></r><h>Microsoft Copilot es una evolución en la integración de IA en entornos de programación, utilizando modelos de lenguaje similares a ChatGPT</h></c><c><t>2</t><p>Abre la interfaz (la ventana) del firewall de windows
+ </p><r><o>firewall.cpl</o></r></c><c><t>2</t><p>Opciones de Internet
+ </p><r><o>inetcpl.cpl</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011223344</c><d><o> 
+inetcpl.cpl
+ </o><o> 
+joy.cpl
+ </o><o> 
+control keyboard
+ </o><o> 
+main.cpl
+ </o><o> 
+control input.dll
+ </o><o> 
+internetcpl.cpl
+ </o><o> 
+game.cpl
+ </o><o> 
+alt keyboard
+ </o><o> 
+java.cpl
+ </o><o> 
+languaje.cpl
+ </o></d><r><o> 
+	Opciones de Internet
+ </o><o> 
+Manejo de los dispositivos de juego instalados en el sistema operativo
+ </o><o> 
+Abrir apartado del panel de control para el teclado
+ </o><o> 
+Abrir apartado del panel de control para el ratón
+ </o><o> 
+Abre el panel de control de Idioma. Añade, elimina o cambia las preferencias de idioma
+ </o></r><h>appwiz.cpl = applications wizard control panel
+
+hdw = hardware
+
+desk.cpl se refiere al escritorio el desktop que se presenta en el monitor</h></c><c><t>2</t><p>Manejo de los dispositivos de juego instalados en el sistema operativo
+ </p><r><o>joy.cpl</o></r></c><c><t>2</t><p>Abrir apartado del panel de control para el teclado
+ </p><b p="2" w="195" h="400" c="1.1379">1</b><r><o>control keyboard</o></r></c><c><t>2</t><p>Abrir apartado del panel de control para el ratón
+ </p><r><o>main.cpl</o></r></c><c><t>2</t><p>Abre el panel de control de idioma. Añade, elimina o cambia las preferencias de idioma
+ </p><r><o>control input.dll</o></r></c></c></test>

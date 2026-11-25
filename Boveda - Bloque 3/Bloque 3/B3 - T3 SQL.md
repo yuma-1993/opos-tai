@@ -16,9 +16,11 @@ bloque: 3
 tema: 3
 titulo: "SQL: sublenguajes DDL/DML/DCL/TCL, transacciones, JOINs, triggers y procedimientos almacenados"
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.79
 ---
 
-# Tema 3 · Bloque 3 — SQL
+# 🔥🔥🔥 Tema 3 · Bloque 3 — SQL
 
 > [!abstract] De qué va este tema
 > SQL es el lenguaje declarativo (con extensión procedural) para trabajar con bases de datos relacionales: se divide en cuatro sublenguajes (DDL, DML, DCL, TCL) según qué tipo de operación realizan. El tema cubre esos sublenguajes, el control de transacciones y niveles de aislamiento, las consultas (SELECT, subconsultas, JOINs, operadores de conjuntos), y los objetos programables del SGBD (triggers, procedimientos almacenados, cursores).

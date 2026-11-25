@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold">Bastion Host: dónde está en cada arquitectura</text>
+
+<text x="200" y="58" text-anchor="middle" font-weight="bold">Screened Host</text>
+<text x="600" y="58" text-anchor="middle" font-weight="bold">Screened Subnet (DMZ)</text>
+<line x1="400" y1="44" x2="400" y2="320" stroke="#999" stroke-dasharray="5,4"/>
+
+<rect x="20" y="80" width="100" height="50" fill="#eef3f8" stroke="#16222e"/>
+<text x="70" y="110" text-anchor="middle">Internet</text>
+<rect x="150" y="80" width="110" height="50" fill="#fde8e8" stroke="#c0392b" stroke-width="2"/>
+<text x="205" y="102" text-anchor="middle">Router</text>
+<text x="205" y="120" text-anchor="middle">(filtra)</text>
+<rect x="150" y="170" width="110" height="50" fill="#e6f5ea" stroke="#1e8449" stroke-width="2"/>
+<text x="205" y="192" text-anchor="middle">Bastion</text>
+<text x="205" y="210" text-anchor="middle">Host</text>
+<rect x="150" y="260" width="110" height="50" fill="#eef3f8" stroke="#16222e"/>
+<text x="205" y="290" text-anchor="middle">Red interna</text>
+<line x1="120" y1="105" x2="148" y2="105" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="205" y1="130" x2="205" y2="168" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="205" y1="220" x2="205" y2="258" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="275" y="100" font-size="14" fill="#c0392b">El router sigue</text>
+<text x="275" y="118" font-size="14" fill="#c0392b">expuesto</text>
+<text x="275" y="196" font-size="14">Todo pasa</text>
+<text x="275" y="214" font-size="14">por él</text>
+
+<rect x="420" y="80" width="80" height="50" fill="#eef3f8" stroke="#16222e"/>
+<text x="460" y="110" text-anchor="middle">Internet</text>
+<rect x="520" y="80" width="110" height="50" fill="#eef3f8" stroke="#16222e"/>
+<text x="575" y="102" text-anchor="middle">Router externo</text>
+<text x="575" y="120" text-anchor="middle">/ FW (PAT)</text>
+<rect x="420" y="160" width="350" height="70" fill="#f7fbf8" stroke="#1e8449" stroke-dasharray="6,3"/>
+<text x="430" y="178" font-size="14">DMZ (red perimétrica)</text>
+<rect x="440" y="186" width="95" height="38" fill="#e6f5ea" stroke="#1e8449" stroke-width="2"/>
+<text x="487" y="203" text-anchor="middle">Bastion 1</text>
+<text x="487" y="219" text-anchor="middle">p. ej. web</text>
+<rect x="650" y="186" width="95" height="38" fill="#e6f5ea" stroke="#1e8449" stroke-width="2"/>
+<text x="697" y="203" text-anchor="middle">Bastion N</text>
+<text x="697" y="219" text-anchor="middle">otro servicio</text>
+<text x="592" y="210" text-anchor="middle">…</text>
+<rect x="520" y="260" width="110" height="50" fill="#eef3f8" stroke="#16222e"/>
+<text x="575" y="290" text-anchor="middle">Red interna</text>
+<line x1="500" y1="105" x2="518" y2="105" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="575" y1="130" x2="575" y2="158" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="575" y1="230" x2="575" y2="258" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="650" y="250" font-size="14" fill="#c0392b">DMZ → interna:</text>
+<text x="650" y="268" font-size="14" fill="#c0392b">prohibido</text>
+<text x="650" y="286" font-size="14" fill="#c0392b">(según la nota)</text>
+
+<rect x="20" y="335" width="760" height="110" fill="#f4f6f8" stroke="#16222e"/>
+<text x="35" y="360" font-weight="bold">Idea clave (nota B4-T9)</text>
+<text x="35" y="382">- Bastion Host: máquina accesible desde el exterior, fortificada (hardening).</text>
+<text x="35" y="402">- Hace de proxy: los de fuera hablan con él, no con los hosts internos.</text>
+<text x="35" y="422">- Screened Host: 1 bastion, el router sigue expuesto. DMZ: 1 o más bastion hosts,</text>
+<text x="35" y="440">  cada uno con servicios distintos.</text>
+</svg>

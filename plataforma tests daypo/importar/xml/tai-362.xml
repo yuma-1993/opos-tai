@@ -1,0 +1,92 @@
+<test v="2.0"><p><t>tai 362</t><d>unidades binarias multiplos de bytes</d><a>algoritmo</a><c>15</c><v/><p/><m/><e>342086916422195</e><r>40919754982271</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>001021314252</c><d><o> 
+bit
+ </o><o> 
+nibble
+ </o><o> 
+byte
+ </o></d><r><o> 
+0
+ </o><o> 
+1
+ </o><o> 
+1100
+ </o><o> 
+0101
+ </o><o> 
+10101010
+ </o><o> 
+01101001
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+pedacito/trocito
+ </o><o> 
+mordisquito
+ </o><o> 
+mordisco
+ </o></d><r><o> 
+bit
+ </o><o> 
+nibble
+ </o><o> 
+byte
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+bit
+ </o><o> 
+nibble
+ </o><o> 
+byte
+ </o></d><r><o> 
+un cero o un uno
+ </o><o> 
+cualquier combinación de 4 bits (usando ceros y unos cojo 4)
+ </o><o> 
+8 bits
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+binary/binario (se refiere a que estas unidades se construyen con potencias de dos, en vez de las decimales con potencias de 10)
+ </o><o> 
+binary/binario (se refiere a que estas unidades se construyen con potencias de 10, en vez de las decimales con potencias de dos)
+ </o></d><r><o> 
+ki-bi-byte (significado de lo del medio: "bi")
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+potencias de 10 (kilobyte, megabyte, gigabyte...)
+ </o><o> 
+potencias de 2 (kibibyte, mebibyte, gibibyte...)
+ </o></d><r><o> 
+los vendedores de almacenamiento usan potencias de...
+ </o><o> 
+el funcionamiento interno de un computador a nivel de sistema operativo usa potencias de...
+ </o></r></c><c><t>3</t><p>Dime el orden de las unidades de mayor a menor:</p><c>90817263544536271809</c><d><o>1º</o><o>2º</o><o>3º</o><o>4º</o><o>5º</o><o>6º</o><o>7º</o><o>8º</o><o>9º</o><o>10º</o></d><r><o>kibibyte</o><o>	mebibyte</o><o>gibibyte</o><o>tebibyte</o><o>	pebibyte</o><o>exbibyte</o><o>zebibyte</o><o>yobibyte</o><o>robibyte</o><o>quebibyte</o></r></c><c><t>3</t><p>Indica las asociaciones correctas:</p><c>77001122334455668899</c><d><o>10^3 bytes</o><o>10^6 bytes</o><o>10^9 bytes</o><o>10^12 bytes</o><o>10^15 bytes</o><o>10^18 bytes</o><o>10^21 bytes</o><o>10^24 bytes</o><o>10^27 bytes</o><o>10^30 bytes</o></d><r><o> kilobyte</o><o> megabyte</o><o> gigabyte</o><o> terabyte</o><o> petabyte</o><o> exabyte</o><o> zettabyte</o><o> yottabyte</o><o>ronnabyte</o><o>quettabyte</o></r></c><c><t>3</t><p>Indica las asociaciones correctas:</p><c>00112233445566778899</c><d><o>2^10 bytes</o><o>2^20 bytes</o><o>2^30 bytes</o><o>2^40 bytes</o><o>2^50 bytes</o><o>2^60 bytes</o><o>2^70 bytes</o><o>2^80 bytes</o><o>2^90 bytes</o><o>2^100 bytes</o></d><r><o>kibibyte</o><o>mebibyte</o><o>gibibyte</o><o>tebibyte</o><o>pebibyte</o><o>exbibyte</o><o>zebibyte</o><o>yobibyte</o><o>robibyte</o><o>quebibyte</o></r></c><c><t>3</t><p>Dime el orden de las unidades de menor a mayor:</p><c>00112233445566778899</c><d><o>1º</o><o>2º</o><o>3º</o><o>4º</o><o>5º</o><o>6º</o><o>7º</o><o>8º</o><o>9º</o><o>10º</o></d><r><o>kilobyte</o><o>megabyte</o><o>gigabyte</o><o>terabyte</o><o>petabyte</o><o>exabyte</o><o>zettabyte</o><o>yottabyte</o><o>ronnabyte</o><o>quettabyte</o></r></c><c><t>3</t><p>Dime el orden de las unidades de menor a mayor:</p><c>00112233445566778899</c><d><o>1º</o><o>2º</o><o>3º</o><o>4º</o><o>5º</o><o>6º</o><o>7º</o><o>8º</o><o>9º</o><o>10º</o></d><r><o>kibibyte</o><o>	mebibyte</o><o>gibibyte</o><o>tebibyte</o><o>	pebibyte</o><o>exbibyte</o><o>zebibyte</o><o>yobibyte</o><o>robibyte</o><o>quebibyte</o></r></c><c><t>3</t><p>Dime el orden de las unidades de mayor a menor:</p><c>90817263544536271809</c><d><o>1º</o><o>2º</o><o>3º</o><o>4º</o><o>5º</o><o>6º</o><o>7º</o><o>8º</o><o>9º</o><o>10º</o></d><r><o>kilobyte</o><o>megabyte</o><o>gigabyte</o><o>terabyte</o><o>petabyte</o><o>exabyte</o><o>zettabyte</o><o>yottabyte</o><o>ronnabyte</o><o>quettabyte</o></r></c><c><t>3</t><p>Dime el orden de estas unidades de mayor a menor:</p><c>90817263544536271809</c><d><o>1º</o><o>2º</o><o>3º</o><o>4º</o><o>5º</o><o>6º</o><o>7º</o><o>8º</o><o>9º</o><o>10º</o></d><r><o>kibibyte</o><o>	mebibyte</o><o>gibibyte</o><o>tebibyte</o><o>	pebibyte</o><o>exbibyte</o><o>zebibyte</o><o>yobibyte</o><o>robibyte</o><o>quebibyte</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+bug
+ </o><o> 
+glitch
+ </o></d><r><o> 
+error de programación que produce algo no bueno al usuario, algo perjudicial
+ </o><o> 
+error de programación que NO produce algo no bueno al usuario, produce algo pero no es perjudicial
+ </o></r><h>ejemplo de glitch: abates a un enemigo en un videojuego y cae atravesando la pared, no te impide seguir jugando, es un glitch</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+el videojuego se ha bugueado
+ </o><o> 
+el videojuego se ha glitcheado
+ </o></d><r><o> 
+en un videojuego tienes que atravesar una puerta para pasar de fase pero por un error una roca bloquea la puerta y no consigues completar el nivel, se dice que...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+En el ordenador electromecánico Harvard Mark II un equipo encontró una polilla atrapada entre los contactos de un relé. La pegaron en el cuaderno de incidencias y anotaron: “first actual case of bug being found”, es decir, “primer caso real de bug encontrado”. Grace Hopper estaba vinculada al equipo y después popularizó mucho la historia en sus conferencias (bug = polilla)
+ </o><o> 
+En el ordenador electromecánico Harvard Mark II un equipo encontró una polilla atrapada entre los contactos de un relé. La pegaron en el cuaderno de incidencias y anotaron: “first actual case of bug being found”, es decir, “primer caso real de bug encontrado”. Grace Hopper estaba vinculada al equipo y después popularizó mucho la historia en sus conferencias (bug = andamio)
+ </o></d><r><o> 
+origen de la expresión bug como error en informática, por ejemplo en un computador
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+fue una científica de la computación y militar estadounidense con grado de contraalmirante. Fue pionera en el mundo de las ciencias de la computación y la primera programadora que utilizó el Mark I
+ </o><o> 
+fue una científica de la computación pero no militar estadounidense con grado de contraalmirante. Fue pionera en el mundo de las ciencias de la computación y la primera programadora que utilizó el Mark I
+ </o></d><r><o> 
+Grace Hopper
+ </o></r></c></c></test>

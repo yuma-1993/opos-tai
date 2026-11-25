@@ -12,15 +12,18 @@ $ARGUMENTS
 
 Antes de preguntarme nada:
 
-1. La bóveda está en `C:\Users\PC\Desktop\Opos tai\opostai`.
-   Usa la terminal en modo PowerShell (no Bash) para buscar en ella.
+1. La bóveda **no** es una única carpeta: son 4 vaults independientes
+   de Obsidian, `Boveda - Bloque 1` a `Boveda - Bloque 4`, cada uno con
+   su carpeta `Bloque N\` (temas) y `notas\` (conceptos sueltos). Usa
+   la terminal en modo PowerShell (no Bash) para buscar en los 4 a la
+   vez.
 
 2. Busca todas las notas cuyo título o contenido esté relacionado con
    el tema de $ARGUMENTS. Por ejemplo:
    - Por contenido de texto:
-     `Select-String -Path "C:\Users\PC\Desktop\Opos tai\opostai\*.md" -Pattern "TEMA" -Recurse`
+     `Select-String -Path "C:\Users\PC\Desktop\Opos tai\Boveda - Bloque *\*.md","C:\Users\PC\Desktop\Opos tai\Boveda - Bloque *\*\*.md" -Pattern "TEMA" -Recurse`
    - Por nombre de archivo/título:
-     `Get-ChildItem -Path "C:\Users\PC\Desktop\Opos tai\opostai" -Filter "*TEMA*.md" -Recurse`
+     `Get-ChildItem -Path "C:\Users\PC\Desktop\Opos tai\Boveda - Bloque *" -Filter "*TEMA*.md" -Recurse`
    Sustituye `TEMA` por las palabras clave relevantes de $ARGUMENTS
    (puede hacer falta más de una búsqueda con sinónimos, siglas o
    variantes — ej. "OLAP" y "cubos", o "RISC" y "arquitectura").
@@ -36,6 +39,14 @@ Antes de preguntarme nada:
 5. Si el tema no tiene ninguna nota en la bóveda, dímelo explícitamente
    antes de empezar — no inventes contenido que no esté ya escrito por
    mí o extraído del temario/fuente original.
+
+6. Lee `C:\Users\PC\Desktop\Opos tai\Boveda - Bloque 2\_dificiles.md`
+   si existe (lo que he marcado como «Me cuesta» en la plataforma web).
+   Si algún punto **pendiente** coincide con $ARGUMENTS, úsalo como
+   guion: su columna «Nota» es lo que yo mismo dije que no entiendo, y
+   «Contenido guardado» es el texto exacto que me costó. Empieza por
+   ahí y apunta las preguntas a esa confusión concreta, no al tema en
+   general. Si el archivo está desactualizado o no existe, sigue sin él.
 
 No me muestres este proceso de búsqueda paso a paso ni resumas lo que
 has encontrado todavía. Pasa directamente al diálogo.
@@ -97,6 +108,9 @@ lo siguiente:
 2. Si detectaste alguna contradicción real entre mis notas y el temario
    o la fuente original, o entre mis notas y lo que yo he dicho hoy,
    enuméralas aparte para que las revise en la bóveda.
-3. Muéstrame este resumen aquí en el chat — no lo escribas ni lo
+3. Si la sesión partía de un punto de `_dificiles.md`, dime si por lo
+   que has visto hoy ya lo domino (para que lo marque yo como «Ya lo
+   domino» en la web) o si sigue flojo. No lo marques tú.
+4. Muéstrame este resumen aquí en el chat — no lo escribas ni lo
    modifiques directamente en ningún archivo de la bóveda. Los cambios
    en las notas los hago yo, o te los pido aparte explícitamente.

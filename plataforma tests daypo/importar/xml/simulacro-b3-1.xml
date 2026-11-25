@@ -1,0 +1,710 @@
+<test v="2.0"><p><t>simulacro b3</t><d>simulacro b3</d><a>algoritmo</a><c>15</c><o/><v/><p/><m/><e>948087755923201</e><r>297479708125635</r></p><f/><c><c><t>0</t><p>Convocatoria interna 2015: Qué relación o relaciones saldrían tras obtener el modelo lógido de datos de la entdidad "Deuda" hasta 3FN?
+ </p><b p="4" w="288" h="400" c="0.5308">0</b><c>1211</c><r><o> 
+(idAyuntamiento (PK), idAcreedor (PK), ejercicio, importeDeuda)
+ </o><o> 
+(idAyuntamiento (PK), idAcreedor (PK), ejercicio (PK), importeDeuda)
+ </o><o> 
+(idAyuntamiento (PK), ejercicio (PK), importeDeuda) y (idAcreedor (PK), ejercicio (PK))
+ </o><o> 
+(idAyuntamiento (PK), ejercicio (PK)) y (idAcreedor (PK), ejercicio (PK), importeDeuda)
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Convocatoria interna 2015: Queremos obligar a que cada auxiliar tenga un interventor asociado ¿cuál de las siguientes opciones es la correcta?
+ </p><b p="4" w="288" h="400" c="0.5308">0</b><c>1211</c><r><o> 
+La clave primaria de la tabla "Auxiliar" debe ser clave ajena en la tabla "Interventor"
+ </o><o> 
+La clave primaria de la tabla "Interventor" debe ser clave ajena en la tabla "Auxiliar"
+ </o><o> 
+La tabla "Interventor" hereda la clave primaria de la tabla "Auxiliar" y junto con su propia clave primaria forman la clave ajena
+ </o><o> 
+La tabla "Auxiliar" hereda la clave primaria de la tabla "Interventor" y junto con su propia clave primaria forman la clave ajena
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Convocatoria interna 2015: Para sacar un listado con la deuda total de los ayuntamientos que tienen al menos 2 acreedores en el ejercicio 2015, cómo habría que modificar la siguiente consulta para extraer lo que se pretende?
+
+select idAyuntamiento, sum (Deuda.importeDeuda)
+from Ayuntamiento inner join Deuda On Ayuntamiento.idAyuntamiento = Deuda.idAyuntamiento
+where Deuda.ejercicio=2015 group by Ayuntamiento.idAyuntamiento
+ </p><b p="4" w="288" h="400" c="0.5308">0</b><c>1211</c><r><o> 
+Añadir al final "having count(distinct Deuda.IdAcreedor) &gt; 1"
+ </o><o> 
+Añadir al final "having count(*) &gt; 1"
+ </o><o> 
+Añadir después de la cláusula from esto: "where count(*) &gt; 1"
+ </o><o> 
+No se puede resolver mediante SQL únicamente, se necesita un lenguaje 4GL
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Diga la combinación en git para revertir sin eliminar ningún commit, y para revertir esta vez modificando el historial (se reescribirá el historial de commits):
+ </p><c>2111</c><r><o> 
+"git revert [hash_del_commit]" y "git reset --hard [hash_del_commit]" (sin comillas)
+ </o><o> 
+"git rollback [hash_del_commit]" y "git rollback --hard [hash_del_commit]" (sin comillas)
+ </o><o> 
+"git reverse [hash_del_commit]" y "git --hardreset [hash_del_commit]" (sin comillas)
+ </o><o> 
+"git rollback [hash_del_commit]" y "git revert --hard [hash_del_commit]" (sin comillas)
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Supongamos que estamos diseñando una base de datos para realizar un seguimiento de los cursos que ofrece una universidad y los profesores que los imparten. Tenemos las siguientes tablas:
+
+Tabla: Cursos (IDCurso, NombreCurso, IDDepartamento, NombreDepartamento, IDProfesor, ProfesorNombre)
+
+Tabla: Profesores (IDProfesor, NombreProfesor, Departamento)
+ </p><c>2111</c><r><o> 
+Este esquema lógico se encuentra en 2FN pero no en 3FN
+ </o><o> 
+Este esquema lógico se encuentra en 3FN pero no en 4FN
+ </o><o> 
+Se trata de una versión degenerada de BCFN
+ </o><o> 
+Para elevar este esquema lógico relacional a la siguiente forma normal necesitaremos crear dos tablas más descomponiendo las relaciones para evitar anomalías de inserción, actualización y borrado
+ </o></r><h>En este caso, la Segunda Forma Normal (2FN) se cumple porque todos los atributos no clave en ambas tablas dependen completamente de las claves primarias (CursoID en la tabla Cursos y ProfesorID en la tabla Profesores). Además, no hay dependencias parciales.
+
+Sin embargo, la Tercera Forma Normal (3FN) no se cumple debido a una dependencia transitiva en la tabla Cursos. La columna Departamento en la tabla Cursos depende funcionalmente de ProfesorID, que no es clave primaria en la tabla Cursos.
+
+Para llevar el esquema a la Tercera Forma Normal (3FN), podríamos separar las dependencias transitivas en tablas diferentes:
+
+Tabla: Cursos (IDCurso, NombreCurso, IDProfesor)
+
+Tabla: Profesores (IDProfesor, NombreProfesor, Departamento)
+
+Tabla: Departamentos (IDDepartamento, NombreDepartamento, JefeDepartamento)</h><a>4</a><f>-1.333</f></c><c><t>0</t><p>Para este código en Python:
+
+a = {1, 2, 3, 4, 5, 6}
+
+b = {4, 5, 6, 7, 8, 9}
+
+diferencia_simetrica = conjunto_a.symmetric_difference(conjunto_b)
+
+
+print("Diferencia simétrica:", diferencia_simetrica)
+
+Que se representaría en el display?
+ </p><c>2111</c><r><o> 
+Diferencia simétrica: {1, 2, 3, 7, 8, 9}
+ </o><o> 
+Diferencia simétrica: {4, 5, 6}
+ </o><o> 
+Diferencia simétrica: {1, 2, 3, 4, 5, 6}
+ </o><o> 
+Puede haber dos correctas en ciertos casos
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica la distribución de selectores que producen ese texto de esos colores en el body
+ </p><b p="4" w="362" h="400" c="0.75">1</b><c>2111</c><r><o> 
+ 
+&lt;style&gt;
+
+  strong {color: blue}
+
+  p strong {color:red}
+
+  p strong b {color: green}
+
+&lt;/style&gt;
+ 
+ </o><o> 
+ 
+&lt;style&gt;
+
+  strong {color: green}
+
+  p strong {color:red}
+
+  p strong b {color: blue}
+
+&lt;/style&gt;
+ 
+ </o><o> 
+ 
+&lt;style&gt;
+
+  strong {color: blue}
+
+  p strong {color: green}
+
+  p strong b {color: red}
+
+&lt;/style&gt;
+ 
+ </o><o> 
+&lt;style&gt;
+
+  strong {color: red}
+
+  p strong {color: blue}
+
+  p strong b {color: green}
+
+&lt;/style&gt;
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Para este código fragmentario:
+
+&lt;style&gt;
+
+strong.destacado2 {color: blue}
+
+strong.destacado {color: red}
+
+strong.destacado .destacado2 {color: yellow}
+
+strong.destacado2 .destacado {color: pink}
+
+&lt;/style&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+   &lt;strong class="destacado2"&gt;aqui luchando mucho en la vida que es muy complicada&lt;span class="destacado"&gt;holaaaaaaa&lt;/span&gt;&lt;/strong&gt;
+
+    &lt;strong class="destacado"&gt; aqui luchando mucho en la vida que es muy complicada2&lt;span class="destacado2"&gt;holaaaaaaa2&lt;/span&gt;&lt;/strong&gt;
+ 
+&lt;/body&gt;
+ </p><c>2111</c><r><o> 
+"aqui luchando mucho en la vida que es muy complicada" sale en color azul
+"holaaaaaaa" sale en color rosa
+"aqui luchando mucho en la vida que es muy complicada2" sale en color rojo
+"holaaaaaaa2" sale en color amarillo
+ </o><o> 
+"aqui luchando mucho en la vida que es muy complicada" sale en color azul
+"holaaaaaaa" sale en color rojo
+"aqui luchando mucho en la vida que es muy complicada2" sale en color rosa
+"holaaaaaaa2" sale en color amarillo
+ </o><o> 
+"aqui luchando mucho en la vida que es muy complicada" sale en color rojo
+"holaaaaaaa" sale en color azul
+"aqui luchando mucho en la vida que es muy complicada2" sale en color amarillo
+"holaaaaaaa2" sale en color rosa
+ </o><o> 
+"aqui luchando mucho en la vida que es muy complicada" sale en color amarillo
+"holaaaaaaa" sale en color azul
+"aqui luchando mucho en la vida que es muy complicada2" sale en color rosa
+"holaaaaaaa2" sale en color rojo
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Si quiero agregar una hoja de estilo externa a html uso la declaración:
+ </p><c>1112</c><r><o> 
+&lt;link rel="stylesheet" type="text/css" href="estilo.css"&gt;
+ </o><o> 
+&lt;link rel="stylesheet" content-type="text/css" url="estilo.css"&gt;
+ </o><o> 
+&lt;link type="text/css" rel="stylesheet" href="estilo.css"&gt;
+ </o><o> 
+Hay más de una correcta
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica el código que funciona:
+ </p><c>2111</c><r><o> 
+ 
+ 
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Prueba de función saludo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;button onclick="mostrarSaludo()"&gt;Haz click para saludar&lt;/button&gt;
+&lt;div id="mensajeSaludo"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+function saludo(persona, profesion) {
+    return "Hola " + persona + " tu profesion es " + profesion + ".";
+}
+
+function mostrarSaludo() {
+    // Obtenemos el elemento div por su ID
+    let divSaludo = document.getElementById("mensajeSaludo");
+    
+    // Usamos la función saludo para obtener el mensaje y lo asignamos al contenido del div
+    divSaludo.textContent = saludo("Juan", "profesor");
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+ 
+ 
+ </o><o> 
+ 
+ 
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Prueba de función saludo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;button onclick="mostrarSaludo()"&gt;Haz click para saludar&lt;/button&gt;
+&lt;div id="mensajeSaludo"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+function saludo(persona, profesion) {
+    return "Hola " + persona + " tu profesion es " + profesion + ".";
+}
+
+function mostrarSaludo() {
+    // Obtenemos el elemento div por su ID
+    let divSaludo = document.getElementByID("mensajeSaludo");
+    
+    // Usamos la función saludo para obtener el mensaje y lo asignamos al contenido del div
+    divSaludo.textContent = saludo("Juan", "profesor");
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+ 
+ 
+ </o><o> 
+Los dos códigos son correctos
+ </o><o> 
+Los dos códigos son incorrectos
+ </o></r><h>document.getElementById es la forma correcta</h><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica el código correcto:
+ </p><c>2111</c><r><o> 
+  
+&lt;?php
+
+$edad = 18;
+
+if ($edad &gt;= 18) {
+    echo "Eres mayor de edad"; }
+    else {
+    echo "Eres menor de edad";
+}
+?&gt;
+ 
+ </o><o> 
+ 
+&lt;?php
+
+$edad = 18;
+
+if ($edad = 18) {
+    echo "Eres mayor de edad"; } 
+    else {
+    echo "Eres menor de edad";
+}
+?&gt;
+ 
+ </o><o> 
+&lt;?php
+
+$edad = 18;
+
+if ($edad == 18) {
+    echo "Tienes exactamente 18 años"; } 
+    else
+    echo "No tienes 18 años";
+}
+?&gt;
+ </o><o> 
+&lt;?php
+
+$edad = 18;
+
+if $edad == 18 
+    echo "Tienes exactamente 18 años";
+else 
+    echo "No tienes 18 años";
+?&gt;
+ </o></r><h>document.getElementById es la forma correcta</h><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica el código correcto:
+ </p><c>2111</c><r><o> 
+  
+&lt;?php
+
+$contrasena = "miSuperContrasena123"; // Tu contraseña en texto plano
+
+// Hash usando BCRYPT
+$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_BCRYPT);
+
+// Hash usando ARGON2I (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);
+
+// Hash usando ARGON2ID (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);
+
+echo $contrasena_hashed_bcrypt;
+
+?&gt;
+ 
+ </o><o> 
+  
+&lt;?php
+
+$contrasena = "miSuperContrasena123"; // Tu contraseña en texto plano
+
+// Hash usando JCRYPT
+$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_JCRYPT);
+
+// Hash usando ARGON2I (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);
+
+// Hash usando ARGON2ID (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);
+
+echo $contrasena_hashed_bcrypt;
+
+?&gt;
+ 
+ </o><o> 
+  
+&lt;?php
+
+$contrasena = "miSuperContrasena123"; // Tu contraseña en texto plano
+
+// Hash usando BZCRYPT
+$contrasena_hashed_bcrypt = password_hash($contrasena, PASSWORD_BZCRYPT);
+
+// Hash usando ARGON2I (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2i = password_hash($contrasena, PASSWORD_ARGON2I);
+
+// Hash usando ARGON2ID (si está disponible en tu versión de PHP)
+// $contrasena_hashed_argon2id = password_hash($contrasena, PASSWORD_ARGON2ID);
+
+echo $contrasena_hashed_bcrypt;
+
+?&gt;
+ 
+ </o><o> 
+Todos son códigos correctos
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica la combinación correcta:
+ </p><c>2111</c><r><o> 
+PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP
+
+Composer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto
+
+Maven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java
+
+Hibernate: Un ORM (Object-Relational Mapping) Java
+
+Monolog: Una biblioteca de registro similar a log4j de Java, pero para PHP
+ </o><o> 
+PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP
+
+Composer: Un ORM (Object-Relational Mapping) Java
+
+Maven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java
+
+Hibernate: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto
+
+Monolog: Una biblioteca de registro similar a log4j de Java, pero para PHP
+ </o><o> 
+PHPUnit: Una biblioteca para realizar pruebas unitarias en PHP
+
+Composer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto
+
+Maven y Gradle: Bibliotecas de registro similar a log4j de Java, pero para PHP
+
+Hibernate: Un ORM (Object-Relational Mapping) Java
+
+Monolog: Herramientaa de automatización de construcción y gestión de dependencias en Java
+ </o><o> 
+PHPJUnit: Una biblioteca para realizar pruebas unitarias en PHP
+
+Composer: Es el administrador de dependencias de PHP. Permite declarar y gestionar las bibliotecas de las que depende tu proyecto
+
+Maven y Gradle: Herramientas de automatización de construcción y gestión de dependencias en Java
+
+Hibernate: Un ORM (Object-Relational Mapping) Java
+
+Monolog: Una biblioteca de registro similar a log4j de Java, pero para PHP
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Indica la combinación correcta, convertir un string en un float en varios lenguajes de programación:
+ </p><c>2111</c><r><o> 
+ 
+ 
+Java: 
+
+String numeroStr = "123.45";
+float numero = Float.parseFloat(numeroStr);
+
+
+C#: 
+
+String numeroStr = "123.45";
+float numero = float.Parse(numeroStr);
+
+
+C++: 
+
+#include &lt;sstream&gt;
+#include &lt;string&gt;
+
+std::string numeroStr = "123.45";
+std::stringstream ss(numeroStr);
+float numero;
+ss &gt;&gt; numero;
+
+
+C: 
+
+#include &lt;stdlib.h&gt;
+
+char* numeroStr = "123.45";
+float numero = atof(numeroStr);
+ 
+ 
+ </o><o> 
+ 
+ 
+Java: 
+
+String numeroStr = "123.45";
+float numero = Float.parseFloat(numeroStr);
+
+
+C#: 
+
+String numeroStr = "123.45";
+float numero = float.Parse(numeroStr);
+
+
+C++: 
+
+#include &lt;sstream&gt;
+#include &lt;string&gt;
+
+std&amp;string numeroStr = "123.45";
+std&amp;stringstream ss(numeroStr);
+float numero;
+ss &gt;&gt; numero;
+
+
+C: 
+
+#include &lt;stdlib.h&gt;
+
+char* numeroStr = "123.45";
+float numero = atof(numeroStr);
+ 
+ 
+ </o><o> 
+ 
+ 
+Java: 
+
+String numeroStr = "123.45";
+float numero = Float.parseFloat(numeroStr);
+
+
+C#: 
+
+String numeroStr = "123.45";
+float numero = float.Parse(numeroStr);
+
+
+C++: 
+
+#include &lt;sstream&gt;
+#include &lt;string&gt;
+
+std::string numeroStr = "123.45";
+std::stringstream ss(numeroStr);
+float numero;
+ss &gt;&gt; numero;
+
+
+C: 
+
+#include &lt;stdlib.h&gt;
+
+char&amp; numeroStr = "123.45";
+float numero = atof(numeroStr);
+ 
+ 
+ </o><o> 
+ 
+ 
+Java: 
+
+String numeroStr = "123.45";
+float numero = float.Parse(numeroStr);
+
+
+C#: 
+
+String numeroStr = "123.45";
+float numero = Float.parseFloat(numeroStr);
+
+
+C++: 
+
+#include &lt;sstream&gt;
+#include &lt;string&gt;
+
+std::string numeroStr = "123.45";
+std::stringstream ss(numeroStr);
+float numero;
+ss &gt;&gt; numero;
+
+
+C: 
+
+#include &lt;stdlib.h&gt;
+
+char* numeroStr = "123.45";
+float numero = atof(numeroStr);
+ 
+ 
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Si hablamos en UML de un diagrama funcional conceptual (es un tipo de diagrama de comportamiento) estamos hablando de:
+ </p><c>2111</c><r><o> 
+diagrama de casos de uso
+ </o><o> 
+diagrama de actividad
+ </o><o> 
+diagrama de secuencia
+ </o><o> 
+diagrama de despliegue
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Con esta clase se puede instanciar un objeto que sabe cómo obtener autenticación para una conexión de red. Usualmente, lo hará solicitando información al usuario.
+Se considerará Java Standard Edición 8.
+ </p><c>2111</c><r><o> 
+clase Authenticator del paquete java.net
+ </o><o> 
+clase NetValidator del paquete java.net
+ </o><o> 
+clase Authenticator del paquete java.Authentication
+ </o><o> 
+clase AuthenticatorProvider del paquete java.Authentication
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Symfony es un framework PHP utilizado para desarrollar aplicaciones web. Proporciona una herramienta de línea de comandos llamada console que ayuda a los desarrolladores a realizar una variedad de tareas, desde la generación de código hasta la gestión de bases de datos. ¿Con qué comando podemos iniciar un servidor de desarrollo?
+ </p><c>2111</c><r><o> 
+php bin/console server:run
+ </o><o> 
+php bin/console server:exec
+ </o><o> 
+php bin/console server:execute
+ </o><o> 
+php bin/console server:start
+ </o></r><a>4</a><f>-1.333</f></c><c><t>0</t><p>Un servlet es un componente de Java que se ejecuta en un servidor web o en un servidor de aplicaciones para generar contenido dinámico. Indica el código correcto:
+ </p><c>2111</c><r><o> 
+ 
+import java.io.IOException;
+import java.io.PrintWriter;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/HolaMundoServlet") // URL para acceder al servlet
+public class HolaMundoServlet extends HttpServlet {
+    
+    private static final long serialVersionUID = 1L;
+
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) 
+            throws ServletException, IOException {
+        response.setContentType("text/html");
+        PrintWriter out = response.getWriter();
+        out.println("&lt;!DOCTYPE html&gt;");
+        out.println("&lt;html&gt;");
+        out.println("&lt;head&gt;");
+        out.println("&lt;title&gt;Hola Mundo Servlet&lt;/title&gt;");
+        out.println("&lt;/head&gt;");
+        out.println("&lt;body&gt;");
+        out.println("&lt;h1&gt;¡Hola Mundo desde un Servlet!&lt;/h1&gt;");
+        out.println("&lt;/body&gt;");
+        out.println("&lt;/html&gt;");
+    }
+}
+ 
+ </o><o> 
+ 
+import java.io.IOException;
+import java.io.PrintWriter;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletReply;
+
+@WebServlet("/HolaMundoServlet") // URL para acceder al servlet
+public class HolaMundoServlet extends HttpServlet {
+    
+    private static final long serialVersionUID = 1L;
+
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) 
+            throws ServletException, IOException {
+        response.setContentType("text/html");
+        PrintWriter out = response.getWriter();
+        out.println("&lt;!DOCTYPE html&gt;");
+        out.println("&lt;html&gt;");
+        out.println("&lt;head&gt;");
+        out.println("&lt;title&gt;Hola Mundo Servlet&lt;/title&gt;");
+        out.println("&lt;/head&gt;");
+        out.println("&lt;body&gt;");
+        out.println("&lt;h1&gt;¡Hola Mundo desde un Servlet!&lt;/h1&gt;");
+        out.println("&lt;/body&gt;");
+        out.println("&lt;/html&gt;");
+    }
+}
+ 
+ </o><o> 
+ 
+import java.io.IOException;
+import java.io.PrintWriter;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/HolaMundoServlet") // URL para acceder al servlet
+public class HolaMundoServlet extends HttpServlet {
+    
+    private static final long serialVersionUID = 1L;
+
+    protected void doGet(HttpServletRequest request, HttpServletResponse response) 
+            throws ServletException, IOException {
+        response.setContentType("text/html");
+        PrintWriter out = response.getRun();
+        out.println("&lt;!DOCTYPE html&gt;");
+        out.println("&lt;html&gt;");
+        out.println("&lt;head&gt;");
+        out.println("&lt;title&gt;Hola Mundo Servlet&lt;/title&gt;");
+        out.println("&lt;/head&gt;");
+        out.println("&lt;body&gt;");
+        out.println("&lt;h1&gt;¡Hola Mundo desde un Servlet!&lt;/h1&gt;");
+        out.println("&lt;/body&gt;");
+        out.println("&lt;/html&gt;");
+    }
+}
+ 
+ </o><o> 
+Hay dos códigos correctos
+ </o></r><h>modificados:
+
+HttpServletResponse
+
+ getWriter</h><a>4</a><f>-1.333</f></c><c><t>0</t><p>El encabezado HTTP Content-Type indica el tipo de medio (o MIME type) del recurso o de los datos. Estos tipos de medio se utilizan para informar al navegador o al cliente sobre la naturaleza y formato de los datos y, por lo tanto, permiten que los datos se muestren o se procesen adecuadamente. Di el contenido incorrecto para Content-Type:
+ </p><c>1112</c><r><o> 
+text/plain: Texto sin formato
+ </o><o> 
+video/webm: Videos WebM
+ </o><o> 
+application/vnd.openxmlformats-officedocument.wordprocessingml.document: Documentos de Word (posteriores a word 2007)
+ </o><o> 
+multipart/data-form: Utilizado para enviar formularios que contienen archivos, imágenes o documentos adjuntos.
+ </o></r><h>es form-data</h><a>4</a><f>-1.333</f></c><c><t>0</t><p>Para servicios web podemos usar SOAP (es un protocolo) o REST (es una arquitectura no protocolizada basada en HTTP/S). Indica el código correcto para actualizar un recurso existente o crearlo si no existe.
+ </p><c>2111</c><r><o> 
+PUT /api/users/1
+Content-Type: application/json
+
+{
+  "name": "John Smith",
+  "email": "john.smith@example.com"
+}
+ </o><o> 
+OPTIONS /api/users/1
+Content-Type: application/json
+
+{
+  "name": "John Smith",
+  "email": "john.smith@example.com"
+}
+ </o><o> 
+PATCH-UPDATE /api/users/1
+Content-Type: application/json
+
+{
+  "name": "John Smith",
+  "email": "john.smith@example.com"
+}
+ </o><o> 
+UPDATE /api/users/1
+Content-Type: application/json
+
+{
+  "name": "John Smith",
+  "email": "john.smith@example.com"
+}
+ </o></r><a>4</a><f>-1.333</f></c></c></test>

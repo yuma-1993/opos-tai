@@ -1,0 +1,207 @@
+<test v="2.0"><p><t>comandos powershell</t><d>comandos powershell</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>726032828889511</e><r>223461399114405</r></p><f/><c><c><t>3</t><p>Asocia: como abrimos con un comando de powershell o comando genérico (no tienen por qué ser todos de powershell forzosamente) las siguientes herramientas de windows?
+ </p><c>11002233445556</c><d><o> 
+certmgr.msc
+ </o><o> 
+lusrmgr.msc
+ </o><o> 
+control
+ </o><o> 
+control admintools
+ </o><o> 
+control userpasswords
+ </o><o> 
+control userpasswords2
+ </o><o> 
+netplwiz
+ </o><o> 
+netpluginwiz
+ </o><o> 
+lusrmgrs.msc
+ </o><o> 
+certmgs.msc
+ </o></d><r><o> 
+ herramienta de administración de certificados en windows
+ </o><o> 
+administración de usuarios y grupos locales en windows
+ </o><o> 
+panel de control de windows
+ </o><o> 
+herramientas administrativas de windows
+ </o><o> 
+realizar cambios en las cuentas de usuario de windows (no solo cambiar la contraseña)
+ </o><o> 
+Administración de usuarios y su acceso (tiene 2 correctas)
+ </o></r><h>mgr = manager
+
+netplwiz
+
+lusrmgr = local user manager
+
+msc = microsoft console
+
+
+Net: Este elemento es una abreviatura de "network" (red en español). Se refiere a la capacidad de administrar cuentas que pueden ser utilizadas en un entorno de red.
+
+Pl: Estas letras son una abreviatura de "pluggable", haciendo referencia a la naturaleza modular de la herramienta que permite la gestión de diferentes tipos de cuentas y configuraciones a través de plugins o extensiones.
+
+Wiz: Es una abreviatura de "wizard" (asistente en español). Indica que la herramienta ofrece una interfaz de usuario tipo asistente que guía al usuario a través de los procesos de configuración de cuentas y opciones de inicio de sesión.
+
+
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="198" h="381" c="1.2747">0</b><c>00</c><d><o> 
+administración de usuarios y su acceso
+ </o><o> 
+realizar cambios en las cuentas de usuario de windows (no solo cambiar la contraseña)
+ </o><o> 
+cuadro de herramientas administrativas
+ </o></d><r><o> 
+ a qué corresponde la imagen
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="515" h="262" c="0.3369">1</b><c>01</c><d><o> 
+administración de usuarios y su acceso
+ </o><o> 
+realizar cambios en las cuentas de usuario de windows (no solo cambiar la contraseña)
+ </o><o> 
+cuadro de herramientas administrativas
+ </o></d><r><o> 
+ a qué corresponde la imagen
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="288" c="0.7075">2</b><c>02</c><d><o> 
+administración de usuarios y su acceso
+ </o><o> 
+realizar cambios en las cuentas de usuario de windows (no solo cambiar la contraseña)
+ </o><o> 
+cuadro de herramientas administrativas
+ </o></d><r><o> 
+ a qué corresponde la imagen
+ </o></r></c><c><t>2</t><p>Herramienta de administración de certificados en windows
+ </p><r><o>certmgr.msc  </o></r></c><c><t>2</t><p>Administración de usuarios y grupos locales en windows
+ </p><r><o>lusrmgr.msc</o></r></c><c><t>2</t><p>Panel de control de windows
+ </p><r><o>control</o></r></c><c><t>2</t><p>Herramientas administrativas de windows
+ </p><r><o>control admintools</o></r></c><c><t>2</t><p>Realizar cambios en las cuentas de usuario de windows (no solo cambiar la contraseña)
+ </p><r><o>control userpasswords</o></r></c><c><t>2</t><p>Administración de usuarios y su acceso: c.. u..
+
+(tiene 2 formas de hacerse, esta es una de ellas)
+ </p><r><o>control userpasswords2</o></r></c><c><t>2</t><p>Administración de usuarios y su acceso: n..
+
+(tiene 2 formas de hacerse, esta es una de ellas)
+ </p><r><o>netplwiz</o></r></c><c><t>2</t><p>Qué significa "msc"?
+ </p><r><o>microsoft console</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cmd
+ </o><o> 
+shellwindows
+ </o></d><r><o> 
+comando para abir la consola de comandos en windows, la shell de comandos
+ </o></r><h>cmd = command/commands</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+esta interacción escribiendo en la shell cmd es una invitación a interactuar con el sistema a un nivel más fundamental y directo que lo que permite la interfaz gráfica de usuario (GUI) [aunque el GUI también sea un prompt, ahí tambien ejecutas órdenes, por ejemplo el botón "enviar"]
+ </o><o> 
+es una invitación a interactuar con el sistema a un nivel menos fundamental y directo que lo que permite la interfaz gráfica de usuario (GUI)
+ </o></d><r><o> 
+lo que abres con cmd, una pantalla negra con letras blancas es lo que antiguamente se llamaba ms-dos, hoy en día se llama símbolo del sistema, el símbolo del sistema es un indicador de que ahí puedes escribir para meter comandos, será un cursor parpadeando, lo que se llama prompt (prompt quiere decir que te invita a escribir)...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+intérprete de comandos
+ </o><o> 
+intérprete de gestión
+ </o></d><r><o> 
+una shell, una terminal, es un sitio donde metes comandos sin tener que conocer la complejidad a bajo nivel del sistema (sistema tanto hardware como software), un sinónimo de shell es...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Command Line Interface
+ </o><o> 
+Graphical User Interface
+ </o><o> 
+Command Lake Interface
+ </o><o> 
+Graphical United Interface
+ </o></d><r><o> 
+CLI
+ </o><o> 
+GUI
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+taskmgr
+ </o><o> 
+tareamgr
+ </o><o> 
+gestortarea
+ </o></d><r><o> 
+con qué comando de shell abro el administrador de tareas de windows
+ </o></r><h>taskmgr = task manager</h></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="195" c="0.4742">3</b><c>0011</c><d><o> 
+CPU = Central Processing Unit
+ </o><o> 
+GPU = Graphics Processing Unit
+ </o><o> 
+CPU = Control Processing Unit
+ </o><o> 
+GPU = Graphics Parallel Unit
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>2</t><p>con qué comando de shell abro el administrador de tareas de windows
+ </p><r><o>taskmgr</o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="389" c="0.932">4</b><c>00</c><d><o> 
+mrt
+ </o><o> 
+mst
+ </o><o> 
+msct
+ </o></d><r><o> 
+comando que ejecuta la herramienta de eliminación de software malintencionado de windows
+ </o></r><h>MRT = Malicious software Removal Tool</h></c><c><t>2</t><p>comando que ejecuta la herramienta de eliminación de software malintencionado de windows
+ </p><r><o>mrt</o></r><h>MRT = Malicious software Removal Tool</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+msinfo32
+ </o><o> 
+msinfo64
+ </o></d><r><o> 
+se mostrará la información del sistema windows y de tu ordenador
+ </o></r><h>seguimos con el nombre de cuando los procesadores, las cpu's tenian 32 bits, no lo han cambiado</h></c><c><t>2</t><p>se mostrará la información del sistema windows y de tu ordenador
+ </p><r><o>msinfo32</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+rstrui
+ </o><o> 
+rstrnui
+ </o><o> 
+restrui
+ </o><o> 
+rstorui
+ </o><o> 
+rstui
+ </o></d><r><o> 
+abre el restaurador del sistema windows
+ </o></r><h>RSTRUI = ReSToRe User Interface</h></c><c><t>2</t><p>abre el restaurador del sistema windows
+ </p><r><o>rstrui</o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="345" c="0.8392">5</b><c>00</c><d><o> 
+sndvol
+ </o><o> 
+rndvol
+ </o><o> 
+sndcharacteristics
+ </o><o> 
+sndmgr
+ </o><o> 
+sndmgr.msc
+ </o></d><r><o> 
+abre el mezclador de volumen de windows
+ </o></r><h>SNDVOL = SouND VOLume</h></c><c><t>2</t><p> abre el mezclador de volumen de windows
+ </p><r><o>sndvol</o></r></c><c><t>2</t><p>procesador central de un computador (unidad central de proceso) (3 letras correspondientes al acrónimo inglés):
+ </p><r><o>cpu</o></r></c><c><t>2</t><p>unidad central gráfica, unidad de procesamiento gráfico (3 letras correspondientes al acrónimo inglés):
+ </p><r><o>gpu</o></r></c><c><t>2</t><p>los elementos del ordenador se conectan por "autopistas de datos" llamadas buses, dime un sinónimo en castellano:
+ </p><r><o>canales</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001121</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración avanzada y automatización del sistema
+ </o><o> 
+PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular no solo archivos y procesos, sino también componentes del sistema como el registro de Windows, los servicios y APIs menos complejas. Fue diseñado para administración avanzada y automatización del sistema
+ </o><o> 
+PowerShell es una shell mucho más avanzada que CMD. Está basado en el framework .NET, lo que le permite acceder y manipular solo archivos y procesos como en el caso de CMD, y en ningún caso componentes del sistema como el registro de Windows, los servicios y APIs más complejas. Fue diseñado para administración simple y con casi ninguna automatización del sistema
+ </o></r></c></c></test>

@@ -1,0 +1,171 @@
+<test v="2.0"><p><t>dependencias funcionales y anomalias sql</t><d>dependencias funcionales y anomalias sql</d><a>preparador</a><c>15</c><v/><p/><m/><e>83bn80CVUkwHBwt</e><r>77463235636852</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+reducir la redundancia, los datos repetidos general problemas
+ </o><o> 
+aumentar la redundancia, los datos no repetidos generan problemas
+ </o></d><r><o> 
+qué es normalizar una base de datos, normalizar sus tablas?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o> 
+anomalías de inserción
+ </o><o> 
+anomalías de actualización
+ </o><o> 
+anomalías de borrado
+ </o><o> 
+anomalías de visual basic
+ </o><o> 
+anomalías de renderización
+ </o></d><r><o> 
+la redundancia provoca 3 tipos de anomalías
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="435" h="319" c="0.4757">0</b><c>00</c><d><o> 
+anomalía de inserción
+ </o><o> 
+anomalía de actualización
+ </o><o> 
+anomalía de borrado
+ </o></d><r><o> 
+los productos se guardan en la misma tabla que su empresa, es decir producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces
+
+si quiero agregar una nueva empresa de la cual no tengo ningún producto para rellenar al lado, se produce una...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="469" h="337" c="0.4663">1</b><c>01</c><d><o> 
+anomalía de inserción
+ </o><o> 
+anomalía de actualización
+ </o><o> 
+anomalía de borrado
+ </o></d><r><o> 
+los productos se guardan en la misma tabla que su empresa, es decir producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces
+
+si quiero cambiar un dato de la empresa, lo tengo que hacer en todos los productos de esa empresa, se produce una...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="519" h="400" c="0.4995">3</b><c>02</c><d><o> 
+anomalía de inserción
+ </o><o> 
+anomalía de actualización
+ </o><o> 
+anomalía de borrado
+ </o></d><r><o> 
+los productos se guardan en la misma tabla que su empresa, es decir producto está acoplado con empresa, si tengo 10 productos de una empresa los datos de la empresa aparecen 10 veces
+
+si elimino el último productro guardado de una emprea porque de momento no le voy a comprar más productos (en el futuro quizás si), lo que hago es eliminar también los datos de esa empresa, se produce una...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+descomposición, separar los conceptos distintos en tablas distintas
+ </o><o> 
+agrupación, juntarlo todo
+ </o></d><r><o> 
+la solución a las anomalias de inserción, actualización y borrado es la...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+relación
+ </o><o> 
+randomización
+ </o></d><r><o> 
+una tabla de una base de datos también se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="333" h="400" c="0.7787">5</b><c>0001</c><d><o> 
+{id_producto} --&gt; {nombre_producto; nombre_marca; stock_producto}
+ </o><o> 
+{nombre_marca} --&gt; {dirección_marca; teléfono_marca}
+ </o><o> 
+{nombre_marca} --&gt; {id_producto; teléfono_marca}
+ </o></d><r><o> 
+separo las relaciones en base a las dependencias funcionales, aquí tengo las siguientes (hay 2 correctas)
+ </o></r><h>{nombre_marca} --&gt; {id_producto; teléfono_marca}
+
+esto no vale porque si me dan el nombre de una marca no saldrá un solo producto, saldrán muchos</h></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="333" h="400" c="0.7787">5</b><c>0011</c><d><o> 
+esa dependencia funcional permite definir la tabla "productos"
+ </o><o> 
+esa dependencia funcional permite definir la tabla "marcas"
+ </o></d><r><o> 
+{id_producto} --&gt; {nombre_producto; nombre_marca; stock_producto}
+ </o><o> 
+{nombre_marca} --&gt; {dirección_marca; teléfono_marca}
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="528" h="400" c="0.4909">6</b><c>00</c><d><o> 
+depedencias funcionales
+ </o><o> 
+depedencias aleatorias
+ </o><o> 
+gazpacho
+ </o></d><r><o> 
+he conseguido descomponer en dos tablas más sencillas y sin anomalías usando...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="631" h="400" c="0.4109">8</b><c>0001</c><d><o> 
+clave primaria en la tabla de marcas
+ </o><o> 
+clave foránea en la tabla productos
+ </o><o> 
+clave foránea en la tabla de marcas
+ </o><o> 
+clave primaria en la tabla productos
+ </o></d><r><o> 
+id_marca es... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="631" h="400" c="0.4109">8</b><c>00</c><d><o> 
+en la tabla productos el valor de "productos.id_marca" debe coincidir con algún valor de "marcas.id_marca" en la tabla marcas o ser nulo
+ </o><o> 
+en la tabla marcas el valor de "marcas.id_marca" debe coincidir con algún valor de "productos.id_marca" en la tabla productos o ser nulo
+ </o></d><r><o> 
+definición de integridad referencial como la regla de las claves foráneas:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="414" h="400" c="0.6273">9</b><c>00011213</c><d><o> 
+insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 20, 100);
+ </o><o> 
+insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 16, 100);
+ </o><o> 
+insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', 10, 100);
+ </o><o> 
+insert into productos (id_producto, nombre_producto, id_marca, stock) values (4, 'Leche con Vainilla', null, 100);
+ </o></d><r><o> 
+indique las inserciones que no cumplen la integridad referencial:
+ </o><o> 
+indique las inserciones que si cumplen la integridad referencial:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+integridad de entidad o regla de las claves primarias
+ </o><o> 
+integridad referencial o regla de las claves foráneas
+ </o><o> 
+integridad de dominio
+ </o></d><r><o> 
+la clave primaria no se debe repetir ni ser null
+ </o><o> 
+la clave foránea de la tabla referenciada debe aparecer como uno de los valores de la clave primaria de la tabla principal, o ser null
+ </o><o> 
+si digo que un dato es int solo se podrá rellenar con números enteros, si digo que un dato es varchar solo se podrá rellenar con cadenas de caracteres, etc
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000112131425</c><d><o> 
+restricción de entidad
+ </o><o> 
+restricción de clave primaria
+ </o><o> 
+restricción de integridad referencial
+ </o><o> 
+restricción de clave foránea
+ </o><o> 
+restricción de referencia
+ </o><o> 
+restricción de dominio
+ </o></d><r><o> 
+decir integridad de entidad es igual que decir... (hay 2 correctas)
+ </o><o> 
+decir integridad referencial es igual que decir... (hay 3 correctas)
+ </o><o> 
+decir integridad de dominio es igual que decir...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+el valor de una clave primaria no puede ser null
+ </o><o> 
+el valor de una clave foranéa puede ser null
+ </o><o> 
+el valor de una clave foranéa no puede ser null
+ </o><o> 
+el valor de una clave primaria puede ser null
+ </o></d><r><o> 
+hay 2 correctas
+ </o></r></c></c></test>

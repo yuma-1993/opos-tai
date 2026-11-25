@@ -14,9 +14,11 @@ bloque: 2
 tema: 5
 titulo: "NoSQL y Big Data: ventajas/desventajas frente al modelo relacional, teorema CAP, modelos de datos (documentos, clave-valor, grafos, columnas) y ecosistema Big Data (Hadoop, MapReduce, Kafka)"
 estado: por-repasar
+importancia: 3
+preguntas_examen: 2.57
 ---
 
-# Tema 5 · Bloque 2 — NoSQL y Big Data
+# 🔥🔥🔥 Tema 5 · Bloque 2 — NoSQL y Big Data
 
 > [!abstract] De qué va este tema
 > Por qué existen las bases de datos **NoSQL** (ventajas/desventajas frente al modelo relacional, teorema **CAP**), cómo se clasifican según su **modelo de información** (documentos, clave-valor, grafos, familia de columnas — objetos y XML ya obsoletos), y el ecosistema de tecnologías que dan soporte a **Big Data** (Hadoop, HDFS, MapReduce, Kafka, Mahout, PIG/HIVE/Spark SQL), incluyendo la idea de **persistencia políglota** y la definición de Big Data en términos de las 5 V.

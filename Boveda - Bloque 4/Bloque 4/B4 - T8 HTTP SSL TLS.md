@@ -12,9 +12,11 @@ bloque: 4
 tema: 8
 titulo: HTTP, SSL/TLS (arquitectura de Internet, HTTP/1.1-2-3, criptografía y certificados)
 estado: por-repasar
+importancia: 1
+preguntas_examen: 1.48
 ---
 
-# Tema 8 · Bloque 4 — HTTP y SSL/TLS
+# 🔥 Tema 8 · Bloque 4 — HTTP y SSL/TLS
 
 > [!abstract] De qué va este tema
 > Recorre la pila web de arriba abajo: la jerarquía de Internet (Tier-1/2/3, IXP, CDN) por donde viaja el tráfico; el protocolo HTTP en sus tres versiones (1.1, 2 y 3) con sus métodos, cabeceras, códigos de respuesta y mecanismos de seguridad (CORS, HSTS, CSP); y la capa que lo protege, SSL/TLS, con su handshake, los algoritmos criptográficos que usa (simétricos, asimétricos, hash/MAC), la firma digital, los certificados X.509v3, su verificación y los almacenes de confianza (con el caso particular de Java y los estándares PKCS).

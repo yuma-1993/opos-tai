@@ -12,9 +12,11 @@ bloque: 3
 tema: "8"
 titulo: "Accesibilidad (WAI, WCAG 2.2, RD 1112/2018), usabilidad y seguridad en el desarrollo"
 estado: por-repasar
+importancia: 2
+preguntas_examen: 2.31
 ---
 
-# Tema 8 · Bloque 3 — Accesibilidad
+# 🔥🔥 Tema 8 · Bloque 3 — Accesibilidad
 
 > [!abstract] De qué va este tema
 > La accesibilidad web se regula técnicamente con las normas WAI del W3C (UAAG, ATAG, ACT, EARL, ARIA, WCAG), de las que la WCAG 2.2 (4 principios, 13 pautas, 86 criterios, 3 niveles A/AA/AAA) es la central. En España, el Real Decreto 1112/2018 obliga al sector público a cumplir el nivel AA, con declaración de accesibilidad, mecanismos de quejas y seguimiento periódico ante la UE. El tema se completa con usabilidad (UX), herramientas de cifrado en puestos de usuario y conceptos de seguridad en el desarrollo.

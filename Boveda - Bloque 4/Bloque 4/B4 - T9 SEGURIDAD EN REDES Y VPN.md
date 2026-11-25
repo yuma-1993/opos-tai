@@ -11,9 +11,11 @@ bloque: 4
 tema: 9
 titulo: Seguridad en redes y VPN (cortafuegos, IDS/IPS, SIEM, VPN e IPSec)
 estado: por-repasar
+importancia: 2
+preguntas_examen: 2.25
 ---
 
-# Tema 9 · Bloque 4 — Seguridad en redes y VPN
+# 🔥🔥 Tema 9 · Bloque 4 — Seguridad en redes y VPN
 
 > [!abstract] De qué va este tema
 > Dos grandes bloques: la **seguridad perimetral** (tipos de cortafuegos, arquitecturas de referencia con DMZ, sistemas IDS/IPS/SIEM, honeypots y catálogos CVE/CWE) y las **VPN** (tipos, protocolos de tunneling de sitio a sitio y de acceso remoto, autenticación PPP, servidores AAA, interfaces TUN/TAP y la familia IPSec con AH, ESP, IKE y los modos transporte y túnel).

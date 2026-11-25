@@ -1,0 +1,592 @@
+<test v="2.0"><p><t>networking 0</t><d>networking 0</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>197052760994315</e><r>20200589921145</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Sistema de Alimentación Ininterrumpida
+ </o><o> 
+Sistema de Alimentación Interminable
+ </o><o> 
+Sistema de Ambientación Ininterrumpida
+ </o><o> 
+Seguro de Alimentación Ininterrumpida
+ </o></d><r><o> 
+en español SAI significa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Uninterruptible Power Supply
+ </o><o> 
+Unbereable Power Supply
+ </o><o> 
+Uninterruptible Pattern Supply
+ </o><o> 
+Uninterruptible Power Surface
+ </o></d><r><o> 
+SAI en inglés se dice UPS que significa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Una red de computadores, también conocida como red de ordenadores o red informática, es un conjunto de equipos (computadores, servidores, dispositivos de almacenamiento, impresoras, etc. o sea hosts [anfitriones]) interconectados por medio de otros dispositivos físicos de conexión de red [hardware de red o electrónica de red] (cableados o aéreos/en_el_vacío [sin hilos]) y software que permiten compartir recursos e información entre esos equipos. Este sistema de interconexión puede ser simple, como una red local en una oficina o en una casa (LAN = Local Area Network), o muy complejo, abarcando conexiones internacionales con muchísimos nodos (WAN = Wide Area Network) (Internet es una WAN de WANs, o superWAN, o GAN = Global Area Network)
+ </o><o> 
+Una red de computadores, también conocida como red de ordenadores o red informática, es un conjunto de equipos (computadores, servidores, dispositivos de almacenamiento, impresoras, etc. o sea hosts [anfitriones]) interconectados por medio de otros dispositivos físicos de conexión de red [hardware de red o electrónica de red] (cableados o aéreos [sin hilos]) y software que permiten compartir recursos e información entre esos equipos. Este sistema de interconexión puede ser simple, como una red local en una oficina o en una casa (WAN = Wide Area Network), o muy complejo, abarcando conexiones internacionales con muchísimos nodos (LAN = Local Area Network) (Internet es una LAN de LANs, o superLAN, o GLAN = Global LAN Area Network)
+ </o></d><r><o> 
+qué es una red de computadores? (que es el networking), por qué ahora tenemos redes de computadores que se conectan a las casas y al trabajo y antes no?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001121314</c><d><o> 
+host
+ </o><o> 
+anfitrión
+ </o><o> 
+hardware de red
+ </o><o> 
+electrónica de red
+ </o><o> 
+equipos de comunicaciones
+ </o></d><r><o> 
+un equipo en una red que hace trabajo útil para el usuario se llama... [hay 2 correctas]
+ </o><o> 
+un equipo en una red que no hace trabajo útil para el usuario, pero que lo necesitamos para tener conectividad se llama... [hay 3 correctas]
+ </o></r><h>anfitrión es realmente "equipo anfitrión", y host es realmente "host equipment"</h></c><c><t>3</t><p>Asocia:
+ </p><c>00102030405060718191</c><d><o> 
+host
+ </o><o> 
+hardware de red
+ </o></d><r><o> 
+computador normal
+ </o><o> 
+computador de altas prestaciones (servidor)
+ </o><o> 
+teléfono IP (teléfono fijo inteligente) [terminal fijo IP]
+ </o><o> 
+teléfono móvil (teléfono móvil inteligente, terminal móvil inteligente)
+ </o><o> 
+tableta
+ </o><o> 
+phablet (phone + tablet)
+ </o><o> 
+impresora de red (o realmente cualquier impresora)
+ </o><o> 
+router
+ </o><o> 
+switch
+ </o><o> 
+Punto de acceso inalámbrico (AP = Access Point)
+ </o></r><h>los teléfonos IP pueden ser hosts o hardware de comunicaciones, ahora bien facilitan la comunicación del usuario con otros usuarios, el usuario sabe que existe, lo utiliza para trabajo de alto nivel</h></c><c><t>3</t><p>Asocia: En la foto hay almacenamiento conectado directamente a la red (Network Attached Storage = NAS)
+ </p><b p="1" w="270" h="303" c="0.7235">1</b><c>00102030415161718191</c><d><o> 
+host
+ </o><o> 
+hardware de red
+ </o></d><r><o> 
+NAS (Network Attached Storage = Almacenamiento directamente unido a la red, por ejemplos discos duros o unidades de estado sólido)
+ </o><o> 
+Dispositivos IoT (Internet of Things = Internet de las Cosas), por ejemplo una nevera con internet
+ </o><o> 
+Reloj inteligente, camiseta inteligente, mochila inteligente (smart weareables clothes or devices)
+ </o><o> 
+Consolas de videojuegos y todo tipo de dispositivos de juego de gaming
+ </o><o> 
+switch
+ </o><o> 
+repetidor
+ </o><o> 
+puente (bridge)
+ </o><o> 
+router
+ </o><o> 
+firewall
+ </o><o> 
+hub (concentrador)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001020403</c><d><o> 
+hosts o anfitriones
+ </o><o> 
+hardware de red o electrónica de red
+ </o><o> 
+software (está tanto en lo hosts como en la electronica de red)
+ </o><o> 
+humanos (componente humanos)
+ </o><o> 
+datos o información
+ </o><o> 
+software de inteligencia artificial
+ </o><o> 
+software ofimático
+ </o><o> 
+hardware de puntero (ratón o touch pad)
+ </o><o> 
+un pastel de vainilla
+ </o><o> 
+periféricos generales
+ </o></d><r><o> 
+componentes básicos e imprescindibles de una red informática (red de computadores) (hay 5 correctas)
+ </o></r><h>los periféricos de las redes son muy específicos, por eso la respuesta periféricos generales no es correcta para esta pregunta</h></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Internet of Things
+ </o><o> 
+Internet de las Cosas
+ </o><o> 
+Internet of Takeover
+ </o><o> 
+Internet de los Ataques Telemáticos
+ </o></d><r><o> 
+IoT [hay 2 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="220" h="337" c="0.9905">2</b><c>01</c><d><o> 
+Conjunto o grupos de objetos (dispositivos) con sensores, capacidad de procesamiento (objetos con procesadores) y software que se conectan entre sí pero no pueden intercambiar datos con otros dispositivos y sistemas a través de internet u otras redes de comunicación como una red local. Los dispositivos, las "cosas" pueden ser electrodomésticos, webcams, cámaras de seguridad, cerraduras inteligentes, ropa, mochilas, dispositivos móviles, etc
+ </o><o> 
+Conjunto o grupos de objetos (dispositivos) con sensores, capacidad de procesamiento (objetos con procesadores) y software que se conectan entre sí y además intercambian datos con otros dispositivos y sistemas a través de internet u otras redes de comunicación como una red local. Los dispositivos, las "cosas" pueden ser electrodomésticos, webcams, cámaras de seguridad, cerraduras inteligentes, ropa, mochilas, dispositivos móviles, etc
+ </o></d><r><o> 
+IoT (Internet de las Cosas)
+ </o></r><h>el internet de las cosas es ponerle una tarjeta de red a todo el mundo, conectar todo a la red (a la red local o incluso también a internet), un dispositivo móvil puede realizar la gestión central de una zona IoT, como una casa o una oficina</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+ 
+El Internet de las cosas se ha considerado un término erróneo porque los dispositivos no necesitan estar conectados a la Internet pública. Sólo necesitan estar conectados a una red que puede ser una red de área local (LAN) y ser direccionables individualmente (cada uno tiene su propia IP distinta de las demás)
+ 
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+que tiene direcciones únicas, como una dirección MAC y una dirección IP
+ </o><o> 
+que varios dispositivos pueden tener las mismas direcciones no únicas, como direcciones MAC y direcciones IP, así confundimos los dispositivos y la red tiene un malfuncionamiento
+ </o></d><r><o> 
+ 
+El Internet de las cosas se ha considerado un término erróneo porque los dispositivos no necesitan estar conectados a la Internet pública. Sólo necesitan estar conectadas a una red y ser direccionables individualmente​, qué significa que una "cosa" sea direccionable individualmente?
+ 
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Que cada dispositivo conectado a la red debe poder diferenciarse de los demás, porque tiene una dirección MAC y una dirección IP únicas, que no comparten más dispositivos
+ </o><o> 
+Que cada dispositivo conectado a la red no necesita diferenciarse de los demás, y pueden todos compartir direcciones MAC y direcciones IP
+ </o></d><r><o> 
+Cuál es una de las características más básicas de una red?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="112" h="159" c="0.9175">3</b><c>00</c><d><o> 
+Porque estamos en una red LAN pequeña y tenemos un pequeño router doméstico de un ISP (Internet Service Proveedor)
+ </o><o> 
+Porque estamos en una red LAN grande y tenemos un pequeño router doméstico de un ISP (Internet Service Proveedor)
+ </o></d><r><o> 
+cómo sabemos que estamos en un entorno SOHO (Small Office Home Office)?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="163" h="338" c="1.3364">4</b><c>00112233</c><d><o> 
+Interfaz WAN (Wide Area Network): Puerto Ethernet diseñado para conectar el router a un módem de Internet (en fibra óptica este módem se llama ONT [Optical Network Terminal])
+ </o><o> 
+Puertos ethernet de un switch pequeño
+ </o><o> 
+Antena de punto de acceso wifi
+ </o><o> 
+Un firewall
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o><o> 
+3
+ </o><o> 
+no se ve a simple vista pero un router doméstico también posee
+ </o></r><h>nota: los sistemas operativos que son software de base también tienen su propio firewall software</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Optical Network Terminal
+ </o><o> 
+Optical Network Tranmission
+ </o></d><r><o> 
+ONT
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Punto final en la red de fibra óptica antes de entrar en el router doméstico de la casa u oficina, hace conversión de medios y convierte los bits de luz en bits eléctricos (ethernet), además tiene gestión de red y capacidad para soportar múltiples servicios
+ </o><o> 
+Punto intermedio en la red de fibra óptica, por debajo de las calles hay un ONT cada metro
+ </o></d><r><o> 
+ONT (Optical Network Terminal)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+PTO (Punto de Terminación Óptica)
+ </o><o> 
+PTO (Pasarela de Terminación Óptica)
+ </o><o> 
+CTO (Conexión de Terminación Óptica)
+ </o><o> 
+CTO (Conexión de Transferencia Óptica)
+ </o></d><r><o> 
+En castellano ONT es...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+pedacito
+ </o><o> 
+mordisquito
+ </o><o> 
+mordisco
+ </o></d><r><o> 
+bit
+ </o><o> 
+nibble
+ </o><o> 
+byte
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+1 bit
+ </o><o> 
+4 bits
+ </o><o> 
+8 bits
+ </o></d><r><o> 
+bit
+ </o><o> 
+nibble
+ </o><o> 
+byte
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="4" w="365" h="216" c="0.3345">5</b><c>000112132425</c><d><o> 
+48 bits
+ </o><o> 
+6 grupos de dos dígitos hexadecimales
+ </o><o> 
+32 bits
+ </o><o> 
+4 grupos de 1 byte
+ </o><o> 
+128 bits
+ </o><o> 
+8 grupos de 4 dígitos hexadecimales
+ </o><o> 
+5 grupos de 2 bytes
+ </o><o> 
+256 bits
+ </o></d><r><o> 
+una dirección MAC posee... (hay 2 correctas)
+ </o><o> 
+una dirección IPv4 posee... (hay 2 correctas)
+ </o><o> 
+una dirección IPv6 posee... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112122</c><d><o> 
+.
+ </o><o> 
+:
+ </o><o> 
+-
+ </o></d><r><o> 
+las partes de una IPv4 se separan con...
+ </o><o> 
+las partes de una IPv6 se separan con...
+ </o><o> 
+las partes de una dirección MAC se separan con... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112122</c><d><o> 
+punto
+ </o><o> 
+dos puntos
+ </o><o> 
+guión
+ </o></d><r><o> 
+las partes de una IPv4 se separan con...
+ </o><o> 
+las partes de una IPv6 se separan con...
+ </o><o> 
+las partes de una dirección MAC se separan con... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+GAN
+ </o><o> 
+WAN
+ </o></d><r><o> 
+internet es una red...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Wide Area Network
+ </o><o> 
+Global Area Network
+ </o><o> 
+World Area Network
+ </o><o> 
+Giant Area Network
+ </o></d><r><o> 
+WAN
+ </o><o> 
+GAN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Small Office Home Office, es un entorno con una pequeña red LAN, tal como la que puede haber en una casa o en un pequeño negocio
+ </o><o> 
+Standard Office Hard Office, es un entorno con una pequeña red LAN, tal como la que puede haber en una casa o en un pequeño negocio
+ </o></d><r><o> 
+qué es SOHO?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+Local Area Network, puede abarcar una casa o un edificio
+ </o><o> 
+Campus Area Network (abarca varios edificios de un campus universitario o de una base militar)
+ </o><o> 
+Personal Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc, todo lo que está a un metro como máximo del usuario)
+ </o><o> 
+Land Area Network, puede abarcar una casa o un edificio
+ </o><o> 
+Campus Area Network (abarca un solo edificio de un campus universitario o de una base militar)
+ </o><o> 
+Personal Area Network (abarca usualmente por wifi, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc, todo lo que está a un metro como máximo del usuario)
+ </o></d><r><o> 
+LAN
+ </o><o> 
+CAN
+ </o><o> 
+PAN
+ </o></r><h>La tecnología ponible o vestible (del inglés wearable technology), tecnología corporal, ropa tecnológica,​ ropa inteligente,​ o electrónica textil, son dispositivos electrónicos inteligentes incorporados a la vestimenta o usados corporalmente como implantes o accesorios que pueden actuar como extensión del cuerpo o mente del usuario</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+wearable technology
+ </o><o> 
+framework technology
+ </o></d><r><o> 
+La tecnología ponible o vestible, tecnología corporal, ropa tecnológica,​ ropa inteligente,​ o electrónica textil, son dispositivos electrónicos inteligentes incorporados a la vestimenta o usados corporalmente como implantes o accesorios que pueden actuar como extensión del cuerpo o mente del usuario. En inglés se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+sustituto sin hilos de los cables de los dispositivos
+ </o><o> 
+red lan de alta velocidad sin hilos
+ </o></d><r><o> 
+bluetooth
+ </o><o> 
+wifi
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00112233</c><d><o> 
+Storage Area Network (una red o subred dedicada a almacenamiento secundario, discos duros (HDD: Hard Disk Drive) o unidades de estado sólido (Solid State Drive)
+ </o><o> 
+Wireless Local Area Network (es la implementación de una red wifi)
+ </o><o> 
+Personal Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc, todo lo que está a un metro como máximo del usuario [esta distancia ha aumentado en las últimas versiones de bluetooth])
+ </o><o> 
+Virtual Private Network (es una tecnología que crea una conexión cifrada sobre una red menos segura, como la internet. Permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus dispositivos computacionales estuvieran directamente conectados a una red privada (por eso es privada y virtual))
+ </o><o> 
+Sandbox Area Network (una red o subred dedicada a almacenamiento secundario, discos duros (HDD: Hard Disk Drive) o unidades de estado sólido (Solid State Drive)
+ </o><o> 
+Wireless Local Area Network (es la implementación de una red bluetooth)
+ </o><o> 
+Printing Area Network (abarca usualmente por bluetooth, los dispositivos de un usuario, móvil, computador, tablet, smartwatch, todo tipo de wearables, etc, todo lo que está a un metro como máximo del usuario)
+ </o><o> 
+Virtual Private Network (es una tecnología que crea una conexión no cifrada sobre una red menos segura, como la internet. Permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus dispositivos computacionales estuvieran directamente conectados a una red privada (por eso es privada y virtual))
+ </o></d><r><o> 
+SAN
+ </o><o> 
+WLAN
+ </o><o> 
+PAN
+ </o><o> 
+VPN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+bluetooth
+ </o><o> 
+wifi
+ </o></d><r><o> 
+PAN
+ </o><o> 
+WLAN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Metropolitan Area Network: Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio o incluso la de una ciudad entera
+ </o><o> 
+Metropolitan Area Network: Es una red que conecta dos o más LAN's en un entorno generalmente urbano a nivel de ciudad o a nivel de pueblo, en una zona geográfica específica, puede ser la red de un barrio pero no la de una ciudad entera
+ </o></d><r><o> 
+MAN
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+SAN
+ </o><o> 
+NAS
+ </o></d><r><o> 
+Una red profesional de almacenamiento (que no podría estar en una casa debido a su coste) se llama...
+ </o><o> 
+Un dispositivo con discos duros para almacenar ficheros en red (que también podría estar en una casa) se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001124</c><d><o> 
+Storage Area Network
+ </o><o> 
+Network Attached Storage
+ </o><o> 
+Streaming Area Network
+ </o><o> 
+NIC Attached Storage
+ </o><o> 
+Network Interface Card = Tarjeta de Interfaz de Red (una tarjeta de red para conectarse a red cableada o wireless)
+ </o></d><r><o> 
+SAN
+ </o><o> 
+NAS
+ </o><o> 
+NIC
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="226" h="380" c="1.1207">0</b><c>1100</c><d><o> 
+wired nic (tarjeta de red para conexión con cable)
+ </o><o> 
+wireless nic (tarjeta de red para conexión por el aire o por el vacío, aquí no se usan cables)
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+las ondas electromagnéticas por ejemplo las microondas de una wifi también se pueden propagar por el vacío. Verdadero o falso?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+bluetooth
+ </o><o> 
+wifi
+ </o></d><r><o> 
+llega menos lejos (tiene menos alcance), consume menos potencia y tiene menos ancho de banda
+ </o><o> 
+llega más lejos (tiene más alcance), consume más potencia y tiene más ancho de banda
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001112233445</c><d><o> 
+100 metros de alcance y 100 milivatios (100 mW) de consumo medio de potencia
+ </o><o> 
+10 metros de alcance y 2,5 milivatios (2,5 mW) de consumo medio de potencia
+ </o><o> 
+algunas fuentes indican 20 metros de alcance y 2,5 milivatios (2,5 mW) de consumo medio de potencia
+ </o><o> 
+1 metro de alcance y tienen una potencia de 1 milivatio (1 mW) de consumo medio de potencia
+ </o><o> 
+0,5 metros de alcance y una potencia de  0,5 milivatios (0,5 mW) de consumo medio de potencia
+ </o><o> 
+bluetooth 5.0, 5.1, 5.2, 5.3 y 5.4
+ </o></d><r><o> 
+bluetooth clase 1
+ </o><o> 
+bluetooth clase 2 (tiene dos correctas)
+ </o><o> 
+bluetooth clase 3
+ </o><o> 
+bluetooth clase 4
+ </o><o> 
+todas estas clases pertenecen a un estándar bluetooth, los últimos estándares bluetooth son:
+ </o></r><h>INVESTIGAR MÁS AL MENOS LAS SUBVERSIONES DE BLUETOOTH 5!!!!!!!!!!!!!!!
+
+https://sonidook.com/que-diferencia-hay-entre-las-diferentes-versiones-de-bluetooth/
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+bandas de radio industriales, científicas y médicas (industrial, scientific and medical)
+ </o><o> 
+bandas de radio industriales, para streaming y manipulativas (se usan en inteligencia artificial: industrial, streaming and intelligent manipulation)
+ </o></d><r><o> 
+ ISM
+ </o></r><h>Las bandas de radio industriales, científicas y médicas (ISM) son bandas de radio (partes del espectro de radio) reservadas internacionalmente para el uso de energía de radiofrecuencia (RF) para fines industriales, científicos y médicos distintos de las telecomunicaciones. Los ejemplos de aplicaciones en estas bandas incluyen el proceso de calentamiento por radiofrecuencia, hornos de microondas y máquinas de diatermia médica. Las potentes emisiones de estos dispositivos pueden crear interferencias electromagnéticas e interrumpir las comunicaciones de radio utilizando la misma frecuencia, por lo que estos dispositivos se limitaron a ciertas bandas de frecuencias. En general, los equipos de comunicaciones que operan en estas bandas deben tolerar cualquier interferencia generada por las aplicaciones ISM, y los usuarios no tienen protección regulatoria contra la operación del dispositivo ISM.</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+2,402 GHz to 2,480 GHz
+ </o><o> 
+2,405 GHz to 2,481 GHz
+ </o><o> 
+2,305 GHz to 2,481 GHz
+ </o><o> 
+2,802 GHz to 2,480 GHz
+ </o><o> 
+2,802 GHz to 2,120 GHz
+ </o></d><r><o> 
+Dime el rango de frecuencias de bluetooth
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+appliance (aparato)
+ </o><o> 
+computador de propósito general
+ </o><o> 
+servidor
+ </o></d><r><o> 
+cómo se llama un aparato hardware (con software interno llamado firmware) dedicado a un propósito específico
+ </o><o> 
+cómo se llama un aparato hardware + software de propósito general con características de capacidad y rendimiento estándar
+ </o><o> 
+cómo se llama un aparato hardware + software de propósito general con características de capacidad y rendimiento de alto nivel (alta capacidad + alto rendimiento)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+centro de procesamiento de datos (cpd)
+ </o><o> 
+data center (centro de datos)
+ </o><o> 
+centro de procesamiento de dimensiones (cpd)
+ </o><o> 
+data core (nucleo de datos)
+ </o></d><r><o> 
+cómo se llama el lugar donde tenemos los equipos de procesamiento de datos [hay 2 correctas]
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ataque contra la disponibilidad de los datos (ransomware)
+ </o><o> 
+ataque contra la disponibilidad de los datos (steelware)
+ </o><o> 
+ataque contra la disponibilidad del hardware (disphardware)
+ </o></d><r><o> 
+cuál es el ataque más grave contra un centro de datos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+software específico de aplicación (o simplemente software de aplicación)
+ </o><o> 
+software de agricultura
+ </o></d><r><o> 
+si decimos que el sistema operativo es el software de base del computador, existe algún tipo de software más?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+lenguaje de programación de propósito general
+ </o><o> 
+lenguaje de programación de propósito/dominio específico (DSL = Domain Specific Language)
+ </o></d><r><o> 
+si tenemos un software de propósito general para crear programas de computador, cómo le llamamos?
+ </o><o> 
+si tenemos un software que solo se usa para un ámbito muy especifico, cómo le llamamos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Domain Specific Language
+ </o><o> 
+General-Purpose Language
+ </o><o> 
+Driving Specific Language
+ </o><o> 
+General-Printing Language
+ </o></d><r><o> 
+DSL
+ </o><o> 
+GPL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+DSL (Domain Specific Language)
+ </o><o> 
+GPL (General-Purpose Language)
+ </o></d><r><o> 
+SQL (Structured Query Language)
+ </o><o> 
+Java
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Visual Basic for Applications (VBA)
+ </o><o> 
+Java
+ </o></d><r><o> 
+Excel en sí mismo no es un lenguaje de programación; es una aplicación de hoja de cálculo desarrollada por Microsoft. Sin embargo, dentro de Excel, se puede utilizar un lenguaje de programación llamado ... para automatizar tareas, manipular datos y crear funciones y procedimientos personalizados. Es un ejemplo de un lenguaje de programación integrado en una aplicación de software que permite a los usuarios desarrollar pequeños programas (macros) que pueden realizar operaciones complejas dentro de documentos de Excel
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+macros
+ </o><o> 
+micros
+ </o></d><r><o> 
+Excel en sí mismo no es un lenguaje de programación; es una aplicación de hoja de cálculo desarrollada por Microsoft. Sin embargo, dentro de Excel, se puede utilizar un lenguaje de programación llamado Visual Basic for Applications (VBA) para automatizar tareas, manipular datos y crear funciones y procedimientos personalizados. Es un ejemplo de un lenguaje de programación integrado en una aplicación de software que permite a los usuarios desarrollar pequeños programas llamados ... que pueden realizar operaciones complejas dentro de documentos de Excel
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+script
+ </o><o> 
+bundle
+ </o></d><r><o> 
+Un ... es un tipo de programa o secuencia de instrucciones que se ejecuta en un entorno de runtime (entorno de ejecución) específico, generalmente sin la necesidad de ser compilado previamente. Son escritos en lenguajes ligeros como Python, JavaScript, Bash (para shell scripting), y VBA (Visual Basic for Applications) en el contexto de aplicaciones de Microsoft Office como Excel. Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un usuario, manipular datos, o controlar el comportamiento de programas y sistemas.
+ </o></r><h>bundle es un conjunto de programas en un solo ejecutable para instalar, no tiene nada que ver con script</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un usuario, manipular datos, o controlar el comportamiento de programas y sistemas
+ </o><o> 
+Estos lenguajes están diseñados para automatizar tareas que de otro modo se realizarían manualmente por un proceso automático, manipular datos, o controlar el comportamiento de programas y sistemas
+ </o></d><r><o> 
+Un script es un tipo de programa o secuencia de instrucciones que se ejecuta en un entorno de runtime (entorno de ejecución) específico, generalmente sin la necesidad de ser compilado previamente. Son escritos en lenguajes de ligeros como Python, JavaScript, Bash (para shell scripting), y VBA (Visual Basic for Applications) en el contexto de aplicaciones de Microsoft Office como Excel. Indica la correcta:
+ </o></r><h>solo los humanos realizan tareas manuales, los bots (procesos automáticos) no hacen tareas manuales sino automáticas</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+macroinstrucción
+ </o><o> 
+microinstrucción
+ </o></d><r><o> 
+Los macros en VBA (Visual Basic for Applications) se llaman "macros" porque el término "macro" se refiere históricamente a una secuencia de comandos o instrucciones que automatizan tareas repetitivas. El concepto de macro proviene de la idea de ... , que significa una instrucción (o por ejemplo la pulsación de un botón) que se expande en varias instrucciones de bajo nivel en el contexto de la programación de computadores
+ </o></r></c></c></test>

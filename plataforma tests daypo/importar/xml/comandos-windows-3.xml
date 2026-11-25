@@ -1,0 +1,96 @@
+<test v="2.0"><p><t>comandos windows 3</t><d>comandos windows 3</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>484077742037109</e><r>38948100953710</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="361" c="0.877">0</b><c>00112233</c><d><o> 
+windows + i
+ </o><o> 
+windows + c
+ </o><o> 
+windows + e
+ </o><o> 
+windows + r
+ </o></d><r><o> 
+Con qué atajo de teclado se abre la configuración de windows?
+ </o><o> 
+Con qué atajo de teclado se abre el asistente de windows (antes Cortana)?
+ </o><o> 
+Con qué atajo de teclado se abre el explorador de windows (antes llamado administrador de archivos)?
+ </o><o> 
+Con qué atajo de teclado se abre el cuadro de diálogo ejecutar en windows?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="270" h="155" c="0.3756">1</b><c>00</c><d><o> 
+ncpa.cpl
+ </o><o> 
+ncpg.cpl
+ </o><o> 
+ncph.cpl
+ </o><o> 
+netcpa.cpl
+ </o></d><r><o> 
+Cómo abrimos el cuadro de diálogo "conexiones de red"?
+ </o></r><h>NCPA: Network Connections PAnel
+
+CPL = Control PaneL</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122334455</c><d><o> 
+ncpa.cpl
+ </o><o> 
+powercfg.cpl
+ </o><o> 
+intl.cpl
+ </o><o> 
+mmsys.cpl
+ </o><o> 
+sysdm.cpl
+ </o><o> 
+wscui.cpl
+ </o></d><r><o> 
+Cómo abrimos el cuadro de diálogo "conexiones de red"?
+ </o><o> 
+Cómo abrimos el cuadro de diálogo "opciones de energía"?
+ </o><o> 
+Cómo abrimos el cuadro de diálogo "región"?
+ </o><o> 
+Cómo abrimos el cuadro de diálogo "sonido"? (no confundir con el mezclador de sonido)
+ </o><o> 
+Cómo abrimos el cuadro de diálogo "propiedades del sistema"?
+ </o><o> 
+Cómo abrimos el cuadro de diálogo "seguridad y mantenimiento de windows (centro de seguridad de windows)"?
+ </o></r><h>NCPA: Network Connections PAnel
+
+CPL = Control PaneL
+
+powercfg = power configuration
+
+intl = international
+
+mmsys = multimedia system
+
+sysdm sys es de system y dm podría ser "dialog manager"
+
+wscui.cpl  windows security center user interface</h></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "conexiones de red"?
+ </p><b p="1" w="270" h="157" c="0.3756">2</b><r><o>ncpa.cpl</o></r></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "opciones de energía"?
+ </p><b p="4" w="490" h="302" c="0.4046">3</b><r><o>powercfg.cpl</o></r></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "región"?
+ </p><b p="1" w="205" h="400" c="1.2828">4</b><r><o>intl.cpl</o></r></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "sonido"? (no confundir con el mezclador de sonido)
+ </p><b p="1" w="261" h="400" c="1.0053">5</b><r><o>mmsys.cpl</o></r></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "propiedades del sistema"?
+ </p><b p="1" w="241" h="400" c="1.0894">6</b><r><o>sysdm.cpl</o></r></c><c><t>2</t><p>Cómo abrimos el cuadro de diálogo "seguridad y mantenimiento de windows (centro de seguridad de windows)"?
+ </p><b p="4" w="449" h="400" c="0.5112">7</b><r><o>wscui.cpl  </o></r><h>wscui = windows security center user interface</h></c><c><t>2</t><p>Cómo se llama eso?
+ </p><b p="1" w="270" h="341" c="0.8159">8</b><r><o>uac</o><o>user account control</o><o>cuadro de dialogo uac</o></r></c><c><t>2</t><p>UAC significa? (en inglés)
+ </p><b p="1" w="270" h="384" c="0.8159">8</b><r><o>user account control</o></r><h>El Control de Cuentas de Usuario (UAC) es una función de seguridad en sistemas operativos windows que ayuda a prevenir cambios no autorizados en el sistema operativo. Estos cambios pueden ser iniciados por aplicaciones, usuarios, virus o cualquier otro software malicioso. El UAC puede ayudar a limitar los efectos de un software malicioso al requerir que el usuario proporcione credenciales administrativas antes de ejecutar cambios que puedan afectar la operación del sistema o la configuración de otros usuarios.
+
+Cuando se intenta realizar una acción que cambia una configuración significativa del sistema, UAC muestra un diálogo de confirmación para que el usuario apruebe o deniegue la solicitud. Esto actúa como una capa de seguridad adicional, asegurando que el usuario esté consciente de los cambios que están a punto de realizarse y que solo los usuarios con privilegios adecuados puedan realizar estos cambios.
+
+
+
+Funcionamiento del UAC:
+
+Prevención de cambios automáticos: UAC solicita aprobación para cualquier cambio que necesite acceso administrativo, lo cual es importante para prevenir que los programas realicen cambios sin conocimiento del usuario.
+
+Separación de privilegios: Aunque un usuario pueda tener privilegios de administrador, UAC solicita confirmación antes de ejecutar acciones que utilicen esos privilegios, lo que reduce el riesgo de acciones maliciosas inadvertidas.
+
+Reducción de superficie de ataque: Limitando la cantidad de tiempo que el sistema opera con privilegios elevados, UAC reduce la oportunidad para que los ataques puedan tomar ventaja de estos privilegios.
+
+En resumen, el Control de Cuentas de Usuario es una herramienta vital para la gestión de seguridad en windows, ayudando a mantener el control sobre los cambios críticos en el sistema y ofreciendo un nivel adicional de confirmación y protección contra modificaciones no autorizadas</h></c><c><t>2</t><p>GPT significa?
+ </p><r><o>Generative Pretrained Transformer</o></r></c><c><t>2</t><p>Atajo de teclado del asistente de windows
+ </p><r><o>windows + c</o><o>windows+c</o></r></c><c><t>2</t><p>Atajo de teclado del explorador de windows
+ </p><r><o>windows + e</o><o>windows+e</o></r></c><c><t>2</t><p>Atajo de teclado de la configuracion de windows
+ </p><r><o>windows + i</o><o>windows+i</o></r></c><c><t>2</t><p>Atajo de teclado de ejecutar
+ </p><r><o>windows + r</o><o>windows+r</o></r></c><c><t>2</t><p>Cómo se dice UAC en castellano?
+ </p><r><o>Control de Cuentas de Usuario</o></r></c></c></test>

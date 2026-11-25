@@ -1,0 +1,307 @@
+<test v="2.0"><p><t>networking 2</t><d>networking 2</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>812698104645803</e><r>151409894619901</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>001224364758</c><d><o> 
+Lightweight Directory Access Protocol
+ </o><o> 
+Lightweight Data Access Protocol
+ </o><o> 
+Secure Sockets Layer
+ </o><o> 
+Secure String Layer
+ </o><o> 
+Transport Layer Security
+ </o><o> 
+Transport Link Security
+ </o><o> 
+User Datagram Protocol
+ </o><o> 
+Transmission Control Protocol
+ </o><o> 
+Internet  Protocol
+ </o><o> 
+Intranet Protocol
+ </o></d><r><o> 
+LDAP
+ </o><o> 
+SSL (ya no se debería usar)
+ </o><o> 
+TLS
+ </o><o> 
+UDP
+ </o><o> 
+TCP
+ </o><o> 
+IP
+ </o></r><h>Transport Layer Security (TLS) parece que es un protocolo de la capa de transporte exclusivamente por el nombre, pero no, cruza como SSL varias capas: transporte, sesión, presentación y aplicación</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+un servicio de directorio donde almacenamos las características, nombres y propiedades de todos los computadores, usuarios, impresoras, etc etc etc de nuestra red
+ </o><o> 
+un servicio de formateo donde almacenamos las características, nombres y propiedades de todos los computadores, usuarios, impresoras, etc etc etc de nuestra red
+ </o></d><r><o> 
+un LDAP es...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+Directorio Activo (Active Directory) de Microsoft que es software propietario
+ </o><o> 
+Open LDAP que es software libre
+ </o><o> 
+Directorio Reactivo (Reactive Directory) de Microsoft que es software libre
+ </o><o> 
+Open LDAP que es software propietario
+ </o></d><r><o> 
+cuáles son los dos LDAP más famosos?
+ </o></r></c><c><t>2</t><p>LDAP
+ </p><r><o>Lightweight Directory Access Protocol</o></r></c><c><t>2</t><p>SSL
+ </p><r><o>Secure Sockets Layer</o><o>Secure Socket Layer</o></r></c><c><t>2</t><p>TLS
+ </p><r><o>Transport Layer Security</o></r></c><c><t>2</t><p>UDP
+ </p><r><o>User Datagram Protocol</o></r></c><c><t>2</t><p>TCP
+ </p><r><o>Transmission Control Protocol</o></r></c><c><t>2</t><p>IP
+ </p><r><o>Internet Protocol</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001224364758</c><d><o> 
+Internet Protocol security
+ </o><o> 
+Internet Prompt Security
+ </o><o> 
+File Transfer Protocol
+ </o><o> 
+File Transmission Protocol
+ </o><o> 
+Trivial File Transfer Protocol
+ </o><o> 
+Trunk File Transfer Protocol
+ </o><o> 
+Hypertext Transfer Protocol
+ </o><o> 
+Hypertext Transfer Protocol over SSL ó Hypertext Transfer Protocol over TLS
+ </o><o> 
+Secure Hypertext Transfer Protocol
+ </o><o> 
+Stream Hypertext Transfer Protocol
+ </o></d><r><o> 
+IPsec
+ </o><o> 
+FTP
+ </o><o> 
+TFTP
+ </o><o> 
+HTTP
+ </o><o> 
+HTTPS
+ </o><o> 
+SHTTP (S-HTTP)
+ </o></r></c><c><t>2</t><p>IPsec
+ </p><r><o>Internet Protocol security</o></r></c><c><t>2</t><p>FTP
+ </p><r><o>File Transfer Protocol</o></r></c><c><t>2</t><p>TFTP
+ </p><r><o>Trivial File Transfer Protocol</o><o>Trivial FTP</o></r></c><c><t>2</t><p>HTTP
+ </p><r><o>Hypertext Transfer Protocol</o></r></c><c><t>2</t><p>HTTPS
+ </p><b p="4" w="313" h="400" c="0.7291">0</b><r><o>Hypertext Transfer Protocol over SSL</o><o>Hypertext Transfer Protocol over TLS</o><o>Hypertext Transfer Protocol Secure</o><o>HTTP over SSL</o><o>HTTP over TLS</o><o>HTTP Secure</o></r><h>el nombre oficial es HTTPS over TLS</h></c><c><t>2</t><p>SHTTP (S-HTTP)
+ </p><r><o>Secure Hypertext Transfer Protocol</o><o>Secure HTTP</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+puerto 80
+ </o><o> 
+puerto 443
+ </o></d><r><o> 
+HTTP
+ </o><o> 
+HTTPS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+puerto software (un número con el que poder saber qué protocolo estamos usando)
+ </o><o> 
+puerto hardware (una boca donde enchufas un conector)
+ </o><o> 
+un tipo de pizza
+ </o><o> 
+un tipo computador de la nasa
+ </o><o> 
+puerto software (una boca donde enchufas un conector)
+ </o><o> 
+puerto hardware (un número con el que poder saber qué protocolo estamos usando)
+ </o></d><r><o> 
+puerto puede referirse a... (hay 2 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0024123648</c><d><o> 
+Simple Mail Transfer Protocol
+ </o><o> 
+Simple Main Transfer Protocol
+ </o><o> 
+Post Office Protocol
+ </o><o> 
+Post Online Protocol
+ </o><o> 
+Internet Message Access Protocol
+ </o><o> 
+Internet Message Account Protocol
+ </o><o> 
+Simple Network Management Protocol
+ </o><o> 
+Simple Network Massive Protocol
+ </o><o> 
+Domain Name System
+ </o><o> 
+Domain Name Server
+ </o></d><r><o> 
+SMTP
+ </o><o> 
+POP
+ </o><o> 
+IMAP
+ </o><o> 
+SNMP
+ </o><o> 
+DNS
+ </o></r></c><c><t>2</t><p>SMTP
+ </p><r><o>Simple Mail Transfer Protocol</o></r></c><c><t>2</t><p>POP
+ </p><r><o>Post Office Protocol</o></r></c><c><t>2</t><p>IMAP
+ </p><r><o>Internet Message Access Protocol</o></r></c><c><t>2</t><p>SNMP
+ </p><r><o>Simple Network Management Protocol</o></r></c><c><t>2</t><p>DNS
+ </p><r><o>Domain Name System</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012243647</c><d><o> 
+Internet Control Message Protocol
+ </o><o> 
+Internet Casting Message Protocol
+ </o><o> 
+Address Resolution Protocol
+ </o><o> 
+Appointment Resolution Protocol
+ </o><o> 
+TELecommunications NETwork y 
+TELetype NETwork
+ </o><o> 
+TELecommunications NET
+ </o><o> 
+Secure SHell
+ </o><o> 
+Dynamic Host Configuration Protocol 
+ </o><o> 
+Dynamic Hardness Configuration Protocol 
+ </o><o> 
+Secure SHadow
+ </o></d><r><o> 
+ICMP
+ </o><o> 
+ARP
+ </o><o> 
+TELNET
+ </o><o> 
+SSH
+ </o><o> 
+DHCP
+ </o></r></c><c><t>2</t><p>ICMP
+ </p><r><o>Internet Control Message Protocol</o></r></c><c><t>2</t><p>ARP
+ </p><r><o>Address Resolution Protocol</o></r></c><c><t>2</t><p>TELNET
+ </p><r><o>TELecommunications NETwork</o><o>TELetype NETwork</o></r></c><c><t>2</t><p>SSH
+ </p><r><o>Secure SHell</o></r></c><c><t>2</t><p>DHCP
+ </p><r><o>Dynamic Host Configuration Protocol</o></r></c><c><t>3</t><p>Asocia:
+ </p><c>05</c><d><o> 
+SNMPv1
+ </o><o> 
+SNMPv2 
+ </o><o> 
+SNMPv2c
+ </o><o> 
+SNMPv2p 
+ </o><o> 
+SNMPv2u 
+ </o><o> 
+SNMPv3 
+ </o></d><r><o> 
+la versión más segura del Protocolo Simple de Administración de Redes (SNMP = Simple Network Management Protocol), ha sido adoptada gradualmente, pero aún enfrenta ciertos desafíos. Aunque esta versión de SNMP ofrece funciones avanzadas de seguridad, como autenticación y cifrado, su configuración y manejo son más complejos en comparación con otras versiones de SNMP, de qué versión de SNMP estamos hablando?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>02</c><d><o> 
+SNMPv1
+ </o><o> 
+SNMPv2 
+ </o><o> 
+SNMPv2c
+ </o><o> 
+SNMPv2p 
+ </o><o> 
+SNMPv2u 
+ </o><o> 
+SNMPv3 
+ </o></d><r><o> 
+es una variante de la versión 2 del Protocolo Simple de Administración de Redes (SNMP = Simple Network Management Protocol), que es ampliamente utilizada en la gestión de redes. Fue introducida como una mejora sobre la versión original de SNMP (SNMPv1) y antes de la introducción de SNMPv3. De qué versión estamos hablando?
+ </o></r><h>se puede decir que muchísimas organizaciones usan antes SNMPv2c que SNMPv3, por la simplicidad del primero (pero posee inseguridad)</h></c><c><t>3</t><p>Asocia:
+ </p><c>0012243648</c><d><o> 
+Address Resolution Protocol
+ </o><o> 
+Accurate Resolution Protocol
+ </o><o> 
+Routing Information Protocol
+ </o><o> 
+Routing Internet Protocol
+ </o><o> 
+Open Shortest Path First
+ </o><o> 
+Open Standby Path First
+ </o><o> 
+Internet Group Management Protocol
+ </o><o> 
+Internet Group Mainframe Protocol
+ </o><o> 
+Intermediate System to Intermediate System
+ </o><o> 
+Information System to Information System
+ </o></d><r><o> 
+ARP
+ </o><o> 
+RIP
+ </o><o> 
+OSPF
+ </o><o> 
+IGMP
+ </o><o> 
+IS-IS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0012</c><d><o> 
+Border Gateway Protocol
+ </o><o> 
+Band Gateway Protocol
+ </o><o> 
+Reverse Address Resolution Protocol
+ </o><o> 
+Rimbombant Address Resolution Protocol
+ </o></d><r><o> 
+BGP
+ </o><o> 
+RARP
+ </o></r><h>Gateway = pasarela</h></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+ARP
+ </o><o> 
+RARP
+ </o></d><r><o> 
+Protocolo que si le pasas la dirección IP de un PC te devuelve la dirección MAC de su tarjeta de red (para poder trabajar con la red local, por ejemplo el switch)
+ </o><o> 
+Protocolo que si le pasas la dirección MAC (dirección física) de una tarjeta de red de un PC te devuelve la dirección IP (dirección lógica) 
+ </o></r><h>un switch no sabe lo que es una dirección IP (la dirección lógica) ni puede trabajar con ella, por eso antes de poder enviar tramas necesitas la dirección MAC (la dirección física) de la tarjeta de red del PC que corresponda</h></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o> 
+2 (enlace de datos)
+ </o><o> 
+3
+ </o><o> 
+entre la capa 2 y la 3
+ </o></d><r><o> 
+Según la wikipedia ARP es de capa osi...
+ </o><o> 
+Según el inap ARP es de capa osi...
+ </o><o> 
+según algunos autores lo más correcto sería poner a ARP...
+ </o></r></c><c><t>2</t><p>RARP
+ </p><r><o>Reverse Address Resolution Protocol</o></r></c><c><t>2</t><p>RIP
+ </p><r><o>Routing Information Protocol</o></r></c><c><t>2</t><p>OSPF
+ </p><r><o>Open Shortest Path First</o></r></c><c><t>2</t><p>IGMP
+ </p><r><o>Internet Group Management Protocol</o></r></c><c><t>2</t><p>IS-IS
+ </p><r><o>Intermediate System to Intermediate System</o></r></c><c><t>2</t><p>El protocolo LDAP fue creado como una versión liviana de ?.??? y terminó por reemplazarlo.Por esta razón algunos de los conceptos y estándares que utiliza LDAP provienen de esa serie de protocolos
+
+Los protocolos definidos por X.500 incluyen: protocolo de acceso al directorio (DAP); el protocolo de sistema de directorio; el protocolo de ocultación de información de directorio; y el protocolo de gestión de enlaces operativos de directorio.
+ </p><r><o>X.500</o></r></c><c><t>2</t><p>El protocolo LDAP fue creado como una versión liviana de X.500 y terminó por reemplazarlo.Por esta razón algunos de los conceptos y estándares que utiliza LDAP provienen de la serie de protocolos X.500.
+
+Los protocolos definidos por X.500 incluyen: protocolo de acceso al directorio (???); el protocolo de sistema de directorio; el protocolo de ocultación de información de directorio; y el protocolo de gestión de enlaces operativos de directorio.
+ </p><r><o>DAP</o></r></c><c><t>2</t><p>??? significa "Common Vulnerabilities and Exposures" (Vulnerabilidades y Exposiciones Comunes).
+
+Es un sistema de identificación y catalogación pública de vulnerabilidades de seguridad en software y hardware, mantenido por MITRE Corporation, con apoyo del gobierno de EE.UU.
+ </p><r><o>CVE</o></r></c><c><t>2</t><p>CVE significa "Com..n Vulnerab..ies and Exposur..s" (Vulnerabilidades y Exposiciones Comunes).
+
+Es un sistema de identificación y catalogación pública de vulnerabilidades de seguridad en software y hardware, mantenido por MITRE Corporation, con apoyo del gobierno de EE.UU.
+ </p><r><o>Common Vulnerabilities and Exposures</o></r></c></c></test>

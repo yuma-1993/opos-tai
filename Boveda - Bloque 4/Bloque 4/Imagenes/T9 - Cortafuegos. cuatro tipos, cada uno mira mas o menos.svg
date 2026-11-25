@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold">Cortafuegos: cuatro tipos, cada uno mira más o menos</text>
+
+<text x="30" y="62" font-weight="bold">Tráfico</text>
+<rect x="20" y="72" width="70" height="300" rx="8" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="55" y="215" text-anchor="middle">Paquete</text>
+<text x="55" y="235" text-anchor="middle">entrante</text>
+
+<rect x="130" y="60" width="310" height="62" rx="8" fill="#e3f1e6" stroke="#1b7a34" stroke-width="2"/>
+<text x="142" y="82" font-weight="bold">Filtrado de paquetes</text>
+<text x="142" y="102">Red (y algo de transporte)</text>
+<text x="142" y="118" font-size="14">Mira IP y puertos ≈ iptables</text>
+
+<rect x="130" y="140" width="310" height="62" rx="8" fill="#e3f1e6" stroke="#1b7a34" stroke-width="2"/>
+<text x="142" y="162" font-weight="bold">Circuit-Level Gateway</text>
+<text x="142" y="182">Sesión (ej. TCP)</text>
+<text x="142" y="198">Comprueba el TCP Handshake</text>
+
+<rect x="130" y="220" width="310" height="62" rx="8" fill="#e3f1e6" stroke="#1b7a34" stroke-width="2"/>
+<text x="142" y="242" font-weight="bold">Application Level Gateway / Proxy</text>
+<text x="142" y="262">Aplicación (ej. HTTP)</text>
+<text x="142" y="278">Squid, Nginx, Varnish, HAProxy</text>
+
+<rect x="130" y="300" width="310" height="72" rx="8" fill="#e3f1e6" stroke="#1b7a34" stroke-width="2"/>
+<text x="142" y="322" font-weight="bold">Stateful Inspection</text>
+<text x="142" y="342">Guarda información histórica</text>
+<text x="142" y="358">para decidir mejor (conntrack)</text>
+
+<line x1="90" y1="150" x2="125" y2="92" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="90" y1="190" x2="125" y2="171" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="90" y1="250" x2="125" y2="251" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="90" y1="290" x2="125" y2="330" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+
+<text x="470" y="82" font-weight="bold">Analogía del edificio</text>
+<text x="470" y="106">Dirección del sobre</text>
+<text x="470" y="186">Saludo inicial de la visita</text>
+<text x="470" y="256">Abre el paquete y lee</text>
+<text x="470" y="276">el contenido</text>
+<text x="470" y="336">Recuerda quién entró antes</text>
+
+<line x1="672" y1="100" x2="672" y2="270" stroke="#b3261e" stroke-width="3" marker-end="url(#a)"/>
+<text x="684" y="150" font-size="14">Más</text>
+<text x="684" y="168" font-size="14">nivel =</text>
+<text x="684" y="186" font-size="14">más</text>
+<text x="684" y="204" font-size="14">entiende</text>
+
+<rect x="20" y="388" width="760" height="58" rx="8" fill="#fdf3e0" stroke="#16222e" stroke-width="1.5"/>
+<text x="32" y="410">Next Generation (nota): IPS, WAF (ModSecurity, OWASP) y UTM (firewall + antivirus + IPS).</text>
+<text x="32" y="432">NetFilter es el firewall de Linux; iptables, firewalld, nftables y ufw son sus frontends.</text>
+</svg>

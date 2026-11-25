@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+<defs>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#16222e"/>
+</marker>
+<marker id="arg" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#1b7a3a"/>
+</marker>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#c0262d"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#16222e">
+<text x="400" y="30" font-size="20" font-weight="bold" text-anchor="middle">Screened Host: todo pasa por el Bastion Host</text>
+
+<text x="400" y="58" font-size="14" text-anchor="middle">Internet → router con filtrado → Bastion Host → red interna</text>
+
+<rect x="20" y="170" width="120" height="70" rx="8" fill="#e8eef4" stroke="#16222e" stroke-width="2"/>
+<text x="80" y="210" font-size="16" text-anchor="middle">Internet</text>
+
+<rect x="210" y="170" width="160" height="70" rx="8" fill="#fde8e8" stroke="#c0262d" stroke-width="3"/>
+<text x="290" y="198" font-size="16" text-anchor="middle" font-weight="bold">Router</text>
+<text x="290" y="219" font-size="14" text-anchor="middle">filtrado de paquetes</text>
+
+<rect x="440" y="170" width="150" height="70" rx="8" fill="#e6f4ea" stroke="#1b7a3a" stroke-width="3"/>
+<text x="515" y="198" font-size="16" text-anchor="middle" font-weight="bold">Bastion Host</text>
+<text x="515" y="219" font-size="14" text-anchor="middle">intermediario</text>
+
+<rect x="650" y="170" width="130" height="70" rx="8" fill="#e8eef4" stroke="#16222e" stroke-width="2"/>
+<text x="715" y="210" font-size="16" text-anchor="middle">Red interna</text>
+
+<line x1="140" y1="205" x2="208" y2="205" stroke="#16222e" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="370" y1="205" x2="438" y2="205" stroke="#1b7a3a" stroke-width="2.5" marker-end="url(#arg)"/>
+<line x1="590" y1="205" x2="648" y2="205" stroke="#1b7a3a" stroke-width="2.5" marker-end="url(#arg)"/>
+
+<text x="404" y="160" font-size="14" text-anchor="middle" fill="#1b7a3a" font-weight="bold">solo hacia</text>
+<text x="404" y="177" font-size="14" text-anchor="middle" fill="#1b7a3a" font-weight="bold" dy="-0">este host</text>
+
+<path d="M250,170 C250,110 680,110 715,168" fill="none" stroke="#c0262d" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#arr)"/>
+<text x="480" y="108" font-size="14" text-anchor="middle" fill="#c0262d" font-weight="bold">✗ directo a la red interna: no se permite</text>
+
+<text x="290" y="268" font-size="14" text-anchor="middle" fill="#c0262d" font-weight="bold">El router sigue expuesto</text>
+<text x="515" y="268" font-size="14" text-anchor="middle">hay que fortificarlo (hardening)</text>
+
+<line x1="40" y1="300" x2="760" y2="300" stroke="#16222e" stroke-width="1"/>
+<text x="400" y="326" font-size="16" text-anchor="middle" font-weight="bold">Diferencia clave con el Screening Router</text>
+
+<rect x="40" y="340" width="330" height="95" rx="8" fill="#fff" stroke="#16222e" stroke-width="2"/>
+<text x="205" y="364" font-size="15" text-anchor="middle" font-weight="bold">Screening Router</text>
+<text x="205" y="386" font-size="14" text-anchor="middle">Un único equipo separa</text>
+<text x="205" y="406" font-size="14" text-anchor="middle">externa e interna.</text>
+<text x="205" y="426" font-size="14" text-anchor="middle" fill="#c0262d">Router expuesto</text>
+
+<rect x="430" y="340" width="330" height="95" rx="8" fill="#fff" stroke="#16222e" stroke-width="2"/>
+<text x="595" y="364" font-size="15" text-anchor="middle" font-weight="bold">Screened Host</text>
+<text x="595" y="386" font-size="14" text-anchor="middle">Añade un Bastion Host detrás:</text>
+<text x="595" y="406" font-size="14" text-anchor="middle">el router solo deja pasar hacia él.</text>
+<text x="595" y="426" font-size="14" text-anchor="middle" fill="#c0262d">Router sigue expuesto</text>
+</g>
+</svg>

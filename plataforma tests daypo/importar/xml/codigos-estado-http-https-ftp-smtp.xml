@@ -1,0 +1,127 @@
+<test v="2.0"><p><t>codigos de estado HTTP HTTPS FTP SMTP</t><d>codigos de estado HTTP HTTPS FTP SMTP</d><a>algoritmo</a><c>15</c><v/><p/><m/><e>553696321719380</e><r>249023845086543</r></p><f/><c><c><t>3</t><p>Códigos de estado (códigos de respuesta) HTTP/S
+ </p><c>0011223344</c><d><o> 
+Respuestas informativas
+ </o><o> 
+Peticiones correctas
+ </o><o> 
+Redirecciones
+ </o><o> 
+Errores del cliente
+ </o><o> 
+Errores de servidor
+ </o></d><r><o> 
+1XX
+ </o><o> 
+2XX
+ </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o> 
+5XX
+ </o></r></c><c><t>3</t><p>Códigos de estado (códigos de respuesta) HTTP/S
+ </p><c>0011223344</c><d><o> 
+1XX
+ </o><o> 
+2XX
+ </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o> 
+5XX
+ </o></d><r><o> 
+Respuestas informativas
+ </o><o> 
+Peticiones correctas
+ </o><o> 
+Redirecciones
+ </o><o> 
+Errores del cliente
+ </o><o> 
+Errores de servidor
+ </o></r></c><c><t>3</t><p>Códigos de respuesta FTP
+ </p><c>0011223344</c><d><o> 
+Respuesta preliminar positiva: el servidor inició la acción solicitada, espere otra respuesta antes de continuar con un comando nuevo
+ </o><o> 
+Respuesta de terminación positiva: el servidor terminó con éxito la acción solicitada. El cliente puede iniciar una solicitud nueva
+  </o><o> 
+Respuesta intermedia positiva: el servidor aceptó el comando pero la acción solicitada necesita más información
+ </o><o> 
+Respuesta de terminación negativa transitoria (temporal): el servidor no aceptó el comando, y la acción solicitada no se efectuó
+ </o><o>  
+Respuesta de terminación negativa permanente: el servidor no aceptó el comando y la acción solicitada no se efectuó
+ </o></d><r><o> 
+1XX
+ </o><o> 
+2XX
+ </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o> 
+5XX
+ </o></r></c><c><t>3</t><p>Códigos de respuesta FTP
+ </p><c>0011223344</c><d><o> 
+1XX
+ </o><o> 
+2XX
+  </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o>  
+5XX
+ </o></d><r><o> 
+Respuesta preliminar positiva: el servidor inició la acción solicitada, espere otra respuesta antes de continuar con un comando nuevo
+ </o><o> 
+Respuesta de terminación positiva: el servidor terminó con éxito la acción solicitada. El cliente puede iniciar una solicitud nueva
+ </o><o> 
+Respuesta intermedia positiva: el servidor aceptó el comando pero la acción solicitada necesita más información
+ </o><o> 
+Respuesta de terminación negativa transitoria (temporal): el servidor no aceptó el comando, y la acción solicitada no se efectuó
+ </o><o> 
+Respuesta de terminación negativa permanente: el servidor no aceptó el comando y la acción solicitada no se efectuó
+ </o></r></c><c><t>3</t><p>Códigos de respuesta SMTP
+ </p><c>0011223344</c><d><o> 
+Respuesta positiva inicial (preliminar)
+ </o><o> 
+Respuesta positiva: La acción solicitada se ha realizado correctamente. Puede realizarse una nueva petición
+ </o><o> 
+Respuesta positiva transitoria (intermedia): Se ha aceptado el comando, pero la acción solicitada está pendiente de recibir más información. El cliente SMTP debería enviar otro comando indicando esa información
+ </o><o> 
+Realización negativa transitoria, no se requiere ninguna acción, el remitente reintentará el envío
+ </o><o> 
+Realización negativa permanente, se requiere acción
+ </o></d><r><o> 
+1XX
+ </o><o> 
+2XX
+ </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o> 
+5XX
+ </o></r></c><c><t>3</t><p>Códigos de respuesta SMTP
+ </p><c>0011223344</c><d><o> 
+1XX
+ </o><o> 
+2XX
+ </o><o> 
+3XX
+ </o><o> 
+4XX
+ </o><o> 
+5XX
+ </o></d><r><o> 
+Respuesta positiva inicial (preliminar)
+ </o><o> 
+Respuesta positiva: La acción solicitada se ha realizado correctamente. Puede realizarse una nueva petición
+ </o><o> 
+Respuesta positiva transitoria (intermedia): Se ha aceptado el comando, pero la acción solicitada está pendiente de recibir más información. El cliente SMTP debería enviar otro comando indicando esa información
+ </o><o> 
+Realización negativa transitoria, no se requiere ninguna acción, el remitente reintentará el envío
+ </o><o> 
+Realización negativa permanente, se requiere acción
+ </o></r></c></c></test>

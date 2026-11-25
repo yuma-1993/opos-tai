@@ -11,9 +11,11 @@ bloque: 1
 tema: 3
 titulo: El Gobierno
 estado: por-repasar
+importancia: 2
+preguntas_examen: 1.75
 ---
 
-# Tema 3 · Bloque 1 — El Gobierno
+# 🔥🔥 Tema 3 · Bloque 1 — El Gobierno
 
 > [!abstract] De qué va este tema
 > El Gobierno regulado en el Título IV y V de la CE y en la Ley 50/1997, del Gobierno (modificada por la Ley 40/2015): su composición y funciones, el Presidente, los Vicepresidentes y los Ministros, el cuadro de cargos de la Administración General del Estado, el Consejo de Ministros y las Comisiones Delegadas, los órganos de colaboración y apoyo (Secretarios de Estado, Comisión General de Secretarios de Estado y Subsecretarios, Secretariado del Gobierno, Gabinetes), el Consejo de Estado como órgano consultivo, el estatuto de los miembros del Gobierno, el funcionamiento del Consejo de Ministros y la delegación/avocación de competencias, los estados de alarma, excepción y sitio (desde la perspectiva del Gobierno que los declara/propone), el Gobierno en funciones, y la iniciativa legislativa y potestad reglamentaria.
@@ -121,19 +123,19 @@ Los **Ministros sin cartera** ejercen la responsabilidad de determinadas funcion
 
 ## Cuadro de cargos de la Administración General del Estado
 
-| Cargo | Órgano | Nombramiento | Rango | Funcionario |
-|---|---|---|---|---|
-| Ministro | Órgano superior | R.D. Presidente del Gobierno | Alto Cargo | — |
-| [[Secretario de Estado]] (de cada Ministerio) | Órgano superior | R.D. Consejo de Ministros | Alto Cargo | — |
-| Subsecretario (jefe de personal, informática, etc.) | Órgano Directivo | R.D. Consejo de Ministros | Alto Cargo | A1 |
-| Secretario General (equivale a Subsecretario) | Órgano Directivo | R.D. Consejo de Ministros | Alto Cargo | — |
-| Delegado del Gobierno | Órgano Directivo | R.D. Consejo de Ministros | Alto Cargo | — |
-| Director General | Órgano Directivo | R.D. Consejo de Ministros | Alto Cargo | — |
-| Secretario General Técnico | Órgano Directivo | R.D. Consejo de Ministros | Alto Cargo | A1 |
-| Subdirector General | Órgano Directivo | Orden de Ministro / Resolución del Secretario de Estado / Resolución del Subsecretario | Nivel 30 | A1 |
-| Subdelegado del Gobierno | Órgano Directivo | Resolución del Delegado del Gobierno | Nivel 30 | A1 |
-| Subdirector General Adjunto | — | Resolución del Subsecretario | Nivel 29 | A1 |
-| Director Insular en las islas | — | Resolución del Delegado del Gobierno | Nivel 29/28 (R.P.T.) | A1 |
+| Cargo                                               | Órgano           | Nombramiento                                                                           | Rango                | Funcionario |
+| --------------------------------------------------- | ---------------- | -------------------------------------------------------------------------------------- | -------------------- | ----------- |
+| Ministro                                            | Órgano superior  | El Rey a propuesta de R.D. Presidente del Gobierno                                     | Alto Cargo           | —           |
+| [[Secretario de Estado]] (de cada Ministerio)       | Órgano superior  | R.D. Consejo de Ministros                                                              | Alto Cargo           | —           |
+| Subsecretario (jefe de personal, informática, etc.) | Órgano Directivo | R.D. Consejo de Ministros                                                              | Alto Cargo           | A1          |
+| Secretario General (equivale a Subsecretario)       | Órgano Directivo | R.D. Consejo de Ministros                                                              | Alto Cargo           | —           |
+| Delegado del Gobierno                               | Órgano Directivo | R.D. Consejo de Ministros                                                              | Alto Cargo           | —           |
+| Director General                                    | Órgano Directivo | R.D. Consejo de Ministros                                                              | Alto Cargo           | —           |
+| Secretario General Técnico                          | Órgano Directivo | R.D. Consejo de Ministros                                                              | Alto Cargo           | A1          |
+| Subdirector General                                 | Órgano Directivo | Orden de Ministro / Resolución del Secretario de Estado / Resolución del Subsecretario | Nivel 30             | A1          |
+| Subdelegado del Gobierno                            | —                | Resolución del Delegado del Gobierno                                                   | Nivel 30             | A1          |
+| Subdirector General Adjunto                         | —                | Resolución del Subsecretario                                                           | Nivel 29             | A1          |
+| Director Insular en las islas                       | —                | Resolución del Delegado del Gobierno                                                   | Nivel 29/28 (R.P.T.) | A1          |
 
 > [!important] Niveles de puesto
 > Los **niveles 29 y 30** son de **libre designación**. El **nivel 28** es de **concurso de méritos**.
@@ -323,18 +325,18 @@ A sus actas se les aplica lo previsto en el art. 18 LG.
 
 ### [[Delegación y avocación de competencias (Gobierno)|Delegación y avocación de competencias]] (art. 20 LG)
 
-**Pueden delegar**:
+### Delegables (art. 20.1 Ley 50/1997)
+
 | Quién delega | En quién |
 |---|---|
 | El Presidente | Vicepresidentes; Ministros |
 | Los Ministros | Secretarios de Estado y Subsecretarios; Delegados del Gobierno en las CCAA; órganos directivos del Ministerio |
-
 A propuesta del Presidente, también pueden delegarse funciones administrativas del Consejo de Ministros en las Comisiones Delegadas.
+### No delegables (art. 20.2)
 
-**No se pueden delegar**:
-- Las atribuidas directamente por la Constitución.
-- Las relativas al nombramiento y separación de los Altos cargos atribuidas al Consejo de Ministros.
-- Las atribuidas a los órganos colegiados del Gobierno, salvo la función administrativa.
+- Las competencias atribuidas directamente por la Constitución, salvo que la propia Constitución o las leyes lo prevean expresamente.
+- El nombramiento y separación de altos cargos atribuidos al Consejo de Ministros.
+- Las atribuidas a los órganos colegiados del Gobierno, con la excepción prevista a favor de las Comisiones Delegadas.
 - Las atribuidas por una ley que prohíba expresamente la delegación.
 
 **Avocar**: el Consejo de Ministros puede avocar, a propuesta del Presidente, un asunto que corresponda a una Comisión Delegada.
@@ -464,3 +466,13 @@ El ejercicio de la iniciativa legislativa y la potestad reglamentaria se rige po
 - Estados: Alarma (CM declara, decreto, 15 días, prórroga con autorización Congreso) → Excepción (CM solicita autorización previa al Congreso, 30 días máx.) → Sitio (Gobierno propone, Congreso aprueba por mayoría absoluta, sin plazo fijado). Declara sitio el Congreso, no el Senado.
 - Gobierno en funciones: cesa por elecciones, pérdida de confianza, dimisión/fallecimiento del Presidente. Limita su gestión al despacho ordinario; no puede el Presidente proponer disolución/cuestión de confianza/referéndum; no puede el Gobierno aprobar PGE ni presentar proyectos de ley. Delegaciones legislativas suspendidas.
 - Iniciativa legislativa y potestad reglamentaria: entrada en vigor 20 días (o 2 enero/1 julio si hay nuevas obligaciones económicas). Jerarquía: RD Presidente/CM > Orden Ministerial. Control: político (Cortes), JC-A (actos/inactividad), Tribunal Constitucional (actuación con valor de ley).
+
+<!-- fallos:inicio -->
+> [!warning] Fallos en simulacros (6)
+> - 2026-11-02_B1-B2-B3 · P23 (sin tipo): Según el art. 20 de la Ley 50/1997, en materia de delegación de competencias: → Funcionamiento del Gobierno > Delegación y avocación de competencias (art. 20 LG)
+> - 2026-11-02_B1-B2-B3 · P22 (sin tipo): En relación con la Comisión General de Secretarios de Estado y Subsecretarios, ¿a quién c… → Órganos de colaboración y apoyo > Comisión General de Secretarios de Estado y Subsecretarios (art. 8 LG)
+> - 2026-11-02_B1-B2-B3 · P21 (sin tipo): Señale cuál de las siguientes NO es una Comisión Delegada del Gobierno establecida por el… → Las Comisiones Delegadas del Gobierno (RD 399/2020)
+> - 2026-11-02_B1-B2-B3 · P20 (sin tipo): Señale la respuesta correcta en relación con el Consejo de Ministros y las Comisiones Del… → El Consejo de Ministros y las Comisiones Delegadas
+> - 2026-11-02_B1-B2-B3 · P19 (sin tipo): Según el cuadro de cargos de la Administración General del Estado, ¿cómo se nombra a un S… → Cuadro de cargos de la Administración General del Estado
+> - 2026-11-02_B1-B2-B3 · P18 (sin tipo): En relación con las funciones del Presidente del Gobierno (art. 2 de la Ley 50/1997), señ… → El Presidente del Gobierno > Funciones del Presidente (art. 2 LG)
+<!-- fallos:fin -->

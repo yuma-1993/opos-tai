@@ -1,0 +1,88 @@
+<test v="2.0"><p><t>algunos comandos windows</t><d>algunos comandos windows</d><a>algoritmo</a><c>16</c><o/><v/><p/><m/><e>700521803983579</e><r>58624833857935</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+mstsc.exe
+ </o><o> 
+mtssc.exe
+ </o><o> 
+mcsts.exe
+ </o><o> 
+msstc.exe
+ </o></d><r><o> 
+si usted quiere acceder via comando a escritorio remoto en windows usaría:
+ </o></r><h>MicroSoft Terminal Server Client.exe = mstsc.exe</h></c><c><t>3</t><p>Asocia:
+ </p><c>001126</c><d><o> 
+lusrmgr.msc
+ </o><o> 
+netplwiz.exe
+ </o><o> 
+lursmgr.msc
+ </o><o> 
+lursmgra.msc
+ </o><o> 
+netplcwiz.exe
+ </o><o> 
+netdlwiz.exe
+ </o><o> 
+magnify.exe
+ </o><o> 
+giant.exe
+ </o></d><r><o> 
+si usted quiere acceder a usuarios y grupos locales
+ </o><o> 
+cuenta de usuario
+ </o><o> 
+lupa de windows
+ </o></r><h>Local USeR Management GRoup.msc = lusrmgr.msc
+
+NET PLaces WIZard.exe = netplwiz.exe</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+%WINDIR%\SYSTEM32\RESTORE\RSTRUI.EXE
+ </o><o> 
+%WINDIR%\SYSTEM32\RESTORE\RSGTRUI.EXE
+ </o><o> 
+%WINDIR%\SYSTEM32\RESTORE\RSDRUI.EXE
+ </o><o> 
+%WINDIR%\SYSTEM32\RESTORE\RSTAUI.EXE
+ </o></d><r><o> 
+abre la herramienta de restauración
+del sistema
+ </o></r><h>ReSToRe User Interface = RSTRUI.EXE</h></c><c><t>3</t><p>Asocia:
+ </p><c>001103</c><d><o> 
+CONTROL NETCONNECTIONS
+ </o><o> 
+FIREWALL.CPL
+ </o><o> 
+FIREWALL.EXE
+ </o><o> 
+NCPA.CPL
+ </o><o> 
+CONTROL CONNECTIONS
+ </o><o> 
+CONTROL NETWORKCONNECTIONS
+ </o></d><r><o> 
+muestra las conexiones de red
+ </o><o> 
+abre el firewall de Windows
+ </o></r><h>CPL = Control PaneL</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+telnet ip puerto
+ </o><o> 
+telnet ip:puerto
+ </o></d><r><o> 
+digame la sintaxis correcta de telnet
+ </o></r><h>telnet ip:puerto es una burrada en una shell (intérprete de comandos)</h></c><c><t>3</t><p>Asocia:
+ </p><c>000405</c><d><o> 
+telnet ip puerto
+ </o><o> 
+telnet 127.0.0.1:puerto
+ </o><o> 
+telnet localhost:puerto
+ </o><o> 
+telnet 0.0.0.0 puerto
+ </o><o> 
+telnet 127.0.0.1 puerto
+ </o><o> 
+telnet localhost puerto
+ </o></d><r><o> 
+indica cosas que se puedan hacer
+ </o></r><h>telnet ip:puerto es una burrada en una shell (intérprete de comandos)</h></c></c></test>

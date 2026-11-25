@@ -27,8 +27,11 @@ no una subcarpeta del proyecto actual)
 Lee siempre, en este orden:
 1. `C:\Users\PC\Desktop\Opos tai\CLAUDE.md` — la convención exacta de
    frontmatter, estructura y callouts que toda nota debe seguir.
-2. Las notas de `opostai\` relevantes al ámbito pedido (un bloque, un
-   tema, o toda la bóveda), leídas con PowerShell.
+2. Las notas relevantes al ámbito pedido (un bloque, un tema, o toda la
+   bóveda), leídas con PowerShell. La bóveda son 4 vaults
+   independientes, `Boveda - Bloque 1` a `Boveda - Bloque 4` — para
+   "toda la bóveda" recórrelos todos; para un bloque concreto, solo el
+   suyo.
 
 # Modos de trabajo
 Identifica el modo antes de responder:

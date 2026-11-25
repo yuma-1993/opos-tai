@@ -1,0 +1,33 @@
+<test v="2.0"><p><t>topologia en red</t><d>pues eso</d><a>anacardo</a><c>15</c><o/><v/><p/><m/><e>592866055012391</e><r>179072474488699</r></p><f/><c><c><t>3</t><p>Asocia:</p><b p="2" w="216" h="400" c="1.0769">0</b><c>0011223344556677</c><d><o> 
+Bus
+ </o><o> 
+Estrella
+ </o><o> 
+Mixta
+ </o><o> 
+Anillo
+ </o><o> 
+Doble anillo
+ </o><o> 
+Árbol
+ </o><o> 
+Malla
+ </o><o> 
+(Malla completa) Totalmente conexa
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o><o> 
+3
+ </o><o> 
+4
+ </o><o> 
+5
+ </o><o> 
+6
+ </o><o> 
+7
+ </o><o> 
+8
+ </o></r></c></c></test>

@@ -1,0 +1,25 @@
+<test v="2.0"><p><t>comandos windows 5</t><d>comandos windows 5</d><a>preparador</a><c>15</c><o/><v/><p/><m/><e>233855912588713</e><r>35641456208483</r></p><f/><c><c><t>3</t><p>Asocia:</p><c>00112233</c><d><o> 
+regedit
+ </o><o> 
+credwiz
+ </o><o> 
+lpksetup
+ </o><o> 
+rekeywiz
+ </o></d><r><o> 
+Abre el editor de registro de Windows
+ </o><o> 
+Se exportarán o importarán los nombres de usuario y contraseñas almacenados en Windows
+ </o><o> 
+	Se ejecuta el Instalador y desinstalador de idiomas para mostrar en Windows
+ </o><o> 
+Se abrirá el sistema de cifrado de archivos en Windows Pro o superiores
+ </o></r></c><c><t>2</t><p>Abre el editor de registro de Windows</p><b p="4" w="284" h="240" c="0.4694">0</b><r><o>regedit</o></r></c><c><t>2</t><p>Se exportarán o importarán los nombres de usuario y contraseñas almacenados en Windows</p><b p="4" w="237" h="400" c="0.951">1</b><r><o>credwiz</o></r><h>credentials wizard</h></c><c><t>2</t><p>Se ejecuta el Instalador y desinstalador de idiomas para mostrar en Windows</p><b p="4" w="274" h="400" c="0.8244">2</b><r><o>lpksetup</o></r><h> language package setup</h></c><c><t>2</t><p>Se abrirá el sistema de cifrado de archivos en Windows Pro o superiores</p><b p="4" w="232" h="400" c="0.9711">3</b><r><o>rekeywiz</o></r><h>re -otra vez- clave wizard</h></c><c><t>3</t><p>Asocia:</p><c>0011</c><d><o> 
+slui
+ </o><o> 
+msconfig
+ </o></d><r><o> 
+Muestra en pantalla el comprobador de activación de Windows
+ </o><o> 
+Sale en pantalla la Configuración del sistema en Windows
+ </o></r></c><c><t>2</t><p>Muestra en pantalla el comprobador de activación de Windows</p><b p="1" w="268" h="337" c="0.7007">5</b><r><o>slui</o></r><h>serial user interface</h></c><c><t>2</t><p>Sale en pantalla la Configuración del sistema en Windows</p><b p="1" w="270" h="337" c="0.694">4</b><r><o>msconfig</o></r></c></c></test>

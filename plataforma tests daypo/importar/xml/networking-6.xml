@@ -1,0 +1,824 @@
+<test v="2.0"><p><t>networking 6</t><d>networking 6</d><a>preparador</a><c>15</c><v/><p/><m/><e>463795873448436</e><r>51018405237767</r></p><f/><c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ccn-stic 807
+ </o><o> 
+ccn-stic 817
+ </o><o> 
+ccn-stic 814
+ </o><o> 
+ccn-stic 836
+ </o><o> 
+ccn-stic 803
+ </o></d><r><o> 
+Cuál es la guía que desarrolla el ENS (Esquema Nacional de Seguridad) en cuanto a criptología, que es una guía de tipo CCN-STIC (Centro Criptológico Nacional - Seguridad de las Tecnologías de la Información y las Comunicaciones)? (esta guía se llama criptología de empleo en el ENS)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+simétrico
+ </o><o> 
+asimétrico
+ </o></d><r><o> 
+de qué tipo es el algoritmo de cifrado AES?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Advanced Encryption Standard
+ </o><o> 
+Advanced Envinronment Standard
+ </o><o> 
+ARP Envinronment Standard
+ </o><o> 
+Advanced Encryption Streaming
+ </o></d><r><o> 
+qué significa AES?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Pues que en vez de tener de contraseña "hola128@!" tengamos "el perrito comia comida rica", es mucho más fácil de recordar una frase que un palabra con quizás símbolos, además la frase (passphrase = frase de paso) suele ser más larga que las palabras de paso (password)
+ </o><o> 
+En realidad es lo mismo password que passphrase
+ </o></d><r><o> 
+la password se recomienda que sea cambiada por una passphrase, esto qué quiere decir?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0010203041516171</c><d><o> 
+cifrado simétrico (también llamado cifrado de clave secreta)
+ </o><o> 
+cifrado asimétrico (también llamado cifrado de clave pública)
+ </o></d><r><o> 
+El cifrado y descifrado con este tipo de  criptografía es generalmente más rápido que con el otro tipo, lo que la hace adecuada para cifrar grandes volúmenes de datos
+ </o><o> 
+A misma longitud de clave este cifrado es más fuerte que el otro
+ </o><o> 
+El proceso es relativamente simple ya que utiliza una única clave
+ </o><o> 
+La compartición de claves (hacer llegar la clave o las claves a sus usuarios) es un problema y se conoce como el problema de la compartición de las claves
+ </o><o> 
+El cifrado y descifrado con este tipo de  criptografía es generalmente más lento que con el otro tipo, lo que la hace inadecuada para cifrar grandes volúmenes de datos
+ </o><o> 
+A misma longitud de clave este cifrado es más débil que el otro
+ </o><o> 
+El proceso criptográfico es más complejo ya que utiliza dos claves (clave pública y clave privada)
+ </o><o> 
+La compartición de claves es muy sencilla (hacer llegar la clave o las claves a sus usuarios) habrá una clave que mantendremos en secreto y otra clave que podrá conocer todo el mundo y no pasará nada, el sistema funcionará perfectamente
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+a mayor longitud de clave en bits mayor fortaleza del cifrado
+ </o><o> 
+a menor longitud de clave en bits mayor fortaleza del cifrado
+ </o></d><r><o> 
+indica la correcta
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+confusión y difusión
+ </o><o> 
+confusión y evitación
+ </o><o> 
+evitación y difusión
+ </o><o> 
+confusión y renderizado
+ </o></d><r><o> 
+el cifrado se basa en...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Claude Shannon
+ </o><o> 
+Linus Torvalds
+ </o></d><r><o> 
+quién creó el concepto criptográfico de confusión y difusión además de ser considerado el padre de la teoría de la información?
+ </o><o> 
+quién creó el núcleo de sistema operativo Linux y además creó el sistema de control de versiones GIT?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+n*(n-1)/2
+ </o><o> 
+n*2
+ </o><o> 
+n*(n-1)/3
+ </o><o> 
+n*(n-1)
+ </o></d><r><o> 
+cuál es la fórmula para calcular el número necesario de claves simétricas, siendo n el número de usuarios del sistema criptográfico? (que además coincide con el númer de cables para conectar todos con todos: full mesh = malla completa)
+ </o><o> 
+cuál es la fórmula para calcular el número necesario de claves asimétricas, siendo n el número de usuarios del sistema criptográfico?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+cifrado simétrico (también llamado cifrado de clave secreta)
+ </o><o> 
+cifrado asimétrico (también llamado cifrado de clave público)
+ </o></d><r><o> 
+el problema de la compartición de las claves secretas, cuando esas claves hay que mantenerlas secretas y hasta que sean compartidas no tenemos un canal seguro es típico de un tipo de criptografía...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+499.999.500.000 claves secretas o cables
+ </o><o> 
+2.000.000 claves asimétricas
+ </o><o> 
+499.999.500.001 claves secretas o cables
+ </o><o> 
+2.500.000 claves asimétricas
+ </o></d><r><o> 
+si tenemos un millón de usuarias, espías, ordenadores, etc. cuantas claves simétricas necesitamos (o cables si esto va de conectar a las entidades con cables)?
+ </o><o> 
+si tenemos un millón de usuarias, espías, ordenadores, etc. cuantas claves asimétricas necesitamos (o cables si esto va de conectar a las entidades con cables)?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+en criptografía asimétrica necesitas muchas menos claves y encima no tienes el problema de compartirlas porque con mantener tu clave privada secreta y divulgar a quién sea la clave pública ya funciona el sistema
+ </o><o> 
+en criptografía simétrica necesitas muchas menos claves y encima no tienes el problema de compartirlas porque con mantener tu clave privada secreta y divulgar a quién sea la clave pública ya funciona el sistema
+ </o></d><r><o> 
+indica la correcta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+criptografía de clave pública
+ </o><o> 
+criptografía de clave factorizada
+ </o></d><r><o> 
+la criptografía asimétrica también se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+cada usuario tiene su propia clave pública y clave privada (la clave pública la puede saber cualquier agente, la clave privada no la puede saber nadie más que el propio usuario de esa clave privada)
+ </o><o> 
+tenemos una sola contraseña o clave que vale para todo (cifrar y descifrar) y la usa tanto el emisor como el receptor
+ </o></d><r><o> 
+en la criptografía asimétrica (de clave pública):
+ </o><o> 
+en la criptografía simétrica de clave secreta:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+algoritmo DH
+ </o><o> 
+algoritmo JK
+ </o><o> 
+algoritmo RF
+ </o></d><r><o> 
+¿Cómo se llama el algoritmo de intercambio para poder generar de forma segura una clave simétrica a través de un canal público inseguro?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+en el  problema del logaritmo discreto
+ </o><o> 
+en la factorización de números grandes
+ </o></d><r><o> 
+El algoritmo Diffie–Hellman se basa...
+ </o><o> 
+RSA se basa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+primera idea pública de criptografía de clave pública (1976)
+ </o><o> 
+primer sistema práctico de cifrado usando claves públicas (1977)
+
+ </o></d><r><o> 
+DH
+ </o><o> 
+RSA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+no cifra; sirve para generar una clave compartida simétrica a través de un canal público inseguro
+ </o><o> 
+sí cifra y firma, pero se inspiró en la idea general que introdujo DH
+ </o></d><r><o> 
+DH
+ </o><o> 
+RSA
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ECC
+ </o><o> 
+ABC
+ </o><o> 
+FDC
+ </o></d><r><o> 
+Dime un tipo de criptográfica de clave pública que usa gráficas/curvas elípticas
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Elliptic Curve Cryptography
+ </o><o> 
+Electric Curve Cryptography
+ </o><o> 
+Elliptic Curve Cryptology
+ </o></d><r><o> 
+¿Qué significa ECC?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+una cerradura mucho más pequeña, pero igual o más segura gracias a las matemáticas de las curvas elípticas
+ </o><o> 
+una cerradura igual de grande y pesada
+ </o></d><r><o> 
+Si RSA es una cerradura gigante: muy segura, pero pesada y grande. ECC es...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ECC
+ </o><o> 
+RSA
+ </o></d><r><o> 
+¿Cuál es más rápido y eficiente RSA o ECC?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+las del receptor
+ </o><o> 
+las del emisor
+ </o></d><r><o> 
+Cuando enviamos un mensaje secreto en criptografía asimétrica, estamos haciendo confidencialidad, ¿Cuáles son las únicas claves que se usan?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+no
+ </o><o> 
+sí
+ </o></d><r><o> 
+Al enviar un mensaje secreto que el emisor envía al receptor, ¿Se usan las claves del emisor para algo?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+para firmar
+ </o><o> 
+para pedir una subvención en Júpiter
+ </o></d><r><o> 
+Si no se usan para nada las claves del emisor al enviar mensajes secretos al receptor, ¿Para que se usan las claves del emisor?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+la criptografía y el criptoanálisis
+ </o><o> 
+la criptografia y la tortilla de patata
+ </o><o> 
+el criptoanálisis y el pan
+ </o></d><r><o> 
+La criptología es una ciencia que abarca
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+criptografía
+ </o><o> 
+criptoanálisis
+ </o></d><r><o> 
+Cuando intentamos hacer algoritmos criptográficos muy fuertes que no se puedan romper estamos haciendo... 
+ </o><o> 
+Cuando intentamos romper algoritmos criptográficos sin tener las claves, esto se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Peter Shor
+ </o><o> 
+Batman
+ </o><o> 
+Richard Stallman
+ </o><o> 
+Linus Torvalds
+ </o></d><r><o> 
+Hay un algoritmo de computación cuántica que rompe RSA, ¿Quién diseño este algoritmo? 
+ </o></r></c><c><t>3</t><p>Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:
+ </p><c>0213</c><d><o> 
+clave pública del receptor
+ </o><o> 
+clave privada del receptor
+ </o><o> 
+clave privada del emisor
+ </o><o> 
+clave pública del emisor
+ </o></d><r><o> 
+el emisor firma con la...
+ </o><o> 
+el receptor comprueba la firma con la...
+ </o></r></c><c><t>3</t><p>Asocia: En criptografía asimétrica el emisor envía un mensaje privado (confidencialidad) al receptor, por lo tanto:
+ </p><c>0011</c><d><o> 
+clave pública del receptor
+ </o><o> 
+clave privada del receptor
+ </o><o> 
+clave privada del emisor
+ </o><o> 
+clave pública del emisor
+ </o></d><r><o> 
+el emisor cifra con la...
+ </o><o> 
+el receptor descifra con la...
+ </o></r><h>notas:
+
+- cualquier agente (humano o proceso automático) puede enviar un mensaje al receptor
+
+- solo el receptor puede descifrar el mensaje que es para el</h></c><c><t>3</t><p>Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:
+ </p><c>02</c><d><o> 
+un hash del mensaje (resumen) con la clave pública del receptor
+ </o><o> 
+un hash del mensaje (resumen) con la clave privada del receptor
+ </o><o> 
+un hash del mensaje (resumen) con la clave privada del emisor
+ </o><o> 
+una base de datos del mensaje (resumen) con la clave pública del emisor
+ </o><o> 
+una base de datos del mensaje (resumen) con la clave pública del receptor
+ </o><o> 
+una base de datos del mensaje (resumen) con la clave privada del receptor
+ </o><o> 
+una base de datos del mensaje (resumen) con la clave privada del emisor
+ </o><o> 
+un hash del mensaje (resumen) con la clave pública del emisor
+ </o></d><r><o> 
+el emisor firma encriptando...
+ </o></r></c><c><t>3</t><p>Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:
+ </p><c>00</c><d><o> 
+Es el resultado de una función hash, que es un algoritmo que toma una entrada de longitud arbitraria (como un archivo, un mensaje de texto, etc.) y produce una cadena de longitud fija, que se conoce como valor hash, resumen digital, o simplemente hash. Estas funciones están diseñadas para tener ciertas propiedades que las hacen útiles para la verificación de la integridad de datos y la autenticación
+ </o><o> 
+Es el resultado de una función hash, que es un algoritmo que toma una entrada de longitud fija (como un archivo, un mensaje de texto, etc.) y produce una cadena de longitud arbitraria, que se conoce como valor hash, resumen digital, o simplemente hash. Estas funciones están diseñadas para tener ciertas propiedades que las hacen útiles para la verificación de la integridad de datos y la autenticación
+ </o></d><r><o> 
+Qué es un hash en el contexto de la informática y la criptografía?
+ </o></r></c><c><t>3</t><p>Asocia: En criptografía asimétrica el emisor firma un mensaje que no tiene por qué ser privado y de base no lo es, por lo tanto:
+ </p><c>0001020304</c><d><o> 
+Determinísticas: la misma entrada siempre producirá el mismo hash
+ </o><o> 
+Eficientes: computacionalmente es rápido de calcular el hash de cualquier entrada, sin importar su tamaño
+ </o><o> 
+Resistencia a preimágenes: debe ser computacionalmente inviable encontrar una entrada que produzca un hash dado
+ </o><o> 
+Resistentes a colisiones: debe ser computacionalmente inviable encontrar dos entradas distintas que produzcan el mismo hash
+ </o><o> 
+Sensibles a pequeñas alteraciones: cambiar incluso un pequeño detalle en la entrada debe producir un hash significativamente diferente
+ </o><o> 
+Indeterminísticas: la misma entrada a veces producirá el mismo hash
+ </o><o> 
+Eficaces pero no eficientes: computacionalmente es lento de calcular el hash de cualquier entrada, sin importar su tamaño
+ </o><o> 
+Calculabilidad de preimágenes: debe ser computacionalmente viable encontrar una entrada que produzca un hash dado
+ </o><o> 
+No resistencia a colisiones: debe ser computacionalmente viable encontrar dos entradas distintas que produzcan el mismo hash
+ </o><o> 
+Sensibles a grandes alteraciones: solo cambiar mucho la entrada debe producir un hash significativamente diferente
+ </o></d><r><o> 
+Las propiedades clave de las funciones hash son: (hay 5 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Le hago el hash al mensaje en claro y le paso mi clave privada (la del emisor)
+
+Aparte el receptor para comprobar la firma tendrá que tener el mensaje original; el emisor se lo envía cifrándolo con la pública del receptor
+ </o><o> 
+Le paso mi clave privada (la del emisor) al mensaje en claro
+
+Aparte el receptor para comprobar la firma tendrá que tener el mensaje original; el receptor se lo envía cifrándolo con la pública del receptor
+ </o></d><r><o> 
+cómo firmo (yo que soy el emisor) un mensaje en claro?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+verdadero
+ </o><o> 
+falso
+ </o></d><r><o> 
+tu clave privada no se le pasa a nadie
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+algoritmo de Diffie-Hellman
+ </o><o> 
+algoritmo de John Rambo
+ </o></d><r><o> 
+el primer algoritmo de clave asimétrica que se inventó era para compartir claves en canales inseguros, se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+RSA
+ </o><o> 
+AES
+ </o></d><r><o> 
+cómo se llama el primer algoritmo genérico (porque el algoritmo de Diffie-Hellman es muy específico es para una cosa muy concreta) de clave asimétrica basado en el algoritmo de Diffie-Hellman
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+algoritmo RSA
+ </o><o> 
+algoritmo de Diffie-Hellman
+ </o></d><r><o> 
+el primer algoritmo genérico de clave asimétrica que permite tanto el cifrado de datos como la autenticación e integridad digital mediante firmas digitales (además la firma en españa tiene no repudio)
+ </o><o> 
+intercambio seguro de claves, no permite directamente el cifrado y descifrado de mensajes o la creación de firmas digitales
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Rivest-Shamir-Adleman
+ </o><o> 
+Rambo-Simba-Aragorn
+ </o></d><r><o> 
+RSA significa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+DSA
+ </o><o> 
+JSA
+ </o></d><r><o> 
+Después de RSA salió otro algoritmo genérico de clave asimétrica (clave pública)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Digital Signature Algorithm
+ </o><o> 
+Docker Signature Algorithm
+ </o></d><r><o> 
+DSA significa...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+RSA se puede usar para confidencialidad y firma pero DSA está específicamente diseñado para firmas digitales y no se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)
+
+DSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con RSA
+ </o><o> 
+DSA se puede usar para confidencialidad y firma pero RSA está específicamente diseñado para firmas digitales y no se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)
+
+RSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con DSA
+ </o><o> 
+RSA se puede usar para confidencialidad y firma pero DSA está específicamente diseñado para firmas digitales y también se puede utilizar para confidencialidad (cifrar, que no se entienda el mensaje)
+
+DSA es generalmente más rápido en la creación de firmas pero puede ser más lento en la verificación comparado con RSA
+ </o></d><r><o> 
+DSA fue diseñado para ser una alternativa a RSA, pero DSA no es ampliamente usado y sigue usándose RSA...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00011112130405</c><d><o> 
+confidencialidad
+ </o><o> 
+firma
+ </o><o> 
+más rápido en la creación de firmas
+ </o><o> 
+más lento en la verificación de firmas
+ </o><o> 
+más lento en la creación de firmas
+ </o><o> 
+más rápido en la verificación de firmas
+ </o></d><r><o> 
+RSA (hay 4 correctas)
+ </o><o> 
+DSA (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ECC (Elliptic Curve Cryptography = Criptografía de Curva Elíptica)
+ </o><o> 
+ECC (Elliptic Curve Coreography = Coreografía de Curva Elíptica)
+ </o><o> 
+DCC (Dimensional Curve Cryptography = Criptografía de Curva Dimensional)
+ </o><o> 
+DCC (Dimensional Curve Coreography = Coreografía de Curva Dimensional)
+ </o></d><r><o> 
+sabemos que con la computación cuántica RSA será sobrepasado, una alternativa a RSA que también será sobrepasada con computación cuántica es..
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Transport Layer Security
+ </o><o> 
+Secure Sockets Layer
+ </o><o> 
+Transport Link Security
+ </o><o> 
+Secure Sandbox Layer
+ </o></d><r><o> 
+TLS
+ </o><o> 
+SSL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+es más nuevo, tiene mejores prácticas y técnicas, que llevan a una seguridad adecuada
+ </o><o> 
+es más antiguo y ha sido roto, no se puede usar
+ </o></d><r><o> 
+TLS
+ </o><o> 
+SSL
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ataques teóricos y/o prácticos contra ssl y tls, siendo mucho más efectivos en general contra ssl
+ </o><o> 
+ataques teóricos y/o prácticos contra arp
+ </o></d><r><o> 
+beast, crime, poodle, freak, heartbleed, logjam, drown, sloth, etc. son...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+desde la capa de transporte hasta la capa de aplicación (desde la capa 4 hasta la capa 7)
+ </o><o> 
+solo es de la capa 3 (red)
+ </o></d><r><o> 
+en que capas osi actúa ssl y tls?
+ </o></r></c><c><t>3</t><p>Asocia: las dimensiones de seguridad en españa se llaman DICAT: Disponibilidad, Integridad, Confidencialidad, Autenticidad y Trazabilidad
+ </p><c>010203</c><d><o> 
+Palatabilidad
+ </o><o> 
+Integridad
+ </o><o> 
+Confidencialidad
+ </o><o> 
+Autenticidad
+ </o><o> 
+Inmunidad al fuego
+ </o></d><r><o> 
+ssl/tls proveen las siguientes dimensiones de seguridad (hay 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Habitualmente, cuando nos conectamos a una página web con TLS (HTTPS) solo el servidor es autenticado (es decir, se garantiza su identidad) mientras que el cliente se mantiene sin autenticar
+ </o><o> 
+Habitualmente, se autentica al servidor y al cliente
+ </o></d><r><o> 
+indica la correcta:
+ </o></r><h>en muchos servicios públicos de Internet, la identidad específica del cliente no es crucial para la operación del servicio desde el punto de vista de la seguridad del servidor (acceso publico y generalizado)</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+a nivel de aplicación, no a nivel de la capa de transporte (TLS), es decir la aplicación (como por ejemplo gmail) te dice que metas usuario y contraseña directamente y ya está; pero no metes certificados de cliente en el tls, es decir, te autentica porque tienes una cuenta que registraste para ese sitio web, pero no andas instalando certificados, ni andas como clientes con clave publica y privada, eso solo el servidor
+ </o><o> 
+a nivel de enlace, no a nivel de la capa de transporte (TLS), es decir la aplicación (como por ejemplo gmail) te dice que metas usuario y contraseña directamente y ya está; pero no metes certificados de cliente en el tls, es decir, te autentica porque tienes una cuenta que registraste para ese sitio web, pero no andas instalando certificados, ni andas como clientes con clave publica y privada, eso solo el servidor
+ </o></d><r><o> 
+Normalmente no se autentica al cliente con TLS, pero incluso en servicios donde es necesario conocer la identidad del usuario para personalización o restricciones de acceso (como redes sociales, correo electrónico, plataformas de e-commerce), la autenticación del cliente suele manejarse... 
+ </o></r></c><c><t>3</t><p>Asocia: Fases ssl/tls
+ </p><c>0011223344</c><d><o> 
+Negociar entre las partes el algoritmo o algoritmos (handshake) que se usarán en la comunicación
+ </o><o> 
+Intercambio de claves públicas (por lo menos la del servidor, y es más raro que exista clave pública de cliente) y autenticación basada en certificados digitales (o sea autenticación normalmente del servidor con criptografía asimétrica o criptografía de clave pública)
+ </o><o> 
+Intercambiar clave simétrica con criptografía asimétrica
+ </o><o> 
+Cifrado del tráfico (las páginas web y todo lo que se transmita de cada lado) basado en cifrado simétrico
+ </o><o> 
+Cierre de la conexión (cierre de la sesión)
+ </o></d><r><o> 
+1
+ </o><o> 
+2
+ </o><o> 
+3
+ </o><o> 
+4
+ </o><o> 
+5
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Handshake
+ </o><o> 
+Handover ó Handoff
+ </o></d><r><o> 
+Cómo se llama la fase de una conexión en la cual se negocia entre las partes el algoritmo o algoritmos que se usarán en la comunicación
+ </o><o> 
+Proceso de transferir una conexión activa de un punto de acceso o célula a otro en comunicaciones móviles, especialmente en redes de telecomunicaciones y móviles
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+TLS 1.3
+ </o><o> 
+TLS 1.2
+ </o><o> 
+TLS 1.1
+ </o></d><r><o> 
+la última versión de TLS es...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+algoritmo de intercambio de claves en canales inseguros Diffie-Hellman
+ </o><o> 
+algoritmo de intercambio de claves en canales inseguros TLS-ARP
+ </o></d><r><o> 
+Cuando cliente y servidor negocian una clave secreta (simétrica) común, llamada master secret (clave simétrica de cifrado que se usará en la comunición), este master secret lo puede compartir el emisor simplemente cifrándolo con la clave pública del receptor y éste lo descifra con su clave privada, ahora bien también tenemos un algoritmo de intercambio de claves que se puede usar, de qué algoritmo hablamos?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+master secret 
+ </o><o> 
+master random
+ </o></d><r><o> 
+Cuando cliente y servidor negocian una clave secreta (simétrica) común esta se llama...
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0001</c><d><o> 
+TLS Handshake Protocol
+ </o><o> 
+TLS Record Protocol
+ </o><o> 
+TLS Handover Protocol
+ </o><o> 
+TLS SMB Protocol
+ </o></d><r><o> 
+Los dos suprotocolos principales de TLS son:
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o> 
+Negocia los algoritmos, intercambia claves criptográficas y autentica al servidor (y opcionalmente al cliente) para establecer o reanudar sesiones seguras
+ </o><o> 
+Se encarga de encapsular los datos de la aplicación protegida, asegurando la confidencialidad, autenticidad e integridad de la información transmitida (es el proceso de cifrar todo con la clave simétrica compartida: el master secret)
+ </o><o> 
+Negocia los algoritmos, intercambia claves criptográficas y autentica al cliente (y opcionalmente al servidor) para establecer o reanudar sesiones seguras
+ </o><o> 
+Se encarga de encapsular los datos de la aplicación protegida, asegurando la confidencialidad, autenticidad e integridad de la información transmitida (es el proceso de cifrar todo con la clave simétrica compartida: el master jam)
+ </o></d><r><o> 
+TLS Handshake Protocol
+ </o><o> 
+TLS Record Protocol
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00111213</c><d><o> 
+Confidencialidad (secreto del mensaje)
+ </o><o> 
+Autenticidad
+ </o><o> 
+Integridad
+ </o><o> 
+No repudio
+ </o></d><r><o> 
+Qué dimensión/es de seguridad tengo si hago un mensaje o un archivo que no se pueda entender salvo que tengas la clave adecuada?
+ </o><o> 
+Qué dimensión/es de seguridad tengo si firmo un mensaje o un archivo?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+ECDSA
+ </o><o> 
+ASCDE
+ </o></d><r><o> 
+¿Cuál es el equivalente a DSA en curva elíptica?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o> 
+Elliptic Curve Digital Signature Algorithm
+ </o><o> 
+Elliptic Currency Digital Signature Algorithm
+ </o><o> 
+Elliptic Curve Digital Significant Algorithm
+ </o><o> 
+Elliptic Curve Digital Signature Alphabet
+ </o></d><r><o> 
+¿Qué significa ECDSA?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Protege sesiones y cifrados pasados ante el compromiso posterior de claves a largo plazo
+ </o><o> 
+Permite recuperar sesiones pasadas al conocer la clave privada del servidor
+ </o></d><r><o> 
+¿Qué proporciona el secreto perfecto hacia adelante o PFS = Perfect Forward Secrecy?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Cliente y servidor se autentican mediante certificados
+ </o><o> 
+Solo el servidor se autentica mediante certificado
+ </o></d><r><o> 
+¿Qué caracteriza al TLS mutuo o mTLS con certificados?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+No, forma parte del proceso del que se derivan otras claves
+ </o><o> 
+Sí, se utiliza directamente para cifrar todos los registros
+ </o></d><r><o> 
+En TLS, ¿el master secret es directamente la clave simétrica de cifrado/descifrado?
+ </o></r><h>cada cosa que cifras pedazo de información es un registro</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Algoritmos simétricos
+ </o><o> 
+Algoritmos asimétricos
+ </o></d><r><o> 
+En TLS 1.3, el tráfico de aplicación se cifra para tener confidencialidad mediante…
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o>  
+Sí, si se utiliza una clave suficientemente larga
+ </o><o> 
+No, SSL 3.0 está obsoleto y es inseguro
+ </o></d><r><o> 
+¿Debe negociarse SSL 3.0 en una configuración segura actual?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+No, la autenticación del cliente mediante certificado es opcional
+ </o><o> 
+Sí, toda conexión TLS necesita certificados de ambas partes
+ </o></d><r><o> 
+¿TLS exige siempre que el cliente presente un certificado?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+La clave privada de la autoridad emisora
+ </o><o> 
+La clave privada del titular del certificado
+ </o></d><r><o> 
+Una autoridad de certificación firma los certificados con…
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Su clave pública
+ </o><o> 
+Su clave privada
+ </o></d><r><o> 
+¿Qué clave del titular contiene un certificado digital X.509?
+ </o></r><h>Porque X.509 define el certificado digital, no el formato de la clave privada.
+
+El certificado vincula una identidad con una clave pública, mediante la firma de una autoridad de certificación. Está pensado para poder compartirse: sirve para que otros comprueben tus firmas o cifren mensajes destinados a ti. Si incluyera tu privada, quienes recibieran el certificado podrían utilizar tu secreto</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Un estándar sobre certificados digitales de clave pública y de atributos
+ </o><o> 
+Un protocolo para intercambiar claves simétricas entre servidores
+ </o></d><r><o> 
+¿Qué es X.509?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Public Key Infrastructure: infraestructura de clave pública
+ </o><o> 
+Private Key Infrastructure: infraestructura de clave privada
+ </o></d><r><o> 
+¿Qué significa PKI?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Al titular del certificado
+ </o><o> 
+A la autoridad que lo ha emitido
+ </o></d><r><o> 
+¿Qué identifica el campo Subject de un certificado X.509?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Una lista de certificados revocados (Certificate Revocation List)
+ </o><o>  
+Una lista de certificados revocados (Certificate Revocation Landing)
+ </o><o> 
+Una lista de autoridades de certificación de confianza
+ </o></d><r><o> 
+¿Qué es una CRL?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Online Certificate Status Protocol: Sirve para Para consultar el estado de revocación de un certificado
+ </o><o>  
+Online Certificate Status Protocol: Sirve para Para consultar el estado de revocación de un pc portátil
+ </o></d><r><o> 
+¿Para qué sirve OCSP?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>01</c><d><o>  
+Sí, garantiza que supera todas las comprobaciones
+ </o><o>  
+No, deben comprobarse también otros aspectos, como vigencia y confianza del sistema OCSP
+ </o></d><r><o> 
+¿Una respuesta OCSP «good» sustituye toda la validación del certificado?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="235" h="400" c="1.0414">0</b><c>00</c><d><o>  
+Una codificación binaria de estructuras ASN.1 (Abstract Syntax Notation One)
+ </o><o>  
+Una codificación textual basada en caracteres hexadecimales
+ </o></d><r><o> 
+¿Qué es DER (Distinguished Encoding Rules) en el contexto de los certificados?
+ </o><o> 
+¿Qué es DER (Distinguished Encoding Randoms) en el contexto de los certificados?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><b p="1" w="235" h="400" c="1.0414">0</b><c>00</c><d><o>  
+No, Base64 es una codificación, no un cifrado (no vuelve el mensaje inentendible)
+ </o><o>  
+Sí, Base64 impide leerlo sin una clave
+ </o></d><r><o> 
+¿Un certificado en formato PEM (Privacy-Enhanced Mail) está cifrado por utilizar Base64?
+ </o><o> 
+¿Un certificado en formato PEM (Privacy-Enhanced Mainstream) está cifrado por utilizar Base64?
+ </o></r><h>origintalmente era para correo electrónico, pero hoy en día es para muchas cosas</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Public-Key Cryptography Standards
+ </o><o>  
+Public-Key Cryptography Sandboxes
+ </o></d><r><o> 
+PKCS
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+La sintaxis de las solicitudes de firma de certificación o CSR (Certificate signing request)
+ </o><o>  
+La sintaxis de las solicitudes de firma certificación o CSR (Certificate signing runaway)
+ </o></d><r><o> 
+¿Qué especifica PKCS #10?
+ </o></r><h>Formato de los mensajes enviados a una Autoridad de certificación para solicitar la certificación de una clave pública
+
+</h></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Certificados y claves privadas, entre otros elementos
+ </o><o>  
+Únicamente certificados y claves públicas
+ </o></d><r><o> 
+¿Qué puede almacenar un contenedor PKCS #12, como un .p12 o .pfx?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+No, la confianza debe establecerse por un mecanismo externo
+ </o><o>  
+Sí, basta con que su firma sea matemáticamente correcta
+ </o></d><r><o> 
+¿Un certificado autofirmado es de confianza automáticamente?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+Un algoritmo de cifrado de flujo
+ </o><o>  
+Un algoritmo de cifrado de bloques
+ </o></d><r><o> 
+¿Qué tipo de algoritmo es ChaCha20?
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>0011</c><d><o>  
+Este tipo de cifrador toma un grupo de datos (un bloque) de tamaño fijo (por ejemplo, 128, 192 o 256 bits) y lo transforma en un bloque de texto cifrado del mismo tamaño utilizando una clave secreta
+  </o><o>  
+Este tipo de cifrador de flujo procesa la información de forma continua, cifrando los datos bit a bit o byte a byte (símbolo a símbolo)
+  </o></d><r><o>  
+Un algoritmo de cifrado de bloques
+ </o><o>  
+Un algoritmo de cifrado de flujo
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>00</c><d><o>  
+RSA
+  </o><o>  
+AES
+  </o></d><r><o>  
+PKCS#1
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>000102</c><d><o>  
+BER	= Basic Encoding Rules = Reglas básicas de codificación
+  </o><o>  
+DER = Distinguished Encoding Rules = Reglas de codificación distinguidas
+  </o><o>  
+CER = Canonical Encoding Rules = Reglas de codificación canónicas
+  </o><o>  
+GER = Groundcanonical Encoding Rules = Reglas de codificación canónicas terrestres
+  </o><o>  
+BER	= Bitlocker Encoding Rules = Reglas básicas de codificación
+  </o><o>  
+DER = Diffused Encoding Rules = Reglas de codificación distinguidas
+  </o><o>  
+CER = Camp Encoding Rules = Reglas de codificación canónicas
+  </o></d><r><o>  
+ITU-T X.690 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)
+ </o><o>  
+ITU-T X.790 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)
+ </o><o>  
+ITU-T X.390 estándar de codificación ASN.1 (si este estándar es correcto tendrá 3 correctas)
+ </o></r></c><c><t>3</t><p>Asocia:
+ </p><c>001122</c><d><o>  
+BER	= Basic Encoding Rules = Reglas básicas de codificación
+  </o><o>  
+DER = Distinguished Encoding Rules = Reglas de codificación distinguidas
+  </o><o>  
+CER = Canonical Encoding Rules = Reglas de codificación canónicas
+  </o></d><r><o>  
+es la codificación más flexible. Un mismo valor ASN.1 puede representarse de varias maneras
+ </o><o>  
+es una versión restringida de BER que garantiza una única codificación para cada valor ASN.1. Se emplea en certificados X.509 y firmas digitales
+ </o><o>  
+también garantiza una codificación única, pero establece reglas diferentes, especialmente para cadenas largas y codificaciones construidas.
+ </o></r></c></c></test>
