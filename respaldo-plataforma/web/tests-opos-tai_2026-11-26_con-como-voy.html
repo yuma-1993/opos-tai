@@ -5655,6 +5655,81 @@ const chip = it => {
 };
 const EST = {sin:['Sin empezar',''], empezado:['Empezado, sin test','warn'], flojo:['Flojo','bad'], medio:['Medio','warn'], solido:['Sólido','good']};
 
+/* ----- 🗺️ Roadmap: fases de tu protocolo de estudio comprimidas a las semanas que quedan ----- */
+const RM = {
+  1:{nombre:'Construir', obj:'Ver por primera vez todos los temas, en orden de 🎯 Prioridades, y que no se caigan.',
+     mezcla:[['Tema nuevo',45,'accent'],['Recuperar (recall, Al límite, repasos)',30,'good'],['Test corto del tema',10,'warn'],['Anki',15,'']],
+     tecnicas:[
+       ['Tema nuevo','Protocolo tema nuevo: una lectura de mapa sin subrayar → estructura de memoria en papel → contrastar solo los huecos → Feynman en voz alta → tarjetas Anki esa tarde.','temas'],
+       ['24 h después','Recall en blanco del tema de ayer antes de empezar nada. Si no sale, no avanzas: repasa los huecos.','lim'],
+       ['3–7 días después','Un test corto del tema (10–20 preguntas) para calibrar, nunca el mismo día que lo estudias. Marca 🤔 Dudosas con honestidad.','temas'],
+       ['Cada día','Anki 15 min (máx. 20 nuevas) e ★ Imprescindibles que toquen.','anki'],
+       ['Al cerrar la sesión','5 preguntas propias sin mirar (efecto de generación).',null]],
+     no:'Releer sin pregunta previa, pasar apuntes a limpio, simulacros completos (sin base entrenan el error).',
+     hito:'Al acabar: todos los temas 🔥🔥🔥 vistos y «Cómo voy» con al menos el 60 % del examen medido.', meta:35},
+  2:{nombre:'Consolidar y aplicar', obj:'Mezclar bloques, encontrar lagunas con preguntas reales y entrenar el supuesto.',
+     mezcla:[['Recuperar e intercalar',35,'good'],['Exámenes reales y tests mezclados',30,'warn'],['Supuesto I',15,'accent'],['Rematar temas',5,''],['Anki',15,'']],
+     tecnicas:[
+       ['Intercalado','Sesiones que mezclan temas de bloques distintos (Exámenes reales filtrando varios bloques, test Daypo mezclado). ¿En qué se parece X a Y?','exr'],
+       ['Calibrar','Exámenes reales de convocatorias anteriores por bloque. Lo fallado va al Cuaderno de errores, lo dudoso a Dudosas.','exr'],
+       ['Supuesto','Resolver sin apuntes y clasificar el error (concepto, normativa o aplicación). SQL es el 20 % del Supuesto I.','sim'],
+       ['Errores','Sesión semanal de Cuaderno de errores y repaso de Dudosas.','err'],
+       ['Simulacro','Uno completo cada 2 semanas, en condiciones de examen.','sim']],
+     no:'Estudiar un tema nuevo a fondo si aún no tienes todos los 🔥🔥🔥 sólidos.',
+     hito:'Al acabar: directa prevista ≥ 45 de forma estable (5 de margen sobre el corte).', meta:45},
+  3:{nombre:'Afinar y simular', obj:'Rendir el día del examen: simulacros, errores y memoria a punto. Nada nuevo.',
+     mezcla:[['Simulacros completos',45,'bad'],['Errores y dudosas',25,'warn'],['Recuperación ligera',15,'good'],['Anki',15,'']],
+     tecnicas:[
+       ['Simulacros','2–3 por semana, cronometrados, con hoja de respuestas y la regla de las dudas (entre 2 → contesta).','sim'],
+       ['Después de cada simulacro','Análisis de errores el mismo día y repaso de lo fallado al día siguiente.','err'],
+       ['Anki','Al máximo, pero sin tarjetas nuevas las últimas 2 semanas.','anki'],
+       ['Última semana','Solo revisión del 🔑 Resumen ultra-rápido e Imprescindibles. Dormir bien: el sueño consolida.','imp']],
+     no:'Material nuevo, cambiar de método o estudiar la víspera hasta tarde.',
+     hito:'Llegar al examen con la directa prevista ≥ 50 y estable las 3 últimas semanas.', meta:50}
+};
+function roadmap(P, cfg, fases){
+  const hs = hoy(), W0 = P.weeks[0], f0 = W0 ? W0.fase : 1;
+  let M = null; try{ if (S.voy && S.voy.modelo) M = S.voy.modelo(); }catch(e){}
+  const tarjeta = x => { const R = RM[x.f], ini = x.ws[0].ini, fin = x.ws[x.ws.length-1].fin, act = x.f===f0;
+    return `<div class="panel" style="gap:6px;${act?'border-color:var(--accent);border-width:2px':''}"><div class="pr-row" style="display:flex;justify-content:space-between;gap:8px"><b>Fase ${x.f} · ${R.nombre}</b>${act?'<span class="chip acc">ahora</span>':''}</div>
+      <span class="small muted">${fmtFecha(ini)} – ${fmtFecha(fin)} · ${x.ws.length} semanas</span>
+      <span class="small">${R.obj}</span>
+      <div class="pr-split" role="img" aria-label="${R.mezcla.map(m=>m[0]+' '+m[1]+' %').join(', ')}" style="height:24px">${R.mezcla.map(([n,p,c])=>`<span title="${esc(n)} ${p} %" style="width:${p}%;background:var(--${c?c+'-soft':'line'})">${p} %</span>`).join('')}</div>
+      <span class="small muted">${R.mezcla.map(([n,p])=>`${esc(n)} ${p} %`).join(' · ')}</span>
+      <span class="small"><b>Hito:</b> ${R.hito}</span></div>`; };
+  const R = RM[f0], hSem = Math.max(0, cfg.horas);
+  const metaTxt = M ? `<div class="kpis"><div class="kpi"><b class="${M.net>=R.meta?'up':'down'}">${fmtN(M.net)}</b><span>directa prevista hoy (📊 Cómo voy)</span></div><div class="kpi"><b>${R.meta}</b><span>objetivo al acabar la fase ${f0}</span></div><div class="kpi"><b>${Math.round(100*M.fiab)} %</b><span>del examen medido</span></div></div>
+    ${M.net>=R.meta ? '<p class="small up">Ya estás en el objetivo de esta fase: mantén el ritmo y no te saltes los repasos.</p>' : `<p class="small">Te faltan <b>${fmtN(R.meta-M.net)}</b> puntos para el objetivo de la fase. Mira «Lo que más sube tu nota» en <button class="chip acc" data-act="vista" data-v="voy">📊 Cómo voy</button>.</p>`}` : '';
+  const dia = f0===1 ? [
+      ['Lun–Vie', `Anki 15' → recall en blanco de lo de ayer (10') → bloque principal: tema nuevo o el repaso que toque → test corto de un tema de hace 3–7 días → 5 preguntas propias al cerrar.`],
+      ['Sábado', 'Repaso de la semana sin mirar (Al límite de un apartado) + test mezclado de lo visto en la semana (20–30 preguntas) + Dudosas.'],
+      ['Domingo', 'Descanso o solo Anki. El descanso también consolida.']]
+    : f0===2 ? [
+      ['Lun–Jue', `Anki 15' → recall de lo de ayer → 1 bloque de intercalado (2–3 temas de bloques distintos) → 20–40 preguntas de exámenes reales.`],
+      ['Viernes', 'Supuesto I sin apuntes + análisis del error.'],
+      ['Sábado', 'Simulacro completo (semanas alternas) o Cuaderno de errores + Dudosas.'],
+      ['Domingo', 'Descanso o solo Anki.']]
+    : [
+      ['Lun, Mié, Vie', 'Simulacro completo cronometrado + análisis de errores.'],
+      ['Mar, Jue', 'Repaso de lo fallado + Imprescindibles + Anki.'],
+      ['Sábado', 'Resumen ultra-rápido de los 🔥🔥🔥.'],
+      ['Domingo', 'Descanso.']];
+  return `<section class="panel"><h3>🗺️ Roadmap hasta el examen</h3>
+    <p class="small muted">Las 3 fases de tu «Protocolo - Técnicas de estudio», comprimidas a las ${P.nW} semanas que quedan. Los porcentajes son de tus ${fmtN(hSem,0)} h semanales. Se recalcula si cambias la fecha o las horas.</p>
+    <div class="pr-steps">${fases.map(tarjeta).join('')}</div>
+    ${metaTxt}
+    <h4 style="margin:6px 0 0">Esta fase, técnica a técnica</h4>
+    <div class="tablewrap"><table><tbody>${R.tecnicas.map(([c,t,v])=>`<tr><td><b>${c}</b></td><td class="small">${t}</td><td>${v?`<button class="chip" data-act="vista" data-v="${v}">Abrir</button>`:''}</td></tr>`).join('')}</tbody></table></div>
+    <p class="small"><b>Lo que no hago en esta fase:</b> ${R.no}</p>
+    <h4 style="margin:6px 0 0">Una semana tipo</h4>
+    <div class="tablewrap"><table><tbody>${dia.map(([d,t])=>`<tr><td><b>${d}</b></td><td class="small">${t}</td></tr>`).join('')}</tbody></table></div>
+    <details><summary class="small muted" style="cursor:pointer">¿Estudiar o hacer tests?</summary><ul class="small">
+      <li><b>Lo que más fija es recuperar</b>, no releer: escribir de memoria, Al límite, Anki (Roediger y Karpicke, 2006; dificultades deseables de Bjork). Releer da fluidez y sensación de saber, no almacenamiento.</li>
+      <li><b>El test tipo examen mide y calibra</b>: dice qué sabes de verdad, alimenta «Cómo voy» y entrena a distinguir opciones parecidas, que es justo lo que pide el examen. Por eso entra desde la fase 1, poco y espaciado (a los 3–7 días del tema), y crece en las fases 2 y 3.</li>
+      <li>Matiz a tu protocolo («tipo test desde el primer día, no»): con ${P.nW} semanas en vez de 12 meses no compensa esperar a la fase 2 para medirte. Lo que sí se mantiene: nada de simulacros completos sin base.</li>
+      <li>Regla práctica: por cada hora de material nuevo, al menos otra de recuperación esa semana. Si una semana solo has leído, no ha sido una buena semana.</li></ul></details>
+  </section>`;
+}
 window.vCal = () => {
   const cfg = C.cfg, hs = hoy();
   if (!(S.ready.i && S.ready.p && S.ready.k)) return `<section class="osec"><h2>Calendario</h2><p class="muted small">Cargando tus datos…</p></section>`;
@@ -5701,6 +5776,7 @@ window.vCal = () => {
     <div class="banner ok" role="note"><b>🎯 Orden por lo que más te rinde.</b> Los temas entran en el orden del ranking de <button class="chip acc" data-act="vista" data-v="prio">🎯 Prioridades</button> (preguntas que caen × lo que te falta ÷ horas). Los que menos aportan quedan para el final, y si no da tiempo son los que se caen. Las horas de cada tema nuevo dependen de sus llamas: 🔥🔥🔥 ×1,5 · 🔥🔥 ×1,2 · 🔥 ×0,8 · sin llama ×0,5 (solo el 🔑 Resumen ultra-rápido).</div>
     <div class="kpis"><div class="kpi"><b>${dias} d</b><span>hasta el examen (${P.nW} semanas)</span></div><div class="kpi"><b>${conAct}/${TEMAS.length}</b><span>temas con actividad hoy</span></div><div class="kpi"><b>${pend}</b><span>temas sin empezar</span></div><div class="kpi"><b>${fmtN(horasTot,0)} h</b><span>horas totales disponibles</span></div><div class="kpi"><b>${pct} % · ${cubiertos.length}/${TEMAS.length}</b><span>temas cubiertos al final del plan</span></div></div>
     ${banner}
+    ${roadmap(P, cfg, fases)}
     ${cobertura}
     <div class="panel"><h3>Ajustes</h3><div class="cal-ctl">
       <label>Fecha del examen<input type="date" data-cal="fecha" value="${esc(cfg.fecha)}" min="${addDias(hs,14)}"></label>
@@ -6615,6 +6691,7 @@ function memoria(){
   return out;
 }
 
+V.modelo = modelo;
 window.vVoy = function(){
   if (S.dbOff) return '<section class="panel"><p>Sin conexión con la base de datos.</p></section>';
   if (!(S.ready.i && S.ready.q)) return '<section class="osec"><h2>📊 Cómo voy</h2><p class="muted small">Cargando tus datos…</p></section>';
