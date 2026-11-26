@@ -6766,7 +6766,8 @@ const toks = s => [...new Set(nq(s).split(/[^a-z0-9]+/).filter(w=>w.length>=5))]
   }catch(e){}
 })();
 async function cargar(){
-  if (A.carga || A.idx || !S.db) return;
+  if (A.carga || (A.idx && A.exr)) return;
+  if (!S.db){ clearTimeout(A.tRe); A.tRe = setTimeout(()=>{ if (S.vista==='art') render(); }, 500); return; }
   A.carga = true;
   try{
     const ix = await S.db.doc('leyes/_indice').get(); A.idx = ix.exists ? ix.data() : {normas:{}, temas:{}};
@@ -6781,7 +6782,7 @@ async function cargar(){
     q.docs.forEach(x=>{ const e = x.data(); (e.qs||[]).forEach(p=>{ if (p.tema && String(p.tema).startsWith('B1') && !p.anu && p.ok!=null) qs[`${e.ex}|${p.sec}|${p.n}`] = {tema:p.tema, en:p.en, ops:p.op, ok:p.ok, ref:`${e.anio} ${e.tipo} nº ${p.n}`, expl:'Respuesta oficial del INAP'}; }); });
     d.docs.forEach(x=>{ const e = x.data(); if (!String(e.tema).startsWith('B1')) return; (e.qs||[]).forEach((p,i)=>{ qs[`${x.id}#${i}`] = {tema:e.tema, en:p.enunciado, ops:p.opciones, ok:p.correcta, ref:'Derivada', expl:p.explicacion||'', art:p.art||'', cita:p.cita||''}; }); });
     A.exr = {qs, res:r.docs.map(x=>x.data())};
-  }catch(e){ A.err = 'No se pudieron cargar las leyes o los exámenes.'; }
+  }catch(e){ console.error(e); A.err = 'No se pudieron cargar las leyes o los exámenes: ' + (e && e.message || e); A.idx = A.idx || {normas:{}, temas:{}}; A.exr = A.exr || {qs:{}, res:[]}; }
   A.carga = false; if (S.vista==='art') render();
 }
 
@@ -6817,28 +6818,30 @@ function fallos(){
   for (const [tema, D] of Object.entries(S.D||{})){
     if (!tema.startsWith('B1')) continue;
     for (const q of D.qs){
-      const seq = D.at.map(a=>a.respuestas && a.respuestas[q.n]).filter(r=>r!==undefined);
+      if (!Array.isArray(q.opciones) || q.opciones.length < 2 || !q.enunciado) continue;
+      const seq = D.at.map(a=>a.respuestas && a.respuestas[q.n]).filter(r=>r!==undefined && r!==null);
       if (!seq.length) continue;
       const last = seq[seq.length-1]; if (last === q.correcta) continue;
       out.push({id:'t_'+q._id, tema, en:q.enunciado, ops:q.opciones.slice(0,4), ok:q.correcta, mia:last===-1 ? null : last, veces:seq.filter(r=>r!==q.correcta).length, src:'test por tema', expl:q.explicacion||'', cita:citaDe(q.explicacion)});
     }
   }
   for (const f of (S.fal||[])){
-    if (!String(f.tema||'').startsWith('B1') || f.estado==='cerrado') continue;
+    if (!String(f.tema||'').startsWith('B1') || f.estado==='cerrado' || !Array.isArray(f.opciones) || !f.enunciado) continue;
     const idx = x => typeof x==='number' ? x : L4.indexOf(String(x||'').toLowerCase());
     out.push({id:'f_'+f._id, tema:f.tema, en:f.enunciado, ops:(f.opciones||[]).slice(0,4), ok:idx(f.correcta), mia:f.blanco ? null : idx(f.mia), veces:1, src:'simulacro', expl:f.justificacion||'', cita:citaDe(f.justificacion)});
   }
   if (A.exr){
     const fal = new Map();
     [...A.exr.res].sort((a,b)=>(a.ts||0)-(b.ts||0)).forEach(r=>{ (r.fallidas||[]).forEach(i=>fal.set(i, (fal.get(i)||0)+1)); (r.acertadas||[]).forEach(i=>fal.delete(i)); });
-    for (const [id, n] of fal){ const q = A.exr.qs[id]; if (!q) continue;
+    for (const [id, n] of fal){ const q = A.exr.qs[id]; if (!q || !Array.isArray(q.ops) || !q.en) continue;
       out.push({id:'e_'+id, tema:q.tema, en:q.en, ops:q.ops, ok:q.ok, mia:null, veces:n, src:q.ref==='Derivada' ? 'derivada' : 'examen real '+q.ref, expl:q.expl, cita:q.cita || citaDe(q.expl), art:q.art}); }
   }
   return out;
 }
 function agrupar(){
   const G = new Map(), sueltas = [];
-  for (const q of fallos()){
+  for (const q0 of fallos()){
+    const q = {...q0, en:String(q0.en||''), expl:String(q0.expl||''), ops:(q0.ops||[]).map(o=>String(o==null?'':o))};
     const r = resolver(q.art || '', q.tema) || resolver((q.expl.match(/📜[^:«]*/)||[''])[0], q.tema) || resolver(q.en, q.tema) || parecido(q);
     if (!r){ sueltas.push(q); continue; }
     const k = r.a.ley + '_' + r.a.num;
@@ -6945,7 +6948,8 @@ SR.addEventListener('click', e=>{
 });
 
 /* ----- pestaña ----- */
-window.vArt = function(){
+window.vArt = function(){ try{ return vArt0(); }catch(e){ console.error(e); return `<section class="panel"><h2>📜 Mis artículos</h2><p class="down" role="alert">Error al preparar la pestaña: ${esc(e && e.message || String(e))}</p></section>`; } };
+function vArt0(){
   if (S.dbOff) return '<section class="panel"><p>Sin conexión con la base de datos.</p></section>';
   if (!A.idx || !A.exr){ cargar(); return `<section class="osec"><h2>📜 Mis artículos</h2><p class="muted small">${A.err ? esc(A.err) : 'Cargando las leyes y tus resultados…'}</p></section>`; }
   const {grupos, sueltas} = agrupar(), F = A.f;
@@ -6965,7 +6969,7 @@ window.vArt = function(){
   ${lst.length ? lst.map(fila).join('') : `<div class="vacio"><b>${grupos.length ? 'Nada pendiente con este filtro' : 'Todavía no hay fallos del Bloque I'}</b><span>Haz tests por tema o exámenes reales del Bloque I: lo que falles aparecerá aquí agrupado por artículo.</span></div>`}
   ${sueltas.length ? `<details class="panel"><summary><h3 style="display:inline">Sin artículo localizado (${sueltas.length})</h3></summary><p class="small muted">Preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) o que no citan un artículo reconocible. Repásalas con tu nota del tema.</p>${sueltas.map(q=>`<p class="small"><span class="chip">${esc(q.tema)}</span> <b>${esc(q.en)}</b><br>Correcta: ${esc(q.ops[q.ok]||'')} <span class="muted">· ${esc(q.src)}</span></p>`).join('')}</details>` : ''}
   <p class="small muted">«Por parecido» = la pregunta no citaba el artículo y se ha elegido el más parecido de las leyes de ese tema: compruébalo al leerlo.</p>`;
-};
+}
 document.addEventListener('click', e=>{
   const el = e.target.closest('[data-art]'); if (!el) return;
   switch (el.dataset.art){
