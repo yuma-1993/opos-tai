@@ -1,8 +1,10 @@
 """Genera los documentos de daypo_banco para los 48 tests importados (TAI 0 + 47).
 Uso: python preparar_subida.py <carpeta_salida>
-Cada pregunta lleva s = título del test en Daypo (subpestaña de la web). Trozos <= 105 KB, orden 100+, ids i00, i01…
+Las «Relaciona» se reorientan con reorientar.py. Cada pregunta lleva s = título del test en Daypo (subpestaña de la web). Trozos <= 105 KB, orden 100+, ids i00, i01…
 """
-import json, os, sys
+import json, os, sys, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from reorientar import transforma
 aqui = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 est = json.load(open(os.path.join(aqui, 'estado.json'), encoding='utf8'))
 tests = [json.load(open(os.path.join(aqui, '..', 'tai0', 'tai0_banco.json'), encoding='utf8'))]
@@ -10,7 +12,7 @@ tests += [json.load(open(os.path.join(aqui, 'revisado', s + '.json'), encoding='
 items = []
 for qs in tests:
     for q in qs:
-        x = {k: v for k, v in q.items() if k != 'n'}; x['s'] = q['f'][0]; items.append(x)
+        x = {k: v for k, v in q.items() if k != 'n'}; x['s'] = q['f'][0]; items.append(transforma(x, collections.Counter()))
 sz = lambda l: len(json.dumps({'orden': 0, 'items': l}, ensure_ascii=False).encode())
 docs, cur = [], []
 for x in items:

@@ -70,5 +70,7 @@ R("    if (q.t==='t') return {f:q.q, b:q.o[q.c]+(q.e?'\\n'+q.e:''), deck:'Daypo'
   "    if (q.t==='t') return {f:q.q, b:q.o[q.c]+(q.e?'\\n'+q.e:''), deck:'Daypo', etiquetas:['daypo'], origen:{tipo:'daypo', ref:q.id}};\n"
   "    if (q.t==='w') return {f:q.q, b:(q.a||[]).join(' / ')+(q.e?'\\n'+q.e:''), deck:'Daypo', etiquetas:['daypo','escrita'], origen:{tipo:'daypo', ref:q.id}};\n")
 R("a.dataset.dpN!==undefined ||", "a.dataset.dpN!==undefined || a.dataset.dpW!==undefined ||")
+R("<option value=\"-1\" ${a[j]===-1?'selected':''}>Ninguna de ellas</option></select>", "${q.m.includes(-1) ? `<option value=\"-1\" ${a[j]===-1?'selected':''}>Ninguna de ellas</option>` : ''}</select>")
+R("  const lista = `<ol type=\"A\" class=\"small\"", "  const lista = (q.o.length===2 && q.o[0]==='Correcta') ? '' : `<ol type=\"A\" class=\"small\"")
 open(dst, 'w', encoding='utf8', newline='').write(s.replace(chr(10), chr(13)+chr(10)) if crlf else s)
 print('ok', len(s))

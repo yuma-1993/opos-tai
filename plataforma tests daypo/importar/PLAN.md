@@ -15,6 +15,10 @@ como subpestaña propia dentro de «Test Daypo», con el **título que pone en D
 | 5. Convertir + revisar erratas de los 47 | ✅ **47/47 revisados (1.470 preguntas)** el 25-11-2026, en 5 tandas. `examen-1-151` cotejado entero con las plantillas INAP: preguntas 1-88 = 2018 LI (1ª parte), 89-129 = 2018 PI (1ª parte + reserva); se corrigieron 3 claves (107, 111 y 123) y 3 distractores copiados mal (15, 63, 66); el resto de claves coincide. Las erratas aceptan `si_hay: true` (no falla si no aparece), útil en `n: 0`. `tecnologia-1-desordenado` repite casi todo `tecnologia-1-4`: se quitaron sus 3 preguntas duplicadas |
 | 6. Subir a `daypo_banco` (docs aparte, `f:[título]`) | ✅ **subidos el 26-11-2026**: `i00`…`i11` (1.791 preguntas, TAI 0 incluido) |
 
+## Auditoría 26-11-2026: «Relaciona» al revés
+
+Un test de TAI 0 mostró que las «Relaciona» se veían al revés (la respuesta como pregunta). `reorientar.py` las transforma (1.141 → opción múltiple, 191 → Correcta/Incorrecta, 654 invertidas, 132 de clasificar sin cambios) en los 22 documentos de `daypo_banco` y en las copias de `respaldo-plataforma/`. `preparar_subida.py` ya lo aplica solo. La página (v44) muestra «Ninguna de ellas» solo si alguna fila no tiene pareja.
+
 ## Cómo seguir (en orden) — actualizado el 26-11-2026
 
 **Hecho el 26-11-2026**: publicada la página y subidos los datos. Solo queda el paso 3 (comprobarlo en la web). Los pasos se dejan como receta para futuros tests.
