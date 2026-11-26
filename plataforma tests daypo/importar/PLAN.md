@@ -11,41 +11,31 @@ como subpestaña propia dentro de «Test Daypo», con el **título que pone en D
 | 1. Enlaces guardados (`enlaces.txt`, 47 sin repetidos) | ✅ |
 | 2. XML descargados con respuestas (`xml/`, `estado.json`, ~1.600 preguntas) | ✅ 47/47 |
 | 3. TAI 0 convertido y revisado a mano (162 erratas) | ✅ `../tai0/` |
-| 4. Página: pestaña genérica + arreglo de letras A–Z | ⏳ hecha en `../tai0/pagina_con_pestana_tai0.html` (solo TAI 0, **falta hacerla genérica**) y **sin publicar** |
+| 4. Página: subpestañas genéricas + letras A–Z + tipo escrita `w` | ⏳ **parche hecho y probado (26-11-2026)**: `parchear_pagina.py` (sintaxis comprobada). **Falta solo publicar** (ver «Cómo seguir») |
 | 5. Convertir + revisar erratas de los 47 | ✅ **47/47 revisados (1.470 preguntas)** el 25-11-2026, en 5 tandas. `examen-1-151` cotejado entero con las plantillas INAP: preguntas 1-88 = 2018 LI (1ª parte), 89-129 = 2018 PI (1ª parte + reserva); se corrigieron 3 claves (107, 111 y 123) y 3 distractores copiados mal (15, 63, 66); el resto de claves coincide. Las erratas aceptan `si_hay: true` (no falla si no aparece), útil en `n: 0`. `tecnologia-1-desordenado` repite casi todo `tecnologia-1-4`: se quitaron sus 3 preguntas duplicadas |
 | 6. Subir a `daypo_banco` (docs aparte, `f:[título]`) | ⏳ TAI 0 tampoco subido aún |
 
-## Cómo seguir (en orden)
+## Cómo seguir (en orden) — actualizado el 26-11-2026
 
-1. **Página (una sola vez, la parte cara: ~290 k tokens de lectura, 15–25 min).**
-   - `Artifact read` de https://claude.ai/artifact/1gX5KT2M8enHpRABNEhDTX y leer TODAS sus líneas
-     (lo exige la herramienta para republicar).
-   - Aplicar sobre esa copia los cambios de `../tai0/pagina_con_pestana_tai0.html`
-     (buscar `dpEnSec`, `sec:'banco'`, `LET = 'ABC…'`, `data-dp="sec"`), pero **genéricos**:
-     una subpestaña por cada test importado, sacada de los datos (campo `test` en cada pregunta,
-     p. ej. `test:'tai 0'`), para no volver a publicar la página al añadir tests.
-   - Comprobar y publicar.
-2. **Cada test (por tandas, barato):**
-   - Convertir con `../tai0/convertir_tai0.py` (generalizarlo: título desde `<p><t>` del XML,
-     id `<slug>-NNN`).
-   - Revisar erratas: **revisión COMPLETA** (elegida el 25-11-2026), leyendo todas las preguntas
-     como con TAI 0 (~60 k tokens por cada 300 preguntas).
-   - **Trabajar test a test y guardar al terminar cada uno** (`revisado/<slug>.json` + `revisado/<slug>_erratas.json`
-     y «revisado» en `estado.json`), para poder cortar en cualquier momento sin perder nada.
-   - **Por tandas de ~300–400 preguntas por sesión**; al acabar la tanda, PARAR y decir cuántos tests
-     quedan. El usuario no quiere pasar del 75 % de su ventana diaria; si dice «para», se para en el
-     siguiente test terminado.
-   - Orden: de los tests más pequeños a los más grandes, y la página (paso 1) en una sesión propia.
-     Los distractores mal escritos a propósito (p. ej. `lusmgr.msc`) **no** se corrigen.
-   - Marcar «revisado» en `estado.json`.
-3. **Subir** con ArtifactData `batch` a `daypo_banco` (trozos de ≤110 KB, `orden` ≥ 100) y copia en
-   `respaldo-plataforma/`.
-4. Actualizar el apartado «Test Daypo» de `CLAUDE.md`.
+Lo único que falta es **publicar y subir**; todo lo demás está hecho y en scripts.
+
+1. **Publicar la página** (cara: la herramienta exige leer las ~6.480 líneas de la versión en vivo, ~180 k tokens; hacerlo en una sesión con margen).
+   - `Artifact publish` a https://claude.ai/artifact/1gX5KT2M8enHpRABNEhDTX → lo rechaza y guarda la versión en vivo en un archivo; leerlo entero (Read por trozos).
+   - `python parchear_pagina.py <ese_archivo> <scratchpad>/index.html` (falla con assert si algún trozo ya no casa: entonces ajustar el parche).
+   - Publicar `<scratchpad>/index.html` con `url`.
+   - Qué cambia: subpestañas «Banco Daypo» + una por test importado (campo `s` de cada pregunta, sin volver a publicar al añadir tests);
+     letras A–Z; tipo `w` (respuesta escrita, compara sin mayúsculas/tildes/espacios); resultados y «mis fallos» por subpestaña (`sec` en `daypo_res`); Anki y dudosas para `w`.
+2. **Subir los datos** (solo DESPUÉS de publicar: la página vieja mezclaría los tests nuevos en el banco y las `w` la romperían).
+   - `python preparar_subida.py <scratchpad>/up` → 12 documentos `i00`…`i11` (1.791 preguntas, `orden` 100–111).
+   - `ArtifactData batch` a `daypo_banco` en 2 tandas de 6 (`op:set`, `file_path`; son nuevos, sin `if_version`; el cuerpo ≤ 1 MiB).
+   - Copia ya hecha en `respaldo-plataforma/daypo_importados.json`.
+3. Comprobar en la web una subpestaña con escritas (p. ej. «comandos windows 2»), una con >4 opciones y el Banco Daypo de siempre.
+4. Actualizar el apartado «Test Daypo» de `CLAUDE.md` (48 tests importados en subpestañas, 1.791 preguntas, tipo escrita) y marcar los pasos 4 y 6 aquí.
 
 ## Frases para arrancar una sesión nueva
 
 - Revisión: «Sigue con la importación de Daypo: lee plataforma tests daypo/importar/PLAN.md y estado.json y haz la siguiente tanda de revisión completa de erratas, test a test, guardando al terminar cada uno. Para cuando acabes la tanda o cuando te diga "para".»
-- Página: «Sigue con Daypo: haz el paso 1 de plataforma tests daypo/importar/PLAN.md (publicar la página con subpestañas genéricas).»
+- Publicar y subir: «Sigue con Daypo: haz los pasos 1 a 4 de "Cómo seguir" de plataforma tests daypo/importar/PLAN.md (publicar la página ya parcheada y subir los 12 documentos).»
 
 ## Herramientas (tanda 1, 25-11-2026)
 
