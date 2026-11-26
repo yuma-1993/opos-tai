@@ -270,6 +270,10 @@ Centrada en los temas 🔥🔥🔥 (importancia 3 en `FUEGO`: los que más caen)
 
 Pestaña con la **nota prevista si el examen fuera hoy** (1ª parte, 80 preguntas): por cada tema, las preguntas que suele tener (las de 🎯 Prioridades, ajustadas a 80) × tu % de aciertos y fallos. Ese % sale de tus tests por tema y simulacros (`intentos`), de tus preguntas de exámenes reales y derivadas de ese tema (`examenes_res`) y de tu última nota de Al límite por apartado. Pesa más lo reciente (vida media de 21 días) y se mezcla con tu nivel de 🎯 Prioridades como estimación previa. Muestra directa A − E/3, nota sobre 50, margen razonable y qué parte del examen está medida con datos tuyos; tabla por bloque; los temas que más suben la nota por hora; gráfica de evolución (un punto al día en `voy_hist`); y hábitos de memoria (Anki, Imprescindibles, Al límite, Dudosas, Lo que me cuesta, Daypo), que no entran en la nota. Daypo no cuenta porque sus preguntas no tienen tema.
 
+### 🗺️ Roadmap (pestaña Calendario)
+
+Arriba del Calendario: las 3 fases del protocolo del usuario (`C:\Users\PC\OneDrive\Johaniel\AgenteIA\Protocolo - Técnicas de estudio.md`: construir, consolidar y aplicar, afinar y simular), comprimidas a las semanas que quedan hasta la fecha del examen, con el reparto de horas de cada fase, las técnicas con enlace a su pestaña, lo que no se hace, una semana tipo y un hito con objetivo de directa prevista (35 / 45 / 50) comparado con 📊 Cómo voy. Matiz pedido sobre el protocolo: el test tipo examen entra ya en la fase 1, corto y a los 3–7 días de cada tema, para calibrar; sigue sin haber simulacros completos sin base.
+
 ### 💡 Técnica de examen (plataforma web)
 
 Pestaña de consulta con la regla de las dudas (cuándo compensa contestar con A − E/3) y 12 consejos: cómo responder durante el examen (en varias vueltas, usar unas preguntas como pista de otras, cuándo cambiar una respuesta, negaciones, reservas, pasar a la hoja por bloques), pistas para desempatar, estrategia de nota (plazas y supuesto) y técnicas de estudio (recuerdo activo, espaciado e intercalado, análisis de errores, simulacros en condiciones reales). Es estática: no guarda datos.
