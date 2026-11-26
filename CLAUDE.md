@@ -274,6 +274,16 @@ Pestaña con la **nota prevista si el examen fuera hoy** (1ª parte, 80 pregunta
 
 Arriba del Calendario: las 3 fases del protocolo del usuario (`C:\Users\PC\OneDrive\Johaniel\AgenteIA\Protocolo - Técnicas de estudio.md`: construir, consolidar y aplicar, afinar y simular), comprimidas a las semanas que quedan hasta la fecha del examen, con el reparto de horas de cada fase, las técnicas con enlace a su pestaña, lo que no se hace, una semana tipo y un hito con objetivo de directa prevista (35 / 45 / 50) comparado con 📊 Cómo voy. Matiz pedido sobre el protocolo: el test tipo examen entra ya en la fase 1, corto y a los 3–7 días de cada tema, para calibrar; sigue sin haber simulacros completos sin base.
 
+### 📜 Mis artículos (plataforma web)
+
+Recoge las preguntas del Bloque I falladas o en blanco: tests por tema (última respuesta en `intentos`), simulacros (Cuaderno de errores, `fallos`) y exámenes reales y derivadas (`examenes_res`, sin las acertadas después). Las agrupa por **artículo** de la colección `leyes` (texto consolidado del BOE). El artículo sale de la cita «📜 … art. N» de la explicación, del campo `art` de las derivadas, de «artículo N de la Ley…» en el enunciado o, si no hay nada, del artículo más parecido de las leyes del tema (marcado «por parecido»). Cada artículo se estudia en 3 pasos, en una pantalla superpuesta:
+
+1. Una lectura con lo preguntado resaltado.
+2. Huecos generados por código (cifras, mayorías, plazos, «podrá/deberá») que se rellenan de memoria.
+3. Las preguntas falladas otra vez.
+
+Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 y 30 días (colección `art_rep`). Tiene «⚑ Me cuesta» y «＋ Anki» (tarjeta cloze con esos huecos). Las preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) salen aparte, «sin artículo localizado».
+
 ### 💡 Técnica de examen (plataforma web)
 
 Pestaña de consulta con la regla de las dudas (cuándo compensa contestar con A − E/3) y 12 consejos: cómo responder durante el examen (en varias vueltas, usar unas preguntas como pista de otras, cuándo cambiar una respuesta, negaciones, reservas, pasar a la hoja por bloques), pistas para desempatar, estrategia de nota (plazas y supuesto) y técnicas de estudio (recuerdo activo, espaciado e intercalado, análisis de errores, simulacros en condiciones reales). Es estática: no guarda datos.

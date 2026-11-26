@@ -2115,7 +2115,7 @@ function vOpos(){
 }
 function vVistas(){
   const n = agenda().filter(x=>x.d<=0 && es3(x.r.tema)).length, nd = S.dif.filter(x=>!x.resuelta).length;
-  return `<div class="tabs" role="tablist" aria-label="Secciones"><button role="tab" aria-selected="${S.vista==='temas'}" data-act="vista" data-v="temas">Temas y tests</button><button role="tab" aria-selected="${S.vista==='opos'}" data-act="vista" data-v="opos">/opos · Hoy${n?` · ${n}`:''}</button><button role="tab" aria-selected="${S.vista==='cal'}" data-act="vista" data-v="cal">Calendario</button><button role="tab" aria-selected="${S.vista==='prio'}" data-act="vista" data-v="prio">🎯 Prioridades</button><button role="tab" aria-selected="${S.vista==='voy'}" data-act="vista" data-v="voy">📊 Cómo voy</button><button role="tab" aria-selected="${S.vista==='sim'}" data-act="vista" data-v="sim">Simulacro</button><button role="tab" aria-selected="${S.vista==='tec'}" data-act="vista" data-v="tec">💡 Técnica de examen</button><button role="tab" aria-selected="${S.vista==='dif'}" data-act="vista" data-v="dif">⚑ Lo que me cuesta${nd?` · ${nd}`:''}</button><button role="tab" aria-selected="${S.vista==='err'}" data-act="vista" data-v="err">Cuaderno de errores${S.fal.length?` · ${fallosHoy().length}/${S.fal.length}`:''}</button><button role="tab" aria-selected="${S.vista==='dudo'}" data-act="vista" data-v="dudo">🤔 Dudosas${dudHoyL().length?` · ${dudHoyL().length}`:''}</button><button role="tab" aria-selected="${S.vista==='daypo'}" data-act="vista" data-v="daypo">Test Daypo</button><button role="tab" aria-selected="${S.vista==='exr'}" data-act="vista" data-v="exr">📝 Exámenes reales</button><button role="tab" aria-selected="${S.vista==='videos'}" data-act="vista" data-v="videos">Vídeos${(S.vidL||[]).length?` · ${S.vidL.length}`:''}</button><button role="tab" aria-selected="${S.vista==='imp'}" data-act="vista" data-v="imp">★ Imprescindibles${typeof impHoy==='function'&&impHoy()?` · ${impHoy()}`:''}</button><button role="tab" aria-selected="${S.vista==='lim'}" data-act="vista" data-v="lim">Al límite${typeof limHoy==='function'&&limHoy()?` · ${limHoy()}`:''}</button><button role="tab" aria-selected="${S.vista==='anki'}" data-act="vista" data-v="anki">Anki${S.ready.k&&akPend().total?` · ${akPend().total}`:''}</button></div>`;
+  return `<div class="tabs" role="tablist" aria-label="Secciones"><button role="tab" aria-selected="${S.vista==='temas'}" data-act="vista" data-v="temas">Temas y tests</button><button role="tab" aria-selected="${S.vista==='opos'}" data-act="vista" data-v="opos">/opos · Hoy${n?` · ${n}`:''}</button><button role="tab" aria-selected="${S.vista==='cal'}" data-act="vista" data-v="cal">Calendario</button><button role="tab" aria-selected="${S.vista==='prio'}" data-act="vista" data-v="prio">🎯 Prioridades</button><button role="tab" aria-selected="${S.vista==='voy'}" data-act="vista" data-v="voy">📊 Cómo voy</button><button role="tab" aria-selected="${S.vista==='art'}" data-act="vista" data-v="art">📜 Mis artículos</button><button role="tab" aria-selected="${S.vista==='sim'}" data-act="vista" data-v="sim">Simulacro</button><button role="tab" aria-selected="${S.vista==='tec'}" data-act="vista" data-v="tec">💡 Técnica de examen</button><button role="tab" aria-selected="${S.vista==='dif'}" data-act="vista" data-v="dif">⚑ Lo que me cuesta${nd?` · ${nd}`:''}</button><button role="tab" aria-selected="${S.vista==='err'}" data-act="vista" data-v="err">Cuaderno de errores${S.fal.length?` · ${fallosHoy().length}/${S.fal.length}`:''}</button><button role="tab" aria-selected="${S.vista==='dudo'}" data-act="vista" data-v="dudo">🤔 Dudosas${dudHoyL().length?` · ${dudHoyL().length}`:''}</button><button role="tab" aria-selected="${S.vista==='daypo'}" data-act="vista" data-v="daypo">Test Daypo</button><button role="tab" aria-selected="${S.vista==='exr'}" data-act="vista" data-v="exr">📝 Exámenes reales</button><button role="tab" aria-selected="${S.vista==='videos'}" data-act="vista" data-v="videos">Vídeos${(S.vidL||[]).length?` · ${S.vidL.length}`:''}</button><button role="tab" aria-selected="${S.vista==='imp'}" data-act="vista" data-v="imp">★ Imprescindibles${typeof impHoy==='function'&&impHoy()?` · ${impHoy()}`:''}</button><button role="tab" aria-selected="${S.vista==='lim'}" data-act="vista" data-v="lim">Al límite${typeof limHoy==='function'&&limHoy()?` · ${limHoy()}`:''}</button><button role="tab" aria-selected="${S.vista==='anki'}" data-act="vista" data-v="anki">Anki${S.ready.k&&akPend().total?` · ${akPend().total}`:''}</button></div>`;
 }
 
 /* ---------- lo que me cuesta: marcas de dificultad (colección dificiles) ---------- */
@@ -2617,7 +2617,7 @@ document.addEventListener('click', e=>{
 function softRender(){ const a = document.activeElement; if (a && (((S.les||S.soc) && a.tagName==='TEXTAREA') || (a.dataset && (a.dataset.dnota!==undefined || a.dataset.detq!==undefined || a.dataset.ses!==undefined || a.dataset.pred!==undefined || a.dataset.dpN!==undefined || a.dataset.dpW!==undefined || a.dataset.cal!==undefined || a.dataset.aki!==undefined)))) return; render(); }
 function render(){
   const banner = S.dbOff ? `<div class="banner" role="status">No hay conexión con la base de datos de esta página. Puedes ver la estructura, pero no se cargan ni se guardan preguntas ni resultados.</div>` : '';
-  document.getElementById('app').innerHTML = vHeader() + banner + vVistas() + (S.vista==='sim' ? vSim() : S.vista==='opos' ? vOpos() : S.vista==='dif' ? vDif() : S.vista==='err' ? vErr() : S.vista==='dudo' ? vDudosas() : S.vista==='tec' ? vTec() : S.vista==='daypo' ? vDaypo() : S.vista==='exr' ? (typeof vExr==='function' ? vExr() : '') : S.vista==='anki' ? vAnki() : S.vista==='videos' ? (typeof vVideos==='function' ? vVideos() : '') : S.vista==='imp' ? (typeof vImp==='function' ? vImp() : '') : S.vista==='cal' ? (typeof vCal==='function' ? vCal() : '') : S.vista==='prio' ? (typeof vPrio==='function' ? vPrio() : '') : S.vista==='voy' ? (typeof vVoy==='function' ? vVoy() : '') : S.vista==='lim' ? (typeof vLim==='function' ? vLim() : '') :
+  document.getElementById('app').innerHTML = vHeader() + banner + vVistas() + (S.vista==='sim' ? vSim() : S.vista==='opos' ? vOpos() : S.vista==='dif' ? vDif() : S.vista==='err' ? vErr() : S.vista==='dudo' ? vDudosas() : S.vista==='tec' ? vTec() : S.vista==='daypo' ? vDaypo() : S.vista==='exr' ? (typeof vExr==='function' ? vExr() : '') : S.vista==='anki' ? vAnki() : S.vista==='videos' ? (typeof vVideos==='function' ? vVideos() : '') : S.vista==='imp' ? (typeof vImp==='function' ? vImp() : '') : S.vista==='cal' ? (typeof vCal==='function' ? vCal() : '') : S.vista==='prio' ? (typeof vPrio==='function' ? vPrio() : '') : S.vista==='voy' ? (typeof vVoy==='function' ? vVoy() : '') : S.vista==='art' ? (typeof vArt==='function' ? vArt() : '') : S.vista==='lim' ? (typeof vLim==='function' ? vLim() : '') :
     vBloques() + vHoy() + `<main class="layout" data-sel="${S.tema||S.test?1:0}">${vLista()}<section class="detalle">${vDetalle()}</section></main>`) + vAkOverlay();
 }
 function setHash(h){ try{ history.replaceState(null,'','#'+h); }catch(e){} }
@@ -2627,7 +2627,7 @@ document.addEventListener('click', e=>{
   const el = e.target.closest('[data-act]'); if(!el) return;
   const act = el.dataset.act, T = S.test;
   switch(act){
-    case 'vista': S.vista=el.dataset.v; setHash(S.vista==='opos'?'opos':S.vista==='sim'?'sim':S.vista==='dif'?'dif':S.vista==='err'?'err':S.vista==='dudo'?'dudo':S.vista==='tec'?'tec':S.vista==='daypo'?'daypo':S.vista==='exr'?'exr':S.vista==='anki'?'anki':S.vista==='videos'?'videos':S.vista==='imp'?'imp':S.vista==='lim'?'lim':S.vista==='cal'?'cal':S.vista==='prio'?'prio':S.vista==='voy'?'voy':'B'+S.bloque); render(); window.scrollTo({top:0}); break;
+    case 'vista': S.vista=el.dataset.v; setHash(S.vista==='opos'?'opos':S.vista==='sim'?'sim':S.vista==='dif'?'dif':S.vista==='err'?'err':S.vista==='dudo'?'dudo':S.vista==='tec'?'tec':S.vista==='daypo'?'daypo':S.vista==='exr'?'exr':S.vista==='anki'?'anki':S.vista==='videos'?'videos':S.vista==='imp'?'imp':S.vista==='lim'?'lim':S.vista==='cal'?'cal':S.vista==='prio'?'prio':S.vista==='voy'?'voy':S.vista==='art'?'art':'B'+S.bloque); render(); window.scrollTo({top:0}); break;
     case 'fal-pasar': pasarFallos(); break;
     case 'fal-ia': clasificarIA(); break;
     case 'fal-tipo': fijarTipo(el.dataset.id, el.dataset.t); break;
@@ -3803,6 +3803,7 @@ function aplicarHash(){
   if (location.hash.slice(1)==='cal'){ S.vista='cal'; return; }
   if (location.hash.slice(1)==='prio'){ S.vista='prio'; return; }
   if (location.hash.slice(1)==='voy'){ S.vista='voy'; return; }
+  if (location.hash.slice(1)==='art'){ S.vista='art'; return; }
   const m =/^B(\d)(?:-T([\w.]+))?$/.exec(location.hash.slice(1));
   if (!m) return;
   if (m[2] && TEMA[`B${m[1]}-T${m[2]}`]) { S.tema=`B${m[1]}-T${m[2]}`; S.bloque=+m[1]; }
@@ -6745,6 +6746,237 @@ window.vVoy = function(){
     <li>La nota se guarda una vez al día al abrir esta pestaña (colección <code>voy_hist</code>) para la gráfica.</li></ul></details>`;
 };
 if (S.vista === 'voy') render();
+})();
+</script>
+
+<script>
+/* ---------- 📜 Mis artículos: lo fallado del Bloque I agrupado por artículo, con el texto del BOE ---------- */
+(function(){
+const A = S.art = {idx:null, arts:{}, exr:null, carga:false, rep:[], f:{ley:'', ver:'pend'}, cur:null, err:''};
+const nq = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+const L4 = 'abcd';
+const IVL = [1,3,7,15,30];
+const $ = id => document.getElementById(id);
+const toks = s => [...new Set(nq(s).split(/[^a-z0-9]+/).filter(w=>w.length>=5))];
+
+/* ----- datos ----- */
+(async function(){
+  try{ const db = await window.claude.use('db'); if (!db) return;
+    db.collection('art_rep').onSnapshot(s=>{ A.rep = s.docs.map(d=>({_id:d.id, ...d.data()})); if (S.vista==='art') softRender(); }, ()=>{});
+  }catch(e){}
+})();
+async function cargar(){
+  if (A.carga || A.idx || !S.db) return;
+  A.carga = true;
+  try{
+    const ix = await S.db.doc('leyes/_indice').get(); A.idx = ix.exists ? ix.data() : {normas:{}, temas:{}};
+    const leyes = new Set(); Object.entries(A.idx.temas||{}).forEach(([t,l])=>{ if (t.startsWith('B1')) l.forEach(x=>leyes.add(x.ley)); });
+    await Promise.all([...leyes].filter(c=>A.idx.normas[c]).map(async c=>{
+      const n = A.idx.normas[c].partes || 0;
+      const docs = await Promise.all([...Array(n)].map((_,k)=>S.db.doc(`leyes/${c}_${k}`).get()));
+      A.arts[c] = docs.flatMap(d=>d.exists ? (d.data().arts||[]) : []).map(a=>({...a, ley:c, nt:nq(a.texto)}));
+    }));
+    const [q, d, r] = await Promise.all([S.db.collection('examenes_q').get(), S.db.collection('derivadas').get(), S.db.collection('examenes_res').get()]);
+    const qs = {};
+    q.docs.forEach(x=>{ const e = x.data(); (e.qs||[]).forEach(p=>{ if (p.tema && String(p.tema).startsWith('B1') && !p.anu && p.ok!=null) qs[`${e.ex}|${p.sec}|${p.n}`] = {tema:p.tema, en:p.en, ops:p.op, ok:p.ok, ref:`${e.anio} ${e.tipo} nº ${p.n}`, expl:'Respuesta oficial del INAP'}; }); });
+    d.docs.forEach(x=>{ const e = x.data(); if (!String(e.tema).startsWith('B1')) return; (e.qs||[]).forEach((p,i)=>{ qs[`${x.id}#${i}`] = {tema:e.tema, en:p.enunciado, ops:p.opciones, ok:p.correcta, ref:'Derivada', expl:p.explicacion||'', art:p.art||'', cita:p.cita||''}; }); });
+    A.exr = {qs, res:r.docs.map(x=>x.data())};
+  }catch(e){ A.err = 'No se pudieron cargar las leyes o los exámenes.'; }
+  A.carga = false; if (S.vista==='art') render();
+}
+
+/* ----- qué artículo es ----- */
+function resolver(txt, tema){
+  const t = String(txt||''), I = A.idx; if (!I) return null;
+  const m = /art(?:[íi]culos?|s?\.)?\s*(\d+)/i.exec(t); if (!m) return null;
+  const num = +m[1];
+  const temaLeyes = ((I.temas||{})[tema] || []).map(x=>x.ley);
+  let ley = /constituci|\bCE\b/i.test(t) ? 'CE' : null;
+  if (!ley) ley = Object.keys(I.normas).find(c=>new RegExp('\\b'+c+'\\b').test(t)) || null;
+  if (!ley) ley = Object.keys(I.normas).find(c=>{ const k = (I.normas[c].cita.match(/\d+\/\d{4}/)||[])[0]; return k && t.includes(k); }) || null;
+  if (!ley && temaLeyes.length === 1) ley = temaLeyes[0];
+  if (!ley) return null;
+  const a = (A.arts[ley]||[]).find(x=>x.num===num);
+  return a ? {a, seguro:true} : null;
+}
+function parecido(q){
+  const I = A.idx; if (!I) return null;
+  const rango = (I.temas||{})[q.tema] || [];
+  let cand = [];
+  for (const {ley, arts} of rango){ const l = A.arts[ley] || []; cand = cand.concat(arts ? l.filter(a=>a.num!=null && arts.some(([x,y])=>a.num>=x && a.num<=y)) : l); }
+  const tk = toks(q.en + ' ' + (q.ops[q.ok]||'')); if (tk.length < 2 || !cand.length) return null;
+  let best = null;
+  for (const a of cand){ const s = tk.filter(w=>a.nt.includes(w)).length / Math.sqrt(1 + a.nt.length/600); if (!best || s > best.s) best = {a, s}; }
+  return best && best.s >= 1.6 ? {a:best.a, seguro:false} : null;
+}
+function citaDe(expl){ const m = /📜[^«]*«([^»]{12,400})»/.exec(String(expl||'')); return m ? m[1] : ''; }
+
+/* ----- fallos del Bloque I de todas las fuentes ----- */
+function fallos(){
+  const out = [];
+  for (const [tema, D] of Object.entries(S.D||{})){
+    if (!tema.startsWith('B1')) continue;
+    for (const q of D.qs){
+      const seq = D.at.map(a=>a.respuestas && a.respuestas[q.n]).filter(r=>r!==undefined);
+      if (!seq.length) continue;
+      const last = seq[seq.length-1]; if (last === q.correcta) continue;
+      out.push({id:'t_'+q._id, tema, en:q.enunciado, ops:q.opciones.slice(0,4), ok:q.correcta, mia:last===-1 ? null : last, veces:seq.filter(r=>r!==q.correcta).length, src:'test por tema', expl:q.explicacion||'', cita:citaDe(q.explicacion)});
+    }
+  }
+  for (const f of (S.fal||[])){
+    if (!String(f.tema||'').startsWith('B1') || f.estado==='cerrado') continue;
+    const idx = x => typeof x==='number' ? x : L4.indexOf(String(x||'').toLowerCase());
+    out.push({id:'f_'+f._id, tema:f.tema, en:f.enunciado, ops:(f.opciones||[]).slice(0,4), ok:idx(f.correcta), mia:f.blanco ? null : idx(f.mia), veces:1, src:'simulacro', expl:f.justificacion||'', cita:citaDe(f.justificacion)});
+  }
+  if (A.exr){
+    const fal = new Map();
+    [...A.exr.res].sort((a,b)=>(a.ts||0)-(b.ts||0)).forEach(r=>{ (r.fallidas||[]).forEach(i=>fal.set(i, (fal.get(i)||0)+1)); (r.acertadas||[]).forEach(i=>fal.delete(i)); });
+    for (const [id, n] of fal){ const q = A.exr.qs[id]; if (!q) continue;
+      out.push({id:'e_'+id, tema:q.tema, en:q.en, ops:q.ops, ok:q.ok, mia:null, veces:n, src:q.ref==='Derivada' ? 'derivada' : 'examen real '+q.ref, expl:q.expl, cita:q.cita || citaDe(q.expl), art:q.art}); }
+  }
+  return out;
+}
+function agrupar(){
+  const G = new Map(), sueltas = [];
+  for (const q of fallos()){
+    const r = resolver(q.art || '', q.tema) || resolver((q.expl.match(/📜[^:«]*/)||[''])[0], q.tema) || resolver(q.en, q.tema) || parecido(q);
+    if (!r){ sueltas.push(q); continue; }
+    const k = r.a.ley + '_' + r.a.num;
+    const g = G.get(k) || {k, a:r.a, qs:[], veces:0, seguro:false};
+    g.qs.push(q); g.veces += q.veces; g.seguro = g.seguro || r.seguro; G.set(k, g);
+  }
+  return {grupos:[...G.values()], sueltas};
+}
+const repDe = k => A.rep.find(x=>x._id===k);
+const toca = k => { const r = repDe(k); return !r || !r.due || r.due <= hoy(); };
+
+/* ----- huecos generados por código: cifras, mayorías, plazos, «podrá/deberá» ----- */
+const PAL = 'uno|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|sesenta|cien|mitad|tercios?|quintos?|absoluta|simple|cualificada|podrá|podrán|deberá|deberán|exclusivamente|únicamente';
+function huecos(texto){
+  const re = new RegExp(`(?<![\\wáéíóúñ])(\\d+(?:[.,]\\d+)?|${PAL})(?![\\wáéíóúñ])`, 'gi'), c = [];
+  let m; while ((m = re.exec(texto))){ const antes = texto.slice(Math.max(0, m.index-1), m.index), desp = texto.slice(m.index + m[0].length, m.index + m[0].length + 1);
+    if (/\d/.test(m[0]) && (antes === '' || antes === '\n') && (desp === '.' || desp === ')')) continue;
+    c.push({i:m.index, t:m[0]}); }
+  if (c.length < 2){ const re2 = /[A-ZÁÉÍÓÚ][a-záéíóúñ]{5,}/g; while ((m = re2.exec(texto)) && c.length < 6) if (m.index > 0) c.push({i:m.index, t:m[0]}); }
+  const max = 10; if (c.length <= max) return c;
+  return [...Array(max)].map((_,k)=>c[Math.floor(k*c.length/max)]);
+}
+function textoConHuecos(a, H, resp, corr){
+  let h = '', pos = 0;
+  H.forEach((g,k)=>{
+    h += esc(a.texto.slice(pos, g.i));
+    const v = resp[k] || '', ok = nq(v) === nq(g.t);
+    h += corr ? `<span class="chip ${ok?'good':'bad'}" title="${esc(g.t)}">${ok ? esc(g.t) : `${esc(v||'—')} → <b>${esc(g.t)}</b>`}</span>`
+      : `<input type="text" data-arth="${k}" value="${esc(v)}" aria-label="Hueco ${k+1}" autocomplete="off" spellcheck="false" style="width:${Math.max(4, g.t.length+2)}ch;padding:2px 4px;font:inherit">`;
+    pos = g.i + g.t.length;
+  });
+  return `<div style="white-space:pre-wrap;line-height:1.9">${h + esc(a.texto.slice(pos))}</div>`;
+}
+function resaltar(a, citas){
+  let t = esc(a.texto);
+  for (const c of citas){ const e = esc(c); if (e.length >= 12 && t.includes(e)) t = t.split(e).join(`<mark>${e}</mark>`); }
+  return `<div style="white-space:pre-wrap">${t}</div>`;
+}
+
+/* ----- sesión de estudio (superpuesta, no se repinta con la web) ----- */
+const SR = document.createElement('div'); SR.id = 'art-ses'; SR.className = 'vp'; SR.hidden = true; SR.style.zIndex = 41;
+SR.setAttribute('role','dialog'); SR.setAttribute('aria-label','Estudiar artículo');
+SR.innerHTML = '<div class="vp-top"><b id="as-tit"></b><span id="as-prog" class="small muted mono"></span><span class="vp-sp"></span><button type="button" class="chip" data-as="cerrar">✕ Cerrar</button></div><div id="as-body" class="vp-stage"></div>';
+document.body.appendChild(SR);
+function abrir(keys){
+  const {grupos} = agrupar(), cola = keys.map(k=>grupos.find(g=>g.k===k)).filter(Boolean);
+  if (!cola.length) return;
+  A.cur = {cola, i:0}; nuevoPaso(); SR.hidden = false; document.body.style.overflow = 'hidden'; pintar();
+}
+function nuevoPaso(){ const c = A.cur, g = c.cola[c.i]; Object.assign(c, {paso:1, H:huecos(g.a.texto), resp:{}, corr:false, qi:0, qr:{}, qok:0}); }
+function pintar(){
+  const c = A.cur; if (!c) return; const g = c.cola[c.i], a = g.a, I = A.idx.normas[a.ley] || {};
+  $('as-tit').textContent = `${a.ley} · ${a.titulo}`; $('as-prog').textContent = `${c.i+1}/${c.cola.length} · paso ${c.paso} de 3`;
+  const cab = `<div class="vp-kick">${esc(I.cita || a.ley)}${a.enc ? ' · '+esc(a.enc) : ''}</div><h2 class="vp-h">${esc(a.titulo)}</h2><p class="small muted">${g.qs.length} pregunta${g.qs.length>1?'s':''} fallada${g.qs.length>1?'s':''} o en blanco${g.seguro ? '' : ' · artículo localizado por parecido: compruébalo'}</p>`;
+  let h = '';
+  if (c.paso === 1) h = `${cab}<div class="vp-q"><div class="vp-kick">Paso 1 · Una lectura atenta</div><div class="q">Léelo una vez, sin releer. Lo resaltado es lo que te preguntaron.</div></div>
+    <div class="panel">${resaltar(a, g.qs.map(q=>q.cita).filter(Boolean))}</div>
+    <details class="panel"><summary class="small muted" style="cursor:pointer">Qué te preguntaron (${g.qs.length})</summary>${g.qs.map(q=>`<p class="small"><b>${esc(q.en)}</b><br>Correcta: ${esc(q.ops[q.ok]||'')}${q.mia!=null && q.ops[q.mia] ? `<br><span class="down">Tú: ${esc(q.ops[q.mia])}</span>` : ''} <span class="muted">· ${esc(q.src)}</span></p>`).join('')}</details>
+    <div class="nav"><button class="btn" data-as="p2">Cerrar el texto y rellenar huecos</button></div>`;
+  else if (c.paso === 2){ const ok = c.corr ? c.H.filter((g2,k)=>nq(c.resp[k])===nq(g2.t)).length : 0;
+    h = `${cab}<div class="vp-q"><div class="vp-kick">Paso 2 · Reconstrúyelo de memoria</div><div class="q">Rellena los huecos sin volver al texto${c.corr ? ` · <b>${ok} de ${c.H.length}</b>` : ''}.</div></div>
+    <div class="panel">${textoConHuecos(a, c.H, c.resp, c.corr)}</div>
+    <div class="nav">${c.corr ? '<button class="btn" data-as="p3">Siguiente: tus preguntas</button>' : '<button class="btn" data-as="corregir">Corregir huecos</button>'}</div>`; }
+  else if (c.paso === 3){ const q = g.qs[c.qi], r = c.qr[c.qi];
+    if (q) h = `${cab}<div class="vp-q"><div class="vp-kick">Paso 3 · Tus preguntas otra vez (${c.qi+1}/${g.qs.length})</div><div class="q">${esc(q.en)}</div></div>
+      <div class="ops">${q.ops.map((o,k)=>`<button class="op ${r!=null ? (k===q.ok?'ok':k===r?'bad':'') : ''}" data-as="op" data-k="${k}" ${r!=null?'disabled':''}><span class="l">${L4[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+      ${r!=null ? `${q.expl ? `<p class="small muted" style="white-space:pre-wrap">${esc(q.expl.slice(0,900))}</p>` : ''}<div class="nav"><button class="btn" data-as="qsig">${c.qi+1 < g.qs.length ? 'Siguiente pregunta' : 'Terminar el artículo'}</button></div>` : ''}`;
+    else { const ph = c.corr ? Math.round(100*c.H.filter((g2,k)=>nq(c.resp[k])===nq(g2.t)).length/Math.max(1,c.H.length)) : 0;
+      h = `${cab}<div class="vp-q"><div class="vp-kick">Resultado</div><div class="q">Huecos ${ph} % · preguntas ${c.qok} de ${g.qs.length}</div></div>
+      <p class="small">¿Cómo de grabado lo tienes? Vuelve a salir según tu respuesta (1, 3, 7, 15 y 30 días).</p>
+      <div class="nav"><button class="btn sec" data-as="res" data-r="no">No lo sé</button><button class="btn sec" data-as="res" data-r="dudas">Con dudas</button><button class="btn" data-as="res" data-r="si">Lo tengo</button></div>
+      <div class="nav"><button class="chip" data-as="dif">⚑ Me cuesta</button><button class="chip" data-as="anki">＋ Anki (huecos)</button></div>`; }
+  }
+  $('as-body').innerHTML = `<div class="vp-card">${h}</div>`;
+  const f = SR.querySelector('[data-arth]'); if (f && c.paso === 2 && !c.corr) f.focus();
+}
+async function guardarRep(g, res, ph, pq){
+  const prev = repDe(g.k) || {}, n = res === 'si' ? Math.min(IVL.length-1, (prev.n==null ? -1 : prev.n) + 1) : res === 'dudas' ? Math.max(0, (prev.n||0)) : 0;
+  const dias = res === 'no' ? 1 : res === 'dudas' ? Math.max(1, Math.round(IVL[n]/2)) : IVL[n];
+  const doc = {ley:g.a.ley, num:g.a.num, titulo:g.a.titulo, n, due:addDias(hoy(), dias), ultimo:hoy(), hist:[...(prev.hist||[]).slice(-19), {d:hoy(), r:res, h:ph, q:pq}]};
+  const i = A.rep.findIndex(x=>x._id===g.k); if (i>=0) A.rep[i] = {_id:g.k, ...doc}; else A.rep.push({_id:g.k, ...doc});
+  if (puedeEscribir()) try{ await S.db.doc('art_rep/'+g.k).set(doc); }catch(e){}
+}
+SR.addEventListener('input', e=>{ const t = e.target; if (A.cur && t.dataset && t.dataset.arth !== undefined) A.cur.resp[+t.dataset.arth] = t.value; });
+SR.addEventListener('keydown', e=>{ const t = e.target; if (e.key==='Enter' && t.dataset && t.dataset.arth !== undefined){ e.preventDefault(); const n = SR.querySelector(`[data-arth="${+t.dataset.arth+1}"]`); if (n) n.focus(); else SR.querySelector('[data-as="corregir"]')?.click(); } });
+SR.addEventListener('click', e=>{
+  const el = e.target.closest('[data-as]'); const c = A.cur; if (!el || !c) return; const g = c.cola[c.i];
+  switch (el.dataset.as){
+    case 'cerrar': A.cur = null; SR.hidden = true; document.body.style.overflow = ''; render(); break;
+    case 'p2': c.paso = 2; pintar(); break;
+    case 'corregir': c.corr = true; pintar(); break;
+    case 'p3': c.paso = 3; pintar(); break;
+    case 'op': { const k = +el.dataset.k; c.qr[c.qi] = k; if (k === g.qs[c.qi].ok) c.qok++; pintar(); break; }
+    case 'qsig': c.qi++; pintar(); break;
+    case 'res': { const ph = Math.round(100*c.H.filter((g2,k)=>nq(c.resp[k])===nq(g2.t)).length/Math.max(1,c.H.length));
+      guardarRep(g, el.dataset.r, ph, c.qok + '/' + g.qs.length);
+      if (c.i + 1 < c.cola.length){ c.i++; nuevoPaso(); pintar(); } else { $('as-body').innerHTML = `<div class="vp-card"><div class="vp-kick">Sesión terminada</div><h2 class="vp-h">${c.cola.length} artículo${c.cola.length>1?'s':''} repasado${c.cola.length>1?'s':''}</h2><div class="nav"><button class="btn" data-as="cerrar">Cerrar</button></div></div>`; $('as-prog').textContent = ''; }
+      break; }
+    case 'dif': if (typeof marcarDif === 'function') marcarDif({id:'art__'+g.k, tema:g.qs[0].tema, leccion:'', tipo:'seccion', titulo:`${g.a.ley} · ${g.a.titulo}`, texto:g.a.texto}).then(()=>{ el.textContent = '⚑ Guardado'; el.disabled = true; }); break;
+    case 'anki': { if (typeof akAbrir !== 'function') break; let t = '', pos = 0; c.H.forEach((h2,k)=>{ t += g.a.texto.slice(pos, h2.i) + `{{c${k+1}::${h2.t}}}`; pos = h2.i + h2.t.length; }); t += g.a.texto.slice(pos);
+      A.cur = null; SR.hidden = true; document.body.style.overflow = '';
+      akAbrir({tipo:'cloze', f:`${g.a.ley} · ${g.a.titulo}\n\n${t}`.slice(0,6000), b:'', deck:g.qs[0].tema, etiquetas:['articulo', g.a.ley], origen:{tipo:'articulo', ref:g.k}}); break; }
+  }
+});
+
+/* ----- pestaña ----- */
+window.vArt = function(){
+  if (S.dbOff) return '<section class="panel"><p>Sin conexión con la base de datos.</p></section>';
+  if (!A.idx || !A.exr){ cargar(); return `<section class="osec"><h2>📜 Mis artículos</h2><p class="muted small">${A.err ? esc(A.err) : 'Cargando las leyes y tus resultados…'}</p></section>`; }
+  const {grupos, sueltas} = agrupar(), F = A.f;
+  const lst = grupos.filter(g=>!F.ley || g.a.ley===F.ley).filter(g=>F.ver==='todos' || toca(g.k)).sort((a,b)=>(toca(b.k)-toca(a.k)) || b.veces - a.veces || a.a.num - b.a.num);
+  const hoyK = grupos.filter(g=>toca(g.k)).sort((a,b)=>b.veces-a.veces).map(g=>g.k);
+  const leyes = [...new Set(grupos.map(g=>g.a.ley))].sort();
+  const fila = g => { const r = repDe(g.k), I = A.idx.normas[g.a.ley] || {};
+    return `<div class="panel" style="gap:4px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${esc(g.a.ley)} · ${esc(g.a.titulo)}</b><span><span class="chip bad">${g.veces} fallo${g.veces>1?'s':''}</span> ${toca(g.k) ? '<span class="chip warn">toca hoy</span>' : `<span class="chip">vuelve ${esc(fmtFecha(r.due))}</span>`}${g.seguro ? '' : ' <span class="chip">por parecido</span>'}</span></div>
+      <span class="small muted">${esc(I.cita || '')}${g.a.enc ? ' · '+esc(g.a.enc) : ''}</span>
+      <span class="small">${g.qs.slice(0,3).map(q=>esc(q.en.length>110 ? q.en.slice(0,110)+'…' : q.en)).join(' · ')}${g.qs.length>3 ? ` · y ${g.qs.length-3} más` : ''}</span>
+      <div class="nav"><button class="btn sec" data-art="uno" data-k="${esc(g.k)}">Estudiar este artículo</button>${r && r.hist ? `<span class="small muted">último: ${esc(fmtFecha(r.ultimo))} · ${r.hist.slice(-1)[0].r==='si'?'lo tengo':r.hist.slice(-1)[0].r==='dudas'?'con dudas':'no lo sé'}</span>` : ''}</div></div>`; };
+  return `<section class="osec"><h2>📜 Mis artículos</h2>
+    <p class="muted small">Las preguntas del Bloque I que has fallado o dejado en blanco (tests por tema, simulacros, exámenes reales y derivadas), agrupadas por el artículo del que salen, con el texto consolidado del BOE. Cada artículo se estudia en 3 pasos: una lectura, reconstruirlo con huecos de memoria y volver a hacer tus preguntas. Después vuelve a los 1, 3, 7, 15 y 30 días.</p>
+    <div class="kpis"><div class="kpi"><b>${grupos.length}</b><span>artículos con fallos</span></div><div class="kpi"><b>${hoyK.length}</b><span>tocan hoy</span></div><div class="kpi"><b>${grupos.reduce((s,g)=>s+g.qs.length,0)}</b><span>preguntas agrupadas</span></div><div class="kpi"><b>${sueltas.length}</b><span>sin artículo localizado</span></div></div>
+    <div class="nav"><button class="btn" data-art="hoy" ${hoyK.length?'':'disabled'}>Estudiar los que tocan hoy (${Math.min(hoyK.length, 8)})</button></div>
+    <div class="filtros"><button class="chip ${F.ver==='pend'?'acc':''}" data-art="ver" data-v="pend">Tocan hoy</button><button class="chip ${F.ver==='todos'?'acc':''}" data-art="ver" data-v="todos">Todos</button> · <button class="chip ${!F.ley?'acc':''}" data-art="ley" data-v="">Todas las normas</button>${leyes.map(l=>`<button class="chip ${F.ley===l?'acc':''}" data-art="ley" data-v="${esc(l)}" title="${esc((A.idx.normas[l]||{}).cita||'')}">${esc(l)} · ${grupos.filter(g=>g.a.ley===l).length}</button>`).join('')}</div></section>
+  ${lst.length ? lst.map(fila).join('') : `<div class="vacio"><b>${grupos.length ? 'Nada pendiente con este filtro' : 'Todavía no hay fallos del Bloque I'}</b><span>Haz tests por tema o exámenes reales del Bloque I: lo que falles aparecerá aquí agrupado por artículo.</span></div>`}
+  ${sueltas.length ? `<details class="panel"><summary><h3 style="display:inline">Sin artículo localizado (${sueltas.length})</h3></summary><p class="small muted">Preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) o que no citan un artículo reconocible. Repásalas con tu nota del tema.</p>${sueltas.map(q=>`<p class="small"><span class="chip">${esc(q.tema)}</span> <b>${esc(q.en)}</b><br>Correcta: ${esc(q.ops[q.ok]||'')} <span class="muted">· ${esc(q.src)}</span></p>`).join('')}</details>` : ''}
+  <p class="small muted">«Por parecido» = la pregunta no citaba el artículo y se ha elegido el más parecido de las leyes de ese tema: compruébalo al leerlo.</p>`;
+};
+document.addEventListener('click', e=>{
+  const el = e.target.closest('[data-art]'); if (!el) return;
+  switch (el.dataset.art){
+    case 'ver': A.f.ver = el.dataset.v; render(); break;
+    case 'ley': A.f.ley = el.dataset.v; render(); break;
+    case 'uno': abrir([el.dataset.k]); break;
+    case 'hoy': { const {grupos} = agrupar(); abrir(grupos.filter(g=>toca(g.k)).sort((a,b)=>b.veces-a.veces).slice(0,8).map(g=>g.k)); break; }
+  }
+});
+window.artHoy = () => { try{ return A.idx && A.exr ? agrupar().grupos.filter(g=>toca(g.k)).length : 0; }catch(e){ return 0; } };
+if (S.vista === 'art') render();
 })();
 </script>
 
