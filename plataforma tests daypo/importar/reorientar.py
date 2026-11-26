@@ -21,7 +21,7 @@ CI = ['Correcta', 'Incorrecta']
 
 def contexto(q):
     q = (q or '').strip()
-    if GEN.match(q):
+    if GEN.match(q) or re.match(r'^\(?\s*hay \d+ (respuestas )?correctas\s*\)?\s*:?\s*$', q, re.I):
         return ''
     r = PREF.sub('', q)
     return r[:1].upper() + r[1:] if r else ''
