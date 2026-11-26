@@ -39,5 +39,10 @@
  {"n": 123, "aviso": "Daypo daba 6 bits; la plantilla oficial INAP (2018 PI, pregunta 45) y su propia explicación dan 8 bits. Se corrige la clave."},
  {"n": 74, "aviso": "La explicación defendía la opción b (19.24.48.35 y 19.132.250.35), que están en la misma red de clase A. La clave (d) era la buena; se reescribe la explicación."},
  {"n": 50, "aviso": "La explicación ponía las convulsiones en el Principio Robusto; en WCAG 2.1 la pauta 2.3 está en el Principio Operable. Se corrige."},
- {"n": 70, "aviso": "La explicación tenía restos de razonamiento a medias («espera», «revisando»). Se limpia; la clave era correcta."}
+ {"n": 70, "aviso": "La explicación tenía restos de razonamiento a medias («espera», «revisando»). Se limpia; la clave era correcta."},
+ {"n": 15, "de": "Deberán comunicarse en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento.", "a": "No podrán comunicarse con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos salvo que reglamentariamente se declare que pertenecen a un colectivo de personas físicas que por razón de su capacidad económica, técnica, dedicación profesional u otros motivos quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios."},
+ {"n": 63, "de": "net user --password pepe", "a": "net user --passwd pepe"},
+ {"n": 66, "de": "LSMA", "a": "LSMAC"},
+ {"n": 15, "aviso": "Es la pregunta 17 del examen 2018 LI. La opción d de Daypo no era la del examen oficial; se pone la del INAP. La clave (c) no cambia."},
+ {"n": 0, "aviso": "Cotejado entero con las plantillas oficiales INAP el 25-11-2026: preguntas 1-88 = examen 2018 LI (1ª parte), 89-129 = examen 2018 PI (1ª parte y reserva). Todas las claves coinciden (107 y 123 ya corregidas)."}
 ]

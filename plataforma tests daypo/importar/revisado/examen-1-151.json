@@ -237,7 +237,7 @@
    "Podrán elegir al principio de un procedimiento si desean comunicarse con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento.",
    "Deberán comunicarse en todo caso con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento.",
    "Podrán elegir en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento.",
-   "Deberán comunicarse en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento."
+   "No podrán comunicarse con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos salvo que reglamentariamente se declare que pertenecen a un colectivo de personas físicas que por razón de su capacidad económica, técnica, dedicación profesional u otros motivos quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios."
   ],
   "c": 2,
   "f": [
@@ -1041,7 +1041,7 @@
   "q": "¿Desde línea de comandos, en Windows 10, con los privilegios adecuados, cómo podemos cambiar la contraseña de un usuario llamado pepe?",
   "o": [
    "net user --change pepe",
-   "net user --password pepe",
+   "net user --passwd pepe",
    "net user pepe",
    "net user pepe *"
   ],
@@ -1094,10 +1094,10 @@
    "ARP",
    "BOOTP",
    "RARP",
-   "LSMA"
+   "LSMAC"
   ],
   "c": 2,
-  "e": "RARP (Reverse Address Resolution Protocol) es el protocolo que obtiene la dirección IP a partir de una dirección MAC, es decir, hace el proceso inverso a ARP.\nLas demás son incorrectas porque:\nARP hace lo contrario, obtiene la MAC a partir de una IP conocida.\nBOOTP es un protocolo de arranque en red para asignar IPs.\nLSMA no existe, es un distractor.",
+  "e": "RARP (Reverse Address Resolution Protocol) es el protocolo que obtiene la dirección IP a partir de una dirección MAC, es decir, hace el proceso inverso a ARP.\nLas demás son incorrectas porque:\nARP hace lo contrario, obtiene la MAC a partir de una IP conocida.\nBOOTP es un protocolo de arranque en red para asignar IPs.\nLSMAC no existe, es un distractor.",
   "f": [
    "Examen 1"
   ],

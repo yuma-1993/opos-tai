@@ -12,7 +12,7 @@ como subpestaña propia dentro de «Test Daypo», con el **título que pone en D
 | 2. XML descargados con respuestas (`xml/`, `estado.json`, ~1.600 preguntas) | ✅ 47/47 |
 | 3. TAI 0 convertido y revisado a mano (162 erratas) | ✅ `../tai0/` |
 | 4. Página: pestaña genérica + arreglo de letras A–Z | ⏳ hecha en `../tai0/pagina_con_pestana_tai0.html` (solo TAI 0, **falta hacerla genérica**) y **sin publicar** |
-| 5. Convertir + revisar erratas de los 47 | ✅ **47/47 revisados (1.470 preguntas)** el 25-11-2026, en 5 tandas. En `examen-1-151` (es el examen TAI 2018 PI) se corrigieron 3 claves contra la plantilla oficial INAP (preguntas 107, 111 y 123). Las erratas aceptan `si_hay: true` (no falla si no aparece), útil en `n: 0`. `tecnologia-1-desordenado` repite casi todo `tecnologia-1-4`: se quitaron sus 3 preguntas duplicadas |
+| 5. Convertir + revisar erratas de los 47 | ✅ **47/47 revisados (1.470 preguntas)** el 25-11-2026, en 5 tandas. `examen-1-151` cotejado entero con las plantillas INAP: preguntas 1-88 = 2018 LI (1ª parte), 89-129 = 2018 PI (1ª parte + reserva); se corrigieron 3 claves (107, 111 y 123) y 3 distractores copiados mal (15, 63, 66); el resto de claves coincide. Las erratas aceptan `si_hay: true` (no falla si no aparece), útil en `n: 0`. `tecnologia-1-desordenado` repite casi todo `tecnologia-1-4`: se quitaron sus 3 preguntas duplicadas |
 | 6. Subir a `daypo_banco` (docs aparte, `f:[título]`) | ⏳ TAI 0 tampoco subido aún |
 
 ## Cómo seguir (en orden)
