@@ -6860,7 +6860,9 @@ function huecos(texto){
   let m; while ((m = re.exec(texto))){ const antes = texto.slice(Math.max(0, m.index-1), m.index), desp = texto.slice(m.index + m[0].length, m.index + m[0].length + 1);
     if (/\d/.test(m[0]) && (antes === '' || antes === '\n') && (desp === '.' || desp === ')')) continue;
     c.push({i:m.index, t:m[0]}); }
-  if (c.length < 2){ const re2 = /[A-ZÁÉÍÓÚ][a-záéíóúñ]{5,}/g; while ((m = re2.exec(texto)) && c.length < 6) if (m.index > 0) c.push({i:m.index, t:m[0]}); }
+  if (c.length < 2){ const re2 = /[A-ZÁÉÍÓÚ][a-záéíóúñ]{5,}/g; while ((m = re2.exec(texto)) && c.length < 6) if (m.index > 0 && !c.some(x=>x.i===m.index)) c.push({i:m.index, t:m[0]}); }
+  c.sort((a,b)=>a.i-b.i);
+  for (let k = c.length-1; k > 0; k--) if (c[k].i < c[k-1].i + c[k-1].t.length) c.splice(k, 1);
   const max = 10; if (c.length <= max) return c;
   return [...Array(max)].map((_,k)=>c[Math.floor(k*c.length/max)]);
 }
