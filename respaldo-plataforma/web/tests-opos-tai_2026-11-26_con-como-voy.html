@@ -5284,6 +5284,14 @@ const slug = s => nq(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,
 const estado = id => L.ap.find(a=>a._id===id) || null;
 const debeHoy = a => a.dueDia && a.dueDia <= hoy();
 window.limHoy = () => L.ap.filter(debeHoy).length;
+/* artículos de «Mis artículos»: entran con su texto del BOE y una prueba en frío a los 3 días */
+window.limArt = id => estado('art__'+id);
+window.limAddArt = async (k, tema, titulo, ley, texto) => {
+  const id = 'art__'+k; if (estado(id)) return estado(id);
+  const subs = (texto.match(/^\s*\d+\.\s/gm) || []).map((_,i)=>'Apartado '+(i+1));
+  const d = {art:true, ley, tema, titulo, tx:texto, subs, nivel:2, racha:0, paso:-1, dueDia:addDias(hoy(), 3), ultimo:'', sesiones:0, notas:[]};
+  await guardarAp(id, d); return d;
+};
 const metaHecha = () => L.ses.some(s=>s.d===hoy());
 
 async function notaDe(t){
@@ -5348,7 +5356,7 @@ TEMA: ${c.ap.tema}${t ? ' · '+t.titulo : ''}
 APARTADO: «${c.ap.titulo}»
 PISTAS QUE TUVO: ${pistasTxt(c)}
 
-NOTA DEL APARTADO:
+${c.ap.art ? 'TEXTO LITERAL DEL ARTÍCULO (BOE consolidado; aquí es «la nota»)' : 'NOTA DEL APARTADO'}:
 """
 ${c.ap.tx.slice(0,24000)}
 """
@@ -5360,7 +5368,7 @@ Huecos que él mismo detectó: ${c.huecos.trim() || '(ninguno)'}
 Segundo intento sobre esos huecos: ${c.seg.trim() || '(en blanco)'}
 
 TAREA
-1. "puntos": entre 6 y 24 ideas clave de la nota (definiciones, cifras, plazos, artículos, listas, comparativas, excepciones), granulares y verificables. Cada una con:
+1. "puntos": ${c.ap.art ? 'entre 3 y 15 piezas del artículo (quién, qué, cifras, mayorías, plazos, «podrá/deberá», enumeraciones)' : 'entre 6 y 24 ideas clave de la nota'} (definiciones, cifras, plazos, artículos, listas, comparativas, excepciones), granulares y verificables. Cada una con:
    - "punto": formulación breve (máx. 140 caracteres)
    - "estado": "recordado" si el opositor lo dijo correctamente en cualquiera de sus textos (con otras palabras vale si el sentido y los datos duros son correctos); "erroneo" si lo dice pero mal (dato duro equivocado); "falto" si no aparece
    - "cita": fragmento LITERAL copiado de la nota, de 8 a 200 caracteres, que sostiene el punto. Copia exacta, sin cambiar ni una palabra.
@@ -5393,8 +5401,8 @@ function cerrar(){
   clearInterval(tick); L.cur = null; SR.hidden = true; document.body.style.overflow = ''; softRender();
 }
 async function iniciar(tema, apId, nivelForzado){
-  const tx = await notaDe(tema);
-  const ap = apartados(tema, tx).find(a=>a.id===apId);
+  const sa = estado(apId);
+  const ap = sa && sa.art && sa.tx ? {id:apId, tema, titulo:sa.titulo, tx:sa.tx, subs:sa.subs||[], art:true} : apartados(tema, await notaDe(tema)).find(a=>a.id===apId);
   if (!ap){ L.msg = 'No se encontró ese apartado en la nota (¿se ha editado?).'; softRender(); return; }
   const st = estado(apId);
   L.cur = {ap, nivel:nivelForzado != null ? nivelForzado : (st && st.nivel != null ? st.nivel : 1), fase:'estructura', est:'', libre:'', huecos:'', seg:'', t0:Date.now(), res:null, err:'', frio:!!(st && debeHoy(st)), guard:{}, salir:false, repetido:nivelForzado != null};
@@ -5453,14 +5461,14 @@ async function corregir(){
     if (L.cur !== c) return;
     const todos = arr(r && r.puntos, 30).map(p=>({punto:sl(p && p.punto,160), estado:['recordado','falto','erroneo'].includes(p && p.estado) ? p.estado : 'falto', cita:sl(p && p.cita,260), pregunta:sl(p && p.pregunta,200), respuesta:sl(p && p.respuesta,200)})).filter(p=>p.punto);
     const puntos = todos.filter(p=>citaOk(c, p.cita));
-    if (puntos.length < 4){ c.err = 'Claude no devolvió suficientes puntos verificables contra la nota. Inténtalo de nuevo.'; c.fase = 'error'; pintar(); return; }
+    if (puntos.length < (c.ap.art ? 2 : 4)){ c.err = 'Claude no devolvió suficientes puntos verificables contra la nota. Inténtalo de nuevo.'; c.fase = 'error'; pintar(); return; }
     const nota = Math.round(100 * puntos.filter(p=>p.estado==='recordado').length / puntos.length);
     const inventado = arr(r && r.inventado, 12).map(x=>({texto:sl(x && x.texto,200), motivo:sl(x && x.motivo,200)})).filter(x=>x.texto);
     const prev = estado(c.ap.id), aj = ajustar(prev, nota);
     c.res = {nota, puntos, inventado, comentario:sl(r && r.comentario,400), descartados:todos.length - puntos.length, cambio:aj.cambio, dueDia:aj.dueDia};
     c.fase = 'resultado'; pintar(); $('ls-time').classList.remove('warn');
     const dur = Math.round((Date.now() - c.t0)/1000), ahora = Date.now();
-    await guardarAp(c.ap.id, {tema:c.ap.tema, titulo:c.ap.titulo, nivel:aj.nivel, racha:aj.racha, paso:aj.paso, dueDia:aj.dueDia, ultimo:hoy(), sesiones:((prev && prev.sesiones)||0) + 1, notas:[...((prev && prev.notas)||[]).slice(-19), {d:hoy(), p:nota, n:c.nivel}]});
+    await guardarAp(c.ap.id, {...(c.ap.art ? {art:true, tx:c.ap.tx, subs:c.ap.subs, ley:prev && prev.ley || ''} : {}), tema:c.ap.tema, titulo:c.ap.titulo, nivel:aj.nivel, racha:aj.racha, paso:aj.paso, dueDia:aj.dueDia, ultimo:hoy(), sesiones:((prev && prev.sesiones)||0) + 1, notas:[...((prev && prev.notas)||[]).slice(-19), {d:hoy(), p:nota, n:c.nivel}]});
     if (puedeEscribir()){
       const id = 's' + ahora.toString(36) + Math.random().toString(36).slice(2,5);
       L.ses.push({_id:id, d:hoy()});
@@ -6914,6 +6922,7 @@ function pintar(){
     else { const ph = c.corr ? Math.round(100*c.H.filter((g2,k)=>nq(c.resp[k])===nq(g2.t)).length/Math.max(1,c.H.length)) : 0;
       h = `${cab}<div class="vp-q"><div class="vp-kick">Resultado</div><div class="q">Huecos ${ph} % · preguntas ${c.qok} de ${g.qs.length}</div></div>
       <p class="small">¿Cómo de grabado lo tienes? Vuelve a salir según tu respuesta (1, 3, 7, 15 y 30 días).</p>
+      <p class="small muted">Al terminar pasa también a <b>Al límite</b>: dentro de unos días lo escribirás entero de memoria, sin mirar, y Claude lo corregirá contra el BOE.</p>
       <div class="nav"><button class="btn sec" data-as="res" data-r="no">No lo sé</button><button class="btn sec" data-as="res" data-r="dudas">Con dudas</button><button class="btn" data-as="res" data-r="si">Lo tengo</button></div>
       <div class="nav"><button class="chip" data-as="dif">⚑ Me cuesta</button><button class="chip" data-as="anki">＋ Anki (huecos)</button></div>`; }
   }
@@ -6940,6 +6949,7 @@ SR.addEventListener('click', e=>{
     case 'qsig': c.qi++; pintar(); break;
     case 'res': { const ph = Math.round(100*c.H.filter((g2,k)=>nq(c.resp[k])===nq(g2.t)).length/Math.max(1,c.H.length));
       guardarRep(g, el.dataset.r, ph, c.qok + '/' + g.qs.length);
+      if (window.limAddArt) window.limAddArt(g.k, g.qs[0].tema, `${g.a.ley} · ${g.a.titulo}`, g.a.ley, g.a.texto).catch(()=>{});
       if (c.i + 1 < c.cola.length){ c.i++; nuevoPaso(); pintar(); } else { $('as-body').innerHTML = `<div class="vp-card"><div class="vp-kick">Sesión terminada</div><h2 class="vp-h">${c.cola.length} artículo${c.cola.length>1?'s':''} repasado${c.cola.length>1?'s':''}</h2><div class="nav"><button class="btn" data-as="cerrar">Cerrar</button></div></div>`; $('as-prog').textContent = ''; }
       break; }
     case 'dif': if (typeof marcarDif === 'function') marcarDif({id:'art__'+g.k, tema:g.qs[0].tema, leccion:'', tipo:'seccion', titulo:`${g.a.ley} · ${g.a.titulo}`, texto:g.a.texto}).then(()=>{ el.textContent = '⚑ Guardado'; el.disabled = true; }); break;
@@ -6962,7 +6972,7 @@ function vArt0(){
     return `<div class="panel" style="gap:4px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${esc(g.a.ley)} · ${esc(g.a.titulo)}</b><span><span class="chip bad">${g.veces} fallo${g.veces>1?'s':''}</span> ${toca(g.k) ? '<span class="chip warn">toca hoy</span>' : `<span class="chip">vuelve ${esc(fmtFecha(r.due))}</span>`}${g.seguro ? '' : ' <span class="chip">por parecido</span>'}</span></div>
       <span class="small muted">${esc(I.cita || '')}${g.a.enc ? ' · '+esc(g.a.enc) : ''}</span>
       <span class="small">${g.qs.slice(0,3).map(q=>esc(q.en.length>110 ? q.en.slice(0,110)+'…' : q.en)).join(' · ')}${g.qs.length>3 ? ` · y ${g.qs.length-3} más` : ''}</span>
-      <div class="nav"><button class="btn sec" data-art="uno" data-k="${esc(g.k)}">Estudiar este artículo</button>${r && r.hist ? `<span class="small muted">último: ${esc(fmtFecha(r.ultimo))} · ${r.hist.slice(-1)[0].r==='si'?'lo tengo':r.hist.slice(-1)[0].r==='dudas'?'con dudas':'no lo sé'}</span>` : ''}</div></div>`; };
+      <div class="nav"><button class="btn sec" data-art="uno" data-k="${esc(g.k)}">Estudiar este artículo</button>${(()=>{ const L2 = window.limArt && window.limArt(g.k); return L2 ? `<button class="chip ${L2.dueDia<=hoy()?'warn':''}" data-act="vista" data-v="lim">🧠 Al límite · ${L2.dueDia<=hoy() ? 'toca hoy' : 'en frío el '+esc(fmtFecha(L2.dueDia))}</button>` : ''; })()}${r && r.hist ? `<span class="small muted">último: ${esc(fmtFecha(r.ultimo))} · ${r.hist.slice(-1)[0].r==='si'?'lo tengo':r.hist.slice(-1)[0].r==='dudas'?'con dudas':'no lo sé'}</span>` : ''}</div></div>`; };
   return `<section class="osec"><h2>📜 Mis artículos</h2>
     <p class="muted small">Las preguntas del Bloque I que has fallado o dejado en blanco (tests por tema, simulacros, exámenes reales y derivadas), agrupadas por el artículo del que salen, con el texto consolidado del BOE. Cada artículo se estudia en 3 pasos: una lectura, reconstruirlo con huecos de memoria y volver a hacer tus preguntas. Después vuelve a los 1, 3, 7, 15 y 30 días.</p>
     <div class="kpis"><div class="kpi"><b>${grupos.length}</b><span>artículos con fallos</span></div><div class="kpi"><b>${hoyK.length}</b><span>tocan hoy</span></div><div class="kpi"><b>${grupos.reduce((s,g)=>s+g.qs.length,0)}</b><span>preguntas agrupadas</span></div><div class="kpi"><b>${sueltas.length}</b><span>sin artículo localizado</span></div></div>

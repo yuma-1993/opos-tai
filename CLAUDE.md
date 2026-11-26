@@ -282,7 +282,7 @@ Recoge las preguntas del Bloque I falladas o en blanco: tests por tema (última 
 2. Huecos generados por código (cifras, mayorías, plazos, «podrá/deberá») que se rellenan de memoria.
 3. Las preguntas falladas otra vez.
 
-Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 y 30 días (colección `art_rep`). Tiene «⚑ Me cuesta» y «＋ Anki» (tarjeta cloze con esos huecos). Las preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) salen aparte, «sin artículo localizado».
+Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 y 30 días (colección `art_rep`). Tiene «⚑ Me cuesta» y «＋ Anki» (tarjeta cloze con esos huecos). Las preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) salen aparte, «sin artículo localizado». Al terminar un artículo pasa también a **Al límite** (documento `limite_ap/art__<LEY>_<N>` con el texto del BOE) con la primera prueba en frío a los 3 días: se escribe entero de memoria y Claude lo corrige contra el texto del artículo.
 
 ### 💡 Técnica de examen (plataforma web)
 
