@@ -69,5 +69,6 @@ R("document.addEventListener('input', e=>{ const el = e.target; if (el && el.dat
 R("    if (q.t==='t') return {f:q.q, b:q.o[q.c]+(q.e?'\\n'+q.e:''), deck:'Daypo', etiquetas:['daypo'], origen:{tipo:'daypo', ref:q.id}};\n",
   "    if (q.t==='t') return {f:q.q, b:q.o[q.c]+(q.e?'\\n'+q.e:''), deck:'Daypo', etiquetas:['daypo'], origen:{tipo:'daypo', ref:q.id}};\n"
   "    if (q.t==='w') return {f:q.q, b:(q.a||[]).join(' / ')+(q.e?'\\n'+q.e:''), deck:'Daypo', etiquetas:['daypo','escrita'], origen:{tipo:'daypo', ref:q.id}};\n")
+R("a.dataset.dpN!==undefined ||", "a.dataset.dpN!==undefined || a.dataset.dpW!==undefined ||")
 open(dst, 'w', encoding='utf8', newline='').write(s.replace(chr(10), chr(13)+chr(10)) if crlf else s)
 print('ok', len(s))
