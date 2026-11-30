@@ -73,7 +73,7 @@ Cada nota distingue lo que viene del Temario complementario (con su archivo) de 
 | # | Nota | Líneas añadidas | Líneas borradas | Observaciones |
 |---|---|---|---|---|
 | 8 | B3-T5.3 .NET | 49 | 0 | Glosario de la fuente y, de conocimiento general, POCO (2022), MAUI (2022, 2024), Blazor y ensamblados (2025) |
-| 10 | B4-T3.1 Correo | 25 | 0 | **Discrepancia sin tocar:** la nota dice que el puerto 465 «ha quedado obsoleto»; la fuente lo da como SMTPS (TLS implícita) y la RFC 8314 (2018) lo vuelve a recomendar. Queda explicado en el complemento; el usuario decide si cambia la línea original. |
+| 10 | B4-T3.1 Correo | 25 (+3 cambiadas) | 0 | **Discrepancia resuelta el 30-11-2026 a petición del usuario:** la nota dice que el puerto 465 «ha quedado obsoleto»; la fuente lo da como SMTPS (TLS implícita) y la RFC 8314 (2018) lo vuelve a recomendar. Corregidas la tabla de 3.1 y el resumen, conservando lo que decía el PDF. |
 | 11 | B4-T7.1 TCP/IP | 32 | 0 | **Corrección del informe:** las ULA (FC00::/7) ya estaban en la nota; lo nuevo es NAT64/DNS64, las direcciones especiales y FEC0::/10. **Erratas de la fuente corregidas:** 222.111.232.123 → 2002:DE6F:E87B (no «DD6F»); FF02::FB es mDNS (no «All DNS Servers»). |
 | 9 | B3-T5.2 JEE | 28 | 0 | ActiveMQ y sus protocolos (fuente); JAAS, JMX y la tabla AMQP/MQTT/STOMP (conocimiento general) |
 
