@@ -87,6 +87,20 @@ La [[Reglas de Codd|Regla 5 de Codd]] ("Sublenguaje de datos completo") exige ju
 > [!important]
 > El PDF clasifica explícitamente **TCL como una parte del DCL**, no como un sublenguaje totalmente independiente — es una distinción que varía según la fuente y puede ser objeto de pregunta trampa.
 
+> [!complemento] Complemento · Temario complementario (DESARROLLO/Temario completo B3)
+> - **DQL** (*Data Query Language*, lenguaje de consulta o de interrogación): la parte de SQL dedicada **solo a recuperar** datos.
+>   - Su sentencia es **`SELECT`**, con las cláusulas FROM, WHERE, ORDER BY, GROUP BY y JOIN.
+>   - En la práctica **se suele considerar parte del DML**; se distingue de él porque es de **solo lectura**.
+> - **DML:** SELECT, INSERT, UPDATE, DELETE y MERGE. Antes de SQL hubo otros DML: los de **IMS/DL1** y **CODASYL**.
+> - **DDL:** CREATE, ALTER, DROP, TRUNCATE y, en algunos sistemas, **RENAME** (cambiar el nombre de un objeto).
+> - **DCL:** `GRANT SELECT, INSERT ON Clientes TO UsuarioAnalista;` y `REVOKE DELETE ON Clientes FROM UsuarioTemporal;`. COMMIT, ROLLBACK y SAVEPOINT se incluyen a veces en el DCL y a veces en el TCL, igual que en el PDF (ver arriba).
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> - **`DENY`** (Transact-SQL, SQL Server) es **DCL**: **prohíbe** expresamente un permiso.
+>   - Tiene **prioridad sobre GRANT**: si el usuario recibe el permiso por un rol y a la vez tiene un DENY, se le deniega.
+>   - `REVOKE` solo retira un GRANT o un DENY anterior.
+> - **INAP 2025:** «¿A qué tipo de comandos pertenece DENY en Transact-SQL?» → **DCL** (no DQL, DML ni TCL).
+
 ### 2. DDL — Lenguaje de Definición de Datos
 
 | Verbo | Objetos (ejemplos del PDF) |
@@ -492,6 +506,7 @@ EXEC <nom_procedure> <lista_params>        -- separador de parámetros: ","
 - DML: SELECT, UPDATE, INSERT, DELETE, MERGE. TRUNCATE podría considerarse DML según fabricante.
 - DCL: GRANT/REVOKE (privilegios, objeto, grantee, WITH GRANT OPTION = delegación).
 - TCL: COMMIT/ROLLBACK, SAVEPOINT/RELEASE SAVEPOINT, SET/START/END TRANSACTION.
+- 🧩 DQL = SELECT (solo lectura; suele contarse dentro del DML). RENAME = DDL. DML históricos: IMS/DL1 y CODASYL. **DENY (T-SQL) = DCL**, prohíbe y tiene prioridad sobre GRANT.
 - Transacciones locales (1 SGBD) vs distribuidas (two-phase commit). Monitor transaccional: CICS, Tuxedo; en JEE, dentro del servidor de apps, API JTA.
 - Niveles de aislamiento (de menos a más seguro): READ UNCOMMITTED (todo falla) → READ COMMITTED (por defecto) → REPEATABLE READ → SERIALIZABLE (0% concurrencia, único que bloquea tabla completa).
 - Lectura sucia (no confirmado) / no repetible (cambia entre 2 lecturas) / fantasma (aparecen filas nuevas en un rango).
