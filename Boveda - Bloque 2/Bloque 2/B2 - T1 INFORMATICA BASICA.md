@@ -251,6 +251,42 @@ Lenguaje para consultar cubos OLAP, igual que SQL consulta tablas relacionales, 
 | 1   | 0   | 0           | 1          | 1           |
 | 1   | 1   | 1           | 1          | 0           |
 
+> [!complemento] Complemento · Temario complementario (TECNOLOGÍA/Tema 1)
+> **Álgebra de Boole:** conjunto de leyes y reglas para operar con variables lógicas que solo valen 0 o 1. Operadores: **AND** (producto lógico, A·B), **OR** (suma lógica, A+B), **NOT** (negación, A′) y **XOR** (A⊕B, vale 1 si uno y solo uno es 1).
+>
+> **XNOR** (OR exclusivo negado) es la negación de XOR. También se llama **equivalencia lógica**: vale **1 cuando A y B son iguales** (0-0 o 1-1) y 0 cuando son distintos.
+>
+> **Propiedades:**
+>
+> | Propiedad | Suma (OR) | Producto (AND) |
+> |---|---|---|
+> | Conmutativa | A+B = B+A | A·B = B·A |
+> | Asociativa | (A+B)+C = A+(B+C) | (A·B)·C = A·(B·C) |
+> | Distributiva | A+(B·C) = (A+B)·(A+C) | A·(B+C) = A·B + A·C |
+> | Identidad | A+0 = A | A·1 = A |
+> | Complemento | A+A′ = 1 | A·A′ = 0 |
+> | Idempotencia | A+A = A | A·A = A |
+> | Absorción | A+(A·B) = A | A·(A+B) = A |
+> | Involución | (A′)′ = A | |
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> **Tabla completa de las 6 funciones de dos entradas:**
+>
+> | A | B | AND | OR | XOR | **NAND** | **NOR** | **XNOR** |
+> |---|---|---|---|---|---|---|---|
+> | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
+> | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
+> | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
+> | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+>
+> - **NAND** = NOT AND: solo da 0 si las dos son 1. **NOR** = NOT OR: solo da 1 si las dos son 0.
+> - NAND y NOR son **puertas universales**: con cualquiera de ellas, sola, se construyen todas las demás.
+> - **Leyes de De Morgan:** (A+B)′ = A′·B′ y (A·B)′ = A′+B′.
+>
+> **Truco:** las tres negadas (NAND, NOR, XNOR) son la columna de su hermana con los bits al revés. XNOR = «¿son iguales?», XOR = «¿son distintos?».
+>
+> **Así lo pregunta el INAP (2018):** con a=0 y b=1 → XOR=1, XNOR=0, NOR=**0**, NAND=1. Con a=1 y b=1 → **XNOR=1**, XOR=0, NOR=0, NAND=0.
+
 ### 10. ISO 8601: fecha y hora
 
 Formato internacional para representar el tiempo en **horas-minutos-segundos** o las fechas en **año-mes-día**.
@@ -542,6 +578,7 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 - Von Neumann = memoria única. Harvard = datos e instrucciones separados. Cúbit = bit cuántico.
 - MIPS = millones de instrucciones/s (potencia). MFLOPS = millones de operaciones en coma flotante/s (rendimiento).
 - Flinn: SISD, SIMD, MISD, MIMD. MMU traduce virtual→física (TLB). Virtualización CPU: Intel VT-x, AMD-V.
+- 🧩 Boole: XNOR = 1 si A y B son **iguales** (equivalencia), XOR = 1 si son distintos; NAND = 0 solo con 1·1; NOR = 1 solo con 0+0; NAND y NOR son universales; De Morgan: (A+B)′ = A′·B′ y (A·B)′ = A′+B′.
 
 <!-- fallos:inicio -->
 > [!warning] Fallos en simulacros (3)
