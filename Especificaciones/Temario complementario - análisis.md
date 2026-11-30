@@ -68,7 +68,16 @@ Comparación automática, párrafo a párrafo, de los términos técnicos de cad
 
 Cada nota distingue lo que viene del Temario complementario (con su archivo) de lo que es conocimiento general de Claude. Lo segundo se añadió a petición del usuario, para cubrir lo que preguntan los exámenes y la fuente no trae (OQL, OID, constructores de colección, DENY, WBXML, Blowfish/Twofish, NAND/NOR). Las 5 notas están sincronizadas en la colección `notas` de la web.
 
-**Pendientes:** los n.º 6 a 16.
+**Integrados también el 30-11-2026** (segunda tanda, elegida por cuánto se pregunta cada área en los exámenes 2018–2025):
+
+| # | Nota | Líneas añadidas | Líneas borradas | Observaciones |
+|---|---|---|---|---|
+| 8 | B3-T5.3 .NET | 49 | 0 | Glosario de la fuente y, de conocimiento general, POCO (2022), MAUI (2022, 2024), Blazor y ensamblados (2025) |
+| 10 | B4-T3.1 Correo | 25 | 0 | **Discrepancia sin tocar:** la nota dice que el puerto 465 «ha quedado obsoleto»; la fuente lo da como SMTPS (TLS implícita) y la RFC 8314 (2018) lo vuelve a recomendar. Queda explicado en el complemento; el usuario decide si cambia la línea original. |
+| 11 | B4-T7.1 TCP/IP | 32 | 0 | **Corrección del informe:** las ULA (FC00::/7) ya estaban en la nota; lo nuevo es NAT64/DNS64, las direcciones especiales y FEC0::/10. **Erratas de la fuente corregidas:** 222.111.232.123 → 2002:DE6F:E87B (no «DD6F»); FF02::FB es mDNS (no «All DNS Servers»). |
+| 9 | B3-T5.2 JEE | 28 | 0 | ActiveMQ y sus protocolos (fuente); JAAS, JMX y la tabla AMQP/MQTT/STOMP (conocimiento general) |
+
+**Descartados por ahora** (sin respaldo en los exámenes; quedan aquí por si se quieren recuperar): n.º 6, 7, 12, 13, 14, 15 y 16.
 
 ## 4. Cómo se integraría (cuando el usuario lo apruebe)
 
