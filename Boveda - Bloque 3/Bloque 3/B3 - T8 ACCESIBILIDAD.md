@@ -179,6 +179,37 @@ El PDF incluye el "Mapa de WCAG 2.2" (Intopia, traducido por Carlos Muncharaz Ro
 
 **VINUX**: distribución Linux con este tipo de software. Especialmente diseñada para **ciegos** y personas con deficiencia visual.
 
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> Añadido el 30-11-2026: en la pregunta 5 del Supuesto I de 2024 la respuesta correcta era **QualWeb**, que no está en la tabla.
+>
+> | Herramienta automática | Quién / qué |
+> |---|---|
+> | **QualWeb** | Evaluador automático de la **Universidad de Lisboa** que aplica las **reglas ACT** y técnicas WCAG. Es el motor del validador portugués **AccessMonitor** |
+> | **axe** (axe-core, axe DevTools) | De Deque; librería y extensión del navegador. Lo usan muchas otras herramientas |
+> | **Lighthouse** | De Google; viene **integrado en Chrome DevTools**. Audita accesibilidad, rendimiento y SEO |
+> | **WAVE** | De WebAIM; marca los errores sobre la propia página (ya estaba en la tabla) |
+> | **TAW** | Español (Fundación CTIC). Fue la referencia histórica en España |
+> | **Pa11y** | Línea de comandos, para integrarlo en CI |
+>
+> Los distractores de 2024 (*Equal Automatic Checker*, *AccSite*, *Shovel*) **no existen**.
+>
+> **Atributos ARIA que más se preguntan:**
+>
+> | Atributo | Para qué |
+> |---|---|
+> | `aria-label` / `aria-labelledby` | Nombre accesible (texto directo / id de otro elemento) |
+> | `aria-describedby` | Descripción adicional (id de otro elemento) |
+> | `aria-hidden="true"` | Oculta el elemento a los lectores de pantalla |
+> | **`aria-expanded="true/false"`** | Si un menú, acordeón o desplegable está **abierto** (pregunta 18 de 2025) |
+> | `aria-controls` / `aria-haspopup` | Qué elemento controla / que abre un menú o diálogo |
+> | `aria-checked`, `aria-selected`, `aria-pressed`, `aria-disabled` | Estado de casillas, pestañas, botones conmutables |
+> | `aria-required`, `aria-invalid` | Campo obligatorio / con error |
+> | **`aria-live="polite"` / `"assertive"`** | **Región que se actualiza** y se anuncia sola (pregunta R2 de 2024) |
+> | `aria-current="page"` | Elemento actual de una navegación |
+> | `aria-valuenow` / `aria-valuemin` / `aria-valuemax` | Valor de un *slider* o barra de progreso |
+>
+> `tabindex="0"`: entra en el orden natural del tabulador. `tabindex="-1"`: solo recibe el foco por script. Los valores **positivos se desaconsejan** porque rompen el orden. **Primera regla de ARIA**: si existe un elemento HTML nativo (`<button>`, `<nav>`, `<main>`), se usa ese y no ARIA. Por eso en WCAG se recomiendan las etiquetas semánticas (pregunta 17 de 2025).
+
 ---
 
 ## 4. Seguimiento y presentación de informes (esquema del PDF)
@@ -323,6 +354,78 @@ Concepto: **la seguridad desde el inicio de la aplicación**. Herramienta de ayu
 - **Proyecto OWASP**: principios **Security by Design**.
 - **Ciclos de vida con la seguridad incluida (SSDLC)**: **MS SDL, NIST 800-64, OWASP CLASP**.
 
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> Añadido el 30-11-2026. El epígrafe III.8 del programa incluye «Conceptos de seguridad en el desarrollo de los sistemas», y los supuestos preguntan por XSS (2025), CSRF y SameSite (2022), HttpOnly (PI 2022), CORS (2024), SQL injection (2019) y día cero (2018). Ver `Especificaciones/Supuestos prácticos - análisis.md`. Para XSS, CSP y los tipos de ataque, ver también [[B4 - T5 SEGURIDAD SI Y CPD]]; para las cabeceras HTTP, [[B4 - T8 HTTP SSL TLS]].
+
+### 8.1 OWASP Top 10
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> **OWASP** (*Open Worldwide Application Security Project*, antes *Open Web…*) es una fundación sin ánimo de lucro. Publica el **Top 10** (los 10 riesgos web más críticos), la **ASVS** (estándar de verificación), las *Cheat Sheets* y la herramienta **ZAP**.
+>
+> | Edición 2021 | Riesgo |
+> |---|---|
+> | A01 | **Broken Access Control**: pérdida de control de acceso (ver datos de otro cambiando un id en la URL, IDOR) |
+> | A02 | **Cryptographic Failures**: fallos criptográficos (datos sin cifrar, algoritmos débiles) |
+> | A03 | **Injection**: inyección. Incluye **SQL injection** y, desde 2021, también **XSS** |
+> | A04 | **Insecure Design**: diseño inseguro |
+> | A05 | **Security Misconfiguration**: configuración de seguridad incorrecta |
+> | A06 | **Vulnerable and Outdated Components**: componentes vulnerables y desactualizados |
+> | A07 | **Identification and Authentication Failures**: fallos de identificación y autenticación |
+> | A08 | **Software and Data Integrity Failures**: fallos de integridad del software y de los datos |
+> | A09 | **Security Logging and Monitoring Failures**: fallos de registro y monitorización |
+> | A10 | **SSRF** (*Server-Side Request Forgery*) |
+>
+> La **edición 2025** sigue empezando por Broken Access Control y añade los fallos en la **cadena de suministro de software** y el **manejo incorrecto de condiciones excepcionales**. Conviene contrastar el orden exacto antes del examen.
+
+### 8.2 Ataques web clásicos y su defensa
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> | Ataque | Qué es | Defensa principal |
+> |---|---|---|
+> | **XSS** (*Cross-Site Scripting*) | Se inyecta **JavaScript** que se ejecuta en el navegador de **otra víctima**. Tipos: **reflejado** (va en la URL), **almacenado** (guardado en la BD) y **basado en DOM** | **Validar la entrada y escapar o codificar la salida** según el contexto (HTML, atributo, JS, URL); `textContent` en vez de `innerHTML`; cabecera **CSP**; cookies `HttpOnly` |
+> | **CSRF** (*Cross-Site Request Forgery*) | Una web maliciosa hace que el navegador de un usuario **ya autenticado** envíe una petición no deseada a otra web, aprovechando que el navegador **añade sus cookies solo** | **Token anti-CSRF** en cada formulario; cookies **`SameSite`**; comprobar la cabecera `Origin`/`Referer`; pedir de nuevo la autenticación en las operaciones críticas |
+> | **SQL injection** | Se inyecta SQL en un parámetro (`100 OR 1=1`, `' OR '1'='1`) | **Consultas parametrizadas** (`PreparedStatement`, `@param`), ORM, mínimo privilegio en la BD, validar la entrada |
+> | **SSRF** | Se obliga al **servidor** a hacer peticiones a destinos internos | Listas blancas de destinos, segmentar la red |
+> | ***Clickjacking*** | La web se carga en un `<iframe>` invisible para engañar al usuario y que pulse | `X-Frame-Options: DENY` o la directiva CSP `frame-ancestors` |
+> | ***Path traversal*** | `../../etc/passwd` en una ruta de fichero | Normalizar la ruta y usar listas blancas |
+> | **Día cero** (*zero-day*) | Vulnerabilidad **desconocida** para el fabricante y los antivirus, sin parche todavía | Defensa en profundidad, detección de comportamiento (EDR) |
+>
+> Pista de nombres: **XSS** = *Cross-Site **Scripting*** (se usa X para no confundirlo con CSS). **CSRF** = *Cross-Site **Request Forgery*** (pregunta 19 de 2022; los distractores *Repeat*, *Reduction* y *Send* no existen).
+
+### 8.3 Cookies y cabeceras de seguridad
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> `Set-Cookie: sesion=abc123; Secure; HttpOnly; SameSite=Lax; Path=/; Max-Age=3600`
+>
+> | Atributo de la cookie | Efecto |
+> |---|---|
+> | **`Secure`** | Solo se envía por **HTTPS** |
+> | **`HttpOnly`** | **JavaScript no puede leerla** (`document.cookie`): mitiga el robo de sesión por XSS (pregunta 11 de PI 2022) |
+> | **`SameSite=Strict`** | Solo se envía si la petición se origina **en el mismo sitio**: frena CSRF (pregunta R2 de 2022) |
+> | `SameSite=Lax` | Se envía también al **navegar** hacia el sitio con un enlace (GET de nivel superior). Es el valor por defecto de los navegadores modernos |
+> | `SameSite=None` | Se envía siempre; **exige `Secure`** |
+> | `Domain` / `Path` | A qué dominio o subdominios y a qué rutas se envía |
+> | `Expires` / `Max-Age` | Cuándo caduca. Si no lleva ninguno, es una **cookie de sesión** y se borra al cerrar el navegador |
+>
+> | Mecanismo | Quién lo aplica | Para qué |
+> |---|---|---|
+> | **CORS** (`Access-Control-Allow-Origin`, *preflight* con `OPTIONS`) | Lo configura el **servidor** (*backend*), y el navegador lo respeta | Permitir **peticiones de origen cruzado desde scripts** solo a los orígenes autorizados, por ejemplo el *frontend* (pregunta R4 de 2024). Relaja la **política del mismo origen** (SOP) |
+> | **CSP** (`Content-Security-Policy`) | Cabecera del servidor | De qué orígenes se pueden cargar scripts, estilos, etc. → **anti-XSS** |
+> | **HSTS** (`Strict-Transport-Security`) | Cabecera del servidor | Obliga al navegador a usar **siempre HTTPS** |
+> | `X-Content-Type-Options: nosniff` | Cabecera del servidor | Impide que el navegador «adivine» el tipo MIME |
+
+### 8.4 Herramientas de seguridad en el desarrollo
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> | Tipo | Qué analiza | Ejemplos |
+> |---|---|---|
+> | **SAST** (análisis estático) | El **código fuente** sin ejecutarlo | **SonarQube**, Checkmarx, Fortify, Semgrep |
+> | **DAST** (análisis dinámico) | La aplicación **en ejecución**, desde fuera | **OWASP ZAP**, Burp Suite |
+> | **SCA** (composición) | Las **dependencias** con vulnerabilidades conocidas (CVE) | OWASP Dependency-Check, Snyk, JFrog Xray |
+> | **IAST** | Instrumentación de la aplicación mientras se prueba | Contrast |
+>
+> En el sector público español, el CCN-CERT publica guías CCN-STIC de desarrollo seguro. Ver [[B1 - T8 ACCESO ELECTRONICO, ENS Y ENI]] para el ENS.
+
 ---
 
 ## 🔑 Resumen ultra-rápido
@@ -343,6 +446,10 @@ Concepto: **la seguridad desde el inicio de la aplicación**. Herramienta de ayu
 - UX: **10 heurísticos de Nielsen**; métodos Sirius, WUEP, User focus, HHS; usable = rápido (<4 s), simple, investigable, compatible, actualizada; **SIDAR** → Diseño Centrado en el Usuario.
 - Cifrado en puesto de usuario: **BitLocker** (AES-CBC 128 por defecto, también USB), **EFS** (archivos sobre NTFS), TrueCrypt/VeraCrypt, **FileVault 2** (Mac), Cipher Shed, DiskCryptor, LUKS, GNU-PG.
 - Seguridad en desarrollo: JFrog Xray; **OWASP** Security by Design; SSDLC: **MS SDL, NIST 800-64, OWASP CLASP**.
+- 🧩 Herramientas automáticas: **QualWeb** (Univ. de Lisboa, reglas ACT, motor de AccessMonitor), axe (Deque), Lighthouse (Chrome), WAVE, TAW, Pa11y. ARIA: `aria-expanded` (abierto/cerrado), `aria-live` (región que se actualiza), `aria-label`, `aria-hidden`, `aria-invalid`; `tabindex` 0 / −1 (los positivos, no). Primera regla de ARIA: HTML semántico nativo antes que ARIA.
+- 🧩 OWASP Top 10 2021: A01 Broken Access Control, A02 Cryptographic Failures, **A03 Injection (con XSS)**, A04 Insecure Design, A05 Misconfiguration, A06 Vulnerable Components, A07 Auth Failures, A08 Integrity Failures, A09 Logging Failures, A10 SSRF.
+- 🧩 XSS (reflejado, almacenado, DOM) → validar y **escapar la salida**, CSP, HttpOnly. **CSRF = Cross-Site Request Forgery** → token anti-CSRF + SameSite. SQLi → consultas parametrizadas. Clickjacking → X-Frame-Options. Día cero = vulnerabilidad sin parche que nadie conoce.
+- 🧩 Cookies: `Secure` (solo HTTPS), **`HttpOnly` (JS no la lee)**, **`SameSite` Strict/Lax/None (solo mismo sitio; None exige Secure)**, Domain, Path, Max-Age. CORS (lo configura el backend: qué orígenes pueden llamarle) ≠ CSP (de dónde se cargan los recursos) ≠ HSTS (siempre HTTPS). SAST (SonarQube) / DAST (ZAP, Burp) / SCA (Dependency-Check).
 
 **Conexiones con otros conceptos TAI:**
 - [[B1 - T5 IGUALDAD, DISCAPACIDAD, DEPENDENCIA Y LGTBI]] y [[Discapacidad]] — accesibilidad universal y diseño para todos como derecho de las personas con discapacidad.
