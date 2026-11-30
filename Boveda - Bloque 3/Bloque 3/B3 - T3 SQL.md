@@ -495,6 +495,159 @@ EXEC <nom_procedure> <lista_params>        -- separador de parámetros: ","
 
 ---
 
+## Parte IX — SQL de supuesto práctico (complemento)
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> Añadido el 30-11-2026. En **todos** los supuestos I (2018–2025) hay de 2 a 4 preguntas de escribir SQL sobre el modelo del enunciado, con cuatro sentencias casi iguales. Aquí están los **patrones** que piden y los **errores** con los que construyen los distractores. Ver `Especificaciones/Supuestos prácticos - análisis.md`.
+
+### 1. Patrones que se repiten
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> | Lo que piden | Sentencia correcta | Distractores típicos |
+> |---|---|---|
+> | Contar por grupo | `SELECT id_programa, COUNT(*) FROM MATRICULA GROUP BY id_programa;` | `GROUP id_programa` (sin `BY`); falta el `GROUP BY` con una columna no agregada; `SUM(*)` (no existe: `SUM` necesita columna) |
+> | Filtrar por un agregado | `… GROUP BY IdOpositor HAVING COUNT(IdSolicitud) > 1` | `WHERE COUNT(…) > 1` (no se pueden poner agregados en `WHERE`); `HAVING` antes de `GROUP BY`; usar en `WHERE` el alias del `SELECT` |
+> | Solo los que tienen relacionados | `SELECT … FROM ALUMNO INNER JOIN MATRICULA ON ALUMNO.id_alumno = MATRICULA.id_alumno` (o `WHERE id_alumno IN (SELECT id_alumno FROM MATRICULA)`) | `FROM A, B` sin condición (producto cartesiano); `IN MATRICULA` (sin subconsulta); referenciar una tabla que no está en el `FROM` |
+> | Los que **no** tienen relacionados (antijoin) | `SELECT C.NIF FROM Ciudadano C LEFT JOIN Inscripcion I ON C.NIF = I.NIF WHERE I.NIF IS NULL` | `INNER JOIN … IS NULL` (nunca devuelve nada); `LEFT JOIN` sin el `WHERE … IS NULL` (devuelve todos) |
+> | Lo mismo con subconsulta | `… WHERE NOT EXISTS (SELECT 1 FROM Inscripcion I WHERE I.NIF = C.NIF)` o `WHERE NIF NOT IN (SELECT NIF FROM Inscripcion)` | `NOT IN` falla si la subconsulta devuelve algún `NULL` (no devuelve filas) |
+> | Todas las filas de un lado, con su recuento | `SELECT C.nombre, COUNT(T.id) FROM TramoCalle T RIGHT JOIN Calle C ON … GROUP BY C.id, C.nombre` | Confundir de qué lado se conservan las filas. `COUNT(T.id)` da 0 si no hay tramos (`COUNT(*)` daría 1) |
+> | Traducir códigos a texto | `SELECT IdProceso, CASE IdFormaAcceso WHEN 'L' THEN 'Ingreso Libre' WHEN 'P' THEN 'Promoción Interna' END AS FormaAcceso FROM Proceso` | `IF … THEN … ENDIF` (no es SQL de consulta), `SWITCH` (Access), `IIF` (SQL Server/Access, y no en esa forma) |
+> | Empieza por… | `WHERE DNI LIKE '3%'` | `= 3*`, `IN ('3.')` |
+> | No termina en .pdf | `WHERE Denominacion NOT LIKE '%.pdf'` | `NOT LIKE 'pdf'` (sin comodín solo es igual a `'pdf'`) |
+> | Subir un 10 % | `UPDATE Ejercicio SET Duracion = Duracion * 1.1;` | `UPDATE TABLE …`, `UPDATE … FROM`, `+ 10%`, `*=` |
+> | Insertar | `INSERT INTO T (Codigo, Denominacion) VALUES ('TAI', 'Técnico…');` | `INSERT TO`; textos sin comillas; comilla sin cerrar (`'TAI,`) |
+> | Crear tabla | `CREATE TABLE T (id BIGINT PRIMARY KEY, txt VARCHAR(2000));` | `CREATE T (…)`, `CREATE NEW TABLE`, `CREATE TABLE T AS (…)` (`AS` va seguido de un `SELECT`) |
+> | Tabla con PK y FK | `…, PRIMARY KEY (idAula), FOREIGN KEY (idEdificio) REFERENCES Edificio (idEdificio))` | Olvidar la PK o la FK |
+> | Sin duplicados + búsquedas rápidas | `ALTER TABLE ALUMNO ADD CONSTRAINT dni_unique UNIQUE (dni);` | `CREATE INDEX` sin `UNIQUE` (no impide duplicados); `MODIFY … PRIMARY KEY` (ya hay PK); una vista con `DISTINCT` |
+> | Borrar tabla entera | `DROP TABLE PruebaOLD` | `TRUNCATE` (vacía, pero la tabla sigue), `DELETE TABLE`, `ERASE TABLE` |
+>
+> - **Comodines de `LIKE`**: `%` = cualquier secuencia (también vacía); `_` = **exactamente un** carácter. `ESCAPE '\'` para buscar un `%` literal. Los rangos `[0-9]` solo existen en SQL Server (el ejemplo de CHECK de la Parte II es T-SQL).
+> - **Comillas**: simples `'…'` = **texto**; dobles `"…"` = **identificador** (nombre de tabla o columna) en el estándar y en Oracle.
+> - **`UNIQUE` crea un índice único** automáticamente (Oracle, MySQL, SQL Server). Por eso es la respuesta a «sin duplicados **y** máximo rendimiento».
+> - Las funciones `COALESCE(a, b)` (primer no nulo) y `CASE` son **ANSI**; `NVL` (Oracle), `ISNULL` (SQL Server) e `IFNULL` (MySQL) son de cada fabricante.
+
+### 2. Diferencias entre dialectos (Oracle, SQL Server, MySQL)
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> | Necesidad | ANSI | **Oracle** (19c) | **SQL Server** (T-SQL) | **MySQL** |
+> |---|---|---|---|---|
+> | Autonumérico | `GENERATED … AS IDENTITY` | `CREATE SEQUENCE` + `seq.NEXTVAL`, o `GENERATED ALWAYS AS IDENTITY` (12c+) | `IDENTITY(1,1)` | `AUTO_INCREMENT` |
+> | Primeras N filas | `FETCH FIRST 10 ROWS ONLY` | `FETCH FIRST …` (12c+) o `WHERE ROWNUM <= 10` | `SELECT TOP 10 …` | `LIMIT 10` |
+> | Texto variable | `VARCHAR(n)` | **`VARCHAR2(n)`**; números `NUMBER(p,s)` | `VARCHAR`/`NVARCHAR` | `VARCHAR` |
+> | Concatenar | `a \|\| b` | `\|\|` o `CONCAT(a,b)` | `+` o `CONCAT` | `CONCAT(a,b)` |
+> | Fecha actual | `CURRENT_DATE` | `SYSDATE` | `GETDATE()` | `NOW()` |
+> | Nulo → valor | `COALESCE` | `NVL`, `NVL2`, `DECODE` | `ISNULL` | `IFNULL` |
+> | Tabla «vacía» para calcular | — | `SELECT … FROM DUAL` | `SELECT 1+1` sin `FROM` | sin `FROM` o `DUAL` |
+> | Lenguaje procedimental | SQL/PSM | **PL/SQL** | **Transact-SQL** | SQL/PSM propio |
+> | `UNIQUE` con nulos | — | Admite **varios** NULL | Admite **un solo** NULL | Admite varios NULL |
+
+### 3. Oracle: secuencias, usuarios y permisos
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> ```sql
+> CREATE SEQUENCE seq_matricula START WITH 1 INCREMENT BY 1 [NOCACHE] [NOCYCLE];
+> INSERT INTO MATRICULA (id_matricula, …) VALUES (seq_matricula.NEXTVAL, …);
+> SELECT seq_matricula.CURRVAL FROM DUAL;       -- último valor dado en la sesión
+>
+> CREATE USER EDUCA_USER IDENTIFIED BY "Clave_Segura1";
+> GRANT CREATE SESSION TO EDUCA_USER;           -- sin esto no puede ni conectarse
+> GRANT SELECT, INSERT ON ALUMNO TO EDUCA_USER;
+> ALTER USER EDUCA_USER ACCOUNT UNLOCK;
+> ```
+> - Secuencias: la sintaxis es **`START WITH` / `INCREMENT BY`** (pregunta 3 de PI 2025). `START 1`, `BEGIN WITH`, `STEP` e `INIT/NEXT` no existen. Una secuencia **no garantiza ausencia de huecos** (caché, *rollbacks*), pero sí **unicidad** con concurrencia.
+> - Usuarios: `CREATE USER … IDENTIFIED BY …` (pregunta R5 de 2025). `REGISTER USER`, `ADD USER` y `NEW USER` no existen. En **MySQL** la forma es `CREATE USER 'u'@'host' IDENTIFIED BY 'clave';`.
+> - En Oracle, **la cadena vacía `''` es NULL**, y el DDL hace ***commit* implícito**.
+
+### 4. SQL Server: procedimientos con parámetros
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> ```sql
+> CREATE PROCEDURE calcularTarifa @idZona INT, @Minutos INT     -- también CREATE PROC
+> AS
+> BEGIN
+>     SELECT … WHERE idZona = @idZona;
+> END;
+>
+> EXECUTE calcularTarifa 1, 50;                          -- por posición
+> EXECUTE calcularTarifa @idZona = 1, @Minutos = 50;     -- por nombre
+> EXECUTE calcularTarifa @Minutos = 50, @idZona = 1;     -- por nombre, en cualquier orden
+> EXECUTE calcularTarifa @Minutos = 50, 1;               -- ✗ INCORRECTA
+> ```
+> - Los parámetros llevan **`@`** y su **tipo**. `CREATE PROCED` no existe.
+> - Regla: si un parámetro va **por nombre**, **todos los siguientes** también tienen que ir por nombre.
+> - En Oracle (PL/SQL) se escribiría `CREATE OR REPLACE PROCEDURE calcularTarifa (p_idZona IN NUMBER, p_minutos IN NUMBER) IS BEGIN … END;` y se llamaría con `EXEC calcularTarifa(1, 50);` o `CALL`.
+
+### 5. MySQL: carga masiva desde CSV
+
+> [!complemento] Complemento · Conocimiento general (Claude)
+> `LOAD DATA LOCAL INFILE 'inscripciones.csv' INTO TABLE Inscripcion FIELDS TERMINATED BY ';' LINES TERMINATED BY '\n' IGNORE 1 ROWS;`
+> `LOCAL` = el fichero está en el **cliente**. `IGNORE 1 ROWS` se salta la cabecera. Salió en 2018. En SQL Server el equivalente es `BULK INSERT`; en PostgreSQL, `COPY`.
+
+### 6. PL/SQL escrito (Oracle)
+
+> [!complemento] Complemento · Conocimiento general (Claude), «segundo círculo»
+> Añadido el 30-11-2026. **Todavía no ha salido** escrito en un supuesto, pero el stack de 2025 es **Oracle 19c**, y PL/SQL ya salió como concepto en 2022. La Parte VII trae la plantilla genérica de SQL/PSM; aquí está la sintaxis de Oracle.
+>
+> **Estructura de un bloque** (las secciones `DECLARE` y `EXCEPTION` son opcionales):
+> ```sql
+> DECLARE
+>     v_nombre   ALUMNO.nombre%TYPE;          -- mismo tipo que la columna
+>     r_alumno   ALUMNO%ROWTYPE;              -- registro con la estructura de la fila
+>     v_total    NUMBER := 0;                 -- asignación con :=
+> BEGIN
+>     SELECT nombre INTO v_nombre FROM ALUMNO WHERE id_alumno = 7;   -- SELECT … INTO: exactamente 1 fila
+>     DBMS_OUTPUT.PUT_LINE('Hola ' || v_nombre);                     -- imprimir (SET SERVEROUTPUT ON)
+> EXCEPTION
+>     WHEN NO_DATA_FOUND THEN  DBMS_OUTPUT.PUT_LINE('No existe');    -- SELECT INTO sin filas
+>     WHEN TOO_MANY_ROWS THEN  DBMS_OUTPUT.PUT_LINE('Más de una');   -- SELECT INTO con varias
+>     WHEN OTHERS THEN         RAISE;                                -- cualquier otra
+> END;
+> /
+> ```
+>
+> | Elemento | Sintaxis de Oracle |
+> |---|---|
+> | Condicional | `IF c THEN … ELSIF c2 THEN … ELSE … END IF;` (ojo: **`ELSIF`**, no `ELSEIF`) · `CASE … WHEN … THEN … END CASE;` |
+> | Bucles | `LOOP … EXIT WHEN c; END LOOP;` · `WHILE c LOOP … END LOOP;` · `FOR i IN 1..10 LOOP … END LOOP;` |
+> | Cursor explícito | `CURSOR c IS SELECT …;` → `OPEN c; FETCH c INTO r; EXIT WHEN c%NOTFOUND; CLOSE c;` |
+> | Cursor en un `FOR` (abre, recorre y cierra solo) | `FOR r IN (SELECT * FROM ALUMNO) LOOP … r.nombre … END LOOP;` |
+> | Atributos de un cursor | `%FOUND`, `%NOTFOUND`, `%ROWCOUNT`, `%ISOPEN`. `SQL%ROWCOUNT` = filas afectadas por el último DML |
+> | Error propio | `RAISE_APPLICATION_ERROR(-20001, 'Mensaje');` (códigos de **−20000 a −20999**) |
+> | Excepción propia | `e_saldo EXCEPTION;` … `RAISE e_saldo;` … `WHEN e_saldo THEN …` |
+>
+> ```sql
+> CREATE OR REPLACE PROCEDURE alta_matricula (p_alumno IN NUMBER, p_programa IN NUMBER, p_id OUT NUMBER) IS
+> BEGIN
+>     INSERT INTO MATRICULA (id_matricula, id_alumno, id_programa)
+>     VALUES (seq_matricula.NEXTVAL, p_alumno, p_programa)
+>     RETURNING id_matricula INTO p_id;
+>     COMMIT;
+> END alta_matricula;
+>
+> CREATE OR REPLACE FUNCTION num_matriculas (p_alumno IN NUMBER) RETURN NUMBER IS
+>     v NUMBER;
+> BEGIN
+>     SELECT COUNT(*) INTO v FROM MATRICULA WHERE id_alumno = p_alumno;
+>     RETURN v;                                   -- la función DEBE devolver un valor
+> END;
+> -- Uso: SELECT nombre, num_matriculas(id_alumno) FROM ALUMNO;
+> -- Procedimiento: EXEC alta_matricula(7, 3, :id);   o   BEGIN alta_matricula(7, 3, v_id); END;
+>
+> CREATE OR REPLACE TRIGGER trg_alumno_bi
+> BEFORE INSERT ON ALUMNO
+> FOR EACH ROW
+> BEGIN
+>     :NEW.dni := UPPER(:NEW.dni);                -- :NEW / :OLD en triggers de fila
+>     IF :NEW.fecha_alta IS NULL THEN :NEW.fecha_alta := SYSDATE; END IF;
+> END;
+> ```
+> - **Procedimiento frente a función**: la función lleva `RETURN tipo` en la cabecera, **devuelve un valor** y se puede usar dentro de un `SELECT`. El procedimiento devuelve datos solo con parámetros `OUT`/`IN OUT` y se llama como sentencia.
+> - En un trigger: `:NEW` (valores nuevos; en `INSERT` y `UPDATE`) y `:OLD` (valores anteriores; en `UPDATE` y `DELETE`). En un trigger `BEFORE` se puede **modificar `:NEW`**. Un trigger de fila (`FOR EACH ROW`) **no puede consultar la tabla que lo dispara** (error de «tabla mutante»).
+> - **Paquete** (`PACKAGE`): agrupa procedimientos, funciones, tipos y variables. Tiene especificación (`CREATE PACKAGE`, la parte pública) y cuerpo (`CREATE PACKAGE BODY`). Se llaman con `paquete.proc(…)`.
+> - **T-SQL (SQL Server) para comparar**: variables con `@` (`DECLARE @v INT; SET @v = 1;`), `PRINT`, `BEGIN TRY … END TRY BEGIN CATCH … END CATCH`, `RAISERROR`/`THROW`, sin `%TYPE`, y en los triggers las pseudotablas **`inserted` / `deleted`**.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
 - SQL: 4GL declarativo + extensión procedural (SQL/PSM = PL/SQL en Oracle, Transact-SQL en SQL Server).
@@ -519,6 +672,11 @@ EXEC <nom_procedure> <lista_params>        -- separador de parámetros: ","
 - Triggers: BEFORE/AFTER/INSTEAD OF + INSERT/UPDATE/DELETE, FOR EACH ROW/STATEMENT. No aceptan parámetros ni pueden gestionar transacciones. INSTEAD OF anula la sentencia original.
 - Procedimientos: no retornan valor (a diferencia de funciones), parámetros IN/OUT/INOUT, se invocan con CALL. Cursores recorren resultados fila a fila (DataReader/ResultSet por debajo).
 - EXPLAIN PLAN: plan de ejecución del SGBD. CREATE VIEW ... WITH CHECK OPTION: bloquea inserts/updates que no cumplan el filtro de la vista.
+- 🧩 Supuesto: agregado en `HAVING`, nunca en `WHERE`; `GROUP BY` con todas las columnas no agregadas; `SUM(*)` no existe. Antijoin = `LEFT JOIN … WHERE B.k IS NULL` ≈ `NOT EXISTS` (`NOT IN` falla con NULL). `CASE … WHEN … THEN … END` (ANSI; `IIF`/`SWITCH` no lo son). `LIKE`: `%` = cualquier secuencia, `_` = un carácter. Comillas simples = texto, dobles = identificador.
+- 🧩 `UNIQUE` = sin duplicados + índice único. `DROP` borra la tabla; `TRUNCATE` la vacía. `CREATE TABLE … AS` va seguido de un `SELECT`.
+- 🧩 Dialectos: autonumérico SEQUENCE/IDENTITY (Oracle), IDENTITY(1,1) (SQL Server), AUTO_INCREMENT (MySQL); límite FETCH FIRST/ROWNUM, TOP, LIMIT; VARCHAR2, NVL, DUAL, SYSDATE (Oracle).
+- 🧩 Oracle: `CREATE SEQUENCE s START WITH 1 INCREMENT BY 1`, `s.NEXTVAL`; `CREATE USER u IDENTIFIED BY p` + `GRANT CREATE SESSION`. SQL Server: `CREATE PROCEDURE p @a INT, @b INT`; `EXEC p 1, 50` o por nombre; tras uno por nombre, todos por nombre. MySQL: `LOAD DATA LOCAL INFILE … FIELDS TERMINATED BY ';' IGNORE 1 ROWS`.
+- 🧩 PL/SQL: `DECLARE … BEGIN … EXCEPTION … END; /`; `%TYPE`, `%ROWTYPE`, `:=`; `SELECT … INTO` (sin filas → `NO_DATA_FOUND`; varias → `TOO_MANY_ROWS`); `IF … ELSIF … END IF`; `FOR r IN (SELECT…) LOOP`; cursor `OPEN/FETCH/%NOTFOUND/CLOSE`; `RAISE_APPLICATION_ERROR(-20000…-20999)`; `DBMS_OUTPUT.PUT_LINE`. Una función tiene `RETURN` y va dentro de un SELECT; un procedimiento usa `OUT`. Trigger: `:NEW`/`:OLD` (T-SQL: `inserted`/`deleted`). `PACKAGE` + `PACKAGE BODY`.
 
 **Conexiones con otros conceptos TAI:**
 - [[B2 - T5 NOSQL Y BIG DATA]] — el modelo relacional (SQL, ACID) frente al que se definen por contraste las bases de datos NoSQL (BASE, teorema CAP).
