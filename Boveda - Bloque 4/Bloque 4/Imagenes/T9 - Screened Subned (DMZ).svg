@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#16222e"/>
+</marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#1b7a3a"/>
+</marker>
+<marker id="r" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="30" text-anchor="middle" font-size="18" font-weight="bold">Screened Subnet (DMZ): ¿qué hay entre la DMZ y la red interna?</text>
+
+<rect x="20" y="140" width="110" height="80" rx="8" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="75" y="185" text-anchor="middle">Internet</text>
+
+<rect x="170" y="140" width="120" height="80" rx="8" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="230" y="172" text-anchor="middle">Router externo</text>
+<text x="230" y="192" text-anchor="middle">/ firewall</text>
+<text x="230" y="210" text-anchor="middle" font-size="14">(hace PAT)</text>
+
+<rect x="330" y="110" width="170" height="140" rx="10" fill="#fff4d6" stroke="#b9770e" stroke-width="2"/>
+<text x="415" y="135" text-anchor="middle" font-weight="bold">Red perimétrica</text>
+<text x="415" y="155" text-anchor="middle">(DMZ)</text>
+<text x="415" y="185" text-anchor="middle">Bastion host(s):</text>
+<text x="415" y="205" text-anchor="middle">web, DNS, MTA,</text>
+<text x="415" y="225" text-anchor="middle">proxy inverso, VPN</text>
+
+<rect x="540" y="140" width="100" height="80" rx="8" fill="#d8f0df" stroke="#1b7a3a" stroke-width="4"/>
+<text x="590" y="175" text-anchor="middle" font-weight="bold">FIREWALL</text>
+<text x="590" y="197" text-anchor="middle">(interno)</text>
+
+<rect x="680" y="140" width="100" height="80" rx="8" fill="#eef3f8" stroke="#16222e" stroke-width="2"/>
+<text x="730" y="185" text-anchor="middle">Red interna</text>
+
+<line x1="130" y1="180" x2="168" y2="180" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="290" y1="180" x2="328" y2="180" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="500" y1="180" x2="538" y2="180" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="640" y1="180" x2="678" y2="180" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+
+<text x="590" y="125" text-anchor="middle" fill="#1b7a3a" font-weight="bold">Respuesta</text>
+<line x1="590" y1="130" x2="590" y2="138" stroke="#1b7a3a" stroke-width="2" marker-end="url(#g)"/>
+
+<path d="M 430 260 Q 430 330 590 330 L 700 330 Q 730 330 730 225" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="8,5" marker-end="url(#r)"/>
+<text x="560" y="355" text-anchor="middle" fill="#c0392b" font-weight="bold">DMZ → red interna: PROHIBIDO</text>
+
+<rect x="30" y="385" width="740" height="60" rx="8" fill="#f4f6f8" stroke="#16222e"/>
+<text x="400" y="408" text-anchor="middle">Si comprometen un bastion host, aún deben cruzar el segundo firewall.</text>
+<text x="400" y="430" text-anchor="middle">Entrada: «router externo/firewall»; interior: «firewall» (nota B4-T9, 1.2).</text>
+</svg>

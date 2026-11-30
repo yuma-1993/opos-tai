@@ -612,8 +612,8 @@ function vDetalle(){
       <button class="btn sec" data-act="fl-ir" ${nFallos(id)?'':'disabled'}>Repasar fallos · ${nFallos(id)}</button>
       <button class="btn sec" data-vid="ir" data-id="${esc(id)}" ${S.notasIds.includes(id)?'':'disabled title="La nota de este tema aún no está en la plataforma"'}>🎬 Hacer vídeo</button></div></div>
     ${razonGen(id)?`<p class="small muted">${esc(razonGen(id))}</p>`:''}
-    <div class="tabs" role="tablist"><button role="tab" aria-selected="${S.tab==='progreso'}" data-act="tab" data-t="progreso">Progreso</button><button role="tab" aria-selected="${S.tab==='preguntas'}" data-act="tab" data-t="preguntas">Preguntas · ${m.qs.length}</button><button role="tab" aria-selected="${S.tab==='curso'}" data-act="tab" data-t="curso">Curso${S.LC[id]&&S.LC[id].curso?' · '+S.LC[id].lecs.length:''}</button><button role="tab" aria-selected="${S.tab==='imp'}" data-act="tab" data-t="imp">★ Imprescindibles${typeof impDeTema==='function'&&impDeTema(id).length?' · '+impDeTema(id).length:''}</button></div>
-    ${S.tab==='curso' && typeof limAviso==='function' ? limAviso(id) : ''}${cargando ? '<p class="muted">Cargando datos…</p>' : (S.tab==='progreso' ? vProgreso(id,m) : S.tab==='curso' ? vCurso(id) : S.tab==='imp' ? (typeof vImpTema==='function' ? vImpTema(id) : '') : vPreguntas(id,m))}`;
+    <div class="tabs" role="tablist"><button role="tab" aria-selected="${S.tab==='progreso'}" data-act="tab" data-t="progreso">Progreso</button><button role="tab" aria-selected="${S.tab==='lect'}" data-act="tab" data-t="lect">📖 Primera lectura</button><button role="tab" aria-selected="${S.tab==='preguntas'}" data-act="tab" data-t="preguntas">Preguntas · ${m.qs.length}</button><button role="tab" aria-selected="${S.tab==='curso'}" data-act="tab" data-t="curso">Curso${S.LC[id]&&S.LC[id].curso?' · '+S.LC[id].lecs.length:''}</button><button role="tab" aria-selected="${S.tab==='imp'}" data-act="tab" data-t="imp">★ Imprescindibles${typeof impDeTema==='function'&&impDeTema(id).length?' · '+impDeTema(id).length:''}</button></div>
+    ${S.tab==='curso' && typeof limAviso==='function' ? limAviso(id) : ''}${S.tab==='curso' && window.lectAsiTema ? window.lectAsiTema(id) : ''}${cargando ? '<p class="muted">Cargando datos…</p>' : (S.tab==='progreso' ? vProgreso(id,m) : S.tab==='lect' ? (window.vLect ? window.vLect(id) : '') : S.tab==='curso' ? vCurso(id) : S.tab==='imp' ? (typeof vImpTema==='function' ? vImpTema(id) : '') : vPreguntas(id,m))}`;
 }
 
 /* ---------- test ---------- */
@@ -5445,7 +5445,7 @@ function resultado(c, cab){
   const inv = r.inventado.map((x,i)=>{ const k = 'i'+i, gd = c.guard[k] || {};
     return `<div class="panel" style="gap:6px"><div><span class="chip bad">Inventado</span> ${esc(x.texto)}</div><p class="small muted">${esc(x.motivo)}</p><div class="nav"><button class="btn sec" data-ls="dif-inv" data-k="${k}" data-i="${i}" ${gd.dif?'disabled':''}>${gd.dif?'⚑ Guardado en «Me cuesta»':'⚑ Me cuesta'}</button></div></div>`; }).join('');
   return `${cab}<div class="vp-q"><div class="vp-kick">Corrección</div><div class="q"><span class="chip ${cls}" style="font-size:1.1em">${r.nota} %</span> ${rec.length} de ${r.puntos.length} puntos de la nota recordados</div></div>
-    ${r.comentario ? `<p>${esc(r.comentario)}</p>` : ''}
+    ${r.comentario ? `<p>${esc(r.comentario)}</p>` : ''}${window.lectAsi ? window.lectAsi(c.ap.id) : ''}
     <p class="small muted">${r.cambio ? esc(r.cambio)+' ' : ''}Próxima prueba en frío: <b>${esc(r.dueDia)}</b>.${r.descartados ? ` (${r.descartados} punto${r.descartados>1?'s':''} descartado${r.descartados>1?'s':''} por no poder verificar su cita en la nota.)` : ''}</p>
     ${r.nota < 30 && c.nivel > 0 ? `<div class="panel"><p><b>Ha salido muy bajo.</b> La dificultad ha bajado: repite ahora el apartado con más pistas para conseguir recordar algo.</p><div class="nav"><button class="btn" data-ls="repetir">Repetir ahora con pistas</button></div></div>` : ''}
     ${mal.length || inv ? `<h3>Lo que falló · tú decides qué guardar</h3>${filas}${inv}` : '<p class="up"><b>No ha fallado nada.</b></p>'}
@@ -5526,7 +5526,7 @@ window.vLim = () => {
     ${L.msg ? `<p class="small down" role="status">${esc(L.msg)}</p>` : ''}
     ${!L.listo ? '<p class="muted small">Cargando…</p>' : ''}
     ${hoyL.length ? `<h3>Toca hoy · prueba en frío</h3><p class="small muted">Sin repasar antes: es lo más parecido al examen y mide lo que tienes de verdad.</p><div class="tablewrap"><table><thead><tr><th>Apartado</th><th>Nivel</th><th>Última nota</th><th></th></tr></thead><tbody>${hoyL.map(a=>{ const lv = a.notas && a.notas.length ? a.notas[a.notas.length-1].p : null; return `<tr><td>${esc(nombreTema(a.tema))}<div class="small muted">${esc(a.titulo)}</div></td><td>${esc(NIV[a.nivel==null?1:a.nivel])}</td><td>${lv!=null?lv+' %':'—'}</td><td><button class="btn" data-lim="ini" data-t="${esc(a.tema)}" data-id="${esc(a._id)}">Empezar</button></td></tr>`; }).join('')}</tbody></table></div>` : ''}
-    ${(()=>{ const pr = L.ap.filter(a=>!debeHoy(a) && !(a.notas && a.notas.length)).sort((a,b)=>a.dueDia<b.dueDia?-1:1); return pr.length ? `<h3>Programados · aún sin hacer</h3><p class="small muted">Entraron aquí (los artículos, desde 📜 Mis artículos) y esperan a su primera prueba en frío. Mejor esperar a la fecha: recordar tras unos días fija más. Si quieres, puedes adelantarla.</p><div class="tablewrap"><table><thead><tr><th>Qué</th><th>Primera prueba en frío</th><th></th></tr></thead><tbody>${pr.map(a=>`<tr><td>${esc(nombreTema(a.tema))}<div class="small muted">${a.art ? '📜 ' : ''}${esc(a.titulo)}</div></td><td>${esc(fmtFecha(a.dueDia))}</td><td><button class="btn sec" data-lim="ini" data-t="${esc(a.tema)}" data-id="${esc(a._id)}">Adelantar</button></td></tr>`).join('')}</tbody></table></div>` : ''; })()}
+    ${(()=>{ const pr = L.ap.filter(a=>!debeHoy(a) && !(a.notas && a.notas.length)).sort((a,b)=>a.dueDia<b.dueDia?-1:1); return pr.length ? `<h3>Programados · aún sin hacer</h3><p class="small muted">Entraron aquí (los artículos, desde 📜 Mis artículos; los apartados, desde 📖 Primera lectura) y esperan a su primera prueba en frío. Mejor esperar a la fecha: recordar tras unos días fija más. Si quieres, puedes adelantarla.</p><div class="tablewrap"><table><thead><tr><th>Qué</th><th>Primera prueba en frío</th><th></th></tr></thead><tbody>${pr.map(a=>`<tr><td>${esc(nombreTema(a.tema))}<div class="small muted">${a.art ? '📜 ' : ''}${esc(a.titulo)}</div></td><td>${esc(fmtFecha(a.dueDia))}</td><td><button class="btn sec" data-lim="ini" data-t="${esc(a.tema)}" data-id="${esc(a._id)}">Adelantar</button></td></tr>`).join('')}</tbody></table></div>` : ''; })()}
     <h3>Nueva sesión</h3>
     <div class="nav">${selTema()}</div>
     ${L.cargando ? '<p class="muted small" role="status">Cargando los apartados…</p>' : L.apts ? (L.apts.length ? `<div class="tablewrap"><table><thead><tr><th>Apartado</th><th>Nivel</th><th>Última nota</th><th></th></tr></thead><tbody>${L.apts.map(filaApt).join('')}</tbody></table></div>` : '<p class="small muted">Este tema no tiene apartados (##) con contenido suficiente.</p>') : '<p class="small muted">Elige un tema para ver sus apartados.</p>'}
@@ -5574,14 +5574,31 @@ tr.cal-ph td{background:var(--bg);font-weight:600;font-size:.78rem;text-transfor
 /* ---------- Calendario: plan semana a semana hasta el examen ---------- */
 (function(){
 const DEF = {fecha:'2027-05-16', horas:15, hNuevo:4, hRep:1, hSim:3, ankiH:1.5};
-const C = S.cal = {cfg:{...DEF}, listo:false, msg:'', db:null};
+const C = S.cal = {cfg:{...DEF}, listo:false, msg:'', db:null, sem:{}, semListo:false, sw:null, verRev:false, snapSuc:false, escribiendo:false};
 (async function(){
   try{
-    const db = await window.claude.use('db'); if (!db){ C.listo = true; return; }
+    const db = await window.claude.use('db'); if (!db){ C.listo = true; C.semListo = true; return; }
     C.db = db;
     db.collection('cal_cfg').onSnapshot(s=>{ const d = s.docs.find(x=>x.id==='cfg'); C.cfg = {...DEF, ...(d ? d.data() : {})}; C.listo = true; softRender(); }, ()=>{ C.listo = true; });
-  }catch(e){ C.listo = true; }
+    /* Foto de cada semana (lo que proponía el plan) para el repaso de la semana siguiente */
+    db.collection('cal_sem').onSnapshot(s=>{ C.sem = Object.fromEntries(s.docs.map(d=>[d.id, d.data()])); C.semListo = true; softRender(); }, ()=>{ C.semListo = true; });
+  }catch(e){ C.listo = true; C.semListo = true; }
 })();
+const puede = () => !!C.db && (typeof puedeEscribir!=='function' || puedeEscribir());
+const lunesDe = s => { const dow = new Date(utc(s)).getUTCDay(); return addDias(s, -((dow+6)%7)); };
+/* Días con trabajo real en cada tema: tests (también de simulacro), curso y tarjetas Anki creadas.
+   Repasar tarjetas Anki no cuenta: se hace a diario con todo. */
+let ACT = {};
+const isoTs = ts => isoLocal(new Date(ts));
+function actMapa(){
+  const m = {}, add = (id,d) => { if (id && d) (m[id] ||= new Set()).add(d); };
+  (S.intentos||[]).forEach(a=>add(a.tema, a.fecha || (a.ts ? isoTs(a.ts) : null)));
+  (S.prog||[]).forEach(p=>[p.superadaTs, p.explicacion && p.explicacion.ts, ...(p.intentosCheck||[]).map(x=>x.ts), ...(p.repasos||[]).map(x=>x.ts)].forEach(ts=>{ if (ts) add(p.tema, isoTs(ts)); }));
+  (S.akC||[]).forEach(c=>{ if (c.creada) add(c.deck, isoTs(c.creada)); });
+  const r = {}; for (const id in m) r[id] = [...m[id]].sort(); return r;
+}
+const actDias = id => ACT[id] || [];
+const REP_D = [7,21,42,70];
 const num = (v,mn,mx,def) => { v = parseFloat(String(v).replace(',','.')); return isFinite(v) ? Math.min(mx, Math.max(mn, v)) : def; };
 const corto = (s,n) => s.length>n ? s.slice(0,n-1)+'…' : s;
 const FASES = {1:'Primera pasada',2:'Consolidación y simulacros',3:'Mantenimiento'};
@@ -5615,13 +5632,37 @@ function plan(cfg, est){
     weeks.push({w, ini:addDias(mon0,7*w), fin:addDias(mon0,7*w+6), fase: w<p1?1:w<p1+p2?2:3, items:[], cap:Math.max(0,(cfg.horas-cfg.ankiH)*f), tot:cfg.horas*f, usado:0, f});
   }
   const progRep = (id,w) => { for (const d of [1,3,6,10]) if (w+d<nW) (rev[w+d] ||= []).push(id); };
+  /* Temas ya sólidos: repasos a +7, +21, +42 y +70 días desde el primer día que trabajaste el tema.
+     Un repaso está hecho si trabajaste el tema ese día o después; el primero sin hacer marca el calendario
+     (si ya venció, sale esta semana como «toca ya») y los siguientes se cuentan desde él. */
+  const venc = new Set();
+  const repReal = id => {
+    const ds = actDias(id); if (!ds.length){ progRep(id,0); return; }
+    const a = ds[0]; let k = 0;
+    while (k<REP_D.length && ds.some(d=>d>=addDias(a,REP_D[k]))) k++;
+    if (k>=REP_D.length) return;
+    const due = addDias(a, REP_D[k]), sh = Math.max(0, Math.floor(diasEntre(mon0, due)/7));
+    for (let j=k; j<REP_D.length; j++){ const w = sh + Math.round((REP_D[j]-REP_D[k])/7); if (w<nW) (rev[w] ||= []).push(id); }
+    if (due <= hs) venc.add(id);
+  };
   const cola = [], orden = [];
-  est.filter(x=>x.k==='solido').forEach(x=>{ progRep(x.t.id,0); orden.push({id:x.t.id, n:x.nota}); });
+  est.filter(x=>x.k==='solido').forEach(x=>{ repReal(x.t.id); orden.push({id:x.t.id, n:x.nota}); });
   /* Orden = ranking de 🎯 Prioridades (preguntas que ganas por hora); horas de tema nuevo según sus llamas */
   est.filter(x=>x.k!=='solido').sort((a,b)=>(b.y10||0)-(a.y10||0)).forEach(x=>{
     if (x.k==='sin') cola.push({id:x.t.id, tipo:'nuevo', h:hNuevoDe(cfg, x.t.id)});
     else { cola.push({id:x.t.id, tipo:'refuerzo', h:x.k==='medio'?1.5:3}); orden.push({id:x.t.id, n:x.nota??5}); }
   });
+  /* «Prefiero otro tema»: solo vale para la semana en que se eligió. Los elegidos pasan delante esta semana;
+     los que dejas salen de esta semana y vuelven a su puesto en el orden a partir de la siguiente. */
+  const pref = (cfg.pref && cfg.pref.sem===mon0) ? cfg.pref : null;
+  let aparte = [];
+  if (pref){
+    const pos = Object.fromEntries(cola.map((c,i)=>[c.id,i])), fr = [];
+    (pref.pon||[]).forEach(id=>{ const i = cola.findIndex(c=>c.id===id); if (i>=0) fr.push(cola.splice(i,1)[0]); });
+    (pref.quita||[]).forEach(id=>{ const i = cola.findIndex(c=>c.id===id); if (i>=0) aparte.push(cola.splice(i,1)[0]); });
+    aparte.sort((a,b)=>pos[a.id]-pos[b.id]);
+    cola.unshift(...fr);
+  }
   let carry = [], cur = null, ptr = 0, orden2 = null;
   const poner = (W,tipo,id,h) => { W.items.push({tipo,id,h}); W.cap -= h; W.usado += h; };
   for (const W of weeks){
@@ -5629,7 +5670,7 @@ function plan(cfg, est){
     if (W.fase===3 || (W.fase===2 && (w-p1)%2===1)){ const h = Math.min(cfg.hSim, W.cap); if (h>0.01) poner(W,'simulacro',null,h); }
     const due = carry.concat(rev[w]||[]); carry = [];
     let capRep = W.cap * (W.fase===1 ? 0.45 : W.fase===2 ? 0.6 : 0.8);
-    for (const id of due){ if (capRep >= cfg.hRep-1e-9){ poner(W,'repaso',id,cfg.hRep); capRep -= cfg.hRep; } else carry.push(id); }
+    for (const id of due){ if (capRep >= cfg.hRep-1e-9){ poner(W,'repaso',id,cfg.hRep); if (w===0 && venc.has(id)) W.items[W.items.length-1].venc = true; capRep -= cfg.hRep; } else carry.push(id); }
     if (W.fase<3){
       let b = W.fase===1 ? W.cap : W.cap*0.5;
       while (b>0.05 && (cur||cola.length)){
@@ -5650,6 +5691,7 @@ function plan(cfg, est){
         poner(W,'flojos',id,cfg.hRep*1.5);
       }
     }
+    if (w===0 && aparte.length){ cola.unshift(...aparte); aparte = []; }
   }
   const sin = [cur ? cur.id : null, ...cola.map(x=>x.id)].filter(Boolean);
   return {weeks, p1, p2, p3, nW, mon0, off, hecho, sin};
@@ -5659,11 +5701,85 @@ function horasMin(cfg, est){ for (let h=Math.ceil(cfg.horas)+1; h<=60; h++) if (
 const chip = it => {
   if (it.tipo==='simulacro') return `<button class="chip good" data-act="vista" data-v="sim">Simulacro · ${fmtN(it.h)} h</button>`;
   const t = TEMA[it.id]; if (!t) return '';
-  const cls = {nuevo:'acc', refuerzo:'warn', repaso:'', flojos:'bad'}[it.tipo];
-  const lab = {nuevo:'Nuevo', refuerzo:'Reforzar', repaso:'Repaso', flojos:'Flojos'}[it.tipo];
+  const cls = it.venc ? 'warn' : {nuevo:'acc', refuerzo:'warn', repaso:'', flojos:'bad'}[it.tipo];
+  const lab = it.venc ? 'Repaso · toca ya' : {nuevo:'Nuevo', refuerzo:'Reforzar', repaso:'Repaso', flojos:'Flojos'}[it.tipo];
   return `<button class="chip ${cls}" data-act="ir" data-id="${esc(it.id)}" title="${esc(t.titulo)}">${lab} · ${llm(it.id)}${esc(it.id)} ${esc(corto(t.titulo,24))} · ${fmtN(it.h)} h${it.cont?' …':''}</button>`;
 };
 const EST = {sin:['Sin empezar',''], empezado:['Empezado, sin test','warn'], flojo:['Flojo','bad'], medio:['Medio','warn'], solido:['Sólido','good']};
+const TIPO_L = {nuevo:'Nuevo', refuerzo:'Reforzar', repaso:'Repaso', flojos:'Flojos', simulacro:'Simulacro'};
+const chipId = (id, cls, extra) => TEMA[id] ? `<button class="chip ${cls||''}" data-act="ir" data-id="${esc(id)}" title="${esc(TEMA[id].titulo)}">${llm(id)}${esc(id)} ${esc(corto(TEMA[id].titulo,24))}${extra||''}</button>` : '';
+const finPasada = P => { const u = Math.max(-1, ...Object.values(P.hecho)); return u>=0 ? addDias(P.mon0, 7*u) : null; };
+/* Diferencia de fechas de fin de la primera pasada, en palabras */
+function cambioFin(antes, ahora){
+  if (!antes || !ahora) return '';
+  const d = diasEntre(antes, ahora);
+  return d===0 ? `La primera pasada sigue acabando la semana del ${fmtFecha(ahora).slice(0,5)}.`
+    : d>0 ? `La primera pasada acaba ahora la semana del ${fmtFecha(ahora).slice(0,5)}: <b>${d} días más tarde</b> (antes, la del ${fmtFecha(antes).slice(0,5)}).`
+    : `La primera pasada acaba ahora la semana del ${fmtFecha(ahora).slice(0,5)}: <b>${-d} días antes</b> (antes, la del ${fmtFecha(antes).slice(0,5)}).`;
+}
+function cambioSin(antes, ahora){
+  if (antes===undefined || antes===null || antes===ahora) return ahora ? `Siguen ${ahora} temas sin hueco.` : 'No se cae ningún tema.';
+  return ahora>antes ? `<b class="down">Temas sin hueco: ${antes} → ${ahora}.</b>` : `<b class="up">Temas sin hueco: ${antes} → ${ahora}.</b>`;
+}
+
+/* ----- Repaso de la semana: lo que proponía el plan frente a lo que hiciste ----- */
+function revSemana(P){
+  const sem = P.mon0, cur = C.sem[sem] || {};
+  const prevId = Object.keys(C.sem).filter(k=>k<sem).sort().pop();
+  if (!prevId) return '';
+  if (cur.revVisto && !C.verRev) return `<p class="small"><button class="chip" data-calx="rev-ver">Ver el repaso de la semana pasada</button></p>`;
+  const pv = C.sem[prevId], ini = pv.ini || prevId, fin = addDias(sem,-1), larga = diasEntre(ini, fin) > 7;
+  const hizo = id => actDias(id).some(d=>d>=ini && d<=fin);
+  const items = (pv.items||[]).filter(i=>i.id && TEMA[i.id]);
+  const pIds = [...new Set(items.map(i=>i.id))], tipoDe = id => items.find(i=>i.id===id).tipo;
+  const hechos = pIds.filter(hizo), no = pIds.filter(id=>!hizo(id));
+  const extra = TEMAS.map(t=>t.id).filter(id=>!pIds.includes(id) && hizo(id));
+  const simPlan = (pv.items||[]).some(i=>i.tipo==='simulacro');
+  const simHecho = (S.intentos||[]).some(a=>a.origen==='simulacro' && a.fecha>=ini && a.fecha<=fin);
+  const donde = id => {
+    if (P.weeks[0].items.some(i=>i.id===id)) return 'pasa a esta semana';
+    const w = P.hecho[id]; if (w!==undefined) return `primera pasada la semana del ${fmtFecha(addDias(P.mon0,7*w)).slice(0,5)}`;
+    const W = P.weeks.find(W=>W.items.some(i=>i.id===id)); if (W) return `vuelve la semana del ${fmtFecha(W.ini).slice(0,5)}`;
+    return P.sin.includes(id) ? '<span class="down">ahora se queda sin hueco</span>' : 'sigue en la cola';
+  };
+  const fila = (id, txt) => `<li>${chipId(id,'')} <span class="small muted">${txt}</span></li>`;
+  return `<div class="panel" style="border-left:3px solid var(--accent)"><h3>Repaso de la semana</h3>
+    <p class="small muted">${larga ? `Desde el ${fmtFecha(ini)} hasta el ${fmtFecha(fin)} (no abriste el Calendario entre medias): lo que proponía el plan la semana del ${fmtFecha(ini).slice(0,5)} y lo que hiciste en todo ese tiempo.` : `Semana del ${fmtFecha(ini).slice(0,5)} al ${fmtFecha(fin).slice(0,5)}: lo que proponía el plan y lo que hiciste de verdad (tests, curso o tarjetas Anki nuevas de ese tema).`} Nada se pierde: el plan ya se ha recolocado.</p>
+    ${hechos.length ? `<p class="small"><b class="up">Hecho (${hechos.length})</b></p><ul class="small" style="margin:0;padding-left:1.2rem">${hechos.map(id=>fila(id, TIPO_L[tipoDe(id)])).join('')}</ul>` : ''}
+    ${no.length ? `<p class="small"><b>No dio tiempo (${no.length})</b> <span class="muted">· vuelve a su puesto en 🎯 Prioridades</span></p><ul class="small" style="margin:0;padding-left:1.2rem">${no.map(id=>fila(id, `${TIPO_L[tipoDe(id)]} → ${donde(id)}`)).join('')}</ul>` : ''}
+    ${extra.length ? `<p class="small"><b>Hiciste además o en su lugar (${extra.length})</b> <span class="muted">· ya cuenta en el plan</span></p><div class="cal-items">${extra.map(id=>chipId(id,'acc')).join('')}</div>` : ''}
+    ${simPlan ? `<p class="small">Simulacro: ${simHecho ? '<b class="up">hecho</b>' : 'no hecho; el siguiente sale cuando toque, no se acumula.'}</p>` : ''}
+    ${!pIds.length && !extra.length ? '<p class="small muted">El plan de esa semana no tenía temas y no hubo actividad.</p>' : ''}
+    <p class="small">${cambioFin(pv.finPasada, finPasada(P))} ${cambioSin(pv.sin, P.sin.length)}</p>
+    <div class="nav">${cur.revVisto ? '<button class="chip" data-calx="rev-ocultar">Ocultar</button>' : '<button class="btn sec" data-calx="rev-ok">Entendido</button>'}</div></div>`;
+}
+
+/* ----- Esta semana, con «Prefiero otro tema» ----- */
+function vEstaSemana(P, est, cfg, rkPos, venc){
+  const W0 = P.weeks[0], ids0 = new Set(W0.items.filter(i=>i.id).map(i=>i.id));
+  const pref = (cfg.pref && cfg.pref.sem===P.mon0) ? cfg.pref : null;
+  const cand = est.filter(x=>x.k!=='solido' && !ids0.has(x.t.id)).sort((a,b)=>rkPos[a.t.id]-rkPos[b.t.id]);
+  const item = it => {
+    const sw = (it.tipo==='nuevo' || it.tipo==='refuerzo') && !it.ya;
+    const base = `<span style="display:inline-flex;gap:4px;align-items:center">${chip(it)}${sw && C.sw!==it.id ? `<button class="chip" data-calx="sw" data-id="${esc(it.id)}" title="Prefiero otro tema" aria-label="Cambiar ${esc(it.id)} por otro tema">⇄ Otro</button>` : ''}</span>`;
+    if (!sw || C.sw!==it.id) return base;
+    return base + `<div class="panel" style="width:100%;gap:6px"><label class="small">En lugar de <b>${esc(it.id)}</b>, esta semana prefiero:
+      <select data-cal="sw"><option value="">Elige un tema…</option>${cand.map(x=>`<option value="${esc(x.t.id)}">#${rkPos[x.t.id]} · ${esc(x.t.id)} ${esc(x.t.titulo)} · ${EST[x.k][0]}${(FUEGO[x.t.id]||[])[1] ? ' · '+'🔥'.repeat(FUEGO[x.t.id][1]) : ''}</option>`).join('')}</select></label>
+      <span class="small muted">#N = puesto en 🎯 Prioridades. ${esc(it.id)} no se pierde: vuelve a su puesto a partir de la semana que viene.</span>
+      <div class="nav"><button class="chip" data-calx="sw-no">Cancelar</button></div></div>`;
+  };
+  let impacto = '';
+  if (pref && ((pref.pon||[]).length || (pref.quita||[]).length)){
+    const P0 = plan({...cfg, pref:null}, est);
+    impacto = `<div class="banner" role="status" style="display:flex;flex-direction:column;gap:6px"><span><b>Cambios de esta semana:</b> ${(pref.pon||[]).map(id=>chipId(id,'acc')).join(' ')}${(pref.quita||[]).length ? ` en lugar de ${(pref.quita||[]).map(id=>chipId(id,'')).join(' ')}` : ''}.</span>
+      <span class="small">${cambioFin(finPasada(P0), finPasada(P))} ${cambioSin(P0.sin.length, P.sin.length)}</span>
+      <div class="nav"><button class="chip" data-calx="deshacer">Deshacer los cambios de esta semana</button></div></div>`;
+  }
+  return `<div class="panel"><h3>Esta semana</h3>
+      <p class="small muted">${W0.f<1 ? `Quedan ${Math.round(W0.f*7)} días de la semana: horas ajustadas. ` : ''}Cada día: Anki ~15 min${venc ? ` (hoy tienes ${venc} tarjetas vencidas)` : ''}. ¿Te apetece más otro tema? Pulsa «⇄ Otro» junto al que quieras cambiar.</p>
+      ${impacto}
+      <div class="cal-items">${W0.items.map(item).join('') || '<span class="muted small">Solo Anki esta semana.</span>'}</div></div>`;
+}
 
 /* ----- 🗺️ Roadmap: fases de tu protocolo de estudio comprimidas a las semanas que quedan ----- */
 const RM = {
@@ -5743,10 +5859,20 @@ function roadmap(P, cfg, fases){
 window.vCal = () => {
   const cfg = C.cfg, hs = hoy();
   if (!(S.ready.i && S.ready.p && S.ready.k)) return `<section class="osec"><h2>Calendario</h2><p class="muted small">Cargando tus datos…</p></section>`;
+  ACT = actMapa();
   const RK = rendimientos();
   const est = TEMAS.map(t=>({t, ...estadoTema(t.id), y10:RK(t.id)}));
   const P = plan(cfg, est);
   const rkPos = {}; est.slice().sort((a,b)=>b.y10-a.y10).forEach((x,i)=>{ rkPos[x.t.id] = i+1; });
+  /* Foto de esta semana: se guarda la primera vez que abres el Calendario en la semana y al cambiar de tema */
+  const sem = P.mon0;
+  if (C.listo && C.semListo && puede() && (!C.sem[sem] || C.snapSuc) && !C.escribiendo){
+    const vistos = new Set(), items = [];
+    P.weeks[0].items.forEach(i=>{ const k = i.tipo+'|'+(i.id||''); if (!vistos.has(k)){ vistos.add(k); items.push({tipo:i.tipo, id:i.id||null}); } });
+    const doc = {...(C.sem[sem]||{creado:Date.now()}), ini:sem, fin:addDias(sem,6), items, finPasada:finPasada(P), sin:P.sin.length, ts:Date.now()};
+    C.escribiendo = true; C.snapSuc = false; C.sem[sem] = doc;
+    setTimeout(()=>{ Promise.resolve(C.db.collection('cal_sem').doc(sem).set(doc)).catch(()=>{}).finally(()=>{ C.escribiendo = false; }); }, 0);
+  }
   const conAct = est.filter(x=>x.k!=='sin').length, pend = est.filter(x=>x.k==='sin').length;
   const horasTot = P.weeks.reduce((s,W)=>s+W.tot,0);
   const ultima = Math.max(-1, ...Object.values(P.hecho));
@@ -5786,6 +5912,8 @@ window.vCal = () => {
     <div class="banner ok" role="note"><b>🎯 Orden por lo que más te rinde.</b> Los temas entran en el orden del ranking de <button class="chip acc" data-act="vista" data-v="prio">🎯 Prioridades</button> (preguntas que caen × lo que te falta ÷ horas). Los que menos aportan quedan para el final, y si no da tiempo son los que se caen. Las horas de cada tema nuevo dependen de sus llamas: 🔥🔥🔥 ×1,5 · 🔥🔥 ×1,2 · 🔥 ×0,8 · sin llama ×0,5 (solo el 🔑 Resumen ultra-rápido).</div>
     <div class="kpis"><div class="kpi"><b>${dias} d</b><span>hasta el examen (${P.nW} semanas)</span></div><div class="kpi"><b>${conAct}/${TEMAS.length}</b><span>temas con actividad hoy</span></div><div class="kpi"><b>${pend}</b><span>temas sin empezar</span></div><div class="kpi"><b>${fmtN(horasTot,0)} h</b><span>horas totales disponibles</span></div><div class="kpi"><b>${pct} % · ${cubiertos.length}/${TEMAS.length}</b><span>temas cubiertos al final del plan</span></div></div>
     ${banner}
+    ${revSemana(P)}
+    ${vEstaSemana(P, est, cfg, rkPos, venc)}
     ${roadmap(P, cfg, fases)}
     ${cobertura}
     <div class="panel"><h3>Ajustes</h3><div class="cal-ctl">
@@ -5796,12 +5924,9 @@ window.vCal = () => {
       ${C.msg ? `<p class="small down" role="status">${esc(C.msg)}</p>` : ''}
       <p class="small muted">La fecha del examen es una suposición (mayo de 2027): cámbiala cuando se publique la convocatoria. Cada semana descuenta ${fmtN(cfg.ankiH)} h de Anki (15 min al día).</p></div>
     <div class="cal-fases">${fases.map(x=>`<div class="cal-f${x.f}" style="flex:${x.ws.length} 1 150px"><b>${FASES[x.f]}</b><small>${fmtFecha(x.ws[0].ini).slice(0,5)} – ${fmtFecha(x.ws[x.ws.length-1].fin).slice(0,5)} · ${x.ws.length} sem</small></div>`).join('')}</div>
-    <div class="panel"><h3>Esta semana</h3>
-      <p class="small muted">${W0.f<1 ? `Quedan ${Math.round(W0.f*7)} días de la semana: horas ajustadas. ` : ''}Cada día: Anki ~15 min${venc ? ` (hoy tienes ${venc} tarjetas vencidas)` : ''}.</p>
-      <div class="cal-items">${W0.items.map(chip).join('') || '<span class="muted small">Solo Anki esta semana.</span>'}</div></div>
     <h3>Semana a semana</h3>
     <div class="tablewrap"><table><thead><tr><th>Semana</th><th>Qué toca</th><th>Horas</th></tr></thead><tbody>${semanas}</tbody></table></div>
-    <p class="small muted">Reglas: los temas se atacan en el orden de 🎯 Prioridades. <b>Nuevo</b> = primera pasada de un tema sin empezar (${fmtN(cfg.hNuevo)} h ajustadas por sus llamas); <b>Reforzar</b> = tema empezado con nota media baja o sin test; <b>Repaso</b> = a +1, +3, +6 y +10 semanas de terminar un tema; <b>Flojos</b> = temas con peor nota, dando más peso a los que más caen. Simulacro cada 2 semanas en la fase 2 y cada semana en la fase 3. Los repasos tienen prioridad sobre lo nuevo, con un tope por semana.</p>
+    <p class="small muted">Reglas: los temas se atacan en el orden de 🎯 Prioridades. <b>Nuevo</b> = primera pasada de un tema sin empezar (${fmtN(cfg.hNuevo)} h ajustadas por sus llamas); <b>Reforzar</b> = tema empezado con nota media baja o sin test; <b>Repaso</b> = a +1, +3, +6 y +10 semanas (en los temas sólidos, contadas desde el primer día que trabajaste el tema; cuenta como hecho si haces un test o el curso del tema desde ese día; si se pasa la fecha sale «toca ya»; en los demás, desde que terminas el tema en el plan); <b>Flojos</b> = temas con peor nota, dando más peso a los que más caen. Simulacro cada 2 semanas en la fase 2 y cada semana en la fase 3. Los repasos tienen prioridad sobre lo nuevo, con un tope por semana.</p>
     <details class="panel"><summary><h3 style="display:inline">Estado por tema</h3></summary><div class="tablewrap" style="margin-top:10px"><table><thead><tr><th class="num" title="Puesto en el ranking de 🎯 Prioridades">#</th><th>Tema</th><th>Estado</th><th>Nota media</th><th>Plan</th></tr></thead><tbody>${filasTema}</tbody></table></div><p class="small muted">Nota media = media de los dos últimos intentos. Sólido ≥ 6,5 · medio 5–6,5 · flojo &lt; 5.</p></details>
   </section>`;
 };
@@ -5813,12 +5938,38 @@ document.addEventListener('change', async e=>{
   else if (k==='horas') cfg.horas = num(v,3,60,DEF.horas);
   else if (k==='hNuevo') cfg.hNuevo = num(v,1,12,DEF.hNuevo);
   else if (k==='hRep') cfg.hRep = num(v,0.5,3,DEF.hRep);
+  else if (k==='sw'){
+    const de = C.sw, a = v; C.sw = null;
+    if (!de || !a){ render(); return; }
+    const sem = lunesDe(hoy()), p0 = (cfg.pref && cfg.pref.sem===sem) ? cfg.pref : {pon:[], quita:[]};
+    const p = {sem, pon:(p0.pon||[]).slice(), quita:(p0.quita||[]).slice()};
+    if (p.pon.includes(de)) p.pon = p.pon.filter(x=>x!==de); else if (!p.quita.includes(de)) p.quita.push(de);
+    p.quita = p.quita.filter(x=>x!==a); if (!p.pon.includes(a)) p.pon.push(a);
+    cfg.pref = p; C.snapSuc = true;
+  }
   else return;
+  guardarCfg(cfg);
+});
+async function guardarCfg(cfg){
   C.cfg = cfg; C.msg = ''; render();
   try{
     if (C.db && (typeof puedeEscribir!=='function' || puedeEscribir())) await C.db.collection('cal_cfg').doc('cfg').set(cfg);
     else { C.msg = 'Ajuste solo en esta sesión (sin permiso de escritura).'; render(); }
   }catch(err){ C.msg = 'No se pudo guardar el ajuste; se mantiene hasta que recargues.'; render(); }
+}
+document.addEventListener('click', e=>{
+  const el = e.target.closest('[data-calx]'); if (!el) return;
+  const a = el.dataset.calx, sem = lunesDe(hoy());
+  if (a==='sw'){ C.sw = el.dataset.id; render(); }
+  else if (a==='sw-no'){ C.sw = null; render(); }
+  else if (a==='deshacer'){ const cfg = {...C.cfg}; delete cfg.pref; C.snapSuc = true; guardarCfg(cfg); }
+  else if (a==='rev-ver'){ C.verRev = true; render(); }
+  else if (a==='rev-ocultar'){ C.verRev = false; render(); }
+  else if (a==='rev-ok'){
+    C.verRev = false; const doc = {...(C.sem[sem]||{ini:sem, fin:addDias(sem,6), items:[]}), revVisto:true};
+    C.sem[sem] = doc; render();
+    if (puede()) Promise.resolve(C.db.collection('cal_sem').doc(sem).set(doc)).catch(()=>{});
+  }
 });
 if (S.vista === 'cal') render();
 })();
@@ -6995,6 +7146,616 @@ document.addEventListener('click', e=>{
 });
 window.artHoy = () => { try{ return A.idx && A.exr ? agrupar().grupos.filter(g=>toca(g.k)).length : 0; }catch(e){ return 0; } };
 if (S.vista === 'art') render();
+})();
+</script>
+
+<style>
+#lec-ses .vp-stage{justify-content:flex-start;padding:clamp(16px,3vw,36px) clamp(16px,4vw,56px)}
+#lec-ses .vp-card{width:100%;max-width:980px}
+#lec-ses textarea{width:100%;min-height:110px;font-size:1.05rem;line-height:1.5}
+#lec-ses .panel,#lec-ses .vp-q,#lec-ses .op{width:100%}
+#lec-ses .lc-txt{font-size:1.06rem;line-height:1.65}
+#lec-ses .lc-txt li{display:list-item}
+.lc-steps{display:flex;gap:6px;flex-wrap:wrap}
+.lc-steps span{font-size:.8rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.lc-steps span.now{border-color:var(--accent);color:var(--accent);font-weight:600}
+.lc-steps span.ok{color:var(--good)}
+.lc-bar{position:sticky;bottom:0;z-index:2;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:8px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 -4px 12px rgba(0,0,0,.08)}
+.lc-exp .chip{font-size:.72rem;padding:1px 7px;vertical-align:1px}
+.lc-asi blockquote{margin:4px 0 8px;white-space:pre-wrap}
+.lc-txt{display:block!important}
+.lc-txt>:first-child{margin-top:0}
+.lc-txt p{margin:8px 0}
+.lc-txt h3.lc-h{font-size:1.2rem;margin:20px 0 6px;color:var(--accent);text-transform:none;letter-spacing:normal;font-family:inherit}
+.lc-txt h4.lc-h,.lc-txt h5.lc-h{font-size:1.05rem;margin:14px 0 4px;text-transform:none;letter-spacing:normal;font-family:inherit}
+.lc-ul{margin:6px 0 10px;padding-left:1.5rem}
+.lc-ul li{display:list-item;margin:4px 0}
+.lc-ul .lc-ul{margin:2px 0 4px}
+.lc-co{border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:var(--r);padding:8px 14px;margin:12px 0}
+.lc-co-warn{border-left-color:var(--warn);background:var(--warn-soft)}
+.lc-co-good{border-left-color:var(--good);background:var(--good-soft)}
+.lc-co-bad{border-left-color:var(--bad);background:var(--bad-soft)}
+.lc-co-mut{border-left-color:var(--muted);background:var(--surface)}
+.lc-co-t{font-weight:600;margin-bottom:2px}
+.lc-co p{margin:6px 0}
+.lc-hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+.lc-wl{border-bottom:1px dotted var(--accent)}
+.lc-bq{border-left:3px solid var(--line);margin:8px 0;padding:2px 12px;color:var(--muted)}
+.lc-pre{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px;overflow:auto;font-size:.9rem}
+.lc-txt .tablewrap{margin:8px 0}
+</style>
+<script>
+/* ---------- 📖 Primera lectura: empezar un tema nuevo apartado a apartado, con Claude de compañero ---------- */
+(function(){
+const MODELO = {model:'claude-sonnet-5-5', modelTier:'complex'};
+const LC = S.lect = {ses:[], ver:[], listo:false, aps:{}, cargando:'', exams:null, exP:null, cur:null};
+const $ = id => document.getElementById(id);
+const sl = (x,n) => String(x==null ? '' : x).replace(/\s+/g,' ').trim().slice(0,n);
+const arr = (x,m) => Array.isArray(x) ? x.slice(0,m) : [];
+/* mismas reglas que Al límite: así el id de cada apartado coincide en las dos pestañas */
+const nq = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[*_`#>|~\[\]]/g,' ').replace(/\s+/g,' ').trim();
+const slug = s => nq(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50);
+const toks = s => [...new Set(nq(s).split(/[^a-z0-9]+/).filter(w=>w.length>=5))];
+const L4 = 'abcd';
+const PASOS = [['pre','Antes de leer'],['leer','Leer'],['soc','Preguntas'],['cierre','Cierre']];
+const cuerpo = ap => ap.tx.replace(/^#{1,3}[^\n]*\n?/, '').trim();
+const citaOk = (ap, c) => { const q = nq(c); return q.length >= 10 && nq(ap.tx).includes(q); };
+
+/* ----- la nota tal como se ve en Obsidian: encabezados, callouts, [[enlaces]], listas anidadas, tablas ----- */
+const CO = {note:['📝','acc','Nota'], info:['ℹ️','acc','Info'], abstract:['📋','mut','Resumen'], summary:['📋','mut','Resumen'], tldr:['📋','mut','Resumen'], important:['❗','warn','Importante'], warning:['⚠️','warn','Atención'], caution:['⚠️','warn','Cuidado'], attention:['⚠️','warn','Atención'], tip:['💡','good','Truco'], hint:['💡','good','Pista'], example:['🧪','acc','Ejemplo'], question:['❓','acc','Pregunta'], faq:['❓','acc','Pregunta'], help:['❓','acc','Ayuda'], success:['✅','good','Bien'], check:['✅','good','Bien'], done:['✅','good','Hecho'], danger:['⛔','bad','Peligro'], error:['⛔','bad','Error'], failure:['⛔','bad','Fallo'], bug:['🐞','bad','Bug'], quote:['❝','mut','Cita'], cite:['❝','mut','Cita'], todo:['☑️','acc','Pendiente']};
+function inlineN(s){
+  let t = esc(String(s));
+  t = t.replace(/!\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g, (m,a)=>`<span class="chip" title="Imagen de la bóveda: no está en la web">🖼 ${a.replace(/\.[a-z0-9]+$/i,'')}</span>`);
+  t = t.replace(/\[\[([^\]|#]+)(?:#[^\]|]*)?\|([^\]]+)\]\]/g, (m,a,b)=>`<span class="lc-wl" title="${a}">${b}</span>`);
+  t = t.replace(/\[\[([^\]|#]*)(?:#([^\]|]*))?\]\]/g, (m,a,b)=>`<span class="lc-wl">${a || b || ''}</span>`);
+  t = t.replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/__([^_]+)__/g,'<b>$1</b>')
+    .replace(/(^|[^*\w])\*([^*\s](?:[^*]*[^*\s])?)\*(?![*\w])/g,'$1<i>$2</i>').replace(/(^|[\s(«])_([^_\s](?:[^_]*[^_\s])?)_(?=[\s.,;:)!?»]|$)/g,'$1<i>$2</i>')
+    .replace(/==([^=]+)==/g,'<mark>$1</mark>').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  return t;
+}
+const esLista = l => /^\s*([-*+]|\d+[.)])\s+/.test(l);
+const esHr = l => /^\s*([-*_])(\s*\1){2,}\s*$/.test(l);
+function listaN(b){
+  const items = [];
+  for (const l of b){ const m = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/.exec(l); if (m) items.push({lv:Math.floor(m[1].replace(/\t/g,'  ').length/2), ord:/\d/.test(m[2]), t:m[3]}); else if (items.length) items[items.length-1].t += ' ' + l.trim(); }
+  let h = ''; const st = [];
+  for (const it of items){
+    while (st.length && st[st.length-1].lv > it.lv) h += '</li></' + st.pop().tag + '>';
+    const top = st[st.length-1];
+    if (!top || top.lv < it.lv){ const tag = it.ord ? 'ol' : 'ul'; h += `<${tag} class="lc-ul">`; st.push({lv:it.lv, tag}); }
+    else h += '</li>';
+    h += '<li>' + inlineN(it.t.replace(/^\[([ xX])\]\s+/, (m,x)=>x===' ' ? '☐ ' : '☑ '));
+  }
+  while (st.length) h += '</li></' + st.pop().tag + '>';
+  return h;
+}
+function tablaN(b){
+  const rows = b.map(l=>l.trim().replace(/^\||\|$/g,'').split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,'|')));
+  const sep = rows.findIndex(r=>r.every(c=>/^:?-{2,}:?$/.test(c)));
+  const head = sep === 1 ? rows[0] : null, body = rows.filter((_,k)=>k !== sep && !(head && k === 0));
+  return `<div class="tablewrap"><table class="mdt">${head ? `<thead><tr>${head.map(c=>`<th>${inlineN(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${body.map(r=>`<tr>${r.map(c=>`<td>${inlineN(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function bloquesN(L){
+  const out = []; let i = 0;
+  const corta = l => !l.trim() || /^#{1,6}\s|^\s*>|^\s*\||^\s*```/.test(l) || esLista(l) || esHr(l);
+  while (i < L.length){
+    const l = L[i]; let m;
+    if (!l.trim()){ i++; continue; }
+    if (/^\s*```/.test(l)){ const b = []; i++; while (i < L.length && !/^\s*```/.test(L[i])) b.push(L[i++]); i++; out.push(`<pre class="lc-pre"><code>${esc(b.join('\n'))}</code></pre>`); continue; }
+    if ((m = /^(#{1,6})\s+(.*)$/.exec(l))){ const n = Math.min(5, Math.max(3, m[1].length)); out.push(`<h${n} class="lc-h">${inlineN(m[2].replace(/\s*#+\s*$/,''))}</h${n}>`); i++; continue; }
+    if (esHr(l)){ out.push('<hr class="lc-hr">'); i++; continue; }
+    if (/^\s*>/.test(l)){
+      const b = []; while (i < L.length && /^\s*>/.test(L[i])) b.push(L[i++].replace(/^\s*>\s?/,''));
+      const c = /^\[!([\w-]+)\][+-]?\s*(.*)$/.exec(b[0] || '');
+      if (c){ const k = c[1].toLowerCase(), d = CO[k] || ['📝','acc', k]; out.push(`<div class="lc-co lc-co-${d[1]}"><div class="lc-co-t">${d[0]} ${inlineN(c[2] || d[2])}</div>${bloquesN(b.slice(1))}</div>`); }
+      else out.push(`<blockquote class="lc-bq">${bloquesN(b)}</blockquote>`);
+      continue;
+    }
+    if (/^\s*\|/.test(l)){ const b = []; while (i < L.length && /^\s*\|/.test(L[i])) b.push(L[i++]); out.push(tablaN(b)); continue; }
+    if (esLista(l)){ const b = []; while (i < L.length && (esLista(L[i]) || (L[i].trim() && /^\s{2,}/.test(L[i])))) b.push(L[i++]); out.push(listaN(b)); continue; }
+    const b = []; while (i < L.length && !(b.length && corta(L[i]))) b.push(L[i++]);
+    out.push(`<p>${b.map(x=>inlineN(x.trim())).join('<br>')}</p>`);
+  }
+  return out.join('');
+}
+function mdNota(src){
+  const L = String(src || '').replace(/\r/g,'').replace(/^---\n[\s\S]*?\n---\n/, '').split('\n'), P = [];
+  for (let i = 0; i < L.length; i++){
+    const l = L[i];
+    /* viñetas «•» sueltas que deja el PDF: se unen a la línea siguiente */
+    if (/^\s*(>\s*)?[•●▪◦‣·]\s*$/.test(l)){ let j = i + 1; while (j < L.length && !L[j].trim()) j++; if (j < L.length){ const q = (/^\s*>/.test(l) ? '> ' : ''); P.push(q + '- ' + L[j].replace(/^\s*>\s?/,'').trim()); i = j; } continue; }
+    const m = /^(\s*(?:>\s*)?)[•●▪◦‣]\s+(.*)$/.exec(l); if (m){ P.push(m[1] + '- ' + m[2]); continue; }
+    P.push(l);
+  }
+  return bloquesN(P);
+}
+window.mdNota = mdNota;
+
+/* ----- datos ----- */
+(async function(){
+  try{
+    const db = await window.claude.use('db'); if (!db){ LC.listo = true; return; }
+    db.collection('lectura_ses').onSnapshot(s=>{ LC.ses = s.docs.map(d=>({_id:d.id, ...d.data()})); LC.listo = true; if (S.vista==='temas' && S.tab==='lect') softRender(); }, ()=>{ LC.listo = true; });
+    db.collection('lectura_ver').onSnapshot(s=>{ LC.ver = s.docs.map(d=>({_id:d.id, ...d.data()})); if (S.vista==='temas' && (S.tab==='lect' || S.tab==='curso')) softRender(); }, ()=>{});
+  }catch(e){ LC.listo = true; }
+})();
+const sesDe = id => LC.ses.find(s=>s._id===id) || null;
+const limDe = id => ((S.lim && S.lim.ap) || []).find(a=>a._id===id) || null;
+
+function apartados(tema, texto){
+  const {ls, hs} = seccionesMd(texto), usados = {};
+  return hs.filter(h=>h.nivel===2 && !/resumen ultra|🔑/i.test(h.titulo)).map(h=>{
+    const tx = ls.slice(h.ini, h.fin).join('\n').trim();
+    const subs = hs.filter(x=>x.nivel===3 && x.ini>h.ini && x.ini<h.fin).map(x=>x.titulo);
+    let sg = slug(h.titulo) || 'ap'; usados[sg] = (usados[sg]||0) + 1; if (usados[sg] > 1) sg += '-' + usados[sg];
+    return {id:tema+'__'+sg, tema, titulo:h.titulo, tx, subs, lim:tx.length >= 300};
+  }).filter(a=>cuerpo(a).length >= 60);
+}
+async function cargar(id){
+  if (LC.aps[id] || LC.cargando === id) return;
+  if (!S.db || !S.ia || !S.ia.cargarNota){ setTimeout(()=>{ if (S.vista==='temas' && S.tab==='lect') render(); }, 600); return; }
+  LC.cargando = id;
+  let tx = ''; try{ tx = await S.ia.cargarNota(id); }catch(e){}
+  LC.aps[id] = tx ? apartados(id, tx) : [];
+  LC.cargando = '';
+  if (S.vista==='temas' && S.tema===id && S.tab==='lect') render();
+}
+
+/* ----- preguntas reales de examen: cada una se asigna al apartado de su tema que más se le parece ----- */
+function examenes(){
+  if (LC.exams) return Promise.resolve(LC.exams);
+  if (!LC.exP) LC.exP = (async ()=>{
+    const out = [];
+    try{ const sn = await S.db.collection('examenes_q').get();
+      sn.docs.forEach(d=>{ const x = d.data(); (x.qs||[]).forEach(q=>{ if (q.anu || q.ok==null || !q.tema || String(q.sec||'')[0]==='S' || !Array.isArray(q.op) || q.op.length < 2 || !q.en) return;
+        out.push({ref:`${x.anio} ${x.tipo} nº ${q.n}`, tema:q.tema, en:q.en, op:q.op, ok:q.ok}); }); }); }catch(e){}
+    LC.exams = out; return out;
+  })();
+  return LC.exP;
+}
+function preguntasDe(ap, todas){
+  const aps = LC.aps[ap.tema] || [ap], sets = aps.map(a=>({id:a.id, s:new Set(toks(a.tx))}));
+  const mias = [];
+  for (const q of todas){
+    if (q.tema !== ap.tema) continue;
+    const t = toks(q.en + ' ' + q.op[q.ok]); if (t.length < 2) continue;
+    let best = null;
+    for (const x of sets){ const h = t.filter(w=>x.s.has(w)).length, sc = h / Math.max(3, t.length); if (!best || sc > best.sc) best = {id:x.id, h, sc}; }
+    if (best && best.id === ap.id && best.h >= 2 && best.sc >= .3) mias.push({q, sc:best.sc});
+  }
+  return mias.sort((a,b)=>b.sc-a.sc).slice(0,3).map(x=>({ref:x.q.ref, en:x.q.en, op:x.q.op.slice(0,4), ok:x.q.ok}));
+}
+
+/* ----- prompts ----- */
+const cab = ap => `TEMA: ${ap.tema}${TEMA[ap.tema] ? ' · '+TEMA[ap.tema].titulo : ''}\nAPARTADO: «${ap.titulo}»`;
+const notaAp = ap => `NOTA DEL APARTADO (la del propio opositor; es la fuente):\n"""\n${cuerpo(ap).slice(0,20000)}\n"""`;
+function promptExplica(ap, t){
+  return `Eres mi compañero de estudio para la oposición TAI (Técnico Auxiliar de Informática). Estoy leyendo por PRIMERA VEZ este apartado de mi nota y hay un trozo que no entiendo. Explícamelo.
+
+${cab(ap)}
+TROZO QUE NO ENTIENDO: «${t}»
+
+${notaAp(ap)}
+
+CÓMO
+- Entre 4 y 8 líneas, sencillo, como a alguien que lo ve por primera vez. Un ejemplo o una analogía solo si ayuda de verdad.
+- Al final de cada frase, una etiqueta de dónde sale: [nota] si lo dice mi nota, [interpretación] si es tu forma de explicar o de relacionar lo que dice la nota, [general] si es conocimiento general que no está en mi nota.
+- No inventes cifras, artículos ni definiciones. Si para entenderlo hace falta algo que mi nota no trae, dilo con «no está en tu nota».
+- Si el trozo está incompleto o es incoherente en la nota, dímelo.
+- No escribas por mí lo que tengo que memorizar: ayúdame a entenderlo.
+- Párrafos cortos, **negrita** solo para el término clave. Sin encabezados ni emojis.`;
+}
+function promptVersion(ap, v){
+  return `Un opositor a TAI acaba de leer un apartado y lo ha explicado con sus palabras («su versión»). Revísalo en UNA sola frase, contrastándolo SOLO con su nota. No reescribas su texto ni le des una versión mejor.
+
+${cab(ap)}
+
+${notaAp(ap)}
+
+SU VERSIÓN:
+"""
+${v.slice(0,3000)}
+"""
+
+Devuelve SOLO JSON: {"frase":"una frase: qué ha captado y, si lo hay, el error o la omisión más importante","error":false,"cita":"si hay un error o una omisión importante, copia EXACTA, carácter por carácter, del pasaje de la nota que lo aclara (15 a 250 caracteres); si no, \\"\\""}`;
+}
+function promptSoc(ap, c){
+  const dudas = c.exps.map(x=>'- '+sl(x.t,200)).join('\n');
+  return `Eres un tutor socrático de oposiciones TAI. El opositor acaba de leer por primera vez este apartado. Prepara de 3 a 5 preguntas de COMPRENSIÓN, no de memoria literal: por qué, para qué, qué pasaría si, en qué se diferencia X de Y, cómo se relacionan las partes, un caso concreto. Todas se tienen que poder responder con la nota. Ordénalas de lo general a lo concreto.
+
+${cab(ap)}
+${dudas ? `\nLO QUE NO ENTENDIÓ AL LEER (ataca esto):\n${dudas}\n` : ''}${c.version.trim() ? `\nSU VERSIÓN CON SUS PALABRAS:\n"""\n${c.version.slice(0,2000)}\n"""\n` : ''}
+${notaAp(ap)}
+
+Para cada pregunta:
+- "q": la pregunta (máx. 35 palabras).
+- "clave": lo esencial que debe tener una buena respuesta, según la nota (máx. 50 palabras).
+- "cita": copia EXACTA, carácter por carácter, del pasaje de la nota que la responde (15 a 300 caracteres). Se comprobará por código.
+- "donde": a qué parte de la nota mirar si falla, SIN dar la respuesta (p. ej. «la tabla de tipos», «el párrafo que empieza por…»). Máx. 25 palabras.
+
+Devuelve SOLO JSON: {"preguntas":[{"q":"","clave":"","cita":"","donde":""}]}`;
+}
+function promptEval(ap, p, resp){
+  return `Eres un tutor socrático de oposiciones TAI. Evalúa la respuesta del opositor SOLO contra su nota. Antes de decir que algo está mal, comprueba en la nota que de verdad lo contradice; si dice algo que la nota no trata, no lo cuentes como error: indícalo en "fuera_de_nota".
+
+${cab(ap)}
+PREGUNTA: ${p.q}
+LO ESENCIAL SEGÚN LA NOTA: ${p.clave}
+PASAJE QUE LA RESPONDE: «${p.cita}»
+
+${notaAp(ap)}
+
+RESPUESTA DEL OPOSITOR:
+"""
+${resp.slice(0,2000)}
+"""
+
+- "veredicto": "bien" si tiene lo esencial (con otras palabras vale), "parcial" si le falta algo esencial o hay una imprecisión, "no" si es errónea o no responde.
+- "comentario": una o dos frases. Si es "bien", di qué ha captado y añade un matiz si lo hay. Si es "parcial" o "no", NO le des la respuesta: di qué falta o qué no encaja y termina con una pregunta guía.
+- "mira": si no es "bien", a qué parte de la nota mirar, sin dar la respuesta (máx. 25 palabras); si es "bien", "".
+- "fuera_de_nota": lo que dijo que no está en la nota (máx. 120 caracteres), o "".
+Devuelve SOLO JSON: {"veredicto":"bien|parcial|no","comentario":"","mira":"","fuera_de_nota":""}`;
+}
+function promptCierre(ap, txt){
+  return `El opositor acaba de estudiar un apartado de TAI y lo ha resumido de memoria, sin mirar, en unas 3 frases. Revísalo SOLO contra su nota. No le reescribas el resumen.
+
+${cab(ap)}
+
+${notaAp(ap)}
+
+SU RESUMEN:
+"""
+${txt.slice(0,2500)}
+"""
+
+- "bien": una frase con lo que ha captado.
+- "marcas": como MÁXIMO 3 (mejor 2) cosas importantes: un error, algo esencial que falta o algo que afirma y no está en la nota. Si el resumen está bien, []. Cada una:
+  "tipo": "error" | "falta" | "fuera";
+  "texto": qué es, máx. 160 caracteres;
+  "cita": copia EXACTA, carácter por carácter, del pasaje de la nota que lo sostiene (15 a 250 caracteres); "" si tipo es "fuera";
+  "pregunta" y "respuesta": para una tarjeta Anki (máx. 25 y 20 palabras), con datos de la nota; "" si tipo es "fuera".
+Devuelve SOLO JSON: {"bien":"","marcas":[{"tipo":"","texto":"","cita":"","pregunta":"","respuesta":""}]}`;
+}
+async function pedirJson(prompt, c){
+  for (let k = 0; ; k++){
+    try{ return await S.sample.json(prompt, {cache:false, signal:c.ctl.signal, ...MODELO}); }
+    catch(e){ if (k >= 1 || !e || e.code !== 'invalid_json') throw e; }
+  }
+}
+const errTxt = e => (e && e.code === 'invalid_json') ? 'Claude devolvió un formato no válido. Inténtalo de nuevo.' : ((typeof errSample === 'function' && errSample(e)) || 'Claude no ha podido responder ahora. Inténtalo de nuevo.');
+
+/* frases copiadas casi literales de la nota (7 palabras seguidas o más) */
+const pal = s => nq(s).replace(/[^a-z0-9 ]/g,' ').split(' ').filter(Boolean);
+function copiadas(txt, ap){
+  const w = pal(txt), N = ' ' + pal(cuerpo(ap)).join(' ') + ' ', K = 7, out = [];
+  let i = 0;
+  while (i + K <= w.length){
+    if (N.includes(' ' + w.slice(i, i+K).join(' ') + ' ')){ let j = i + K; while (j < w.length && N.includes(' ' + w.slice(i, j+1).join(' ') + ' ')) j++; out.push(w.slice(i, j).join(' ')); i = j; }
+    else i++;
+  }
+  return out.slice(0,3);
+}
+const etiquetas = h => h.replace(/\[(nota)\]/gi,'<span class="chip good">nota</span>').replace(/\[(interpretaci[oó]n)\]/gi,'<span class="chip acc">interpretación</span>').replace(/\[((?:conocimiento )?general)\]/gi,'<span class="chip warn">conocimiento general</span>');
+
+/* ----- guardar ----- */
+function guardarSes(c){
+  if (!puedeEscribir() || !S.db) return;
+  const doc = {tema:c.ap.tema, ap:c.ap.id, titulo:c.ap.titulo, paso:c.paso, fin:!!c.fin, inicio:c.inicio, d:hoy(), ts:Date.now(),
+    pre:{qs:c.pre.qs, resp:c.pre.resp, skip:!!c.pre.skip},
+    dudas:c.exps.filter(x=>x.r).map(x=>({t:sl(x.t,600), r:String(x.r).slice(0,4000)})),
+    version:c.version.slice(0,4000), verRev:c.verRev || null,
+    soc:{qs:c.soc.qs, res:c.soc.res},
+    cierre:{txt:c.cierre.txt.slice(0,3000), rev:c.cierre.rev || null}, limDue:c.limDue || ''};
+  const i = LC.ses.findIndex(s=>s._id===c.ap.id); if (i >= 0) LC.ses[i] = {_id:c.ap.id, ...doc}; else LC.ses.push({_id:c.ap.id, ...doc});
+  S.db.doc('lectura_ses/'+c.ap.id).set(doc).catch(()=>{});
+}
+function guardarVer(c, tipo, texto, rev){
+  if (!puedeEscribir() || !S.db || !texto.trim()) return;
+  const id = c.ap.id + '__' + Date.now().toString(36), doc = {tema:c.ap.tema, ap:c.ap.id, titulo:c.ap.titulo, tipo, texto:texto.trim().slice(0,4000), rev:rev || '', d:hoy(), ts:Date.now()};
+  LC.ver.push({_id:id, ...doc});
+  S.db.doc('lectura_ver/'+id).set(doc).catch(()=>{});
+}
+/* primera prueba en frío de Al límite para este apartado (si aún no lo tiene) */
+async function programarLim(ap, dias){
+  if (!ap.lim) return '';
+  const ya = limDe(ap.id); if (ya) return ya.dueDia || '';
+  const due = addDias(hoy(), dias);
+  const d = {tema:ap.tema, titulo:ap.titulo, nivel:1, racha:0, paso:-1, dueDia:due, ultimo:'', sesiones:0, notas:[], desde:'lectura'};
+  if (!puedeEscribir() || !S.db) return '';
+  try{ await S.db.doc('limite_ap/'+ap.id).set(d); if (S.lim && !limDe(ap.id)) S.lim.ap.push({_id:ap.id, ...d}); return due; }catch(e){ return ''; }
+}
+
+/* ----- sesión (a pantalla completa, no se repinta con la web) ----- */
+const SR = document.createElement('div'); SR.id = 'lec-ses'; SR.className = 'vp'; SR.hidden = true; SR.style.zIndex = 41;
+SR.setAttribute('role','dialog'); SR.setAttribute('aria-label','Primera lectura');
+SR.innerHTML = '<div class="vp-top"><b id="lc-tit">📖 Primera lectura</b><span id="lc-prog" class="small muted mono"></span><span class="vp-sp"></span><button type="button" class="chip" data-lc="cerrar">✕ Cerrar (se guarda)</button></div><div id="lc-body" class="vp-stage"></div>';
+document.body.appendChild(SR);
+
+async function iniciar(tema, apId, deNuevo){
+  await cargar(tema);
+  const ap = (LC.aps[tema] || []).find(a=>a.id===apId);
+  if (!ap) return;
+  const s0 = sesDe(apId), s = s0 ? JSON.parse(JSON.stringify(s0)) : null, sigue = s && !s.fin && !deNuevo;
+  const c = LC.cur = {ap, paso:sigue ? s.paso : 'pre', inicio:sigue ? s.inicio : hoy(), fin:false, ctl:new AbortController(), err:'', busy:'',
+    pre:sigue ? {qs:s.pre.qs || [], resp:s.pre.resp || {}, skip:!!s.pre.skip, listo:true} : {qs:[], resp:{}, skip:false, listo:false},
+    sel:'', exps:sigue ? (s.dudas||[]).map(x=>({t:x.t, r:x.r})) : [], version:sigue ? s.version || '' : '', verRev:sigue ? s.verRev : null, verGuardada:'',
+    soc:sigue ? {qs:s.soc.qs || [], res:s.soc.res || [], i:(s.soc.res||[]).length, resp:'', v:null, intentos:0, ver:false} : {qs:[], res:[], i:0, resp:'', v:null, intentos:0, ver:false},
+    cierre:sigue ? {txt:s.cierre.txt || '', rev:s.cierre.rev} : {txt:'', rev:null}, limDue:sigue ? s.limDue || '' : '', guard:{}};
+  if (sigue && c.verRev) c.verGuardada = c.version;
+  SR.hidden = false; document.body.style.overflow = 'hidden';
+  pintar();
+  if (c.paso === 'pre' && !c.pre.listo) prepararPre(c);
+  if (c.paso === 'soc' && !c.soc.qs.length) prepararSoc(c);
+}
+function cerrar(){
+  const c = LC.cur; if (c){ c.ctl.abort(); if (!c.fin) guardarSes(c); }
+  LC.cur = null; SR.hidden = true; document.body.style.overflow = ''; render();
+}
+async function prepararPre(c){
+  c.busy = 'pre'; pintar();
+  const todas = await examenes(); if (LC.cur !== c) return;
+  c.pre.qs = preguntasDe(c.ap, todas); c.pre.listo = true; c.busy = '';
+  if (!c.pre.qs.length){ c.pre.skip = true; c.paso = 'leer'; guardarSes(c); }
+  pintar();
+}
+async function prepararSoc(c){
+  if (!S.sample){ c.err = S.sampleOff ? 'Claude no está disponible en esta vista.' : 'Comprobando si Claude está disponible… pulsa «Reintentar» en unos segundos.'; pintar(); return; }
+  c.busy = 'soc'; c.err = ''; pintar();
+  try{
+    const r = await pedirJson(promptSoc(c.ap, c), c); if (LC.cur !== c) return;
+    let qs = arr(r && r.preguntas, 5).map(x=>({q:sl(x && x.q,300), clave:sl(x && x.clave,400), cita:sl(x && x.cita,320), donde:sl(x && x.donde,200)})).filter(x=>x.q && x.clave);
+    qs.forEach(x=>{ x.ok = citaOk(c.ap, x.cita); });
+    const buenas = qs.filter(x=>x.ok); if (buenas.length >= 3) qs = buenas;
+    if (qs.length < 2) throw {code:'invalid_json'};
+    c.soc = {qs, res:[], i:0, resp:'', v:null, intentos:0, ver:false}; guardarSes(c);
+  }catch(e){ if (LC.cur !== c || (e && e.code === 'cancelled')) return; c.err = errTxt(e); }
+  c.busy = ''; pintar();
+}
+function irPaso(c, p){ c.paso = p; c.err = ''; c.sel = ''; guardarSes(c); pintar(); $('lc-body').scrollTop = 0; if (p === 'soc' && !c.soc.qs.length) prepararSoc(c); }
+
+/* explicaciones de «No lo entiendo», en streaming */
+async function explicar(c, t, masSimple){
+  if (!S.sample){ c.err = S.sampleOff ? 'Claude no está disponible en esta vista.' : 'Comprobando si Claude está disponible… inténtalo en unos segundos.'; pintar(); return; }
+  if (c.busy) return;
+  let x;
+  if (masSimple){ x = c.exps[c.exps.length-1]; if (!x) return; x.prev = x.r; x.r = ''; }
+  else { x = {t, r:''}; c.exps.push(x); }
+  c.busy = 'exp'; c.err = ''; pintar();
+  const turns = [{role:'user', content:promptExplica(c.ap, x.t)}];
+  if (masSimple) turns.push({role:'assistant', content:x.prev}, {role:'user', content:'Sigo sin entenderlo. Explícamelo todavía más sencillo, con un ejemplo cotidiano, en 4 a 6 líneas y con las mismas etiquetas.'});
+  try{
+    await S.sample(turns, {cache:false, signal:c.ctl.signal, ...MODELO, onText:({text})=>{ x.r = text; const el = $('lc-exp-last'); if (el) el.innerHTML = etiquetas(md(text)); }});
+  }catch(e){ if (e && e.text) x.r = e.text; if (!x.r){ if (masSimple) x.r = x.prev; else c.exps.pop(); } if (!(e && e.code === 'cancelled')) c.err = errTxt(e); }
+  if (LC.cur !== c) return;
+  c.busy = ''; guardarSes(c); pintar();
+}
+async function revisarVersion(c){
+  const v = c.version.trim(); if (v.length < 20 || c.busy) return;
+  if (!S.sample){ c.err = 'Claude no está disponible ahora.'; pintar(); return; }
+  c.busy = 'ver'; c.err = ''; pintar();
+  try{
+    const r = await pedirJson(promptVersion(c.ap, v), c); if (LC.cur !== c) return;
+    const cita = sl(r && r.cita, 300);
+    c.verRev = {frase:sl(r && r.frase, 400), error:!!(r && r.error), cita, citaOk:!!cita && citaOk(c.ap, cita), copias:copiadas(v, c.ap), txt:v};
+    guardarVer(c, 'version', v, c.verRev.frase); c.verGuardada = v; guardarSes(c);
+  }catch(e){ if (LC.cur !== c || (e && e.code === 'cancelled')) return; c.err = errTxt(e); }
+  c.busy = ''; pintar();
+}
+async function evaluar(c){
+  const p = c.soc.qs[c.soc.i], resp = c.soc.resp.trim(); if (!p || resp.length < 3 || c.busy) return;
+  if (!S.sample){ c.err = 'Claude no está disponible ahora.'; pintar(); return; }
+  c.busy = 'eval'; c.err = ''; pintar();
+  try{
+    const r = await pedirJson(promptEval(c.ap, p, resp), c); if (LC.cur !== c) return;
+    const v = {veredicto:['bien','parcial','no'].includes(r && r.veredicto) ? r.veredicto : 'parcial', comentario:sl(r && r.comentario,500), mira:sl(r && r.mira,200), fuera:sl(r && r.fuera_de_nota,160), resp};
+    c.soc.intentos++; c.soc.v = v;
+    if (c.soc.intentos === 1) c.soc.v1 = v.veredicto;
+  }catch(e){ if (LC.cur !== c || (e && e.code === 'cancelled')) return; c.err = errTxt(e); }
+  c.busy = ''; pintar();
+}
+function siguientePregunta(c){
+  const p = c.soc.qs[c.soc.i]; if (!p) return;
+  c.soc.res.push({q:p.q, v1:c.soc.v1 || 'no', v:c.soc.v ? c.soc.v.veredicto : 'no', intentos:c.soc.intentos, vista:!!c.soc.ver, resp:sl(c.soc.v ? c.soc.v.resp : c.soc.resp, 1500)});
+  Object.assign(c.soc, {i:c.soc.i + 1, resp:'', v:null, v1:null, intentos:0, ver:false});
+  guardarSes(c); pintar(); $('lc-body').scrollTop = 0;
+}
+async function revisarCierre(c){
+  const t = c.cierre.txt.trim(); if (t.length < 20 || c.busy) return;
+  if (!S.sample){ c.err = 'Claude no está disponible ahora.'; pintar(); return; }
+  c.busy = 'cierre'; c.err = ''; pintar();
+  try{
+    const r = await pedirJson(promptCierre(c.ap, t), c); if (LC.cur !== c) return;
+    const marcas = arr(r && r.marcas, 3).map(m=>({tipo:['error','falta','fuera'].includes(m && m.tipo) ? m.tipo : 'falta', texto:sl(m && m.texto,200), cita:sl(m && m.cita,300), pregunta:sl(m && m.pregunta,220), respuesta:sl(m && m.respuesta,200)})).filter(m=>m.texto);
+    marcas.forEach(m=>{ m.citaOk = !!m.cita && citaOk(c.ap, m.cita); });
+    c.cierre.rev = {bien:sl(r && r.bien,400), marcas};
+    guardarVer(c, 'resumen', t, c.cierre.rev.bien);
+    /* primera prueba en frío: antes si ha costado, más tarde si ha ido bien */
+    const fallosSoc = c.soc.res.filter(x=>x.v1 !== 'bien').length, dias = (marcas.length >= 2 || fallosSoc >= 2) ? 1 : (!marcas.length && !fallosSoc) ? 3 : 2;
+    c.limDue = await programarLim(c.ap, dias);
+    c.fin = true; c.paso = 'fin'; guardarSes(c);
+  }catch(e){ if (LC.cur !== c || (e && e.code === 'cancelled')) return; c.err = errTxt(e); }
+  c.busy = ''; pintar();
+}
+
+/* ----- pintar ----- */
+function pasosHtml(c){
+  const k = PASOS.findIndex(p=>p[0]===c.paso), fin = c.paso === 'fin';
+  return `<div class="lc-steps" aria-label="Pasos">${PASOS.map(([id,n],i)=>`<span class="${!fin && i===k ? 'now' : (fin || i<k) ? 'ok' : ''}">${fin || i<k ? '✓ ' : ''}${i+1} · ${n}${id==='pre' && c.pre.skip ? ' (sin preguntas)' : ''}</span>`).join('')}</div>`;
+}
+const ta = (campo, filas, ph) => `<textarea data-lcc="${campo}" rows="${filas}" placeholder="${esc(ph)}" aria-label="${esc(ph)}">${esc(campo==='version' ? LC.cur.version : campo==='cierre' ? LC.cur.cierre.txt : LC.cur.soc.resp)}</textarea>`;
+const chipCita = ok => ok ? '<span class="chip good">✓ literal en tu nota</span>' : '<span class="chip warn">⚠ no localizada tal cual en tu nota</span>';
+function vPre(c){
+  if (c.busy === 'pre' || !c.pre.listo) return '<p class="muted" role="status">Buscando preguntas reales de examen sobre este apartado…</p>';
+  const qs = c.pre.qs, todas = qs.every((_,i)=>c.pre.resp[i] !== undefined);
+  return `<div class="vp-q"><div class="vp-kick">Paso 1 · Antes de leer</div><div class="q">Contesta sin haberlo leído. Da igual fallar: intentar responder antes hace que leas buscando la respuesta, y así se queda mejor.</div></div>
+    ${qs.map((q,i)=>`<div class="panel" style="gap:8px"><p class="small muted">Examen real ${esc(q.ref)}</p><div class="enun">${esc(q.en)}</div>
+      <div class="ops">${q.op.map((o,k)=>`<button class="op" aria-pressed="${c.pre.resp[i]===k}" data-lc="pre-op" data-i="${i}" data-k="${k}"><span class="l">${L4[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+      <div class="nav"><button class="chip ${c.pre.resp[i]===-1?'acc':''}" data-lc="pre-op" data-i="${i}" data-k="-1">Ni idea</button></div></div>`).join('')}
+    <div class="nav"><button class="btn" data-lc="a-leer" ${todas?'':'disabled'}>Ya está: a leer</button>${todas ? '' : '<span class="small muted">Contesta todas (o «Ni idea»). Las soluciones, después de leer.</span>'}</div>`;
+}
+function vExps(c){
+  if (!c.exps.length) return '';
+  return `<h3>Lo que no entendías</h3>${c.exps.map((x,i)=>{ const ult = i === c.exps.length-1;
+    return `<div class="panel lc-exp" style="gap:6px"><blockquote class="ia-q">${esc(x.t.length>400 ? x.t.slice(0,400)+'…' : x.t)}</blockquote><div ${ult ? 'id="lc-exp-last"' : ''}>${x.r ? etiquetas(md(x.r)) : '<p class="muted">Pensando…</p>'}</div>
+      ${ult && x.r && !c.busy ? `<div class="nav"><button class="chip" data-lc="mas-simple">Sigo sin entenderlo: más sencillo</button><button class="chip" data-lc="al-chat" data-i="${i}">✨ Seguir en el chat</button></div>` : ''}</div>`; }).join('')}`;
+}
+function vPreSol(c){
+  if (c.pre.skip || !c.pre.qs.length) return '';
+  const ok = c.pre.qs.filter((q,i)=>c.pre.resp[i]===q.ok).length;
+  return `<details class="panel"><summary class="small" style="cursor:pointer"><b>Tus respuestas de antes de leer</b> · ábrelo cuando hayas leído (${ok} de ${c.pre.qs.length})</summary>
+    ${c.pre.qs.map((q,i)=>{ const r = c.pre.resp[i]; return `<p class="small"><b>${esc(q.en)}</b><br>Correcta (INAP): ${L4[q.ok]}) ${esc(q.op[q.ok])}${r===q.ok ? ' <span class="chip good">acertaste</span>' : r===-1 ? ' <span class="chip">no lo sabías</span>' : r!=null ? ` <span class="chip bad">dijiste ${L4[r]})</span>` : ''}</p>`; }).join('')}</details>`;
+}
+function vLeer(c){
+  const vr = c.verRev && c.verRev.txt === c.version.trim() ? c.verRev : null;
+  return `<div class="vp-q"><div class="vp-kick">Paso 2 · Leer</div><div class="q">Léelo una vez, con calma. Si algo no lo entiendes, selecciónalo y pulsa «🤔 No lo entiendo».</div></div>
+    <div class="panel lc-txt" id="lc-txt">${mdNota(cuerpo(c.ap))}</div>
+    <div class="lc-bar"><button class="btn sec" data-lc="nolo" id="lc-nolo" ${c.sel && !c.busy ? '' : 'disabled'}>🤔 No lo entiendo</button><span id="lc-selp" class="small muted">${c.sel ? '«'+esc(c.sel.length>70 ? c.sel.slice(0,70)+'…' : c.sel)+'»' : 'Selecciona un trozo del texto de arriba'}</span></div>
+    ${vExps(c)}
+    ${vPreSol(c)}
+    <div class="vp-q"><div class="vp-kick">Tu versión</div><div class="q">Ahora explícalo con tus palabras, en 2 a 5 frases, como se lo contarías a alguien. Sin copiar frases de la nota.</div></div>
+    ${ta('version', 5, 'Tu versión, con tus palabras')}
+    ${vr ? `<div class="panel" style="gap:6px"><p>${vr.error ? '⚠️' : '✓'} ${esc(vr.frase)}</p>${vr.cita ? `<p class="small muted">En tu nota: «${esc(vr.cita)}» ${chipCita(vr.citaOk)}</p>` : ''}
+      ${vr.copias.length ? `<p class="small"><b>Esto está casi copiado de la nota:</b> ${vr.copias.map(x=>'«'+esc(x)+'»').join(' · ')}. Prueba a decirlo de otra forma: si no te sale, todavía no lo has entendido del todo.</p>` : ''}</div>` : ''}
+    <div class="nav"><button class="btn sec" data-lc="rev-ver" ${c.version.trim().length>=20 && !c.busy ? '' : 'disabled'}>${c.busy==='ver' ? 'Revisando…' : 'Que Claude la revise'}</button><button class="btn" data-lc="a-soc" ${c.version.trim().length>=20 && !c.busy ? '' : 'disabled'}>Siguiente: preguntas</button></div>`;
+}
+function vSoc(c){
+  const S2 = c.soc;
+  if (c.busy === 'soc') return '<p class="muted" role="status">Claude está preparando las preguntas a partir de tu nota, tus dudas y tu versión…</p>';
+  if (!S2.qs.length) return `<div class="nav"><button class="btn" data-lc="re-soc">Reintentar</button><button class="btn sec" data-lc="a-cierre">Saltar al cierre</button></div>`;
+  const p = S2.qs[S2.i];
+  if (!p){
+    const bien = S2.res.filter(x=>x.v1==='bien').length;
+    return `<div class="vp-q"><div class="vp-kick">Paso 3 · Preguntas</div><div class="q">Hecho: ${bien} de ${S2.res.length} bien a la primera.</div></div>
+      <ul class="small">${S2.res.map(x=>`<li>${x.v1==='bien' ? '✓' : x.v==='bien' ? '↻' : '✗'} ${esc(x.q)}</li>`).join('')}</ul>
+      <div class="nav"><button class="btn" data-lc="a-cierre">Siguiente: cierre</button></div>`;
+  }
+  const v = S2.v, bienYa = v && v.veredicto === 'bien';
+  return `<div class="vp-q"><div class="vp-kick">Paso 3 · Pregunta ${S2.i+1} de ${S2.qs.length}</div><div class="q">${esc(p.q)}</div></div>
+    ${bienYa || S2.ver ? '' : ta('soc', 4, 'Tu respuesta (puedes mirar el texto si lo necesitas, pero intenta primero sin mirar)')}
+    ${v ? `<div class="panel" style="gap:6px"><p><span class="chip ${v.veredicto==='bien'?'good':v.veredicto==='parcial'?'warn':'bad'}">${v.veredicto==='bien'?'Bien':v.veredicto==='parcial'?'A medias':'No'}</span> ${esc(v.comentario)}</p>
+      ${!bienYa && v.mira ? `<p class="small">👉 <b>Mira en tu nota:</b> ${esc(v.mira)}</p>` : ''}${v.fuera ? `<p class="small muted">Eso no está en tu nota: ${esc(v.fuera)}</p>` : ''}</div>` : ''}
+    ${S2.ver ? `<div class="panel" style="gap:6px"><p><b>Lo esencial:</b> ${esc(p.clave)}</p><p class="small muted">En tu nota: «${esc(p.cita)}» ${chipCita(p.ok)}</p></div>` : ''}
+    <details class="panel"><summary class="small muted" style="cursor:pointer">Ver el texto del apartado</summary><div class="lc-txt">${mdNota(cuerpo(c.ap))}</div></details>
+    <div class="nav">${bienYa || S2.ver ? `<button class="btn" data-lc="soc-sig">${S2.i+1 < S2.qs.length ? 'Siguiente pregunta' : 'Terminar las preguntas'}</button>` :
+      `<button class="btn" data-lc="soc-eval" ${c.busy ? 'disabled' : ''}>${c.busy==='eval' ? 'Claude lo está mirando…' : v ? 'Responder otra vez' : 'Responder'}</button>${v || S2.intentos ? '<button class="btn sec" data-lc="soc-ver">Ver la respuesta</button>' : ''}`}</div>`;
+}
+function vCierre(c){
+  return `<div class="vp-q"><div class="vp-kick">Paso 4 · Cierre</div><div class="q">Sin mirar el texto: escribe 3 frases con lo esencial del apartado.</div></div>
+    ${ta('cierre', 5, 'Tres frases de memoria')}
+    <div class="nav"><button class="btn" data-lc="rev-cierre" ${c.cierre.txt.trim().length>=20 && !c.busy ? '' : 'disabled'}>${c.busy==='cierre' ? 'Revisando…' : 'Que Claude lo revise y terminar'}</button></div>`;
+}
+function vFin(c){
+  const r = c.cierre.rev || {bien:'', marcas:[]};
+  const fila = (m,i) => { const g = c.guard[i] || {};
+    return `<div class="panel" style="gap:6px"><div><span class="chip ${m.tipo==='error'?'bad':m.tipo==='fuera'?'':'warn'}">${m.tipo==='error'?'Error':m.tipo==='fuera'?'No está en tu nota':'Te faltó'}</span> <b>${esc(m.texto)}</b></div>
+      ${m.cita ? `<p class="small muted">En tu nota: «${esc(m.cita)}» ${chipCita(m.citaOk)}</p>` : ''}
+      ${m.tipo !== 'fuera' ? `<div class="nav"><button class="btn sec" data-lc="dif" data-i="${i}" ${g.dif?'disabled':''}>${g.dif ? '⚑ Guardado' : '⚑ Me cuesta'}</button>${m.pregunta && m.respuesta ? `<button class="btn sec" data-lc="anki" data-i="${i}">＋ Anki</button>` : ''}${m.citaOk && window.impMarcar ? `<button class="btn sec" data-lc="imp" data-i="${i}" ${g.imp?'disabled':''}>${g.imp ? '★ Preparando ficha' : '★ Imprescindible'}</button>` : ''}</div>` : ''}</div>`; };
+  const sig = (LC.aps[c.ap.tema] || []).find(a=>a.id!==c.ap.id && !(sesDe(a.id) || {}).fin);
+  return `<div class="vp-q"><div class="vp-kick">Apartado terminado</div><div class="q">${esc(r.bien || 'Hecho.')}</div></div>
+    ${r.marcas.length ? `<h3>Lo que conviene no perder · tú decides qué guardar</h3>${r.marcas.map(fila).join('')}` : '<p class="up"><b>Tu resumen está bien: nada que marcar.</b></p>'}
+    <div class="panel"><p>${c.limDue ? `🧠 <b>Prueba en frío en Al límite: ${esc(fmtFecha(c.limDue))}.</b> Ese día lo escribirás de memoria, sin releer antes. Recordarlo tras unos días es lo que lo fija.` : c.ap.lim ? 'No se pudo programar Al límite (¿sin permiso de escritura?).' : 'Este apartado es corto: no entra en Al límite.'}</p>
+      <p class="small muted">Tu versión y tu resumen se guardan y los verás en el Curso y al corregirte en Al límite («Así lo entendiste»).</p></div>
+    <div class="nav">${sig ? `<button class="btn" data-lc="otro" data-id="${esc(sig.id)}">Siguiente apartado: ${esc(sig.titulo.length>50 ? sig.titulo.slice(0,50)+'…' : sig.titulo)}</button>` : ''}<button class="btn sec" data-lc="cerrar">Cerrar</button></div>`;
+}
+function pintar(){
+  const c = LC.cur; if (!c) return;
+  const t = TEMA[c.ap.tema];
+  $('lc-tit').textContent = '📖 Primera lectura · ' + (t ? 'T' + t.code : c.ap.tema);
+  const k = PASOS.findIndex(p=>p[0]===c.paso); $('lc-prog').textContent = k >= 0 ? `paso ${k+1} de 4` : '';
+  const h = c.paso==='pre' ? vPre(c) : c.paso==='leer' ? vLeer(c) : c.paso==='soc' ? vSoc(c) : c.paso==='cierre' ? vCierre(c) : vFin(c);
+  const top = $('lc-body').scrollTop;
+  $('lc-body').innerHTML = `<div class="vp-card"><div class="ia-meta"><span class="chip acc">${esc(c.ap.tema)}${t ? ' · '+esc(t.titulo) : ''}</span></div><h2 class="vp-h">${esc(c.ap.titulo)}</h2>${pasosHtml(c)}${h}${c.err ? `<p class="small down" role="alert">${esc(c.err)}</p>` : ''}</div>`;
+  $('lc-body').scrollTop = top;
+}
+
+/* selección dentro del texto → «No lo entiendo» */
+document.addEventListener('selectionchange', ()=>{
+  const c = LC.cur; if (!c || SR.hidden || c.paso !== 'leer') return;
+  const s = getSelection(); if (!s || !s.rangeCount || s.isCollapsed) return;
+  const box = $('lc-txt'); if (!box) return;
+  let n = s.getRangeAt(0).commonAncestorContainer; if (n.nodeType !== 1) n = n.parentElement;
+  if (!n || !box.contains(n)) return;
+  const t = s.toString().replace(/\s+/g,' ').trim(); if (t.length < 2) return;
+  c.sel = t.slice(0,1500);
+  const b = $('lc-nolo'), p = $('lc-selp'); if (b) b.disabled = !!c.busy; if (p) p.textContent = '«' + (c.sel.length>70 ? c.sel.slice(0,70)+'…' : c.sel) + '»';
+});
+SR.addEventListener('input', e=>{
+  const c = LC.cur, el = e.target, k = el.dataset && el.dataset.lcc; if (!c || !k) return;
+  if (k === 'version') c.version = el.value; else if (k === 'cierre') c.cierre.txt = el.value; else c.soc.resp = el.value;
+  const v = el.value.trim().length >= 20;
+  if (k === 'version'){ SR.querySelectorAll('[data-lc="rev-ver"],[data-lc="a-soc"]').forEach(b=>{ b.disabled = !v || !!c.busy; }); }
+  if (k === 'cierre'){ const b = SR.querySelector('[data-lc="rev-cierre"]'); if (b) b.disabled = !v || !!c.busy; }
+});
+SR.addEventListener('click', e=>{
+  const el = e.target.closest('[data-lc]'), c = LC.cur; if (!el || !c) return;
+  switch (el.dataset.lc){
+    case 'cerrar': cerrar(); break;
+    case 'pre-op': { const i = +el.dataset.i, k = +el.dataset.k; c.pre = {...c.pre, resp:{...(c.pre.resp || {}), [i]:k}}; pintar(); break; }
+    case 'a-leer': irPaso(c, 'leer'); break;
+    case 'nolo': if (c.sel){ const t = c.sel; c.sel = ''; explicar(c, t); } break;
+    case 'mas-simple': explicar(c, '', true); break;
+    case 'al-chat': { const x = c.exps[+el.dataset.i]; if (x && S.ia && S.ia.explicar) S.ia.explicar({texto:x.t, ctx:cuerpo(c.ap).slice(0,1800), dentro:false, tema:c.ap.tema, pregunta:`Estoy leyendo «${c.ap.titulo}» por primera vez y no entiendo esto: «${x.t}». Ya me lo explicaste así: ${String(x.r).slice(0,1500)}\n\nExplícamelo de otra forma.`}); break; }
+    case 'rev-ver': revisarVersion(c); break;
+    case 'a-soc': if (c.version.trim() && c.version !== c.verGuardada){ guardarVer(c, 'version', c.version, ''); c.verGuardada = c.version; } irPaso(c, 'soc'); break;
+    case 're-soc': prepararSoc(c); break;
+    case 'soc-eval': evaluar(c); break;
+    case 'soc-ver': c.soc.ver = true; pintar(); break;
+    case 'soc-sig': siguientePregunta(c); break;
+    case 'a-cierre': irPaso(c, 'cierre'); break;
+    case 'rev-cierre': revisarCierre(c); break;
+    case 'otro': { const id = el.dataset.id, tema = c.ap.tema; c.ctl.abort(); LC.cur = null; iniciar(tema, id); break; }
+    case 'dif': { const m = c.cierre.rev && c.cierre.rev.marcas[+el.dataset.i]; if (!m || typeof marcarDif !== 'function') break;
+      c.guard[+el.dataset.i] = {...(c.guard[+el.dataset.i]||{}), dif:true};
+      marcarDif({id:`${c.ap.tema}__lect_${slug(c.ap.titulo)}_${+el.dataset.i}_${Date.now().toString(36)}`, tema:c.ap.tema, leccion:'', tipo:'seccion', titulo:`Primera lectura · ${c.ap.titulo}: ${m.texto}`.slice(0,200), texto:`${m.texto}${m.cita ? `\n\nEn tu nota: «${m.cita}»` : ''}`}); pintar(); break; }
+    case 'anki': { const m = c.cierre.rev && c.cierre.rev.marcas[+el.dataset.i]; if (!m || typeof akAbrir !== 'function') break;
+      akAbrir({tipo:'basica', f:m.pregunta, b:m.respuesta, deck:c.ap.tema, etiquetas:['primera-lectura'], origen:{tipo:'lectura', ref:c.ap.id}}); break; }
+    case 'imp': { const m = c.cierre.rev && c.cierre.rev.marcas[+el.dataset.i]; if (!m || !window.impMarcar) break;
+      c.guard[+el.dataset.i] = {...(c.guard[+el.dataset.i]||{}), imp:true}; pintar();
+      window.impMarcar({texto:m.cita, ctx:cuerpo(c.ap).slice(0,800), dentro:false}, {tema:c.ap.tema}); break; }
+  }
+});
+document.addEventListener('keydown', e=>{ if (LC.cur && !SR.hidden && e.key === 'Escape' && !(e.target && e.target.tagName === 'TEXTAREA') && !document.getElementById('ia-panel').contains(e.target) && (!document.getElementById('imp-modal') || document.getElementById('imp-modal').hidden)) cerrar(); });
+
+/* ----- pestaña del tema ----- */
+window.vLect = id => {
+  if (S.dbOff) return '<section class="panel"><p>Sin conexión con la base de datos.</p></section>';
+  if (!LC.aps[id]){ cargar(id); return '<p class="muted">Cargando la nota…</p>'; }
+  const aps = LC.aps[id];
+  if (!aps.length) return '<div class="vacio"><b>Esta nota no tiene apartados (##) para leer por partes</b><span>Si la nota está en la bóveda pero no aquí, pídele a Claude «sincroniza las notas».</span></div>';
+  const hechos = aps.filter(a=>(sesDe(a.id)||{}).fin).length, sig = aps.find(a=>!(sesDe(a.id)||{}).fin);
+  const fila = a => { const s = sesDe(a.id), l = limDe(a.id), k = s ? PASOS.findIndex(p=>p[0]===s.paso) : -1;
+    const est = !s ? '<span class="chip">sin empezar</span>' : s.fin ? `<span class="chip good">✓ leído ${esc(fmtFecha(s.d))}</span>` : `<span class="chip warn">a medias · paso ${k+1} de 4</span>`;
+    const lim = l ? `<span class="small muted">🧠 Al límite: ${(l.notas||[]).length ? 'última '+l.notas[l.notas.length-1].p+' %' : 'en frío el '+esc(fmtFecha(l.dueDia))}</span>` : '';
+    return `<tr><td>${esc(a.titulo)}${a.subs.length ? `<div class="small muted">${a.subs.length} subapartado${a.subs.length>1?'s':''}</div>` : ''}</td><td>${est}<div>${lim}</div></td>
+      <td><button class="btn ${s && !s.fin ? '' : 'sec'}" data-lc="ini" data-t="${esc(id)}" data-id="${esc(a.id)}">${!s ? 'Empezar' : s.fin ? 'Leer otra vez' : 'Seguir'}</button></td></tr>`; };
+  return `<section class="panel"><h3>📖 Primera lectura</h3>
+    <p class="small">Para empezar un tema nuevo: lo lees apartado a apartado con Claude al lado. En cada uno, 4 pasos cortos: <b>1)</b> 2–3 preguntas reales de examen antes de leer, a ciegas; <b>2)</b> leer, preguntar lo que no entiendas y explicarlo con tus palabras; <b>3)</b> preguntas de comprensión, una a una, con pistas en vez de respuestas; <b>4)</b> 3 frases de memoria. Al acabar, el apartado entra en Al límite con su primera prueba en frío.</p>
+    <p class="small muted">Claude se apoya en tu nota y marca lo que sale de ella, lo que es interpretación suya y lo que es conocimiento general. Nada va a la bóveda; tus versiones y resúmenes se quedan en la web.</p>
+    <div class="kpis"><div class="kpi"><b>${hechos}/${aps.length}</b><span>apartados leídos</span></div></div>
+    ${!S.sample ? `<p class="small muted">${S.sampleOff ? 'Claude no está disponible en esta vista.' : 'Comprobando si Claude está disponible…'}</p>` : ''}
+    ${sig ? `<div class="nav"><button class="btn" data-lc="ini" data-t="${esc(id)}" data-id="${esc(sig.id)}">${(sesDe(sig.id)||{}).paso ? 'Seguir' : 'Empezar'} por «${esc(sig.titulo.length>60 ? sig.titulo.slice(0,60)+'…' : sig.titulo)}»</button></div>` : '<p class="up small"><b>Has leído todos los apartados.</b> Ahora toca recordar: Al límite y tests.</p>'}
+    <div class="tablewrap"><table><thead><tr><th>Apartado</th><th>Estado</th><th></th></tr></thead><tbody>${aps.map(fila).join('')}</tbody></table></div></section>`;
+};
+document.addEventListener('click', e=>{
+  const el = e.target.closest('[data-lc]'); if (!el || el.closest('#lec-ses')) return;
+  if (el.dataset.lc === 'ini'){ const s = sesDe(el.dataset.id); iniciar(el.dataset.t, el.dataset.id, !!(s && s.fin)); }
+});
+
+/* ----- «Así lo entendiste»: en el Curso y al corregirte en Al límite ----- */
+const tipoTxt = t => t === 'resumen' ? 'Tu resumen de memoria' : 'Tu versión';
+window.lectAsi = apId => {
+  const vs = LC.ver.filter(v=>v.ap===apId).sort((a,b)=>(a.ts||0)-(b.ts||0)); if (!vs.length) return '';
+  return `<details class="panel lc-asi"><summary class="small" style="cursor:pointer"><b>📖 Así lo entendiste en la primera lectura</b> (${vs.length})</summary>
+    ${vs.map(v=>`<p class="small muted">${tipoTxt(v.tipo)} · ${esc(fmtFecha(v.d))}</p><blockquote class="ia-q">${esc(v.texto)}</blockquote>${v.rev ? `<p class="small muted">Claude: ${esc(v.rev)}</p>` : ''}`).join('')}</details>`;
+};
+window.lectAsiTema = tema => {
+  const vs = LC.ver.filter(v=>v.tema===tema); if (!vs.length) return '';
+  const grupos = {}; vs.forEach(v=>{ (grupos[v.ap] ||= {titulo:v.titulo, l:[]}).l.push(v); });
+  return `<details class="panel lc-asi" style="margin:0 0 10px"><summary class="small" style="cursor:pointer"><b>📖 Así lo entendiste en la primera lectura</b> · ${Object.keys(grupos).length} apartado${Object.keys(grupos).length>1?'s':''}</summary>
+    ${Object.values(grupos).map(g=>{ const l = g.l.sort((a,b)=>(b.ts||0)-(a.ts||0)), res = l.find(v=>v.tipo==='resumen'), ver = l.find(v=>v.tipo==='version');
+      return `<h4 style="margin:10px 0 2px">${esc(g.titulo)}</h4>${[ver, res].filter(Boolean).map(v=>`<p class="small muted">${tipoTxt(v.tipo)} · el día ${esc(fmtFecha(v.d))}</p><blockquote class="ia-q">${esc(v.texto)}</blockquote>`).join('')}`; }).join('')}</details>`;
+};
+if (S.vista === 'temas' && S.tab === 'lect') render();
 })();
 </script>
 

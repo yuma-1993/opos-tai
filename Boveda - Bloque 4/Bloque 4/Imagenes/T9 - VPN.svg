@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="sans-serif" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1b7a3d"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="28" font-size="20" font-weight="bold" text-anchor="middle">Qué es una VPN: una LAN extendida por Internet</text>
+
+<rect x="30" y="60" width="200" height="130" rx="8" fill="#e8f1fb" stroke="#1f4e8c" stroke-width="2"/>
+<text x="130" y="85" font-size="15" font-weight="bold" text-anchor="middle">LAN de la organización</text>
+<rect x="70" y="105" width="120" height="32" fill="#ffffff" stroke="#1f4e8c"/>
+<text x="130" y="126" font-size="14" text-anchor="middle">Concentrador VPN</text>
+<text x="130" y="165" font-size="14" text-anchor="middle">Firewall + servidores</text>
+
+<rect x="570" y="60" width="200" height="130" rx="8" fill="#e8f1fb" stroke="#1f4e8c" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="670" y="85" font-size="15" font-weight="bold" text-anchor="middle">Equipo remoto</text>
+<rect x="610" y="105" width="120" height="32" fill="#ffffff" stroke="#1f4e8c"/>
+<text x="670" y="126" font-size="14" text-anchor="middle">Software VPN</text>
+<text x="670" y="165" font-size="14" text-anchor="middle">o sede (sitio a sitio)</text>
+
+<rect x="260" y="70" width="280" height="110" rx="30" fill="#f2f2f2" stroke="#555" stroke-width="2"/>
+<text x="400" y="95" font-size="15" font-weight="bold" text-anchor="middle">Red pública (Internet)</text>
+<rect x="280" y="120" width="240" height="34" rx="17" fill="#d6f0de" stroke="#1b7a3d" stroke-width="2"/>
+<text x="400" y="142" font-size="14" text-anchor="middle">Túnel: tráfico privado encapsulado</text>
+<line x1="240" y1="137" x2="278" y2="137" stroke="#1b7a3d" stroke-width="2" marker-end="url(#g)"/>
+<line x1="560" y1="137" x2="522" y2="137" stroke="#1b7a3d" stroke-width="2" marker-end="url(#g)"/>
+<text x="400" y="172" font-size="14" text-anchor="middle">El remoto actúa como si estuviera enchufado a la LAN</text>
+
+<text x="400" y="225" font-size="17" font-weight="bold" text-anchor="middle">Qué aporta (según tu nota)</text>
+
+<rect x="30" y="240" width="230" height="110" rx="8" fill="#fff4d6" stroke="#9a6b00" stroke-width="2"/>
+<text x="145" y="265" font-size="15" font-weight="bold" text-anchor="middle">Menos costes</text>
+<text x="145" y="290" font-size="14" text-anchor="middle">No hacen falta</text>
+<text x="145" y="310" font-size="14" text-anchor="middle">líneas dedicadas:</text>
+<text x="145" y="330" font-size="14" text-anchor="middle">se usa Internet</text>
+
+<rect x="285" y="240" width="230" height="110" rx="8" fill="#d6f0de" stroke="#1b7a3d" stroke-width="2"/>
+<text x="400" y="265" font-size="15" font-weight="bold" text-anchor="middle">Mecanismos CIA</text>
+<text x="400" y="290" font-size="14" text-anchor="middle">Confidencialidad</text>
+<text x="400" y="310" font-size="14" text-anchor="middle">Integridad</text>
+<text x="400" y="330" font-size="14" text-anchor="middle">Autenticación</text>
+
+<rect x="540" y="240" width="230" height="110" rx="8" fill="#e8f1fb" stroke="#1f4e8c" stroke-width="2"/>
+<text x="655" y="265" font-size="15" font-weight="bold" text-anchor="middle">Tres tipos</text>
+<text x="655" y="290" font-size="14" text-anchor="middle">Acceso remoto (empleado)</text>
+<text x="655" y="310" font-size="14" text-anchor="middle">Sitio a sitio (router a router)</text>
+<text x="655" y="330" font-size="14" text-anchor="middle">Equipo a equipo (sin acceso a redes)</text>
+
+<rect x="30" y="370" width="740" height="70" rx="8" fill="#fde8e8" stroke="#b3261e" stroke-width="2"/>
+<text x="400" y="395" font-size="15" font-weight="bold" text-anchor="middle">Ojo: "privada" no es lo mismo que "cifrada" por defecto</text>
+<text x="400" y="417" font-size="14" text-anchor="middle">GRE encapsula pero NO es seguro; IPSec (AH/ESP) sí aporta seguridad.</text>
+<text x="400" y="435" font-size="14" text-anchor="middle">Referencia: Guía CCN 836</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold">Los 3 tipos de VPN: ¿qué se conecta?</text>
+
+<!-- Column 1 -->
+<rect x="15" y="45" width="250" height="400" rx="8" fill="#f4f8fb" stroke="#16222e"/>
+<text x="140" y="70" text-anchor="middle" font-weight="bold">1. Acceso remoto</text>
+<rect x="30" y="95" width="90" height="40" fill="#e3f1e3" stroke="#2e7d32"/>
+<text x="75" y="113" text-anchor="middle">Portátil</text>
+<text x="75" y="129" text-anchor="middle">+ sw VPN</text>
+<rect x="160" y="85" width="90" height="60" fill="#ffffff" stroke="#16222e"/>
+<text x="205" y="108" text-anchor="middle">LAN de la</text>
+<text x="205" y="125" text-anchor="middle">organización</text>
+<line x1="120" y1="115" x2="158" y2="115" stroke="#2e7d32" stroke-width="3" marker-end="url(#a)"/>
+<text x="140" y="175" text-anchor="middle">Un equipo entra</text>
+<text x="140" y="193" text-anchor="middle">en la red de la</text>
+<text x="140" y="211" text-anchor="middle">organización</text>
+<text x="140" y="245" text-anchor="middle" fill="#1b5e20" font-weight="bold">Acceso a la LAN: SÍ</text>
+
+<!-- Column 2 -->
+<rect x="275" y="45" width="250" height="400" rx="8" fill="#f4f8fb" stroke="#16222e"/>
+<text x="400" y="70" text-anchor="middle" font-weight="bold">2. Sitio a sitio</text>
+<rect x="288" y="85" width="95" height="60" fill="#ffffff" stroke="#16222e"/>
+<text x="335" y="108" text-anchor="middle">LAN Madrid</text>
+<text x="335" y="127" text-anchor="middle">router</text>
+<rect x="418" y="85" width="95" height="60" fill="#ffffff" stroke="#16222e"/>
+<text x="465" y="108" text-anchor="middle">LAN Sevilla</text>
+<text x="465" y="127" text-anchor="middle">router</text>
+<line x1="383" y1="115" x2="416" y2="115" stroke="#2e7d32" stroke-width="3" marker-end="url(#a)"/>
+<text x="400" y="175" text-anchor="middle">Se integran sedes</text>
+<text x="400" y="193" text-anchor="middle">de una organización</text>
+<text x="400" y="211" text-anchor="middle">(de router a router)</text>
+<text x="400" y="245" text-anchor="middle" fill="#1b5e20" font-weight="bold">Acceso a las LAN: SÍ</text>
+
+<!-- Column 3 -->
+<rect x="535" y="45" width="250" height="400" rx="8" fill="#fdf3f3" stroke="#16222e"/>
+<text x="660" y="70" text-anchor="middle" font-weight="bold">3. Equipo a equipo</text>
+<rect x="548" y="85" width="95" height="60" fill="#ffffff" stroke="#c62828" stroke-dasharray="5,3"/>
+<text x="595" y="102" text-anchor="middle" font-size="14">LAN A</text>
+<rect x="565" y="112" width="60" height="26" fill="#e3f1e3" stroke="#2e7d32"/>
+<text x="595" y="130" text-anchor="middle">Servidor</text>
+<rect x="678" y="85" width="95" height="60" fill="#ffffff" stroke="#c62828" stroke-dasharray="5,3"/>
+<text x="725" y="102" text-anchor="middle" font-size="14">LAN B</text>
+<rect x="695" y="112" width="60" height="26" fill="#e3f1e3" stroke="#2e7d32"/>
+<text x="725" y="130" text-anchor="middle">Servidor</text>
+<line x1="625" y1="125" x2="693" y2="125" stroke="#2e7d32" stroke-width="3" marker-end="url(#a)"/>
+<text x="660" y="175" text-anchor="middle">Solo se comunican</text>
+<text x="660" y="193" text-anchor="middle">los dos equipos</text>
+<text x="660" y="211" text-anchor="middle">de forma segura</text>
+<text x="660" y="245" text-anchor="middle" fill="#c62828" font-weight="bold">Acceso a las LAN: NO</text>
+<text x="660" y="265" text-anchor="middle" fill="#c62828">(la LAN queda oculta)</text>
+
+<!-- Key box -->
+<rect x="45" y="300" width="710" height="125" rx="8" fill="#ffffff" stroke="#16222e" stroke-width="2"/>
+<text x="400" y="325" text-anchor="middle" font-weight="bold">La clave de la pregunta fallada</text>
+<text x="400" y="352" text-anchor="middle">«¿Qué caracteriza a una VPN de equipo a equipo?»</text>
+<text x="400" y="380" text-anchor="middle" fill="#c62828" font-weight="bold">No se tiene acceso a las redes a las que pertenezcan los equipos</text>
+<text x="400" y="408" text-anchor="middle">Pregunta para distinguir: ¿se integra una red/sede, o solo se une un equipo con otro?</text>
+</svg>

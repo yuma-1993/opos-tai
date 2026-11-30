@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect width="800" height="460" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#16222e" font-size="14">
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold">VPN de acceso remoto: protocolos por nivel</text>
+<text x="400" y="46" text-anchor="middle">Pila de niveles (de arriba abajo) y qué cifra cada uno</text>
+
+<rect x="20" y="62" width="170" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="105" y="87" text-anchor="middle" font-weight="bold">Aplicación</text>
+<rect x="200" y="62" width="400" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="400" y="87" text-anchor="middle">SSH (menos overhead)</text>
+
+<rect x="20" y="112" width="170" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="105" y="137" text-anchor="middle" font-weight="bold">Transporte</text>
+<rect x="200" y="112" width="400" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="400" y="137" text-anchor="middle">SSL/TLS (producto: OpenVPN)</text>
+<text x="610" y="137">SSTP: usa SSL</text>
+
+<rect x="20" y="162" width="170" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="105" y="187" text-anchor="middle" font-weight="bold">Red (3)</text>
+<rect x="200" y="162" width="400" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="400" y="187" text-anchor="middle">WireGuard (app y protocolo)</text>
+
+<rect x="20" y="212" width="170" height="40" fill="#e8f0f7" stroke="#16222e"/>
+<text x="105" y="237" text-anchor="middle" font-weight="bold">Enlace (2)</text>
+<text x="610" y="87" fill="#16222e">(SSL, SSH, SSTP:</text>
+<text x="610" y="105">menos overhead)</text>
+<text x="610" y="187">SSTP sin nivel en la nota</text>
+
+<text x="400" y="278" text-anchor="middle" font-weight="bold">Los tres de nivel 2: ¿cómo cifra cada uno?</text>
+
+<rect x="20" y="292" width="245" height="120" fill="#ffffff" stroke="#16222e" stroke-width="2"/>
+<text x="142" y="314" text-anchor="middle" font-weight="bold">PPTP</text>
+<text x="142" y="340" text-anchor="middle">Encripta y autentica</text>
+<text x="142" y="362" text-anchor="middle">Cifra con la extensión MPPE</text>
+<text x="142" y="384" text-anchor="middle">Usa GRE (IP proto 47)</text>
+
+<rect x="277" y="292" width="245" height="120" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="400" y="314" text-anchor="middle" font-weight="bold">L2F</text>
+<text x="400" y="340" text-anchor="middle">Encripta y autentica</text>
+<text x="400" y="368" text-anchor="middle" fill="#c0392b" font-weight="bold">No encripta por sí solo</text>
+<text x="400" y="390" text-anchor="middle" fill="#c0392b">(nota algo ambigua)</text>
+
+<rect x="534" y="292" width="246" height="120" fill="#ffffff" stroke="#1e8449" stroke-width="2"/>
+<text x="657" y="314" text-anchor="middle" font-weight="bold">L2TP / IPSec</text>
+<text x="657" y="340" text-anchor="middle">Encripta con IPSec</text>
+<text x="657" y="362" text-anchor="middle">Va sobre UDP</text>
+<text x="657" y="384" text-anchor="middle" fill="#1e8449">Cifrado delegado</text>
+
+<line x1="105" y1="252" x2="142" y2="290" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="150" y1="232" x2="400" y2="290" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<line x1="190" y1="226" x2="657" y2="290" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+
+<text x="400" y="436" text-anchor="middle">PPTP, L2F y L2TP: «no seguros porque eran líneas dedicadas» (nota)</text>
+<text x="400" y="454" text-anchor="middle">Tu nota no tiene descripción para SSH ni SSL/TLS en esa columna</text>
+</g>
+</svg>

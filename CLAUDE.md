@@ -288,6 +288,24 @@ Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 
 
 Pestaña de consulta con la regla de las dudas (cuándo compensa contestar con A − E/3) y 12 consejos: cómo responder durante el examen (en varias vueltas, usar unas preguntas como pista de otras, cuándo cambiar una respuesta, negaciones, reservas, pasar a la hoja por bloques), pistas para desempatar, estrategia de nota (plazas y supuesto) y técnicas de estudio (recuerdo activo, espaciado e intercalado, análisis de errores, simulacros en condiciones reales). Es estática: no guarda datos.
 
+### 📖 Primera lectura (plataforma web)
+
+Pestaña dentro de cada tema, para **empezar un tema nuevo**: se lee la nota apartado a apartado (`##`, con los mismos ids que Al límite) con Claude (Sonnet 5.5) como compañero. Cada apartado tiene 4 pasos, y en cada momento solo se ve el paso actual:
+
+1. **Antes de leer:** hasta 3 preguntas reales del INAP (`examenes_q`) asignadas por código al apartado que más se les parece, contestadas a ciegas. Las soluciones se ven después de leer. Si no hay ninguna, se salta.
+2. **Leer:** la nota limpia. Al seleccionar un trozo, «🤔 No lo entiendo» da una explicación de 4 a 8 líneas con cada frase etiquetada como *nota*, *interpretación* o *conocimiento general*. Desde ahí se puede pedir «más sencillo» o seguir en el panel ✨. Después se escribe **tu versión** con tus palabras y Claude la revisa en una frase. El código avisa de las frases copiadas casi literalmente de la nota (7 palabras seguidas o más).
+3. **Preguntas:** de 3 a 5 de comprensión, una a una. Su cita se verifica por código contra la nota. Si la respuesta falla, Claude no da la solución: indica qué parte de la nota mirar y deja reintentar; «Ver la respuesta» queda como última opción.
+4. **Cierre:** 3 frases de memoria. Claude marca como mucho 3 cosas (error, lo que falta o lo que no está en la nota), con la cita verificada, y el usuario decide si pasan a ⚑ Me cuesta, ＋ Anki o ★ Imprescindible.
+
+Al terminar, el apartado entra en **Al límite** (`limite_ap`, `desde:'lectura'`) con su primera prueba en frío a 1, 2 o 3 días, según lo que haya costado. Los apartados de menos de 300 caracteres no entran, igual que en Al límite.
+
+Datos:
+
+- `lectura_ses`: un documento por apartado, con el progreso, que se puede reanudar.
+- `lectura_ver`: las versiones y los resúmenes. Se muestran como «📖 Así lo entendiste» en el Curso del tema y en la corrección de Al límite.
+
+No escribe nada en la bóveda. Pendiente: usar también el PDF del temario; hoy, si algo no está en la nota, Claude dice «no está en tu nota».
+
 ### Al límite (plataforma web)
 
 Pestaña de recuerdo exigente basada en las *dificultades deseables* (Bjork; Roediger y Karpicke 2006): si recordar cuesta, se almacena mejor. Sesión de 15 a 20 minutos sobre **un apartado (`##`)** de la nota: estructura de memoria → escritura libre → huecos que detecta el propio usuario → segundo intento → corrección de Claude (Sonnet 5.5) contra la nota. La nota (% de puntos de la nota recordados, sin ponderar) solo cuenta puntos cuya cita se verifica por código como literal en la nota. La dificultad (niveles 0 a 3, por apartado) sube con dos notas seguidas por encima del 85 % y baja con menos del 30 %; las pruebas en frío siguen 1, 3, 7, 15, 30, 60 y 90 días. Los fallos se enseñan y el usuario decide qué va a «⚑ Me cuesta» y a Anki. Aviso al releer un tema sin volcado reciente (solo en temas 🔥🔥🔥) y meta diaria de un apartado. El selector de tema muestra solo los 🔥🔥🔥; «Otro tema…» abre la lista completa, y las pruebas en frío ya programadas de otros temas siguen saliendo. Datos en `limite_ap`, `limite_ses`. Especificación completa y decisiones en `Especificaciones/Al límite - especificación.md`. Pendiente: plan de hoy de /opos, volcado a la bóveda y tipo test en fase avanzada.

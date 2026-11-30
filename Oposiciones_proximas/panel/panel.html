@@ -1,0 +1,450 @@
+<title>Oposiciones TIC Extremadura</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: una columna de trabajo con navegación fija — resumen, tareas, calendario, gráficos, prioridades, ficha de entidad, lista */
+:root{
+  --bg:#f5f6fa; --surface:#ffffff; --sunk:#eceff6; --fg:#161a2b; --muted:#5a6378; --line:#dadfeb;
+  --accent:#2f4fb0; --accent-2:#5a78d1; --accent-soft:#e3e9f8;
+  --ok:#1e7a45; --ok-bg:#e1f3e7; --warn:#9a5b00; --warn-bg:#fcefd8; --bad:#a3271f; --bad-bg:#f9e2df; --info:#2a5d8f; --info-bg:#e2ecf7;
+  --f-head:"Schibsted Grotesk",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1220; --surface:#171b2e; --sunk:#121626; --fg:#e4e8f4; --muted:#9aa4bd; --line:#2a3150;
+  --accent:#8fa8f0; --accent-2:#6f89dc; --accent-soft:#1f2a52;
+  --ok:#73cf98; --ok-bg:#173222; --warn:#e8b25c; --warn-bg:#3a2b12; --bad:#f08a80; --bad-bg:#3c1b18; --info:#8ab8e8; --info-bg:#192a3c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1220; --surface:#171b2e; --sunk:#121626; --fg:#e4e8f4; --muted:#9aa4bd; --line:#2a3150;
+  --accent:#8fa8f0; --accent-2:#6f89dc; --accent-soft:#1f2a52;
+  --ok:#73cf98; --ok-bg:#173222; --warn:#e8b25c; --warn-bg:#3a2b12; --bad:#f08a80; --bad-bg:#3c1b18; --info:#8ab8e8; --info-bg:#192a3c; color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:14.5px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+nav.top a{flex:none;color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:500;padding:6px 10px;border-radius:6px}
+nav.top a:hover{background:var(--sunk);color:var(--fg)}
+main .wrap{display:flex;flex-direction:column;gap:34px;padding-block:24px 56px}
+h1{font-family:var(--f-head);font-size:1.7rem;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-family:var(--f-head);font-size:1.15rem;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 0;font-size:.92rem;max-width:70ch}
+section{display:flex;flex-direction:column;gap:12px;min-width:0}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sh .hint{font-size:.82rem;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.k{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--f-mono);font-size:.86em}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input,select{font:inherit;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 10px}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.kpi .v{font-family:var(--f-head);font-size:1.7rem;line-height:1.15;margin-top:4px}
+.kpi .d{font-size:.8rem;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+
+/* Pills */
+.pill{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:99px;font-size:.73rem;font-weight:600;white-space:nowrap}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.p-ok{background:var(--ok-bg);color:var(--ok)} .p-warn{background:var(--warn-bg);color:var(--warn)} .p-bad{background:var(--bad-bg);color:var(--bad)} .p-info{background:var(--info-bg);color:var(--info)} .p-neutral{background:var(--accent-soft);color:var(--accent)}
+
+/* Acciones */
+.acts{display:flex;flex-direction:column;gap:8px}
+.act{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:start;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:10px 14px}
+.act.alta{border-left-color:var(--bad)} .act.media{border-left-color:var(--warn)} .act.baja{border-left-color:var(--info)}
+.act.hecho{opacity:.55} .act.hecho .at{text-decoration:line-through}
+.act input{margin-top:3px;width:18px;height:18px;accent-color:var(--accent)}
+.at{font-weight:600} .ad{grid-column:2/-1;font-size:.86rem;color:var(--muted)}
+.af{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+
+/* Calendario */
+.tl-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.tl{display:grid;min-width:880px;font-size:.8rem}
+.tl .hd{position:sticky;top:0;background:var(--sunk);font-weight:600;color:var(--muted);padding:8px 4px;text-align:center;border-bottom:1px solid var(--line);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
+.tl .hd.now{color:var(--accent)}
+.tl .lab{padding:8px 10px;border-bottom:1px solid var(--line);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;position:sticky;left:0;background:var(--surface);z-index:1}
+.tl .lab small{display:block;color:var(--muted);font-size:.72rem}
+.tl .cell{border-bottom:1px solid var(--line);border-left:1px dashed var(--line);position:relative}
+.tl .cell.now{background:var(--accent-soft)}
+.tl .bar{align-self:center;height:14px;border-radius:4px;margin:0 3px;z-index:1;position:relative}
+.tl .bar.open{background:var(--accent)}
+.tl .bar.exp{background:transparent;border:2px dashed var(--accent-2);height:12px}
+.tl .bar.desc{background:var(--line)}
+.tl-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.8rem;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:22px;height:10px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.sw.open{background:var(--accent)} .sw.exp{border:2px dashed var(--accent-2)} .sw.now{background:var(--accent-soft);border:1px solid var(--line)}
+
+/* Gráficos */
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.chart h3{font-family:var(--f-head);font-size:.95rem;margin:0 0 10px}
+.hbars{display:flex;flex-direction:column;gap:7px}
+.hb{display:grid;grid-template-columns:minmax(0,9.5rem) 1fr 2.6rem;gap:8px;align-items:center;font-size:.82rem;cursor:default}
+.hb .l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg)}
+.hb .t{height:14px;background:var(--sunk);border-radius:0 4px 4px 0;position:relative}
+.hb .f{height:100%;background:var(--accent);border-radius:0 4px 4px 0;min-width:2px}
+.hb:hover .f{background:var(--accent-2)}
+.hb .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.stack{display:flex;gap:2px;height:22px;border-radius:5px;overflow:hidden;margin:4px 0 12px}
+.stack span{height:100%}
+.legend{display:flex;flex-direction:column;gap:6px;font-size:.84rem}
+.legend div{display:flex;align-items:center;gap:8px}
+.legend .dot{width:10px;height:10px;border-radius:3px;flex:none}
+.legend b{font-variant-numeric:tabular-nums;margin-left:auto}
+
+/* Prioridades */
+.prio{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.pc{display:flex;flex-direction:column;gap:8px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.pc:hover{border-color:var(--accent)}
+.pc .rank{font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.pc .tt{font-weight:600;line-height:1.3}
+.pc .row{display:flex;flex-wrap:wrap;gap:6px}
+.meter{display:flex;flex-direction:column;gap:3px;font-size:.78rem;color:var(--muted)}
+.meter .t{height:8px;background:var(--sunk);border-radius:4px;overflow:hidden}
+.meter .f{height:100%;background:var(--accent);border-radius:4px}
+
+/* Ficha entidad */
+.ent{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.ftab{width:100%;border-collapse:collapse;font-size:.86rem}
+.ftab td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.ftab tr:last-child td{border-bottom:0}
+.ftab td:first-child{color:var(--muted);width:38%}
+.ftab .src{display:block;font-size:.72rem;color:var(--muted);overflow-wrap:anywhere}
+.sema{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.sema.confirmado{background:var(--ok)} .sema.por_confirmar{background:var(--warn)} .sema.no_consta{background:var(--bad)}
+.callout{border-radius:10px;padding:14px 16px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;gap:6px}
+.callout.ok{background:var(--ok-bg);border-color:transparent} .callout.warn{background:var(--warn-bg);border-color:transparent} .callout.bad{background:var(--bad-bg);border-color:transparent}
+.callout .big{font-family:var(--f-head);font-size:1.15rem}
+.callout ul{margin:0;padding-left:18px;font-size:.88rem}
+
+/* Lista */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filters input[type=search]{flex:1 1 240px;min-width:0}
+label.chk{display:flex;gap:6px;align-items:center;font-size:.88rem;color:var(--muted);cursor:pointer}
+.count{font-size:.85rem;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:8px}
+details.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:0}
+details.item[open]{border-color:var(--accent)}
+details.item.flash{box-shadow:0 0 0 3px var(--accent-soft)}
+summary{list-style:none;cursor:pointer;padding:12px 16px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start}
+summary::-webkit-details-marker{display:none}
+.t{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.8rem;color:var(--muted)}
+.right{text-align:right;font-family:var(--f-mono);font-size:.85rem;white-space:nowrap}
+.right .dias{display:block;font-size:.75rem;color:var(--muted)}
+.body{border-top:1px solid var(--line);padding:14px 16px 16px;display:flex;flex-direction:column;gap:14px}
+.motivo{padding:10px 12px;border-radius:8px;background:var(--accent-soft);font-size:.9rem}
+.motivo.bad{background:var(--bad-bg)} .motivo.warn{background:var(--warn-bg)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.fact{background:var(--sunk);border-radius:8px;padding:8px 10px;min-width:0}
+.fact .v{font-weight:600;overflow-wrap:anywhere;font-size:.9rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 22px;font-size:.88rem}
+.grid2 .v{overflow-wrap:anywhere}
+.wide{grid-column:1/-1}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:22px;color:var(--muted);text-align:center}
+.empty button{font:inherit;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0}
+.note{font-size:.82rem;color:var(--muted)}
+@media (max-width:560px){summary{grid-template-columns:1fr}.right{text-align:left}.hb{grid-template-columns:minmax(0,7rem) 1fr 2.2rem}}.sw.bar{background:var(--accent)}
+.dest{display:inline-flex;gap:4px;align-items:center}
+</style>
+
+<nav class="top gut" aria-label="Secciones"><div class="wrap">
+  <a href="#resumen">Resumen</a><a href="#tareas">Tareas</a><a href="#calendario">Calendario</a><a href="#graficos">Gráficos</a><a href="#prioridades">Prioridades</a><a href="#entidad">Mi ficha</a><a href="#convocatorias">Todas las oposiciones</a>
+</div></nav>
+
+<main class="gut"><div class="wrap">
+  <header id="resumen">
+    <h1>Oposiciones TIC Extremadura</h1>
+    <p class="sub">TAI de la AGE como primera opción. Prioridad absoluta: Cáceres y Extremadura. Claude busca y criba desde el chat; aquí queda todo ordenado para decidir. <span id="corte"></span></p>
+  </header>
+
+  <section aria-label="Cifras clave">
+    <div class="kpis">
+      <div class="card kpi"><div class="k">Procesos vivos</div><div class="v num" id="k-vivas">—</div><div class="d" id="k-vivas-d">sin contar descartados</div></div>
+      <div class="card kpi"><div class="k">Plazo abierto ahora</div><div class="v num" id="k-abiertas">—</div><div class="d" id="k-abiertas-d"></div></div>
+      <div class="card kpi"><div class="k">Plazas en Extremadura</div><div class="v num" id="k-plazas">—</div><div class="d" id="k-plazas-d">suma de plazas con destino en la región en los procesos vivos</div></div>
+      <div class="card kpi"><div class="k">Próximo hito</div><div class="v" id="k-hito">—</div><div class="d" id="k-hito-d"></div></div>
+    </div>
+  </section>
+
+  <section id="tareas">
+    <div class="sh"><h2>Qué hacer ahora</h2><span class="hint">Marca cada tarea al terminarla</span></div>
+    <div class="acts" id="acts"><div class="empty">Cargando tareas…</div></div>
+  </section>
+
+  <section id="calendario">
+    <div class="sh"><h2>Calendario hasta diciembre de 2027</h2><span class="hint">Desliza en horizontal en el móvil</span></div>
+    <div class="tl-legend"><span><i class="sw open"></i>Plazo de solicitud abierto</span><span><i class="sw exp"></i>Convocatoria prevista (OEP o edición anterior)</span><span><i class="sw now"></i>Mes actual</span></div>
+    <div class="tl-scroll"><div class="tl" id="tl"></div></div>
+  </section>
+
+  <section id="graficos">
+    <div class="sh"><h2>Cómo está el panorama</h2><span class="hint">Pasa el ratón por las barras para ver el detalle</span></div>
+    <div class="charts">
+      <div class="card chart"><h3>Destino de las plazas</h3><div class="stack" id="c-destino" role="img"></div><div class="legend" id="c-destino-l"></div></div>
+      <div class="card chart"><h3>Procesos por estado</h3><div class="hbars" id="c-estado"></div></div>
+      <div class="card chart"><h3>Por ámbito (sin descartados)</h3><div class="hbars" id="c-ambito"></div></div>
+      <div class="card chart"><h3>Por grupo (sin descartados)</h3><div class="hbars" id="c-grupo"></div></div>
+      <div class="card chart"><h3>Por qué se descartan</h3><div class="hbars" id="c-motivo"></div></div>
+      <div class="card chart"><h3>Solape con el temario TAI (%)</h3><div class="hbars" id="c-solape"></div></div>
+    </div>
+  </section>
+
+  <section id="prioridades">
+    <div class="sh"><h2>Prioridades</h2><span class="hint">Ordenadas por Claude según destino, encaje, solape con TAI y fecha. Pulsa para ver la ficha</span></div>
+    <div class="prio" id="prio"></div>
+  </section>
+
+  <section id="entidad">
+    <div class="sh"><h2>Mi ficha de opositor</h2><span class="hint">Verde: confirmado · ámbar: por confirmar · rojo: no consta</span></div>
+    <div id="regla"></div>
+    <div class="ent" id="ent"><div class="empty">Cargando ficha…</div></div>
+  </section>
+
+  <section id="convocatorias">
+    <div class="sh"><h2>Todas las oposiciones</h2></div>
+    <div class="filters" aria-label="Filtros">
+      <input type="search" id="q" placeholder="Buscar por nombre, organismo o nota" aria-label="Buscar">
+      <select id="f-plazo" aria-label="Plazo"><option value="">Todos los plazos</option><option value="abierta">Abierta</option><option value="proxima">Próxima</option><option value="cerrada">Cerrada</option><option value="sin">Sin fecha</option></select>
+      <select id="f-destino" aria-label="Destino"><option value="">Cualquier destino</option><option>Cáceres</option><option>Extremadura</option><option>Fuera</option><option>Por confirmar</option></select>
+      <select id="f-ambito" aria-label="Ámbito"><option value="">Todos los ámbitos</option></select>
+      <select id="f-grupo" aria-label="Grupo"><option value="">Todos los grupos</option><option>C2</option><option>C1</option><option>A2</option><option>A1</option><option>Laboral</option></select>
+      <select id="f-tipo" aria-label="Tipo"><option value="">Plaza fija y bolsas</option><option value="PLAZA FIJA">Solo plaza fija</option><option value="BOLSA">Solo bolsas</option></select>
+      <select id="f-encaje" aria-label="Encaje"><option value="">Cualquier encaje</option><option value="encaja">Encaja</option><option value="por_confirmar">Por confirmar</option><option value="no_encaja">No encaja</option></select>
+      <label class="chk"><input type="checkbox" id="f-desc"> Mostrar descartadas</label>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="list" id="list"><div class="empty">Cargando oposiciones…</div></div>
+    <p class="note" id="foot">Para añadir o actualizar, pídeselo a Claude en el chat. Las cargará aquí con el filtro de destino y elegibilidad ya aplicado.</p>
+  </section>
+</div></main>
+
+<script>
+const AMBITOS=["AGE","Junta de Extremadura","SES","Universidad de Extremadura","Diputación","Ayuntamiento","Otras comunidades","Otros"];
+const ESTADOS=["DETECTADA","EN ESTUDIO","EN ESPERA","PRESENTAR","PRESENTADA","ADMITIDA","APROBADA","NO APROBADA","DESCARTADA"];
+const ESTADO_PILL={"DETECTADA":"p-info","EN ESTUDIO":"p-neutral","EN ESPERA":"p-warn","PRESENTAR":"p-ok","PRESENTADA":"p-info","ADMITIDA":"p-ok","APROBADA":"p-ok","NO APROBADA":"p-bad","DESCARTADA":"p-bad"};
+const ENCAJE={encaja:["Encaja","p-ok","--ok"],por_confirmar:["Por confirmar","p-warn","--warn"],no_encaja:["No encaja","p-bad","--bad"]};
+const DEST={"Cáceres":["Cáceres","p-ok","--ok"],"Extremadura":["Extremadura","p-info","--info"],"Por confirmar":["Destino por confirmar","p-warn","--warn"],"Fuera":["Fuera de Extremadura","p-bad","--bad"]};
+const PLAZO={abierta:["Abierta","p-ok"],proxima:["Próxima","p-info"],cerrada:["Cerrada","p-neutral"],sin:["Sin fecha","p-neutral"]};
+const MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+let rows=[],acts=[],ent={},canWrite=false,db=null;
+const $=id=>document.getElementById(id);
+const n0=n=>(typeof n==="number"&&isFinite(n))?n.toLocaleString("es-ES",{maximumFractionDigits:0}):"—";
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const pd=s=>{if(!s||typeof s!=="string")return null;const m=s.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?/);return m?new Date(+m[1],m[2]-1,m[3]?+m[3]:1):null};
+const fd=s=>{const d=pd(s);return d?d.toLocaleDateString("es-ES",{day:"2-digit",month:"short",year:"numeric"}):"—"};
+const dias=s=>{const d=pd(s);return d?Math.round((d-today())/864e5):null};
+const vivas=()=>rows.filter(r=>r.estado!=="DESCARTADA"&&r.estado!=="NO APROBADA");
+function plazo(r){
+  const a=pd(r.apertura),c=pd(r.cierre),t=today();
+  if(a&&a>t)return "proxima";
+  if(c&&c>=t)return "abierta";
+  if(r.estado==="EN ESPERA"||r.mes_previsto)return "proxima";
+  if(c&&c<t)return "cerrada";
+  return "sin";
+}
+function el(tag,attrs,...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(v==null)continue;if(k==="class")e.className=v;else if(k==="style")e.setAttribute("style",v);else e.setAttribute(k,v)}for(const k of kids){if(k==null||k===false)continue;e.append(k instanceof Node?k:String(k))}return e}
+const pill=(txt,cls)=>el("span",{class:"pill "+cls},txt);
+const encPill=r=>ENCAJE[r.encaje]?pill(ENCAJE[r.encaje][0],ENCAJE[r.encaje][1]):null;
+const destPill=r=>DEST[r.destino]?pill(DEST[r.destino][0],DEST[r.destino][1]):null;
+function goTo(id){const d=document.querySelector('details.item[data-id="'+CSS.escape(id)+'"]');
+  if(!d){$("f-desc").checked=true;["q","f-plazo","f-destino","f-ambito","f-grupo","f-tipo","f-encaje"].forEach(i=>$(i).value="");renderList();return goTo2(id)}return goTo2(id)}
+function goTo2(id){const d=document.querySelector('details.item[data-id="'+CSS.escape(id)+'"]');if(!d)return;d.open=true;d.classList.add("flash");d.scrollIntoView({block:"start"});setTimeout(()=>d.classList.remove("flash"),1600)}
+const short=t=>(t||"").split(/[(:,]/)[0].trim();
+
+/* ---------- Resumen ---------- */
+function renderKpis(){
+  const v=vivas();$("k-vivas").textContent=v.length;
+  $("k-vivas-d").textContent=rows.length-v.length+" descartadas o no aprobadas aparte";
+  const ab=v.filter(r=>plazo(r)==="abierta");$("k-abiertas").textContent=ab.length;
+  $("k-abiertas-d").textContent=ab.length?ab.slice().sort((a,b)=>(pd(a.cierre)||9e15)-(pd(b.cierre)||9e15)).slice(0,2).map(r=>short(r.titulo)+(r.cierre?" · "+fd(r.cierre):"")).join(" | "):"ninguna con plazo abierto";
+  const withP=v.filter(r=>typeof r.plazas_extremadura==="number");
+  $("k-plazas").textContent=withP.length?n0(withP.reduce((s,r)=>s+r.plazas_extremadura,0)):"—";
+  const cc=v.filter(r=>typeof r.plazas_caceres==="number").reduce((s,r)=>s+r.plazas_caceres,0);
+  $("k-plazas-d").textContent=withP.length?"de ellas "+n0(cc)+" en Cáceres (donde constan). Procesos sin dato: "+(v.length-withP.length):"suma de plazas con destino en la región en los procesos vivos";
+  const hitos=[];
+  v.forEach(r=>{const c=pd(r.cierre);if(c&&c>=today())hitos.push([c,"Cierra el plazo: "+r.titulo]);const m=pd(r.mes_previsto);if(m&&m>=new Date(today().getFullYear(),today().getMonth(),1))hitos.push([m,"Se espera: "+r.titulo]);const x=pd(r.fecha_examen);if(x&&x>=today())hitos.push([x,"Examen: "+r.titulo])});
+  acts.filter(a=>!a.hecho&&a.fecha).forEach(a=>{const d=pd(a.fecha);if(d)hitos.push([d,"Tarea: "+a.titulo])});
+  hitos.sort((a,b)=>a[0]-b[0]);
+  if(hitos.length){const[d,t]=hitos[0];const n=Math.round((d-today())/864e5);$("k-hito").textContent=n<=0?"hoy":n<45?"en "+n+" días":MESES[d.getMonth()]+" "+d.getFullYear();$("k-hito-d").textContent=t}
+  else{$("k-hito").textContent="—";$("k-hito-d").textContent="sin fechas a la vista"}
+  const last=rows.map(r=>r.actualizado).filter(Boolean).sort().pop();$("corte").textContent=last?"Datos a "+fd(last)+".":"";
+}
+
+/* ---------- Tareas ---------- */
+function renderActs(){
+  const box=$("acts");
+  if(!acts.length){box.replaceChildren(el("div",{class:"empty"},"No hay tareas pendientes. Claude las añade aquí cuando una oposición exige hacer algo."));return}
+  const ord={alta:0,media:1,baja:2};
+  const list=acts.slice().sort((a,b)=>(a.hecho-b.hecho)||((ord[a.prioridad]??3)-(ord[b.prioridad]??3))||((pd(a.fecha)||9e15)-(pd(b.fecha)||9e15)));
+  box.replaceChildren(...list.map(a=>{
+    const cb=el("input",{type:"checkbox",id:"act-"+a._id,"aria-label":"Hecha: "+a.titulo});cb.checked=!!a.hecho;cb.disabled=!canWrite;
+    cb.addEventListener("change",async()=>{cb.disabled=true;try{await db.doc("acciones/"+a._id).update({hecho:cb.checked})}catch(e){cb.checked=!cb.checked}cb.disabled=!canWrite});
+    const rel=a.convocatoria?el("button",{type:"button",style:"font:inherit;background:none;border:0;color:var(--accent);padding:0;cursor:pointer;text-decoration:underline"},"ver oposición"):null;
+    if(rel)rel.onclick=()=>goTo(a.convocatoria);
+    return el("div",{class:"act "+(a.prioridad||"")+(a.hecho?" hecho":"")},cb,
+      el("div",{},el("span",{class:"at"},a.titulo)," ",pill(a.prioridad==="alta"?"Urgente":a.prioridad==="media"?"Importante":"Cuando puedas",a.prioridad==="alta"?"p-bad":a.prioridad==="media"?"p-warn":"p-info")),
+      el("span",{class:"af"},a.fecha?fd(a.fecha):""),
+      el("div",{class:"ad"},a.detalle||"",rel?" · ":null,rel));
+  }));
+}
+
+/* ---------- Calendario ---------- */
+function renderTimeline(){
+  const t=today(),start=new Date(t.getFullYear(),t.getMonth(),1),end=new Date(2027,11,1);
+  const months=[];for(let d=new Date(start);d<=end;d=new Date(d.getFullYear(),d.getMonth()+1,1))months.push(d);
+  const n=months.length,idx=d=>(d.getFullYear()-start.getFullYear())*12+d.getMonth()-start.getMonth();
+  const items=[];
+  vivas().forEach(r=>{
+    const c=pd(r.cierre),a=pd(r.apertura),m=pd(r.mes_previsto);
+    if(c&&c>=t){const s=a&&a>t?idx(a):0;items.push({r,s:Math.max(0,s),e:Math.min(n-1,idx(c)),cls:"open",tip:"Plazo abierto hasta "+fd(r.cierre)})}
+    else if(m&&idx(m)>=0&&idx(m)<n){const e2=pd(r.mes_previsto_fin);items.push({r,s:idx(m),e:e2?Math.min(n-1,Math.max(idx(m),idx(e2))):idx(m),cls:"exp",tip:"Prevista desde "+MESES[m.getMonth()]+" "+m.getFullYear()+(r.plazo_texto?" · "+r.plazo_texto:"")})}
+  });
+  items.sort((x,y)=>x.s-y.s||x.e-y.e);
+  const tl=$("tl");tl.style.gridTemplateColumns="minmax(200px,260px) repeat("+n+",minmax(48px,1fr))";
+  const kids=[el("div",{class:"hd",style:"text-align:left;position:sticky;left:0;z-index:2"},"Oposición")];
+  months.forEach((d,i)=>kids.push(el("div",{class:"hd"+(i===0?" now":"")},MESES[d.getMonth()]+(d.getMonth()===0||i===0?" "+String(d.getFullYear()).slice(2):""))));
+  if(!items.length)kids.push(el("div",{class:"lab",style:"grid-column:1/-1;white-space:normal"},"No hay fechas previstas todavía."));
+  items.forEach((it,row)=>{
+    const gr=row+2;
+    const lab=el("div",{class:"lab",style:"grid-row:"+gr+";grid-column:1",title:it.r.titulo},it.r.titulo,el("small",{},it.r.organismo||""));
+    lab.style.cursor="pointer";lab.onclick=()=>goTo(it.r._id);kids.push(lab);
+    for(let i=0;i<n;i++)kids.push(el("div",{class:"cell"+(i===0?" now":""),style:"grid-row:"+gr+";grid-column:"+(i+2)}));
+    const b=el("div",{class:"bar "+it.cls,style:"grid-row:"+gr+";grid-column:"+(it.s+2)+" / "+(it.e+3),title:it.r.titulo+" — "+it.tip,role:"img","aria-label":it.r.titulo+": "+it.tip});
+    b.style.cursor="pointer";b.onclick=()=>goTo(it.r._id);kids.push(b);
+  });
+  tl.replaceChildren(...kids);
+}
+
+/* ---------- Gráficos ---------- */
+function hbars(id,data,fmt){
+  const max=Math.max(1,...data.map(d=>d[1]));
+  $(id).replaceChildren(...(data.length?data.map(([l,v,tip])=>el("div",{class:"hb",title:(tip||l)+": "+(fmt?fmt(v):v)},el("span",{class:"l"},l),el("span",{class:"t"},el("span",{class:"f",style:"display:block;width:"+(v/max*100)+"%"})),el("span",{class:"v"},fmt?fmt(v):v))):[el("div",{class:"note"},"Sin datos")]));
+}
+const countBy=(arr,f)=>{const m=new Map();arr.forEach(r=>{const k=f(r);if(k)m.set(k,(m.get(k)||0)+1)});return [...m.entries()].sort((a,b)=>b[1]-a[1])};
+function motivoCat(r){const t=(r.motivo||"").toLowerCase();
+  if(/destino|madrid|fuera de extremadura|barcelona|murcia|salamanca|comunidad|provincia/.test(t))return "Destino fuera de Extremadura";
+  if(/titulaci|título|grado|ingenier/.test(t))return "Titulación exigida";
+  if(/promoci|funcionario|interin|estabilizaci|antig/.test(t))return "Promoción interna o estabilización";
+  if(/discapacidad|reserva|cupo/.test(t))return "Cupo reservado";
+  if(/cerrad|vencid|plazo/.test(t))return "Plazo vencido";
+  if(/idioma|certific/.test(t))return "Idioma o certificación";
+  return "Otros motivos";}
+function renderCharts(){
+  const total=rows.length||1,cd=countBy(rows,r=>r.destino),keys=["Cáceres","Extremadura","Por confirmar","Fuera"];
+  const st=$("c-destino");st.setAttribute("aria-label",cd.map(([k,v])=>k+" "+v).join(", "));
+  st.replaceChildren(...keys.map(k=>{const v=(cd.find(x=>x[0]===k)||[0,0])[1];return v?el("span",{style:"width:"+(v/total*100)+"%;background:var("+DEST[k][2]+")",title:DEST[k][0]+": "+v}):null}));
+  $("c-destino-l").replaceChildren(...keys.map(k=>{const v=(cd.find(x=>x[0]===k)||[0,0])[1];return el("div",{},el("span",{class:"dot",style:"background:var("+DEST[k][2]+")"}),DEST[k][0],el("b",{},v+" · "+Math.round(v/total*100)+" %"))}),
+    el("div",{class:"note",style:"margin-top:4px"},"El destino real de las plazas, no la sede del organismo, decide si una oposición es viable."));
+  hbars("c-estado",ESTADOS.map(e=>[e.charAt(0)+e.slice(1).toLowerCase(),rows.filter(r=>r.estado===e).length]).filter(x=>x[1]));
+  const v=vivas();
+  hbars("c-ambito",countBy(v,r=>r.ambito));
+  hbars("c-grupo",countBy(v,r=>r.grupo));
+  hbars("c-motivo",countBy(rows.filter(r=>r.estado==="DESCARTADA"),motivoCat));
+  hbars("c-solape",v.filter(r=>typeof r.solape_temario==="number").sort((a,b)=>b.solape_temario-a.solape_temario).slice(0,10).map(r=>[short(r.titulo),r.solape_temario,r.titulo]),x=>x+" %");
+}
+
+/* ---------- Prioridades ---------- */
+function renderPrio(){
+  const p=vivas().filter(r=>typeof r.prioridad==="number").sort((a,b)=>a.prioridad-b.prioridad).slice(0,9);
+  const box=$("prio");
+  if(!p.length){box.replaceChildren(el("div",{class:"empty"},"Claude todavía no ha puntuado las oposiciones."));return}
+  box.replaceChildren(...p.map((r,i)=>{
+    const b=el("button",{type:"button",class:"card pc"},
+      el("span",{class:"rank"},"#"+(i+1)+" · "+(r.organismo||"")+(r.grupo?" · "+r.grupo:"")),
+      el("span",{class:"tt"},r.titulo),
+      el("span",{class:"row"},destPill(r),encPill(r),pill(PLAZO[plazo(r)][0],PLAZO[plazo(r)][1]),r.tipo==="BOLSA"?pill("Bolsa","p-neutral"):null),
+      typeof r.solape_temario==="number"?el("span",{class:"meter"},el("span",{},"Solape con el temario TAI: "+r.solape_temario+" %"),el("span",{class:"t"},el("span",{class:"f",style:"display:block;width:"+r.solape_temario+"%"}))):null,
+      el("span",{class:"note"},r.siguiente_paso||r.motivo||""));
+    b.onclick=()=>goTo(r._id);return b;
+  }));
+}
+
+/* ---------- Ficha ---------- */
+function renderEnt(){
+  const R=ent.regla;const lb=$("regla");
+  if(R){lb.replaceChildren(el("div",{class:"callout warn"},el("div",{class:"k"},R.etiqueta||"Regla principal"),el("div",{class:"big"},R.titulo||""),el("div",{},R.explicacion||""),
+    R.puntos&&R.puntos.length?el("ul",{},...R.puntos.map(c=>el("li",{},c))):null))}
+  else lb.replaceChildren();
+  const blocks=["opositor","titulacion"].filter(k=>ent[k]);
+  if(!blocks.length){$("ent").replaceChildren(el("div",{class:"empty"},"La ficha todavía no está cargada."));return}
+  $("ent").replaceChildren(...blocks.map(k=>{const d=ent[k];
+    const c={confirmado:0,por_confirmar:0,no_consta:0};(d.campos||[]).forEach(f=>c[f.estado]=(c[f.estado]||0)+1);
+    return el("div",{class:"card"},
+      el("div",{class:"sh"},el("h2",{style:"font-size:1rem"},d.titulo||k),el("span",{class:"hint"},c.confirmado+" confirmados · "+c.por_confirmar+" por confirmar · "+c.no_consta+" no constan")),
+      d.resumen?el("p",{class:"note",style:"margin:6px 0 4px"},d.resumen):null,
+      el("table",{class:"ftab"},el("tbody",{},...(d.campos||[]).map(f=>el("tr",{},el("td",{},el("span",{class:"sema "+f.estado,title:f.estado.replace("_"," ")}),f.campo),el("td",{},f.valor||"—",f.fuente?el("span",{class:"src"},f.fuente):null))))))}));
+}
+
+/* ---------- Lista ---------- */
+function renderFiltros(){
+  const set=new Set(AMBITOS);rows.forEach(r=>r.ambito&&set.add(r.ambito));
+  const sel=$("f-ambito"),cur=sel.value;
+  sel.replaceChildren(el("option",{value:""},"Todos los ámbitos"),...[...set].map(t=>el("option",{value:t},t)));sel.value=cur;
+}
+const fact=(k,v)=>v==null||v===""?null:el("div",{class:"fact"},el("div",{class:"k"},k),el("div",{class:"v"},v));
+const kv=(k,v,wide)=>v==null||v===""?null:el("div",{class:wide?"wide":""},el("div",{class:"k"},k),el("div",{class:"v"},v));
+function item(r){
+  const p=plazo(r),d=dias(r.cierre);
+  const right=el("div",{class:"right"},r.cierre?fd(r.cierre):(r.mes_previsto?"previsto "+MESES[pd(r.mes_previsto).getMonth()]+" "+pd(r.mes_previsto).getFullYear():""),
+    (r.cierre&&p==="abierta"&&d!=null)?el("span",{class:"dias"},d===0?"cierra hoy":"faltan "+d+" días"):null,
+    typeof r.plazas_total==="number"?el("span",{class:"dias"},n0(r.plazas_total)+" plazas"):null);
+  const sum=el("summary",{},el("div",{class:"t"},r.titulo||"(sin título)"),right,
+    el("div",{class:"meta"},pill(r.estado||"DETECTADA",ESTADO_PILL[r.estado]||"p-info"),pill(PLAZO[p][0],PLAZO[p][1]),destPill(r),encPill(r),r.organismo||null,r.grupo?"· "+r.grupo:null,r.tipo?"· "+r.tipo.toLowerCase():null));
+  let estadoCtl=null;
+  if(canWrite){
+    const s=el("select",{"aria-label":"Cambiar estado",id:"st-"+r._id});ESTADOS.forEach(e=>s.append(el("option",{value:e},e)));s.value=r.estado||"DETECTADA";
+    s.addEventListener("change",async()=>{s.disabled=true;try{await db.doc("convocatorias/"+r._id).update({estado:s.value,actualizado:new Date().toISOString().slice(0,10)})}catch(e){s.value=r.estado;$("foot").textContent="No se pudo guardar el estado. Vuelve a intentarlo."}s.disabled=false});
+    estadoCtl=el("div",{},el("div",{class:"k"},"Cambiar estado"),s);
+  }
+  const links=[r.enlace?el("a",{href:r.enlace,target:"_blank",rel:"noopener"},"Bases oficiales"):null,r.informe?el("a",{href:r.informe,target:"_blank",rel:"noopener"},"Informe"):null].filter(Boolean);
+  const mcls=r.estado==="DESCARTADA"||r.encaje==="no_encaja"?" bad":r.encaje==="por_confirmar"?" warn":"";
+  const body=el("div",{class:"body"},
+    r.motivo?el("div",{class:"motivo"+mcls},el("b",{},r.estado==="DESCARTADA"?"Por qué se descarta: ":"Valoración: "),r.motivo):null,
+    r.siguiente_paso?el("div",{class:"motivo"},el("b",{},"Siguiente paso: "),r.siguiente_paso):null,
+    el("div",{class:"facts"},fact("Plazas totales",typeof r.plazas_total==="number"?n0(r.plazas_total):null),fact("Plazas en Extremadura",typeof r.plazas_extremadura==="number"?n0(r.plazas_extremadura):null),fact("Plazas en Cáceres",typeof r.plazas_caceres==="number"?n0(r.plazas_caceres):null),fact("Solape con TAI",typeof r.solape_temario==="number"?r.solape_temario+" %":null),fact("Sistema",r.sistema),fact("Apertura",r.apertura?fd(r.apertura):null),fact("Cierre",r.cierre?fd(r.cierre):null),fact("1.er examen",r.fecha_examen?fd(r.fecha_examen):null),fact("Tasa",r.tasa)),
+    el("div",{class:"grid2"},kv("Plazo",r.plazo_texto,true),kv("Titulación exigida",r.titulacion,true),kv("Destino de las plazas",r.destino_detalle,true),kv("Pruebas",r.pruebas,true),kv("Requisitos y notas",r.notas,true),kv("Organismo",r.organismo),kv("Boletín",r.boletin),estadoCtl,
+      links.length?el("div",{},el("div",{class:"k"},"Enlaces"),el("div",{class:"v"},...links.flatMap((a,i)=>i?[" · ",a]:[a]))):null,kv("Datos a fecha de",r.actualizado?fd(r.actualizado):null)));
+  const det=el("details",{class:"item"},sum,body);det.dataset.id=r._id;return det;
+}
+function renderList(){
+  const q=$("q").value.trim().toLowerCase(),fp=$("f-plazo").value,fd2=$("f-destino").value,fa=$("f-ambito").value,fg=$("f-grupo").value,ft=$("f-tipo").value,fe=$("f-encaje").value,showD=$("f-desc").checked;
+  let hidden=0;
+  const out=rows.filter(r=>{
+    if(!showD&&r.estado==="DESCARTADA"){hidden++;return false}
+    if(fp&&plazo(r)!==fp)return false;if(fd2&&r.destino!==fd2)return false;if(fa&&r.ambito!==fa)return false;if(fg&&r.grupo!==fg)return false;if(ft&&(r.tipo||"PLAZA FIJA")!==ft)return false;if(fe&&r.encaje!==fe)return false;
+    if(q){const h=[r.titulo,r.organismo,r.notas,r.motivo,r.ambito,r.grupo].join(" ").toLowerCase();if(!h.includes(q))return false}
+    return true;
+  }).sort((a,b)=>{const o={abierta:0,proxima:1,sin:2,cerrada:3};const pa=o[plazo(a)],pb=o[plazo(b)];if(pa!==pb)return pa-pb;const da={"Cáceres":0,"Extremadura":1,"Por confirmar":2,"Fuera":3};const y=(da[a.destino]??2)-(da[b.destino]??2);if(y)return y;return (pd(a.cierre||a.mes_previsto)||9e15)-(pd(b.cierre||b.mes_previsto)||9e15)});
+  $("count").textContent=out.length+(out.length===1?" oposición":" oposiciones")+(hidden?" · "+hidden+" descartada"+(hidden>1?"s":"")+" oculta"+(hidden>1?"s":""):"");
+  const list=$("list");
+  if(!out.length){
+    const msg=rows.length?el("div",{class:"empty"},"Ninguna oposición coincide con los filtros.",hidden?el("span",{}," ",el("button",{type:"button",id:"show-desc"},"Mostrar descartadas")):null)
+      :el("div",{class:"empty"},"Aún no hay oposiciones cargadas. Pídele a Claude en el chat que haga una búsqueda.");
+    list.replaceChildren(msg);const b=$("show-desc");if(b)b.onclick=()=>{$("f-desc").checked=true;renderList()};return;
+  }
+  const open=new Set([...list.querySelectorAll("details[open]")].map(d=>d.dataset.id));
+  list.replaceChildren(...out.map(r=>{const d=item(r);if(open.has(r._id))d.open=true;return d}));
+}
+["q","f-plazo","f-destino","f-ambito","f-grupo","f-tipo","f-encaje","f-desc"].forEach(id=>$(id).addEventListener("input",renderList));
+
+function renderAll(){renderKpis();renderActs();renderTimeline();renderCharts();renderPrio();renderEnt();renderFiltros();renderList()}
+
+(async()=>{
+  const fail=msg=>["list","acts","ent"].forEach(i=>$(i).replaceChildren(el("div",{class:"empty"},msg)));
+  const timer=setTimeout(()=>{if(!rows.length)fail("No se pueden cargar los datos todavía. Comprueba la conexión; el panel se actualizará solo.")},10000);
+  try{
+    db=await window.claude?.use?.("db");
+    const user=await window.claude?.use?.("user");
+    try{canWrite=!!(user&&(await user.isOwner()))}catch(e){canWrite=false}
+    if(!db){clearTimeout(timer);fail("Los datos solo se ven con la sesión de claude.ai iniciada.");return}
+    const err=e=>{clearTimeout(timer);fail("No se pudieron cargar los datos ("+(e&&e.code||"error")+").")};
+    db.collection("convocatorias").onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(timer);rows=s.docs.map(d=>Object.assign({_id:d.id},d.data()));renderAll()},err);
+    db.collection("acciones").onSnapshot(s=>{acts=s.docs.map(d=>Object.assign({_id:d.id},d.data()));renderKpis();renderActs()},err);
+    db.collection("entidad").onSnapshot(s=>{ent={};s.docs.forEach(d=>ent[d.id]=d.data());renderEnt()},err);
+  }catch(e){clearTimeout(timer);fail("No se pudieron cargar los datos.")}
+})();
+</script>

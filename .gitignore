@@ -1,1 +1,8 @@
 examenes/
+# Material de terceros (apuntes en PDF): se queda solo en local
+TEMARIO EN EL QUE BASAR LAS BOVEDAS/
+Temario complementario/
+# Varios locales
+Pruebas/
+/.obsidian/
+__pycache__/

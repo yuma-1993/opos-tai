@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#16222e" text-anchor="middle">Payload = lo que se quiere transportar</text>
+<text x="400" y="52" font-size="14" fill="#16222e" text-anchor="middle">El túnel lo trata como carga y le añade un "sobre" por fuera</text>
+
+<text x="30" y="90" font-size="15" font-weight="bold" fill="#16222e">1. Paquete privado original (oficina A)</text>
+<rect x="30" y="100" width="150" height="46" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="105" y="128" font-size="14" fill="#16222e" text-anchor="middle">IP privada HDR</text>
+<rect x="180" y="100" width="200" height="46" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="280" y="128" font-size="14" fill="#16222e" text-anchor="middle">Datos privados</text>
+
+<line x1="400" y1="123" x2="440" y2="123" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="600" y="112" font-size="14" fill="#16222e" text-anchor="middle">Pasa a ser el PAYLOAD</text>
+<text x="600" y="132" font-size="14" fill="#16222e" text-anchor="middle">del túnel (GRE, L2TP, ESP)</text>
+
+<text x="30" y="190" font-size="15" font-weight="bold" fill="#16222e">2. Paquete que viaja por Internet (GRE)</text>
+<rect x="30" y="200" width="150" height="56" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="105" y="224" font-size="14" fill="#16222e" text-anchor="middle">Nueva cabecera IP</text>
+<text x="105" y="244" font-size="14" fill="#16222e" text-anchor="middle">(IPs públicas)</text>
+<rect x="180" y="200" width="100" height="56" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+<text x="230" y="233" font-size="14" fill="#16222e" text-anchor="middle">Cabecera GRE</text>
+<rect x="280" y="200" width="150" height="56" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="355" y="224" font-size="14" fill="#16222e" text-anchor="middle">IP privada HDR</text>
+<text x="355" y="244" font-size="14" fill="#16222e" text-anchor="middle">+ Datos</text>
+<rect x="280" y="262" width="150" height="26" fill="none"/>
+<path d="M280,270 L430,270" stroke="#2e7d32" stroke-width="3"/>
+<text x="355" y="288" font-size="14" fill="#2e7d32" text-anchor="middle" font-weight="bold">payload</text>
+<path d="M30,262 L280,262" stroke="#c62828" stroke-width="3"/>
+<text x="155" y="282" font-size="14" fill="#c62828" text-anchor="middle" font-weight="bold">cabeceras (solo transportan)</text>
+
+<text x="470" y="215" font-size="14" fill="#16222e">Internet solo lee</text>
+<text x="470" y="235" font-size="14" fill="#16222e">el sobre exterior</text>
+<text x="470" y="255" font-size="14" fill="#16222e">(analogía: carta en sobre)</text>
+
+<text x="30" y="335" font-size="15" font-weight="bold" fill="#16222e">3. El mismo concepto en cada protocolo (según tu nota)</text>
+<rect x="30" y="348" width="240" height="90" fill="#ffffff" stroke="#16222e" stroke-width="2"/>
+<text x="150" y="372" font-size="14" font-weight="bold" fill="#16222e" text-anchor="middle">GRE (IP prot. 47)</text>
+<text x="150" y="394" font-size="14" fill="#16222e" text-anchor="middle">payload = paquete IP</text>
+<text x="150" y="412" font-size="14" fill="#16222e" text-anchor="middle">de tráfico privado</text>
+<text x="150" y="430" font-size="14" fill="#c62828" text-anchor="middle">No cifra</text>
+<rect x="280" y="348" width="240" height="90" fill="#ffffff" stroke="#16222e" stroke-width="2"/>
+<text x="400" y="372" font-size="14" font-weight="bold" fill="#16222e" text-anchor="middle">L2TP</text>
+<text x="400" y="394" font-size="14" fill="#16222e" text-anchor="middle">paquete original =</text>
+<text x="400" y="412" font-size="14" fill="#16222e" text-anchor="middle">tunnel payload</text>
+<rect x="530" y="348" width="240" height="90" fill="#ffffff" stroke="#16222e" stroke-width="2"/>
+<text x="650" y="372" font-size="14" font-weight="bold" fill="#16222e" text-anchor="middle">ESP (IP prot. 50)</text>
+<text x="650" y="394" font-size="14" fill="#16222e" text-anchor="middle">cifra el payload</text>
+<text x="650" y="412" font-size="14" fill="#16222e" text-anchor="middle">(AES)</text>
+<text x="650" y="430" font-size="14" fill="#2e7d32" text-anchor="middle">Sí cifra</text>
+</svg>
