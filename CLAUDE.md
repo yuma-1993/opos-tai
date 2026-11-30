@@ -83,6 +83,11 @@ Toda nota de tema sigue este esquema:
    - `> [!tip]` — truco mnemotécnico.
    - `> [!example]` — ejemplo resuelto o cálculo.
    - `> [!note]` — aclaración menor.
+   - `> [!complemento]` (naranja, snippet `complemento.css` activado en
+     cada vault) — lo añadido después de la v1.0: del «Temario
+     complementario» (con el archivo de origen en el título) o
+     conocimiento general de Claude (dicho así en el título). Ver
+     `Especificaciones/Temario complementario - análisis.md`.
 5. Tablas de Markdown siempre que el contenido sea comparativo o tipo
    glosario (mejor que listas largas de bullets).
 6. Sección final **"🔑 Resumen ultra-rápido"**: lista compacta de todas

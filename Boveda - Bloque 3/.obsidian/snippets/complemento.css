@@ -1,0 +1,6 @@
+/* Callout «> [!complemento]»: lo añadido desde el Temario complementario o como conocimiento general */
+.callout[data-callout="complemento"] {
+  --callout-color: 245, 124, 0;
+  --callout-icon: lucide-puzzle;
+  border-left: 4px solid rgb(245, 124, 0);
+}
