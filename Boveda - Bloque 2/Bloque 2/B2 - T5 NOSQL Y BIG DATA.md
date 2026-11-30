@@ -224,6 +224,53 @@ En cada nodo hay una pieza **MAP_REDUCE**. El nombre significa **reducción de m
 
 ---
 
+## 6. Bases de datos orientadas a objetos (BDOO)
+
+> [!complemento] Complemento · Temario complementario (TECNOLOGÍA/Tema 5)
+> Las **BDOO**, a diferencia de las relacionales, **no se limitan a un conjunto fijo de tipos de datos**: permiten definir tipos nuevos y construir **objetos complejos**, usan **identificadores únicos** para los objetos e incluyen **clases** en su esquema.
+> - Los objetos se almacenan y recuperan a través de los **métodos y atributos** definidos en sus clases.
+> - **Ventaja:** facilitan la gestión de datos complejos y de las **relaciones de herencia**, porque guardan los objetos tal cual, sin pasarlos a tablas.
+> - **Inconveniente:** la **migración** desde una base de datos relacional es compleja, porque los dos modelos representan los datos de forma distinta.
+> - **Ejemplos:** Zope (**ZODB**), **GemStone** y **db4o**.
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> **Manifiesto de las BDOO (Atkinson y otros, 1989).** Características **obligatorias** de un SGBDOO:
+>
+> | Del modelo de objetos | Del SGBD |
+> |---|---|
+> | Objetos complejos | Persistencia |
+> | Identidad de objeto (OID) | Gestión del almacenamiento secundario |
+> | Encapsulamiento | Concurrencia |
+> | Tipos o clases | Recuperación ante fallos |
+> | Herencia (jerarquías de clases) | Consultas *ad hoc* |
+> | Sobrecarga, sobrescritura y ligadura tardía | |
+> | Completitud computacional | |
+> | **Extensibilidad**: el usuario puede definir tipos nuevos | |
+>
+> **Trampa de examen:** «el conjunto de tipos debe ser fijo» **no** es una característica; es justo lo contrario de la extensibilidad.
+>
+> **OID (identificador de objeto):**
+> - lo **genera el sistema**;
+> - es **único** e **inmutable** durante toda la vida del objeto;
+> - es **independiente de los valores de sus atributos** (dos objetos con los mismos valores siguen siendo distintos);
+> - **no es visible** para el usuario externo.
+>
+> **Constructores de tipos:** átomo (valor básico), tupla o *struct* y **colecciones**: *set* (conjunto), ***bag*** (bolsa: admite repetidos), ***list*** (lista ordenada), ***array*** y *dictionary*. «Columna» **no** es un constructor de colección: es un concepto del modelo relacional.
+>
+> **Estándar ODMG** (Object Data Management Group):
+> - **ODL**: lenguaje de **definición** de datos (el esquema);
+> - **OQL**: lenguaje de **consulta**, con sintaxis parecida al `SELECT … FROM … WHERE` de SQL;
+> - enlaces (*bindings*) con C++, Smalltalk y Java.
+>
+> **Otros SGBDOO:** **Matisse**, ObjectStore, Versant, Objectivity/DB, O2 y ObjectDB. No hay que confundirlos con las bases de datos **objeto-relacionales** (por ejemplo, Oracle o PostgreSQL), que son relacionales con tipos de objeto añadidos (SQL:1999).
+
+> [!important] Lo que han preguntado (exámenes TAI)
+> - **2022:** «El conjunto de tipos de datos debe ser fijo» **no** es una característica obligatoria.
+> - **2024:** Matisse es un SGBDOO. OQL es un lenguaje de **consulta**.
+> - **2025:** «Columna» **no** es un constructor de tipo de colección. El OID **lo genera el sistema**.
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
 - NoSQL — ventajas: productividad (esquemas flexibles, agregación), escalabilidad y volumen (sharding = partición horizontal, criterio difícil de cambiar).
@@ -235,6 +282,7 @@ En cada nodo hay una pieza **MAP_REDUCE**. El nombre significa **reducción de m
 - Persistencia políglota: Hadoop/MapReduce = batch, cómputo masivo, datos en HDFS; NoSQL = rápidas lecturas/escrituras, interactivo/realtime. La diferencia clave es el tiempo de respuesta.
 - MapReduce = map (mapea/distribuye) + reduce (agrega/trocea el cálculo); ejemplo clásico: `mapReduce` de MongoDB para totalizar pedidos por cliente.
 - Big Data: recopilación/almacenamiento/gestión/análisis/visualización de datos heterogéneos a gran escala, para encontrar patrones y automatizar decisiones. 5 V: Volumen, Variedad, Velocidad, Veracidad, Valor.
+- 🧩 BDOO: tipos **extensibles** (no fijos), objetos complejos, OID **generado por el sistema** (único, inmutable, independiente de los atributos, no visible), herencia. ODMG: ODL (definición) y **OQL (consulta)**. Colecciones: set, bag, list, array, dictionary (no «columna»). Ejemplos: Matisse, GemStone, ZODB, db4o, ObjectStore, Versant.
 
 ---
 
