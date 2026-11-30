@@ -276,6 +276,33 @@ wsimport -d . -p es.igae.calculadora.cliente -keep url_del_wsdl?WSDL
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > La nota [[Idempotencia]] define el concepto en el contexto de la gestión de configuración, pero la definición general (repetir la operación produce el mismo resultado que hacerla una vez) es la que explica por qué `PUT` sí es idempotente y `POST` no: repetir un `POST /users` puede crear usuarios duplicados.
 
+> [!complemento] Complemento · Conocimiento general (Claude): qué código devuelve cada verbo
+> Añadido el 30-11-2026. La pregunta 16 del Supuesto I de 2025 era «¿qué código **existe específicamente** para responder a la creación de un recurso?» → **201 Created**. La tabla completa de códigos está en [[B4 - T8 HTTP SSL TLS]] (2xx, 3xx, 4xx, 5xx). Aquí va su uso en una API REST:
+>
+> | Operación | Verbo | Respuesta correcta | Seguro / idempotente |
+> |---|---|---|---|
+> | Listar / obtener | `GET /alumnos`, `GET /alumnos/7` | **200 OK** + datos; **404** si no existe | Sí / Sí |
+> | Crear | `POST /alumnos` + JSON | **201 Created** + cabecera **`Location: /alumnos/8`** (y normalmente el recurso creado) | No / **No** |
+> | Reemplazar | `PUT /alumnos/7` | **200 OK** (con cuerpo) o **204 No Content** (sin cuerpo); **201** si lo ha creado | No / Sí |
+> | Modificar en parte | `PATCH /alumnos/7` | 200 o 204 | No / No necesariamente |
+> | Borrar | `DELETE /alumnos/7` | **204 No Content** (o 200 con cuerpo) | No / Sí |
+> | Aceptado para hacerlo después | cualquiera | **202 Accepted** (proceso asíncrono, por ejemplo un lote) | — |
+> | Cabeceras / opciones | `HEAD`, `OPTIONS` | 200 / 204 (`OPTIONS` es el *preflight* de CORS) | Sí / Sí |
+>
+> | Error | Cuándo |
+> |---|---|
+> | **400** Bad Request | Petición mal formada o datos no válidos |
+> | **401** Unauthorized / **403** Forbidden | Sin autenticar / autenticado pero sin permiso |
+> | **404** Not Found | No existe el recurso |
+> | **405** Method Not Allowed | Verbo no admitido en esa URI |
+> | **409** Conflict | Choca con el estado actual (por ejemplo, un DNI duplicado) |
+> | **415** Unsupported Media Type | `Content-Type` no admitido (enviar XML a un endpoint JSON) |
+> | **422** Unprocessable Content | Sintaxis correcta, pero no se cumple una regla de validación |
+> | **429** Too Many Requests | Límite de peticiones superado |
+> | **500** / **503** | Error interno / servicio no disponible |
+>
+> **Seguro** = no modifica nada. **Idempotente** = repetirlo deja el mismo estado.
+
 ### Documentación de APIs
 
 **WADL, WSDL 2.0, RAML y Swagger/OpenAPI.**
@@ -400,6 +427,7 @@ Modelo de arquitectura de software que gestiona la **comunicación entre servici
 - Herramientas: `wsimport` (cliente Java desde WSDL, `@WebServiceClient`), SoapUI (pruebas SOAP), Postman (REST), SwaggerHub (API manager).
 - JAX-WS: `@WebService` (name=portType, serviceName=service +"Service", portName +"Port"), `@WebMethod`, `@WebParam`, `@WebResult`, `@RequestWrapper`.
 - REST: estilo (teoría) de una tesis doctoral; RESTful = REST sobre HTTP. Sin estado, verbos + recursos (URI), HATEOAS (`links`). Sin verbos en las URIs. PUT 200/201/40X; POST no idempotente.
+- 🧩 REST: GET → 200 (404); **POST crear → 201 Created + `Location`**; PUT → 200/204 (201 si crea); DELETE → 204; asíncrono → 202. Errores: 400, 401/403, 404, 405, 409 (conflicto), 415 (media type), 422, 429. Idempotentes: GET, PUT, DELETE (POST no). Tabla completa en B4-T8.
 - Seguridad REST: OAuth (token opaco) / JWT (Header.Payload.Signature, Base64, HMAC con clave del servidor, claims IANA: sub, exp, iat) / HTTP Basic / TLS. Stateless: se manda el token en cada petición (`Authorization: Bearer`).
 - JAX-RS: `@Path`, `@GET/@PUT/@POST/@DELETE/@HEAD`, `@Produces` (respuesta), `@Consumes` (petición), `@PathParam`, `@QueryParam`, `@MatrixParam`, `@CookieParam`, `@HeaderParam`, `@FormParam`, `@DefaultValue`, `@Context`. Implementaciones: CXF, Jersey, RESTeasy, Restlet.
 - Documentación de APIs: WADL, WSDL 2.0, RAML, Swagger/OpenAPI.
