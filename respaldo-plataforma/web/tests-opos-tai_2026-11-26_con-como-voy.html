@@ -7176,6 +7176,8 @@ if (S.vista === 'art') render();
 .lc-co-good{border-left-color:var(--good);background:var(--good-soft)}
 .lc-co-bad{border-left-color:var(--bad);background:var(--bad-soft)}
 .lc-co-mut{border-left-color:var(--muted);background:var(--surface)}
+.lc-co-orange{border-left-color:#f57c00;background:rgba(245,124,0,.10);border-color:rgba(245,124,0,.45)}
+.lc-co-orange .lc-co-t{color:#e65100}
 .lc-co-t{font-weight:600;margin-bottom:2px}
 .lc-co p{margin:6px 0}
 .lc-hr{border:0;border-top:1px solid var(--line);margin:16px 0}
@@ -7202,7 +7204,7 @@ const cuerpo = ap => ap.tx.replace(/^#{1,3}[^\n]*\n?/, '').trim();
 const citaOk = (ap, c) => { const q = nq(c); return q.length >= 10 && nq(ap.tx).includes(q); };
 
 /* ----- la nota tal como se ve en Obsidian: encabezados, callouts, [[enlaces]], listas anidadas, tablas ----- */
-const CO = {note:['📝','acc','Nota'], info:['ℹ️','acc','Info'], abstract:['📋','mut','Resumen'], summary:['📋','mut','Resumen'], tldr:['📋','mut','Resumen'], important:['❗','warn','Importante'], warning:['⚠️','warn','Atención'], caution:['⚠️','warn','Cuidado'], attention:['⚠️','warn','Atención'], tip:['💡','good','Truco'], hint:['💡','good','Pista'], example:['🧪','acc','Ejemplo'], question:['❓','acc','Pregunta'], faq:['❓','acc','Pregunta'], help:['❓','acc','Ayuda'], success:['✅','good','Bien'], check:['✅','good','Bien'], done:['✅','good','Hecho'], danger:['⛔','bad','Peligro'], error:['⛔','bad','Error'], failure:['⛔','bad','Fallo'], bug:['🐞','bad','Bug'], quote:['❝','mut','Cita'], cite:['❝','mut','Cita'], todo:['☑️','acc','Pendiente']};
+const CO = {note:['📝','acc','Nota'], info:['ℹ️','acc','Info'], abstract:['📋','mut','Resumen'], summary:['📋','mut','Resumen'], tldr:['📋','mut','Resumen'], important:['❗','warn','Importante'], warning:['⚠️','warn','Atención'], caution:['⚠️','warn','Cuidado'], attention:['⚠️','warn','Atención'], tip:['💡','good','Truco'], hint:['💡','good','Pista'], example:['🧪','acc','Ejemplo'], question:['❓','acc','Pregunta'], faq:['❓','acc','Pregunta'], help:['❓','acc','Ayuda'], success:['✅','good','Bien'], check:['✅','good','Bien'], done:['✅','good','Hecho'], danger:['⛔','bad','Peligro'], error:['⛔','bad','Error'], failure:['⛔','bad','Fallo'], bug:['🐞','bad','Bug'], quote:['❝','mut','Cita'], cite:['❝','mut','Cita'], todo:['☑️','acc','Pendiente'], complemento:['🧩','orange','Complemento']};
 function inlineN(s){
   let t = esc(String(s));
   t = t.replace(/!\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g, (m,a)=>`<span class="chip" title="Imagen de la bóveda: no está en la web">🖼 ${a.replace(/\.[a-z0-9]+$/i,'')}</span>`);

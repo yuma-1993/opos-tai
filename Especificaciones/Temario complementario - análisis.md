@@ -54,6 +54,22 @@ Comparación automática, párrafo a párrafo, de los términos técnicos de cad
 
 **Límite honesto en el n.º 1:** los exámenes de 2024–2025 preguntan por **OQL, OID y constructores de tipos** de las BDOO, y la fuente complementaria **no trae eso**. Integrarla añade la base (qué son, ventajas, ejemplos), pero no responde a esas preguntas. Para cubrirlas haría falta otra fuente, o marcarlo como conocimiento general.
 
+## 3b. Estado
+
+**Integrados el 30-11-2026** (un commit por tema, solo añadidos, callout naranja `[!complemento]`):
+
+| # | Nota | Líneas añadidas | Líneas borradas |
+|---|---|---|---|
+| 1 | B2-T5, nuevo apartado «6. Bases de datos orientadas a objetos» | 48 | 0 |
+| 2 | B4-T8, apartado 6 (algoritmos) y resumen | 26 | 0 |
+| 3 | B2-T1, apartado 9 (operaciones lógicas) y resumen | 37 | 0 |
+| 4 | B2-T4.2, nuevo apartado «3.5 Exchange ActiveSync» y resumen | 19 | 0 |
+| 5 | B3-T3, Parte II (sublenguajes) y resumen | 15 | 0 |
+
+Cada nota distingue lo que viene del Temario complementario (con su archivo) de lo que es conocimiento general de Claude. Lo segundo se añadió a petición del usuario, para cubrir lo que preguntan los exámenes y la fuente no trae (OQL, OID, constructores de colección, DENY, WBXML, Blowfish/Twofish, NAND/NOR). Las 5 notas están sincronizadas en la colección `notas` de la web.
+
+**Pendientes:** los n.º 6 a 16.
+
 ## 4. Cómo se integraría (cuando el usuario lo apruebe)
 
 - Por tema y en un commit por tema, para poder deshacer cada uno por separado.
