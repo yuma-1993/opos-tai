@@ -339,6 +339,13 @@ git config --global user.email "carlos@inap.es"
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > En el comando `git log --graph --online --all` la opción real de Git para el formato resumido de una línea por commit es `--oneline` (el PDF escribe `--online`). Se deja tal cual el PDF en la tabla, pero conviene recordar la forma correcta.
 
+> [!complemento] Complemento · Conocimiento general (Claude): corrección de `git fetch`
+> La tabla (como el PDF) dice que `git fetch` «solo hace el fetch de la rama en la que te encuentras» y que `git fetch --all` «hace el fetch de todas las ramas». **Ambas cosas son inexactas**:
+> - `git fetch` (sin argumentos) descarga del remoto por defecto (`origin`) los objetos y referencias de **todas sus ramas**. Actualiza las **ramas de seguimiento remoto** (`origin/main`, `origin/feature`…) y registra lo obtenido en **`.git/FETCH_HEAD`**, **sin tocar tu rama ni tu directorio de trabajo**. Esta era la respuesta de la pregunta 19 del Supuesto I de 2025.
+> - `git fetch --all` = fetch de **todos los remotos** (`origin`, `upstream`…), no «de todas las ramas».
+> - `git fetch origin main` = solo esa rama de ese remoto.
+> - **`git pull` = `git fetch` + `git merge`** (o `+ rebase` con `git pull --rebase`): sí integra en tu rama actual. Por eso no hace falta un fetch antes de un pull: el pull ya lo hace.
+
 > [!important] Actualización 20/05/2026 (entrada del 27/03/2026)
 > `# git checkout feature` sirve para **cambiar a la rama `feature`**. Ojo con los tres usos de `checkout` en el tema: `git checkout rama` (moverse), `git checkout -b rama` (crear y moverse), `git checkout fichero` (deshacer cambios del fichero).
 
@@ -366,6 +373,38 @@ Hay **3 tipos de reset**: se puede hacer sobre el **HEAD** o sobre un **commit c
 
 **Source Tree**: herramienta gráfica de **Atlassian**, los creadores de **Jira**.
 
+### 5.8 Git en la práctica (complemento para el supuesto)
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> Añadido el 30-11-2026. Git sale en casi todos los Supuestos I: `git log` (2019), `git merge` (PI 2022), `git fetch` (2025) y el modelo de datos de Git (2025 R3). Ver `Especificaciones/Supuestos prácticos - análisis.md`.
+>
+> **Comandos que faltan en la tabla del §5.6:**
+>
+> | Comando | Qué hace |
+> |---|---|
+> | `git init` / `git clone <url>` | Crear un repositorio / copiar uno remoto (con todo su historial) |
+> | `git remote -v` / `git remote add origin <url>` | Ver / añadir remotos |
+> | `git switch rama` / `git switch -c rama` | Forma moderna (Git 2.23) de **cambiar** de rama / **crear y cambiar** (≈ `checkout` / `checkout -b`) |
+> | `git restore fichero` / `git restore --staged fichero` | Forma moderna de **deshacer cambios** de un fichero / **sacarlo del staging** |
+> | `git stash` / `git stash pop` / `git stash list` | **Guardar aparte** los cambios sin commitear para dejar limpio el directorio, y recuperarlos después |
+> | `git cherry-pick <hash>` | Aplicar **un commit concreto** de otra rama sobre la actual |
+> | `git diff` / `git diff --staged` | Cambios sin preparar / cambios ya en el staging |
+> | `git log --oneline --graph --all` | Historia resumida, en forma de grafo (ver la nota de `--oneline` arriba) |
+> | `git show <hash>` · `git blame f` | Detalle de un commit · quién cambió cada línea |
+> | `git tag -a v1.0 -m "…"` + `git push origin v1.0` | Etiqueta anotada (las etiquetas **no se suben** con un `push` normal) |
+> | `git branch -d rama` / `git push origin --delete rama` | Borrar una rama local / remota |
+> | `git reflog` | Historia de **por dónde ha pasado `HEAD`**; sirve para **recuperar commits «perdidos»** tras un `reset --hard` |
+>
+> **`merge` frente a `rebase`:** `merge` une dos historias con un *commit* de fusión (o *fast-forward*) y **no reescribe** nada. `rebase` **reaplica tus commits** encima de otra rama: deja la historia lineal, pero **reescribe** los hashes, así que nunca se hace sobre ramas ya compartidas.
+>
+> **Modelo de datos de Git** (pregunta R3 de 2025): los **4 tipos de datos** son **Objects, References, Index y Reflogs**.
+> - **Objects** (`.git/objects`), identificados por su hash SHA-1 (o SHA-256): **blob** (contenido de un fichero), **tree** (directorio), **commit** (apunta a un tree y a sus padres) y **tag** (etiqueta anotada).
+> - **References** (`.git/refs`): `refs/heads/*` (ramas), `refs/remotes/*` (seguimiento remoto), `refs/tags/*` y **HEAD** (normalmente apunta a una rama).
+> - **Index** (`.git/index`): el **staging area**.
+> - **Reflogs** (`.git/logs`): el historial de cada referencia.
+>
+> Distractor: «Commits, Trees, Blobs y Tags» son solo los tipos de **objeto**, no el modelo completo.
+
 ---
 
 ## 6. Plataformas colaborativas de software
@@ -392,6 +431,53 @@ Hay **3 tipos de reset**: se puede hacer sobre el **HEAD** o sobre un **commit c
 
 Ver PaaS/IaaS en [[B4 - T3.2.1 VIRTUALIZACION]].
 
+### 6.1 Ficheros del repositorio y pipelines de CI/CD (complemento)
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> Añadido el 30-11-2026. Salieron en 2024 (R5, `README.md`) y en 2025 (R1, GitHub Actions); y Jenkins con *pipelines* en 2022.
+>
+> | Fichero | Para qué |
+> |---|---|
+> | **`README.md`** | Presentación del proyecto: **propósito, cómo instalarlo y arrancarlo**, cómo usarlo |
+> | `.gitignore` | Ficheros que Git no debe versionar |
+> | `LICENSE` | Licencia del código |
+> | `CONTRIBUTING.md` | Cómo contribuir (normas, flujo de PR) |
+> | `CODEOWNERS` | **Responsables de cada ruta**: GitHub les pide **revisión automáticamente** en las PR. Va en la raíz, en `docs/` o en `.github/` |
+> | `CITATION.cff` | Cómo citar el proyecto (proyectos científicos) |
+> | `CHANGELOG.md` | Historial de cambios por versión |
+>
+> | Herramienta de CI/CD | Dónde se define el *pipeline* |
+> |---|---|
+> | **GitHub Actions** | Ficheros **`.yml` o `.yaml`** en **`.github/workflows/`** |
+> | GitLab CI/CD | `.gitlab-ci.yml` en la raíz |
+> | **Jenkins** | **`Jenkinsfile`** en la raíz (Groovy; declarativo o *scripted*) |
+> | Azure Pipelines | `azure-pipelines.yml` |
+>
+> ```yaml
+> # .github/workflows/ci.yml
+> name: CI
+> on: [push, pull_request]          # disparadores
+> jobs:
+>   build:
+>     runs-on: ubuntu-latest        # máquina (runner)
+>     steps:
+>       - uses: actions/checkout@v4             # acción reutilizable
+>       - uses: actions/setup-java@v4
+>         with: { distribution: temurin, java-version: '17' }
+>       - run: mvn -B verify                    # comando
+> ```
+> ```groovy
+> // Jenkinsfile (declarativo)
+> pipeline {
+>   agent any
+>   stages {
+>     stage('Build') { steps { sh 'mvn -B package' } }
+>     stage('Test')  { steps { sh 'mvn test' } }
+>   }
+> }
+> ```
+> Vocabulario de GitHub Actions: **workflow** (el fichero), **event** (`on:`), **job** (se ejecuta en un ***runner***), **step** (`uses:` una acción o `run:` un comando). Los secretos se leen con `${{ secrets.NOMBRE }}`.
+
 ---
 
 ## 🔑 Resumen ultra-rápido
@@ -411,6 +497,9 @@ Ver PaaS/IaaS en [[B4 - T3.2.1 VIRTUALIZACION]].
 - `checkout` rama / `checkout -b` crea y mueve / `checkout fichero` deshace; `branch` crea sin moverse; `merge` (conflictos; fast forward vs `--no-ff`); `rebase -i HEAD~3` consolida 3 commits; `commit --amend`; HEAD = puntero al último commit.
 - **reset**: `--soft` (vuelve a staging), `--mixed` (por defecto; vuelve al working directory), `--hard` (borra físicamente). **revert** = SAGA de Git: nuevo commit que anula, sin borrar historia. **Gitflow** = modelo alternativo de ramas. **Source Tree** = Atlassian (Jira).
 - Forjas (FOSS): SourceForge, Gforge, GitHub, GitLab, Bitbucket, Redmine, Google Code. GitHub: **Fork** (copia en tu cuenta) y **Pull Request**. Despliegue: Heroku (PaaS), Digital Ocean (IaaS), AWS Elastic Beanstalk, IBM Cloud Foundry, Google App Engine, OpenShift (PaaS), Windows Azure.
+- 🧩 **Corrección**: `git fetch` trae **todas las ramas** del remoto (actualiza `origin/*` y `FETCH_HEAD`) **sin integrar**; `--all` = **todos los remotos**. `pull` = fetch + merge (o `--rebase`).
+- 🧩 `switch`/`restore` (modernos), `stash` (guardar aparte), `cherry-pick` (un commit), `reflog` (recuperar), `tag -a` + `push origin tag`. merge (no reescribe) frente a rebase (reescribe; no en ramas compartidas). Modelo de Git = **Objects (blob, tree, commit, tag) + References + Index + Reflogs**.
+- 🧩 Ficheros: `README.md` (propósito y cómo arrancar), `.gitignore`, `LICENSE`, `CONTRIBUTING.md`, `CODEOWNERS` (revisores automáticos). CI: **GitHub Actions → `.github/workflows/*.yml|.yaml`** (workflow, on, jobs, runs-on, steps uses/run); GitLab → `.gitlab-ci.yml`; Jenkins → `Jenkinsfile` (`pipeline { agent; stages { stage { steps } } }`).
 
 **Conexiones con otros conceptos TAI:**
 - [[RUP (Rational Unified Process)]], [[Diagrama de casos de uso (UML)]] y [[B3 - T4.2 UML]] — RUP como proceso dirigido por casos de uso y UML como notación.
