@@ -272,6 +272,12 @@ La ordenación externa (cuando los datos no caben en memoria, hay que ordenar en
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > Un ejemplo clásico para distinguir Backtracking de Programación Dinámica es el cálculo de Fibonacci: calculado de forma **recursiva ingenua** repite el cálculo de los mismos subproblemas una y otra vez (equivalente al "prueba todo" de Backtracking); con **memoización** (guardar en una tabla/caché cada resultado ya calculado) se evita recalcular, bajando la complejidad de exponencial a lineal. El concepto de memoización aquí es el mismo mecanismo de fondo que el [[Caching]]: guardar un resultado ya obtenido para no tener que recalcularlo/releerlo.
 
+> [!complemento] Complemento · Conocimiento general (Claude): lo que preguntaron de los voraces
+> Pregunta R4 del Supuesto I de 2025: un algoritmo voraz **siempre toma la decisión que parece mejor en ese momento** (el óptimo local) y no vuelve atrás. Por eso es rápido, pero **no siempre alcanza el óptimo global**.
+> - Sí lo alcanza en problemas con «propiedad voraz», como **Dijkstra**, **Prim**, **Kruskal**, **Huffman**, la selección de actividades y el cambio de monedas con el sistema del euro.
+> - Ejemplo de fallo: con monedas de 1, 3 y 4 y una cantidad de 6, el voraz da 4 + 1 + 1 (3 monedas), pero lo óptimo es 3 + 3 (2 monedas).
+> - Distractores: «siempre alcanza la solución óptima», «solo sirve para la selección de actividades» y «divide en subproblemas y combina sus soluciones» (eso es divide y vencerás).
+
 ### 4. Complejidad espacial y temporal — Big O Notation
 
 Representa la complejidad de un algoritmo. **[[Big O (notación de complejidad algorítmica)|Big O]]** es la **cota superior asintótica**.
@@ -488,7 +494,7 @@ Cuando los números se meten en los casilleros/*buckets*, se insertan ordenados.
 - **Grafos**: no tienen raíz. Orden=nº vértices, grado=arcos incidentes, tamaño=nº aristas. Representación: lista de adyacencia (eficiente, poco denso) vs matriz (rápida consulta, gasta memoria).
 - Camino mínimo: **Dijkstra, Bellman-Ford, Floyd-Warshall (todos los pares), Johnson, Viterbi, A***. Recubrimiento mínimo: **Prim, Kruskal**. Otros: **Ford-Fulkerson** (flujo máximo), **Tarjan** (componentes fuertemente conexos).
 - Acceso a ficheros: **secuencial** (cinta, borrado lógico) < **directo** (clave→posición) < **indexado** (fichero índice + fichero datos) < **ISAM/híbrido** (índice indexado + datos secuencial, ej. MyISAM).
-- Diseño de algoritmos: **Divide y vencerás**, **Voraces**, **Probabilísticos** (Montecarlo/Las Vegas), **Backtracking** (prueba todo), **Ramificación y poda** (Backtracking + memoria), **Programación dinámica** (subproblemas + memoización).
+- Diseño de algoritmos: **Divide y vencerás**, **Voraces**, **Probabilísticos** (Montecarlo/Las Vegas), **Backtracking** (prueba todo), **Ramificación y poda** (Backtracking + memoria), **Programación dinámica** (subproblemas + memoización). 🧩 Voraz = la mejor opción local en cada paso, sin volver atrás; **no garantiza el óptimo global** (sí en Dijkstra, Prim, Kruskal y Huffman).
 - **Big O**: O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!) < O(nⁿ).
 - Ordenación: **natural** (rápido si ya viene ordenado), **estable** (no reordena claves iguales), **interno/externo** (memoria/fichero).
 - Familias: Exchange (Burbuja, QuickSort), Selection (Selección, HeapSort), Insertion (Inserción, Shell), Merge (MergeSort), Distribution (BucketSort, RadixSort — sin comparaciones).
