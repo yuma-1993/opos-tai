@@ -261,6 +261,31 @@ Lista del PDF (solo se citan los nombres):
 > [!tip] Siglas del PDF
 > (C) = Confidencialidad, (I) = Integridad, (A) = Autenticidad. MIC = I; MAC/HMAC = I + A; firma digital = I + A.
 
+> [!complemento] Complemento · Temario complementario (SISTEMAS/Sistemas(1)), revisado
+> **Más algoritmos, para clasificarlos sin dudar:**
+> - **Simétricos:** DES, 3DES (TDES), AES (Rijndael), IDEA, RC5, **Blowfish**, **Twofish**, **Serpent**, Camellia, CAST, Kasumi.
+> - **Asimétricos:** RSA, DSA, Diffie-Hellman, **ElGamal**, curva elíptica (ECC), Merkle-Hellman, Goldwasser-Micali, Paillier, Cramer-Shoup.
+>
+> | | DES | AES |
+> |---|---|---|
+> | Estándar | EE. UU., 1977 (también llamado **DEA**, *Data Encryption Algorithm*) | NIST, **2001**; sustituye a DES |
+> | Bloque | 64 bits | **128 bits** (siempre) |
+> | Clave | **56 bits efectivos** (64 con 8 de paridad) | **128, 192 o 256 bits** |
+> | Rondas | 16 (red de **Feistel**, con 8 S-cajas de 6→4 bits) | **10, 12 o 14** (según la clave sea de 128, 192 o 256 bits) |
+> | ¿Seguro hoy? | No (fuerza bruta); 3DES fue la solución temporal | Sí |
+>
+> - **AES y Rijndael:** AES es un **subconjunto estandarizado** de Rijndael. Rijndael admite bloques y claves de 128 a 256 bits, en saltos de 32 bits; AES fija el bloque en 128 bits.
+> - **IDEA:** simétrico de bloque con clave de **128 bits**; se usó en PGP.
+> - **ElGamal:** asimétrico, basado en el **logaritmo discreto**, con aleatoriedad en el cifrado: el mismo mensaje da textos cifrados distintos, y el cifrado ocupa unas dos veces el original. **DSA** se basa en ElGamal y solo sirve para **firmar**, no para cifrar.
+> - **Criptoanálisis diferencial y lineal:** ataques estadísticos contra cifradores de bloque. El lineal fue el primero que rompió DES completo en teoría (unos 2⁴³ textos conocidos).
+
+> [!complemento] Complemento · Conocimiento general (Claude), no viene de ninguna fuente del temario
+> - **Blowfish** (Schneier, 1993): bloque de **64 bits**, clave **variable de 32 a 448 bits**, red de Feistel de 16 rondas, libre de patentes; está detrás de *bcrypt*.
+> - **Twofish** (Schneier y otros, 1998): bloque de **128 bits** y clave de hasta 256 bits. Fue **finalista del concurso AES**, igual que **Serpent**, que quedó segundo.
+> - **RC4** es de **flujo**, no de bloque (lo usaba WEP, ver [[B4 - T6.2 REDES MOVILES]]); **RC5** es de bloque.
+>
+> **Trampa de examen:** Blowfish, Twofish, IDEA, AES y TDES son **simétricos**. Si piden el asimétrico o «de clave pública», la respuesta es **RSA, ElGamal, DSA, DH o ECC** (INAP 2018 PI: ElGamal; 2019 PI: RSA).
+
 ### 6.1 Firma digital
 
 El emisor entrega al receptor el documento y una información adicional que resulta de **cifrar (C) con la clave privada del emisor (A) el hash calculado del documento (I)**. Busca garantizar la Integridad y la Autenticación. El receptor puede comprobar la Autenticidad con la clave pública del emisor. Ver [[Firma electrónica vs Sello electrónico]].
@@ -376,6 +401,7 @@ El portal **Valide** y la aplicación **@Firma** permiten la firma de documentos
 - Verificación de certificado: validez, dominio, firma, CA en almacén de confianza, revocación (OCSP por nº de serie / CRL).
 - Java: `cacerts` (password `changeit`), JKS, `keytool`, KeyStore Explorer, BouncyCastle, propiedades `javax.net.ssl.*`.
 - PKCS: #1 RSA, #3 DH, #5 contraseñas, #7 mensaje (público, S/MIME), #8 clave privada, #10 solicitud, #11 cryptoki, #12 intercambio personal (privada), #13 curva elíptica, #15 formato de dispositivo.
+- 🧩 Simétricos: DES (bloque de 64 y clave de 56, 16 rondas Feistel), 3DES, AES (bloque de 128, clave de 128/192/256, **10/12/14 rondas**), IDEA (128), RC5, Blowfish (64 / 32–448), Twofish y Serpent (finalistas del concurso AES), Camellia, CAST. Asimétricos: RSA, DSA (solo firma), DH, ElGamal (logaritmo discreto), ECC.
 
 ---
 
