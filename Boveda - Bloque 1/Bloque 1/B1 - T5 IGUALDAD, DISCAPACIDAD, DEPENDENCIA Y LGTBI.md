@@ -130,7 +130,7 @@ Desarrolla, en el plano legal, el mandato del artículo 49 de la Constitución d
 | Término | Definición |
 |---|---|
 | [[Discapacidad]] | Situación que resulta de la interacción entre personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás. |
-| [[Discriminación directa e indirecta|Discriminación directa]] | Tratar a una persona con discapacidad de manera menos favorable que a otra en situación análoga por motivo de su discapacidad. |
+| [[Discriminación directa e indirecta\|Discriminación directa]] | Tratar a una persona con discapacidad de manera menos favorable que a otra en situación análoga por motivo de su discapacidad. |
 | Discriminación indirecta | Una disposición, cláusula, pacto, decisión, criterio o práctica, o un entorno/producto/servicio, aparentemente neutros, que ocasionan desventaja particular por razón de discapacidad, salvo finalidad legítima con medios adecuados y necesarios. |
 | Discriminación por asociación | Trato discriminatorio a una persona o grupo por su relación con otra por razón de discapacidad. |
 | Diálogo civil | Participación de organizaciones representativas de personas con discapacidad y de sus familiares. |
@@ -225,8 +225,8 @@ Se apoya en los **artículos 49 y 50 de la Constitución** — dentro de los [[P
 | Término | Definición |
 |---|---|
 | Autonomía | Capacidad de controlar, afrontar y tomar, por propia iniciativa, decisiones personales sobre cómo vivir de acuerdo con las normas y preferencias propias, y de desarrollar las ABVD. |
-| [[Dependencia (situación de dependencia)|Dependencia]] | Estado permanente de las personas que, por razón de edad, enfermedad o discapacidad, ligadas a la falta o pérdida de autonomía física, mental, intelectual o sensorial, precisan atención de otras personas o ayudas importantes para las ABVD (o, en discapacidad intelectual/mental, otros apoyos para la autonomía personal). |
-| [[ABVD (Actividades Básicas de la Vida Diaria)|ABVD (Actividades Básicas de la Vida Diaria)]] | Tareas elementales: cuidado personal, actividades domésticas, movilidad esencial, reconocer personas y objetos, orientarse, entender y ejecutar órdenes o tareas sencillas. |
+| [[Dependencia (situación de dependencia)\|Dependencia]] | Estado permanente de las personas que, por razón de edad, enfermedad o discapacidad, ligadas a la falta o pérdida de autonomía física, mental, intelectual o sensorial, precisan atención de otras personas o ayudas importantes para las ABVD (o, en discapacidad intelectual/mental, otros apoyos para la autonomía personal). |
+| [[ABVD (Actividades Básicas de la Vida Diaria)\|ABVD (Actividades Básicas de la Vida Diaria)]] | Tareas elementales: cuidado personal, actividades domésticas, movilidad esencial, reconocer personas y objetos, orientarse, entender y ejecutar órdenes o tareas sencillas. |
 | Cuidados no profesionales | Atención en el domicilio por familia o entorno, no vinculada a servicio de atención profesional. |
 | Cuidados profesionales | Prestados por institución pública/entidad (con o sin ánimo de lucro) o profesional autónomo, en el hogar o en un centro. |
 | Asistencia personal | Servicio de un asistente que realiza o colabora en tareas de la vida cotidiana de una persona dependiente, para fomentar su vida independiente. |
@@ -391,7 +391,7 @@ Norma de referencia específica para el colectivo LGTBI; si algo no está expres
 | Expresión de género | Manifestación que cada persona hace de su identidad sexual. |
 | Persona trans | Persona cuya identidad sexual no se corresponde con el sexo asignado al nacer. |
 | Intersexualidad | Cuando las características biológicas, físicas o anatómicas de la persona no se corresponden con lo establecido para un cuerpo masculino o femenino. |
-| [[Persona trans y rectificación registral del sexo|Persona trans]] | Persona cuya identidad sexual no se corresponde con el sexo asignado al nacer. |
+| [[Persona trans y rectificación registral del sexo\|Persona trans]] | Persona cuya identidad sexual no se corresponde con el sexo asignado al nacer. |
 | Familia LGTBI | Aquella en la que uno o más de sus integrantes son personas LGTBI. |
 | Discriminación múltiple | Cuando se juntan varias causas discriminatorias. |
 | Discriminación interseccional | Cuando la unión de varias causas discriminatorias crea una forma específica de discriminación, con nombre propio. |

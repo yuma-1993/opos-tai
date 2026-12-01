@@ -3,7 +3,7 @@ El [[Diagrama de clases (UML)|diagrama de clases]] de UML distingue cinco tipos 
 | Relación | Símbolo | Significado |
 |---|---|---|
 | **Asociación** | línea simple | relación general entre clases; una línea se traduce en un atributo |
-| **Agregación** | ◇ (rombo hueco) | contención **lógica** — ojo: es un significado distinto al de la [[Agregación (E-R)|agregación del modelo E-R]] |
+| **Agregación** | ◇ (rombo hueco) | contención **lógica** — ojo: es un significado distinto al de la [[Agregación (E-R)\|agregación del modelo E-R]] |
 | **Composición** | ◆ (rombo relleno) | contención **física**, relación todo/parte |
 | **Dependencia** | `- - - ->` (flecha discontinua) | tiene que ir estereotipada para tener sentido; especifica una semántica entre dos clases o entidades |
 | **Realización** | `......▷` (flecha discontinua, punta hueca) | una clase implementa una interface |

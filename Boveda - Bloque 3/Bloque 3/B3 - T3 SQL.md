@@ -117,7 +117,7 @@ Descripción de los objetos:
 | Objeto | Descripción |
 |---|---|
 | Table | Los objetos (tablas) en sí |
-| Index | Estructura de datos que sirve para agilizar búsquedas mediante el uso de **[[Árbol B, B+ y B-estrella|árboles B]]** |
+| Index | Estructura de datos que sirve para agilizar búsquedas mediante el uso de **[[Árbol B, B+ y B-estrella\|árboles B]]** |
 | Domain | [[Dominio]] de valores |
 | Procedure y Function | SQL/PSM |
 | Triggers | Procedimientos que se ejecutan a partir de un evento |
@@ -131,8 +131,8 @@ Descripción de los objetos:
 
 | Constraint | Qué hace |
 |---|---|
-| PRIMARY KEY | Identifica de forma única cada fila (es una [[Claves (superclave, candidata, primaria, alternativa)|clave candidata]] elegida como principal) |
-| FOREIGN KEY | Referencia la PK de otra tabla (aplica la [[Restricciones de integridad (relacional)|integridad referencial]]) |
+| PRIMARY KEY | Identifica de forma única cada fila (es una [[Claves (superclave, candidata, primaria, alternativa)\|clave candidata]] elegida como principal) |
+| FOREIGN KEY | Referencia la PK de otra tabla (aplica la [[Restricciones de integridad (relacional)\|integridad referencial]]) |
 | CHECK | Restringe valores según una condición (ej: `campo > 0`) |
 | UNIQUE | Garantiza valores únicos; a diferencia de PK, **admite un único NULL** |
 

@@ -2,7 +2,7 @@ La Ley 39/2006 clasifica la situación de dependencia en tres grados, cada uno c
 
 | Grado | Definición |
 |---|---|
-| I. Dependencia moderada | Necesita ayuda para varias [[ABVD (Actividades Básicas de la Vida Diaria)|ABVD]] al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado para su autonomía personal. |
+| I. Dependencia moderada | Necesita ayuda para varias [[ABVD (Actividades Básicas de la Vida Diaria)\|ABVD]] al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado para su autonomía personal. |
 | II. Dependencia severa | Necesita ayuda para varias ABVD dos o tres veces al día, pero no requiere el apoyo permanente de un cuidador, o tiene necesidades de apoyo extenso. |
 | III. Gran dependencia | Necesita ayuda para varias ABVD varias veces al día y, por pérdida total de autonomía, necesita apoyo indispensable y continuo de otra persona, o tiene necesidades de apoyo generalizado. |
 

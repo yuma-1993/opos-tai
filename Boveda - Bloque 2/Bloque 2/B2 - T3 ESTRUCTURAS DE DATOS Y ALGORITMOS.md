@@ -44,7 +44,7 @@ preguntas_examen: 2.53
 | Set (conjunto) / Multiset (multiconjunto con repetidos) | Árbol rojo-negro, [[Tabla Hash]] |
 | Queue (cola) / Double-ended queue (bicola) | Array, Lista [doble] enlazada |
 | Stack (pila) | Array, Lista enlazada |
-| Priority Queue (Heap) | [[Montículo (Heap)|Montículo]] (propiedad) |
+| Priority Queue (Heap) | [[Montículo (Heap)\|Montículo]] (propiedad) |
 | Tree | Árbol. Algunos con arrays |
 | Graph | Matriz, Array de listas enlazadas |
 | Associative Array (Diccionario, mapa). Key-value | Tabla Hash |
@@ -210,7 +210,7 @@ A partir de un grafo conexo ponderado se calcula la forma de llegar de un nodo a
 
 | Algoritmo |
 |---|
-| [[Prim y Kruskal (árbol de expansión mínima)|PRIM]] |
+| [[Prim y Kruskal (árbol de expansión mínima)\|PRIM]] |
 | KRUSKAL |
 
 #### 3.3 Otros
@@ -229,7 +229,7 @@ A partir de un grafo conexo ponderado se calcula la forma de llegar de un nodo a
 
 | Tipo de acceso | Descripción |
 |---|---|
-| **[[Tipos de acceso a ficheros (secuencial, directo, indexado, ISAM)|Secuencial]]** | Ejemplo: cinta. Búsqueda desde el inicio. Borrado **lógico**, ya que no puede hacerse físicamente. Se añade al final. |
+| **[[Tipos de acceso a ficheros (secuencial, directo, indexado, ISAM)\|Secuencial]]** | Ejemplo: cinta. Búsqueda desde el inicio. Borrado **lógico**, ya que no puede hacerse físicamente. Se añade al final. |
 | **Directo** | Se accede directamente a los registros. Una clave del registro, o una función sobre la clave, nos posiciona en el archivo. |
 | **Indexado** | Es lo más novedoso. Un fichero para el **índice** y otro para los **datos**. Se busca la clave en el índice y este nos da la posición en el archivo de datos. |
 | **Híbrido o ISAM** | Acceso **indexado** para el índice y **secuencial** para los datos. Ejemplo: MyISAM de MySQL. |
@@ -263,7 +263,7 @@ La ordenación externa (cuando los datos no caben en memoria, hay que ordenar en
 | Técnica | Descripción |
 |---|---|
 | **[[Divide y vencerás]]** | Top-Down: divide el problema en subproblemas más pequeños del mismo tipo. |
-| **[[Algoritmos voraces (Greedy)|Voraces (Greedy)]]** | Utilizan la opción óptima en cada paso, sin reconsiderar decisiones pasadas. |
+| **[[Algoritmos voraces (Greedy)\|Voraces (Greedy)]]** | Utilizan la opción óptima en cada paso, sin reconsiderar decisiones pasadas. |
 | **Probabilísticos** | Montecarlo, Las Vegas. |
 | **[[Backtracking]]** | Explora el árbol de soluciones. Prueba **todas** las posibilidades. Tarda mucho. |
 | **Ramificación y poda** | Optimización de Backtracking: recuerda resultados anteriores para no repetir pasos. |
@@ -420,7 +420,7 @@ Cuando los números se meten en los casilleros/*buckets*, se insertan ordenados.
 | Suite | Extensiones |
 |---|---|
 | **Microsoft (< 2007)** | `.xls`, `.doc`/`.dot` — formato propietario **OLE** |
-| **Microsoft (>= 2007, OOXML)** | `.docx`/`.docm`/`.dotx`/`.dotm` (t = template; m = macro), `.xlsx`/`.xlsm`/`.xlsb`, `.pptx`/`.pptm`/`.potx`/`.potm`/`.ppsx`/`.ppsm` — formato **[[OOXML (Office Open XML)|OOXML]]** (Office Open XML), estándar **ECMA 376**. Es un **.zip** con muchos ficheros XML dentro |
+| **Microsoft (>= 2007, OOXML)** | `.docx`/`.docm`/`.dotx`/`.dotm` (t = template; m = macro), `.xlsx`/`.xlsm`/`.xlsb`, `.pptx`/`.pptm`/`.potx`/`.potm`/`.ppsx`/`.ppsm` — formato **[[OOXML (Office Open XML)\|OOXML]]** (Office Open XML), estándar **ECMA 376**. Es un **.zip** con muchos ficheros XML dentro |
 | **Open Office** | `.odt`/`.ott`/`.ods`/`.odp`/`.odg`/`.odc`/`.odf`/`.odi`/`.odh`/`.odb` |
 | **PDF** | Estándar **ISO 32000-1:2008**. **PDF/A**: archivo a largo plazo. **PDF/UA**: accesibilidad universal. **PDF/X**: para impresoras. Relacionados: **PS** (PostScript), **PCL** |
 

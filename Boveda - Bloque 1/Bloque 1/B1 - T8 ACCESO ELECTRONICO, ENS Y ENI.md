@@ -460,9 +460,9 @@ Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Pú
 
 | Mecanismo | Definición |
 |---|---|
-| **REA** | Registro Electrónico de Apoderamientos a terceros para actuar en su nombre ante la AGE y OOPP. Validez máxima de **5 años**. Implementado por el servicio **Apodera** — ver [[B1 - T9.2 SERVICIOS COMUNES#Registros y representación del ciudadano ante las AAPP|Tema 9.2]]. |
-| **RFH** | Registro de Funcionarios Habilitados a prestar un servicio de asistencia a ciudadanos sin medios para relacionarse con las AAPP. Implementado por el servicio **Habilita** — ver [[B1 - T9.2 SERVICIOS COMUNES#Registros y representación del ciudadano ante las AAPP|Tema 9.2]]. |
-| **PAG** | Punto de Acceso General. Portal de la AGE (administracion.gob.es). Punto único de acceso a todas las AAPP: AGE, CCAA, EELL y UE. Desarrollo legal completo (titularidad, dominios, canales) en [[B1 - T9.1 INSTRUMENTOS DE ACCESO#9. Punto de Acceso General de la AGE (PAG)|Tema 9.1, apartado 9]]. |
+| **REA** | Registro Electrónico de Apoderamientos a terceros para actuar en su nombre ante la AGE y OOPP. Validez máxima de **5 años**. Implementado por el servicio **Apodera** — ver [[B1 - T9.2 SERVICIOS COMUNES#Registros y representación del ciudadano ante las AAPP\|Tema 9.2]]. |
+| **RFH** | Registro de Funcionarios Habilitados a prestar un servicio de asistencia a ciudadanos sin medios para relacionarse con las AAPP. Implementado por el servicio **Habilita** — ver [[B1 - T9.2 SERVICIOS COMUNES#Registros y representación del ciudadano ante las AAPP\|Tema 9.2]]. |
+| **PAG** | Punto de Acceso General. Portal de la AGE (administracion.gob.es). Punto único de acceso a todas las AAPP: AGE, CCAA, EELL y UE. Desarrollo legal completo (titularidad, dominios, canales) en [[B1 - T9.1 INSTRUMENTOS DE ACCESO#9. Punto de Acceso General de la AGE (PAG)\|Tema 9.1, apartado 9]]. |
 | **Archivo Único Electrónico** | Permite almacenar por medios electrónicos todos los documentos utilizados en las actuaciones administrativas. |
 | **Registro Electrónico Común** | Registro genérico donde presentar cualquier solicitud, escrito y comunicación dirigida a la AGE y OOPP. |
 
