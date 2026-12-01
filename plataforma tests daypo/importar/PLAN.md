@@ -84,21 +84,17 @@ Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<
 | Lectura de «prefijos ip-6» (interoperabilidad, PDU, loopback, abreviatura con `::`, direcciones especiales, multicast en vez de broadcast, 6to4 y NAT64) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v13, ~203 KB). Complemento en B4-T7.1 |
 | Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
 | Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
+| Lectura de «preparacion tai bloque 3 numero 2» (UML y últimas versiones, framework, MAUI/Blazor Hybrid/JavaFX/WebView, apps híbridas, HTML5/CSS3/JS, Java ≠ JavaScript, usabilidad/accesibilidad, Nielsen, UI/UX, Directiva 2016/2102 y RD 1112/2018 y 1494/2007, EN 301 549 y UNE 139803, Hedy Lamarr) | ✅ escrita y subida el 01-12-2026 (**`daypo_banco/lecturas2`**, v1, ~15 KB). Complementos en B3-T8, B3-T7.4, B3-T5.1 y B2-T4.2 |
 
-### Pendiente: segundo documento de lecturas (01-12-2026)
+### Segundo documento de lecturas (01-12-2026)
 
-El documento `daypo_banco/lecturas` ya ocupa unos 203 KB de 256 KiB (13 lecturas): no caben más lecturas largas. Las nuevas irán en `daypo_banco/lecturas2` (y `lecturas3` de reserva), con `orden: 1000` (1001), `items: []` e `info: [...]`, y copia en `respaldo-plataforma/daypo_lecturas2.json`.
+El documento `daypo_banco/lecturas` está casi lleno (~203 KB de 256 KiB, 13 lecturas). **Las lecturas nuevas van en `daypo_banco/lecturas2`** (`orden: 1000`, `items: []`, `info: [...]`, copia en `respaldo-plataforma/daypo_lecturas2.json`); `lecturas3` (`orden: 1001`) queda de reserva.
 
-**Antes hay que publicar la página con `parche_lecturas2.py`.** La versión en vivo se suscribe solo a `lecturas` y, al llegar su primera actualización (que llega nada más cargar), **sustituye todas las lecturas** por las de ese documento: las de `lecturas2` desaparecerían. El parche cambia esa línea para escuchar `lecturas`, `lecturas2` y `lecturas3` y juntar sus lecturas. Está probado en una copia: solo cambia esa línea, respeta los finales de línea mezclados y Edge confirma que la sintaxis es correcta. No se publicó el 01-12 porque la herramienta exige leer entera la página (711 KB, 7.773 líneas) antes de publicar, y se dejó para una conversación nueva.
-
-Pasos en la conversación nueva:
-1. `Artifact read` de la web (sin `path`) y leer con Read **todas** las líneas del archivo que guarda.
-2. `python parche_lecturas2.py <ese archivo> <salida>.html` y publicar `<salida>.html` en la misma URL (versión 61).
-3. Crear `daypo_banco/lecturas2` con la siguiente lectura («preparacion tai bloque 3 numero 2») y comprobar en la web que salen las de los dos documentos.
+**Versión 61 de la web (01-12-2026)**, publicada con el cambio de `parche_lecturas2.py`: la página escucha `lecturas`, `lecturas2` y `lecturas3` y junta sus lecturas (si una subpestaña está en dos, gana la del documento posterior). Falta comprobar en la web que salen las de los dos documentos.
 
 `parche_leer.py` ya incluye esta suscripción, por si hay que reaplicar el botón entero.
 
-Para añadir la lectura de otro test: escribir `lecturas/<título exacto de la subpestaña>.md` y añadir un objeto más al array `info` del documento `daypo_banco/lecturas` (y a su copia en `respaldo-plataforma/`). No hace falta publicar la página.
+Para añadir la lectura de otro test: escribir `lecturas/<título exacto de la subpestaña>.md` y añadir un objeto más al array `info` del documento `daypo_banco/lecturas2` (y a su copia `respaldo-plataforma/daypo_lecturas2.json`). No hace falta publicar la página.
 
 Versión 60 (30-11-2026): la página se suscribe además al documento `daypo_banco/lecturas` (`onSnapshot`), así que una lectura nueva aparece aunque el banco venga de una copia antigua. Se vio que, tras subir dos lecturas nuevas, solo salía la primera.
 

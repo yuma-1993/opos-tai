@@ -331,6 +331,13 @@ Para el marco de la discapacidad y accesibilidad universal en el empleo y la igu
 - **Fundación SIDAR**: promueve el **Diseño Centrado en el Usuario (DCU)**: el usuario debe estar involucrado **desde el inicio** del proceso de diseño.
 - **Grado de usabilidad**: pruebas empíricas; pruebas relativas (comparación con otros sistemas).
 
+> [!complemento] Complemento · Conocimiento general (Claude): usabilidad frente a accesibilidad, UI y UX, y las otras normas (test Daypo «preparacion tai bloque 3 numero 2»)
+> - **Usabilidad** (ISO 9241-11): grado en que un usuario concreto logra un objetivo concreto con **eficacia, eficiencia y satisfacción**. **Accesibilidad**: que lo pueda usar **cualquier persona, sean cuales sean sus capacidades** (la normativa nombra en particular a las personas mayores y con discapacidad).
+> - Los 10 heurísticos de **Jakob Nielsen** (1994): visibilidad del estado del sistema · relación con el mundo real · control y libertad · consistencia y estándares · prevención de errores · reconocer antes que recordar · flexibilidad y eficiencia · diseño estético y minimalista · ayudar a recuperarse de los errores · ayuda y documentación.
+> - **UI** = *User Interface*: el aspecto y la interacción. **UX** = *User eXperience*: la sensación y la lógica de que todo funciona bien. Buena UI → buena UX → adecuada usabilidad.
+> - Fechas: **Directiva (UE) 2016/2102**, de **26 de octubre de 2016** (webs y apps del sector público) · **RD 1112/2018**, de **7 de septiembre** · **RD 1494/2007**, de **12 de noviembre**: Reglamento de las condiciones básicas de acceso de las personas con discapacidad a las tecnologías, productos y servicios de la sociedad de la información y medios de comunicación social (anterior y más general).
+> - Normas técnicas: **EN 301 549** = **europea** (EN = *European Norm*; ETSI, CEN y CENELEC), productos y servicios TIC. **UNE 139803** = **española** (UNE = «Una Norma Española»): requisitos de accesibilidad para contenidos web (2004 y 2012, equivalente a WCAG 2.0), hoy **sustituida** por la UNE-EN 301 549.
+
 ---
 
 ## 7. Confidencialidad en puestos de usuario
@@ -444,6 +451,7 @@ Concepto: **la seguridad desde el inicio de la aplicación**. Herramienta de ayu
 - Declaración de accesibilidad: enlace "Accesibilidad" en todas las páginas, revisión **anual**, contenido mínimo (partes no accesibles + mecanismo + reclamación). Certificación **opcional** (entidad reconocida por **ENAC**). Unidad responsable de accesibilidad.
 - Informes: unidades → Ministerio **anual** (antes del **1 de octubre**); Ministerio → UE **cada 3 años** (2024, 2027, 2030…). Simplificado (solo webs; 1008 sitios en 2022, 1475 desde 2023) vs Profundidad (webs y apps; 84 webs y 53 apps). Periodo anual 1 enero – 22 diciembre.
 - UX: **10 heurísticos de Nielsen**; métodos Sirius, WUEP, User focus, HHS; usable = rápido (<4 s), simple, investigable, compatible, actualizada; **SIDAR** → Diseño Centrado en el Usuario.
+- 🧩 Usabilidad = eficacia, eficiencia y satisfacción (ISO 9241-11); accesibilidad = para todos. UI = *User Interface* (aspecto); UX = *User eXperience* (sensación). **Directiva 2016/2102** (26-10-2016) → **RD 1112/2018** (7-9); **RD 1494/2007** (12-11, discapacidad y sociedad de la información). **EN 301 549** europea; **UNE 139803** española (sustituida por UNE-EN 301 549).
 - Cifrado en puesto de usuario: **BitLocker** (AES-CBC 128 por defecto, también USB), **EFS** (archivos sobre NTFS), TrueCrypt/VeraCrypt, **FileVault 2** (Mac), Cipher Shed, DiskCryptor, LUKS, GNU-PG.
 - Seguridad en desarrollo: JFrog Xray; **OWASP** Security by Design; SSDLC: **MS SDL, NIST 800-64, OWASP CLASP**.
 - 🧩 Herramientas automáticas: **QualWeb** (Univ. de Lisboa, reglas ACT, motor de AccessMonitor), axe (Deque), Lighthouse (Chrome), WAVE, TAW, Pa11y. ARIA: `aria-expanded` (abierto/cerrado), `aria-live` (región que se actualiza), `aria-label`, `aria-hidden`, `aria-invalid`; `tabindex` 0 / −1 (los positivos, no). Primera regla de ARIA: HTML semántico nativo antes que ARIA.
