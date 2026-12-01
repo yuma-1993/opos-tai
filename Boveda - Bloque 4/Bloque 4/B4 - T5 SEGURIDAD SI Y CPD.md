@@ -143,6 +143,9 @@ Ver el desarrollo legal del ENS en [[B1 - T8 ACCESO ELECTRONICO, ENS Y ENI]], [[
 | **CVE** | Common Vulnerability Exposure. Publicados por el **MITRE**. Formato `CVE-YYYY-NNNN` |
 | **CWE** | Common Weakness Enumeration |
 
+> [!complemento] Complemento · Conocimiento general (Claude): nombre exacto de CVE
+> El nombre oficial va en plural: ***Common Vulnerabilities and Exposures*** (vulnerabilidades y exposiciones comunes). Catálogo público de MITRE con apoyo del gobierno de EE. UU. Ejemplo: Heartbleed = CVE-2014-0160.
+
 #### Herramientas
 
 | Herramienta | Para qué |
@@ -364,7 +367,7 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 - Riesgo = Probabilidad × Impacto; riesgo **potencial** (antes de salvaguardas) vs **residual** (después). EIPD: **RGPD art. 35**.
 - Seguridad física: acceso, incendios (NFPA 75), SAI, CCTV. Lógica: antivirus, firewall, IDS/IPS, VPN/SSL, antispam, políticas, backups, autenticación (Radius/Kerberos, OAuth/JWT, OpenId, SAML/Cl@ve, biométricos, OTP).
 - **MFA**: lo que sé / lo que tengo / lo que soy.
-- Actores: Hacker (protege), Cracker (ilícito), Lamer, Phreaker (telefonía), Newbie, CopyHacker, ScriptKiddie. **CVE-YYYY-NNNN** (MITRE), CWE.
+- Actores: Hacker (protege), Cracker (ilícito), Lamer, Phreaker (telefonía), Newbie, CopyHacker, ScriptKiddie. **CVE-YYYY-NNNN** (MITRE; nombre oficial en plural: *Common Vulnerabilities and Exposures*), CWE.
 - Herramientas: nmap (puertos), nessus/OpenVAS (vulnerabilidades), Metasploit (pentest), Snort (NIDS/IPS), tcpdump, wireshark, Kali; crackers John, Hydra, Ncrack, Medusa; Cain y Abel; Shodan; Nikto; sqlmap.
 - Malware: virus, gusano (RAM/red), troyano (admin remota), rootkit, backdoor, spyware, ransomware, keylogger, adware, rogue.
 - Ataques: SQL injection, XSS (defensa CSP), hijacking, phishing (QRishing), pharming (DNS), spoofing, DoS (teardrop, SYN flood, ICMP/Smurf, UDP flood), DDoS (botnets).

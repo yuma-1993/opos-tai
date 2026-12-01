@@ -224,6 +224,14 @@ Nuevas primitivas de la v2c:
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > El PDF dice que SNMPv3 "añade seguridad SSH". Conviene saber que, en general, lo que añade SNMPv3 es autenticación y cifrado propios del protocolo (modelo de seguridad basado en usuario, USM), no el protocolo SSH de [[B4 - T1.2 ADMON SSOO - SSH]]. Para el examen, tener presente el enunciado del temario ("seguridad") y no confundir con la community de v1/v2c, que viaja en claro.
 
+> [!complemento] Complemento · Conocimiento general (Claude): las variantes de SNMPv2 y la v3
+> | Versión | Qué es |
+> |---|---|
+> | **SNMPv2p** (*party-based*, 1993) | Primera v2, con un modelo de seguridad «por partes» demasiado complejo. **Abandonada** |
+> | **SNMPv2c** (*community-based*, 1996) | Las mejoras de la v2 con la **comunidad en claro** de la v1. **La más usada** por sencilla, aunque insegura |
+> | **SNMPv2u** (*user-based*, 1996) | Seguridad por usuario. **No cuajó**; base de la v3 |
+> | **SNMPv3** (RFC 3411-3418, 2002) | **USM** (autenticación y cifrado por usuario) + **VACM** (control de acceso a la MIB). La **más segura**, adoptada despacio porque es **más compleja de configurar** |
+
 ### 2.7 RMON MIB
 
 - Caso muy particular de MIB en el que se encuentra información muy completa, con **estadísticas históricas** sobre una determinada **zona de la red**.
@@ -282,6 +290,9 @@ Instaladas en el Gestor. Funcionan con todo tipo de Agentes, ya que SNMP es un e
 |---|---|---|
 | LDAP | TCP | 389 |
 | LDAPS (LDAP + SSL) | TCP | 636 |
+
+> [!complemento] Complemento · Conocimiento general (Claude): LDAP y los protocolos de X.500
+> LDAP nació como versión **ligera** (*lightweight*) del **DAP** de X.500 y **acabó sustituyéndolo**. Los protocolos de X.500 son: **DAP** (*Directory Access Protocol*, cliente → directorio), **DSP** (*Directory System Protocol*, entre servidores), **DISP** (*Directory Information **Shadowing** Protocol*: **réplica** entre servidores; a veces se traduce mal como «ocultación») y **DOP** (*Directory Operational Binding Management Protocol*, acuerdos entre servidores). Los dos directorios LDAP más famosos: **Active Directory** (Microsoft, **propietario**) y **OpenLDAP** (**libre**).
 
 > [!important] Autentica, no autoriza
 > De cara a la seguridad, podemos **autenticar** contra LDAP. **No autorizamos, solo autenticamos.** Ej: si la máquina que intenta acceder no está registrada en LDAP, no podrá entrar; igual con los usuarios. LDAP almacena los datos de autenticación (user/pass o certificado X.509).
@@ -381,6 +392,7 @@ changeType: add                              <- añadir al árbol una nueva entr
 - NMS: Nagios, Cacti, OpenView, Pandora FMS, SolarWinds, Zabbix, Patrol, Zennos, Icinga, OpenNMS.
 - Otros: TMN (WAN gigantes), CMIP/CMIS (OSI; crea/borra; orientado a conexión; event driven), CMOT (CMIP sobre TCP/IP).
 - LDAP: directorio jerárquico, v3, binario, basado en X.500; TCP **389**, LDAPS **636**; autentica pero no autoriza.
+- *(Complemento)* SNMPv2p abandonada, **v2c** la más usada (comunidad en claro), v2u no cuajó, **v3** = USM + VACM (la más segura, más compleja). LDAP = versión ligera del **DAP** de X.500 (que también tiene DSP, DISP = réplica y DOP); AD propietario, OpenLDAP libre.
 - LDAP operaciones: StartTLS, Bind, Search, Add, Delete, Modify. URL `ldap://host:port/DN?atributes?scope?filter?extensions`; scope base/one/sub.
 - DN = RDN + DN padre; LDIF para importar/exportar masivamente; ObjectClass = esquema (X.521: person, device, organizationalUnit, group).
 - Productos: Active Directory, OpenLDAP, Apache Directory Server, Red Hat Directory Server; JNDI (API Java).
