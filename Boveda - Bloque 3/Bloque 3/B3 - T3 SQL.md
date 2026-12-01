@@ -277,6 +277,15 @@ UPDATE <tabla> SET col1 = val1, col2 = val2 WHERE <condicion>
 DELETE FROM <tabla> WHERE <condicion>
 ```
 
+> [!complemento] Complemento · Conocimiento general (Claude): predicados del WHERE, clonar tablas, fechas y FULL JOIN en MySQL
+> - **Borrar o vaciar**: `DELETE FROM t;` vacía la tabla fila a fila (DML, sin `TABLE`: `DELETE FROM TABLE t` es incorrecto). `TRUNCATE TABLE t;` la vacía de golpe (DDL; MySQL, MariaDB y PostgreSQL admiten también `TRUNCATE t;`). `DROP TABLE t;` borra la tabla entera (`DROP t;` es incorrecto). `DROP DATABASE bd;` borra la base de datos entera.
+> - **`IN` frente a `OR`**: `WHERE c IN (1, 300)` equivale a `WHERE c = 1 OR c = 300`. `IN` es más cómodo con muchos valores sobre la misma columna; `OR` permite mezclar columnas distintas. Ojo: «que sea 1 **y** 300» (`AND`) sobre la misma columna no devuelve nunca nada.
+> - **`BETWEEN a AND b`**: rango **inclusivo** (incluye los dos extremos). Sirve para números y fechas: `WHERE fecha BETWEEN '2020-01-01' AND '2020-01-31'`. Las fechas se escriben `'AAAA-MM-DD'` y se pueden comparar con `=`, `<` o `>`.
+> - **Tipos de fecha**: `DATE` (solo fecha), `DATETIME`/`TIMESTAMP` (fecha y hora), `TIME` (solo hora). Si una columna `DATETIME` tiene hora, `BETWEEN '2020-01-01' AND '2020-01-31'` deja fuera lo del día 31 después de las 00:00.
+> - **Alias**: `SELECT id AS "codigo"` (la palabra `AS` es opcional; `ALIAS` no existe).
+> - **Clonar una tabla (MySQL/MariaDB)**: `CREATE TABLE nueva LIKE original;` copia la **estructura completa** (índices, clave primaria, autoincremento) pero **vacía**. `CREATE TABLE nueva AS SELECT * FROM original;` copia **los datos** y las columnas, pero **no** las claves ni los índices.
+> - **FULL OUTER JOIN**: **MySQL y MariaDB no lo tienen**. Se simula con `LEFT JOIN … UNION … RIGHT JOIN` (`UNION` quita los duplicados de las filas que coinciden).
+
 ### 3. [[Subconsultas SQL (correlacionada, IN, ANY-SOME-ALL)|Subconsultas]] (dentro del WHERE)
 
 ```sql
@@ -673,6 +682,7 @@ EXEC <nom_procedure> <lista_params>        -- separador de parámetros: ","
 - Procedimientos: no retornan valor (a diferencia de funciones), parámetros IN/OUT/INOUT, se invocan con CALL. Cursores recorren resultados fila a fila (DataReader/ResultSet por debajo).
 - EXPLAIN PLAN: plan de ejecución del SGBD. CREATE VIEW ... WITH CHECK OPTION: bloquea inserts/updates que no cumplan el filtro de la vista.
 - 🧩 Supuesto: agregado en `HAVING`, nunca en `WHERE`; `GROUP BY` con todas las columnas no agregadas; `SUM(*)` no existe. Antijoin = `LEFT JOIN … WHERE B.k IS NULL` ≈ `NOT EXISTS` (`NOT IN` falla con NULL). `CASE … WHEN … THEN … END` (ANSI; `IIF`/`SWITCH` no lo son). `LIKE`: `%` = cualquier secuencia, `_` = un carácter. Comillas simples = texto, dobles = identificador.
+- *(Complemento)* `DELETE FROM t` (DML, sin TABLE) · `TRUNCATE [TABLE] t` (DDL) · `DROP TABLE t` · `DROP DATABASE bd`. `IN (a,b)` = `= a OR = b`. `BETWEEN` incluye los extremos. `DATE` vs `DATETIME`. `CREATE TABLE n LIKE o` = estructura vacía; `AS SELECT` = datos sin claves ni índices. MySQL/MariaDB no tienen FULL JOIN: LEFT UNION RIGHT.
 - 🧩 `UNIQUE` = sin duplicados + índice único. `DROP` borra la tabla; `TRUNCATE` la vacía. `CREATE TABLE … AS` va seguido de un `SELECT`.
 - 🧩 Dialectos: autonumérico SEQUENCE/IDENTITY (Oracle), IDENTITY(1,1) (SQL Server), AUTO_INCREMENT (MySQL); límite FETCH FIRST/ROWNUM, TOP, LIMIT; VARCHAR2, NVL, DUAL, SYSDATE (Oracle).
 - 🧩 Oracle: `CREATE SEQUENCE s START WITH 1 INCREMENT BY 1`, `s.NEXTVAL`; `CREATE USER u IDENTIFIED BY p` + `GRANT CREATE SESSION`. SQL Server: `CREATE PROCEDURE p @a INT, @b INT`; `EXEC p 1, 50` o por nombre; tras uno por nombre, todos por nombre. MySQL: `LOAD DATA LOCAL INFILE … FIELDS TERMINATED BY ';' IGNORE 1 ROWS`.

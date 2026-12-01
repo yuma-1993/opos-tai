@@ -290,6 +290,16 @@ Lista del PDF (solo se citan los nombres):
 
 El emisor entrega al receptor el documento y una información adicional que resulta de **cifrar (C) con la clave privada del emisor (A) el hash calculado del documento (I)**. Busca garantizar la Integridad y la Autenticación. El receptor puede comprobar la Autenticidad con la clave pública del emisor. Ver [[Firma electrónica vs Sello electrónico]].
 
+> [!complemento] Complemento · Conocimiento general (Claude): qué clave se usa en cada caso, cuántas claves hacen falta, PGP y esteganografía
+> | Quiero… | Uso la clave… |
+> |---|---|
+> | **Firmar** (que se sepa que es mío) | **Privada del emisor**; el receptor comprueba con la pública del emisor |
+> | **Cifrar** (que solo lo lea el receptor) | **Pública del receptor**; él descifra con su privada |
+>
+> - **Número de claves para que n personas hablen dos a dos en secreto**: simétrica = **n·(n−1)/2** (una por pareja; 10 personas → **45**), asimétrica = **2n** (un par por persona; 10 → **20**). Es la misma fórmula que el número de cables de una malla completa de n nodos, o las combinaciones de n elementos tomados de 2 en 2.
+> - **PGP** (*Pretty Good Privacy*, Phil Zimmermann, 1991): cifra y firma correo y ficheros con un sistema híbrido y una «red de confianza» sin autoridad central. **GPG** (*GNU Privacy Guard*) es la versión libre, que sigue el estándar **OpenPGP**.
+> - **Esteganografía**: **ocultar que existe** un mensaje (por ejemplo, dentro de los bits de una imagen). La criptografía no lo oculta: lo hace ilegible.
+
 ### 6.2 Sistemas híbridos (SSL y PGP)
 
 La clave simétrica se intercambia de forma asimétrica (por ejemplo con DH, ya que la clave es pequeña). Así se soluciona el problema de intercambio de clave. Luego se cifra el canal de forma simétrica (por ejemplo con AES, ya que el canal es grande).
@@ -402,6 +412,7 @@ El portal **Valide** y la aplicación **@Firma** permiten la firma de documentos
 - Java: `cacerts` (password `changeit`), JKS, `keytool`, KeyStore Explorer, BouncyCastle, propiedades `javax.net.ssl.*`.
 - PKCS: #1 RSA, #3 DH, #5 contraseñas, #7 mensaje (público, S/MIME), #8 clave privada, #10 solicitud, #11 cryptoki, #12 intercambio personal (privada), #13 curva elíptica, #15 formato de dispositivo.
 - 🧩 Simétricos: DES (bloque de 64 y clave de 56, 16 rondas Feistel), 3DES, AES (bloque de 128, clave de 128/192/256, **10/12/14 rondas**), IDEA (128), RC5, Blowfish (64 / 32–448), Twofish y Serpent (finalistas del concurso AES), Camellia, CAST. Asimétricos: RSA, DSA (solo firma), DH, ElGamal (logaritmo discreto), ECC.
+- *(Complemento)* Firmar = privada del emisor; cifrar = pública del receptor. Claves para n personas: simétricas n(n−1)/2 (10 → 45), asimétricas 2n (10 → 20). PGP = Zimmermann 1991; GPG = libre (OpenPGP). Esteganografía = ocultar que hay un mensaje.
 
 ---
 

@@ -225,6 +225,17 @@ El disco se compone de varios **platos** apilados, cada uno con dos caras. Sobre
 > [!important] Idea clave para examen
 > SAS es la evolución "profesional" de SCSI, pensada para servidores (múltiples discos, redundancia, hot-swap), mientras SATA es la evolución "doméstica" de PATA.
 
+> [!complemento] Complemento · Conocimiento general (Claude): tiempos de un disco duro y de una memoria
+> | Tiempo | Qué mide |
+> |---|---|
+> | **Tiempo medio de búsqueda** (*seek*) | Lo que tarda la cabeza en llegar a la **pista** deseada: la mitad del tiempo de ir de la pista más exterior a la más interior |
+> | **Latencia media** (rotacional) | Lo que tarda en pasar el **sector** bajo la cabeza, ya en la pista: el tiempo de **media vuelta** (a 7.200 rpm, una vuelta son 8,33 ms y la latencia media, 4,17 ms) |
+> | **Tiempo medio de acceso** | **Búsqueda + latencia**: llegar a la pista y al sector |
+> | **Tiempo de acceso** de una RAM | Desde que se presenta la dirección hasta que el dato está disponible (o grabado) |
+> | **Tiempo de ciclo** de una RAM | Desde que empieza una lectura o escritura hasta que se puede **empezar la siguiente**. Es mayor que el de acceso |
+>
+> Otros datos: **SATA** = *Serial ATA* (ATA es lo mismo que IDE); **SAS** = *Serial Attached SCSI*, de 10.000 a 15.000 rpm, para empresa; SATA, para uso doméstico. El conector **USB tipo C tiene 24 pines** y es reversible. **USB-PD**: la versión 1.0 da hasta 20 V × 5 A = **100 W**; la **3.1** da hasta 48 V × 5 A = **240 W**.
+
 ### 3. [[SSD (Solid State Drive)]] — disco de estado sólido
 
 Sin partes móviles, basado en memoria **Flash NAND**: almacena datos en celdas de transistores mediante carga eléctrica.
@@ -611,6 +622,7 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 - Caching = copia para no releer. Buffering = paso intermedio obligatorio. Spooling = cola para dispositivos sin multiplexación (impresoras).
 - Almacenamiento óptico: ISO 9660 (+Joliet para nombres largos) → UDF (DVD/Blu-ray). El Torito = especificación de arranque.
 - HDD: CHS (físico) vs LBA (lineal, actual). Interfaces: IDE/PATA → SATA (doméstico) / SCSI → SAS (profesional).
+- *(Complemento)* Búsqueda = llegar a la pista; latencia media = media vuelta (llegar al sector); acceso = búsqueda + latencia. RAM: acceso (dirección → dato) < ciclo (hasta poder empezar la siguiente operación). USB-C = 24 pines. USB-PD: 100 W → 240 W (3.1, 48 V).
 - SSD: SLC > MLC > TLC > QLC (a más bits/celda, más barato pero más lento y menos duradero). NVMe va sobre PCIe, mucho más rápido que SATA.
 - RAID 0 = velocidad, sin redundancia. RAID 1 = espejo, 50% capacidad. RAID 5 = paridad rotada, el más usado. RAID 6 = doble paridad, tolera 2 fallos. RAID 10 > RAID 01 en resistencia a fallos. JBOD ≠ RAID (sin redundancia ni límite por disco pequeño).
 - CRT (haz+fósforo) → LCD (cristal líquido) → LED (LCD con luz LED) → OLED (píxel = su propia luz).

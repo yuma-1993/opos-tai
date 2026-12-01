@@ -38,6 +38,19 @@ Según la **distancia**:
 | MAN | Misma ciudad. 10 – 100 km |
 | WAN | Alcance global. Tecnologías: Frame Relay, ATM, PPP, MPLS, HDLC |
 
+> [!complemento] Complemento · Conocimiento general (Claude): más tipos de red, el router doméstico y los componentes de una red
+> | Red | Qué abarca |
+> |---|---|
+> | **CAN** (*Campus Area Network*) | Varios edificios de un **campus** (universidad, base militar): entre la LAN y la MAN |
+> | **GAN** (*Global Area Network*) | Alcance **mundial**: Internet es una red de redes WAN |
+> | **SAN** (*Storage Area Network*) | Red **dedicada al almacenamiento**, profesional y cara. No confundir con **NAS** (*Network Attached Storage*): un aparato con discos conectado a la red, que puede estar en una casa |
+> | **WLAN** / **WPAN** | Versiones **sin cables** de la LAN (Wi-Fi) y de la PAN (Bluetooth) |
+>
+> - **SOHO** (*Small Office, Home Office*): una LAN pequeña, de casa o de un pequeño negocio, con el **router doméstico** del operador. Ese aparato junta varias cosas: un **router** con su **puerto WAN**, que va al **ONT** (*Optical Network Terminal*, en castellano **PTO**, Punto de Terminación Óptica: pasa de luz a Ethernet), un **switch** pequeño, un **punto de acceso Wi-Fi** y un **cortafuegos**.
+> - Componentes de una red: **hosts** o anfitriones (hacen trabajo útil para el usuario: PC, servidores, móviles, impresoras, NAS, IoT, consolas), **electrónica de red** (solo da conectividad: switch, router, hub, AP, repetidor, puente, firewall), **software**, **datos** y **personas**. La tarjeta de red de un host es la **NIC** (*Network Interface Card*), con cable o inalámbrica.
+> - Lo básico de una red es que cada equipo sea **direccionable individualmente**: una MAC y una IP que no tenga nadie más. Por eso el **IoT** (*Internet of Things*) es un nombre algo engañoso: los objetos no necesitan Internet, basta con que estén en una red y tengan dirección propia.
+> - Clases de **Bluetooth** por potencia: **clase 1** = 100 mW, unos **100 m**; **clase 2** = 2,5 mW, unos **10 m** (la de móviles y auriculares); **clase 3** = 1 mW, unos **1 m**. Comparado con el Wi-Fi, Bluetooth llega menos lejos, consume menos y tiene menos ancho de banda.
+
 ---
 
 ## 2. Técnicas de acceso al medio (MAC)
@@ -335,6 +348,7 @@ ANSI, a través del IEEE, define los estándares 802 para la estandarización de
 ## 🔑 Resumen ultra-rápido
 
 - Tipos: difusión (hub) vs punto a punto (simplex, half-duplex, full-duplex). Por distancia: PAN (10-100 m, 802.15), LAN (802.3, 300 m–1 km), MAN (10-100 km), WAN (Frame Relay, ATM, PPP, MPLS, HDLC).
+- *(Complemento)* CAN = campus; GAN = global (Internet); SAN = red de almacenamiento (profesional) frente a NAS = aparato con discos en la red. SOHO = LAN pequeña con router doméstico (router + switch + AP + firewall; puerto WAN → ONT = PTO). Host (trabajo útil) frente a electrónica de red (conectividad). Bluetooth clase 1 = 100 mW y 100 m, clase 2 = 2,5 mW y 10 m, clase 3 = 1 mW y 1 m.
 - Acceso al medio: controlado (reserva, polling, token: Token-Bus 802.4 / Token-Ring 802.5 con MAU), aleatorio (Aloha, Aloha ranurado, CSMA, CSMA/CD en Ethernet half-duplex, CSMA/CA en Wi-Fi), canalización (FDMA frecuencia, TDMA tiempo, CDMA código).
 - LAN: medio compartido, <= 10 km, 1 Mbps–10 Gbps, error ~10^-9. IEEE divide enlace en LLC (802.2) y MAC.
 - Ethernet: 10 Mbps–400 Gbps (802.3db). 802.3 = campo longitud; Ethernet II = ethertype. Trama mínima 64 bytes (menos = Runt Frame). Jumbo frame 9000 bytes (vs 1500). Manchester. 100 m par trenzado, 200 m coax-thin, 500 m coax-thick, 2,5 km fibra multimodo.

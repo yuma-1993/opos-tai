@@ -62,3 +62,25 @@ Un test de TAI 0 mostró que las «Relaciona» se veían al revés (la respuesta
 - Opción múltiple con varias correctas → cada opción «Correcta/Incorrecta».
 - Preguntas con gráfico (no viene en el XML) → `img:true`, ocultas por defecto.
 - Explicaciones pegadas en la pregunta equivocada → se quitan y se avisa.
+
+## Lecturas por test (botón «📖 Leer la teoría de este test») — 30-11-2026
+
+Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<título exacto de la subpestaña>.md` y en la web va en el documento `daypo_banco/lecturas` (`orden: 999`, `items: []`, `info: [{sec, titulo, boton, nota, md}]`), con copia en `respaldo-plataforma/daypo_lecturas.json`. **Para añadir una lectura no hay que volver a publicar la página**: basta con añadir el `.md` y reescribir ese documento.
+
+| Paso | Estado |
+|---|---|
+| Lectura de «libertades del software libre» | ✅ escrita y subida (`daypo_banco/lecturas`, v1) |
+| Lectura de «programacion 2» (sentencias, firmware, programa/proceso, BIOS/UEFI, Secure Boot, WSUS) | ✅ escrita y subida el 30-11-2026 (`daypo_banco/lecturas`, v2) |
+| Lectura de «bases de datos y sql 2» (XAMPP/LAMP, licencias, σ/π, WHERE, DELETE/TRUNCATE/DROP, FULL JOIN en MySQL, mysqldump) | ✅ escrita y subida el 30-11-2026 (`daypo_banco/lecturas`, v3) |
+| Lectura de «TAI 0» (321 preguntas de todos los bloques, ordenadas por bloque, con tabla de errores del test) | ✅ escrita y subida el 30-11-2026 (`daypo_banco/lecturas`, v4). El documento pesa unos 83 KB; el límite es de 256 KiB, así que caben pocas lecturas largas más: si se llena, partir `info` en un segundo documento (la página solo se suscribe a `lecturas`) |
+| Lectura de «test wifi específico» (generaciones, bandas, QAM/OFDMA, MIMO, BSS Coloring, MLO, BSS/ESS/SSID/BSSID, WiGig, handover) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v5, ~98 KB) |
+| Lectura de «chicas del CCN-CERT» (herramientas del CCN por familias, EPP/EDR/XDR, SIEM, CERT/CSIRT, INCIBE-CERT 017) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v6, ~109 KB) |
+| Lectura de «networking 0» (componentes de una red, PAN…GAN, SAN/NAS, SOHO y ONT, MAC/IPv4/IPv6, Bluetooth y sus clases, SAI, DSL/script/VBA) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v7, ~122 KB) |
+| Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
+| Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
+
+Para añadir la lectura de otro test: escribir `lecturas/<título exacto de la subpestaña>.md` y añadir un objeto más al array `info` del documento `daypo_banco/lecturas` (y a su copia en `respaldo-plataforma/`). No hace falta publicar la página.
+
+Versión 60 (30-11-2026): la página se suscribe además al documento `daypo_banco/lecturas` (`onSnapshot`), así que una lectura nueva aparece aunque el banco venga de una copia antigua. Se vio que, tras subir dos lecturas nuevas, solo salía la primera.
+
+Si algún día se pierde el parche (por ejemplo, al publicar una versión hecha sin él), se vuelve a aplicar así: `python parche_leer.py <archivo_en_vivo> <salida>.html`. Conserva los CRLF y avisa con un assert si algún trozo no casa.

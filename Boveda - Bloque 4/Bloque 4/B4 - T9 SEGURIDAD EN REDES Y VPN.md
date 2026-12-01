@@ -42,6 +42,11 @@ Bloquea accesos no autorizados.
 > [!note] Errata aplicada (Actualizaciones 20_05_2026, entrada de 22/02/2026)
 > "Netfilter es el firewall, no el proxy de Linux." El PDF ya lo expresa correctamente.
 
+> [!complemento] Complemento · Conocimiento general (Claude): qué hace el cortafuegos al rechazar, y UTM frente a NGFW
+> - Al rechazar un paquete, el cortafuegos puede **avisar** (devuelve un error ICMP o un TCP RST, y así revela que está ahí) o **descartarlo en silencio**: modo *stealth*, el emisor no recibe nada. En **iptables**, `REJECT` avisa y **`DROP` es silencioso**.
+> - Ojo con el test TAI 0 de Daypo: agrupa «*Deny* o *Drop*» como **no** silenciosos y «*Discard* o *Stealth*» como silenciosos. Para *Drop* eso contradice a iptables. Los nombres cambian según el fabricante: lo que hay que saber es la diferencia entre avisar y callar.
+> - **UTM** (*Unified Threat Management*): un solo aparato que junta cortafuegos, antivirus, antispam, IPS, VPN y filtrado web. **NGFW** (*Next-Generation Firewall*): además entiende las **aplicaciones** (capa 7), no solo IP y puertos. **WAF**: protege aplicaciones web (XSS, CSRF, inyección SQL).
+
 ### 1.2 Arquitecturas de referencia
 
 Basadas en cómo se usan los firewalls.
@@ -144,6 +149,14 @@ Junto al servidor de VPN está uno de estos productos: **Radius, Kerberos, TACAC
 | Autorización | Para acceder o no al recurso |
 | Contabilización (*Accounting*) | Facturación por uso |
 
+> [!complemento] Complemento · Conocimiento general (Claude): CAS, el inicio de sesión único web
+> **CAS** (*Central Authentication Service*) es un protocolo de **SSO** (*single sign-on*) para la web: te identificas **una vez** y entras en varias aplicaciones. Hay **3 actores**: el navegador, la aplicación web y el servidor CAS.
+> 1. La aplicación redirige al usuario al CAS.
+> 2. El CAS comprueba sus credenciales y lo devuelve a la aplicación con un **ticket de servicio**.
+> 3. La aplicación **valida ese ticket directamente con el CAS**, por un canal seguro.
+>
+> Así la aplicación **nunca ve la contraseña**. Otros sistemas de SSO: SAML (Cl@ve), OpenID Connect y Kerberos.
+
 ### 2.4 TUN / TAP
 
 Interfaces virtuales. Es el encargado de pasar de una pila OSI a otra para envolver los datos privados y meterlos en el túnel. Conectan la pila privada con la pública. **TUN** a nivel de red; **TAP** a nivel de enlace. (Diagrama del PDF "TUN & TAP in the network stack": entre las dos pilas de siete capas, TUN conecta a nivel de capa 3 y TAP a nivel de capa 2.)
@@ -215,6 +228,7 @@ Productos: **SonicWall, FortiNet**.
 - VPN = LAN extendida sobre red pública, CIA, Guía CCN 836. Tipos: acceso remoto, sitio a sitio, equipo a equipo.
 - Sitio a sitio: IPSec y GRE (IP protocol 47, no seguro). Acceso remoto: PPTP (MPPE, GRE), L2F, L2TP/IPSec (UDP) en nivel 2; SSL/TLS (OpenVPN, transporte), SSTP, SSH (aplicación), WireGuard (red). SSL/SSH/SSTP: menos overhead.
 - PPP: PAP (claro), CHAP (reto), EAP (certificados). AAA: Radius, Kerberos, TACACS+, Diameter.
+- *(Complemento)* Rechazo: avisar (REJECT, error ICMP o RST) o callar (DROP en iptables, modo stealth). UTM = todo en uno; NGFW = entiende las aplicaciones; WAF = aplicaciones web. CAS = SSO web: redirección, ticket de servicio y la aplicación lo valida con el CAS (nunca ve la contraseña).
 - TUN (red) / TAP (enlace): interfaces virtuales para meter tráfico en el túnel.
 - IPSec: AH (protocolo 51: integridad + origen + anti-replay, HMAC, SPI, Sequence Number); ESP (protocolo 50: confidencialidad + integridad + origen, AES/3DES); IKE/ISAKMP/OAKLEY/IKE2 (DH, certificados X.509 o PSK, gestiona SA). Modo transporte (host a host, solo payload) vs modo túnel (site to site, nueva cabecera IP).
 

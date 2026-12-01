@@ -249,6 +249,16 @@ Dentro de las funciones del **Centro Criptológico Nacional** está la coordinac
 > - Datos: **CARLA** (protección y trazabilidad), **OLVIDO** (borrado seguro), **metaOLVIDO** (metadatos), **LORETO** (nube).
 > - Incidentes: **LUCIA** (tickets federados), **REYES** (ciberamenazas), **IRIS** (estado nacional), **EMMA** (visibilidad de red), **CCNDroid** (Android).
 
+> [!complemento] Complemento · Conocimiento general (Claude): matices de las herramientas del CCN y los CERT españoles
+> - **AMPARO** sirve para **empezar** (gobernanza inicial: implantar el ENS y orientar hacia la certificación); **INES** es el **seguimiento continuo** del cumplimiento, todo el año.
+> - **ANA** = **A**utomatización y **N**ormalización de **A**uditorías (auditoría continua y superficie de exposición). **CLARA** hace la **autoevaluación de categoría BÁSICA** (en la básica no hay auditoría externa) con plantillas para equipos **Windows y GNU/Linux**.
+> - **MARGA**: dentro del Portal de Gobernanza, elabora la **documentación de seguridad** para pedir la **acreditación** de los sistemas que manejan **información clasificada**.
+> - **ADA** integra el **análisis estático** de **MARIA** (como un antivirus: busca firmas en el código sin ejecutarlo; un antivirus es un **EPP**, *Endpoint Protection Platform*) y el **análisis dinámico** de **MARTA** (multisandboxing: ejecuta el fichero en una máquina aislada y observa qué hace; es lo propio de un **EDR**, *Endpoint Detection and Response*). MARTA sigue existiendo también por separado. Un EDR ampliado a la red, servidores, nube y SIEM es un **XDR** (*eXtended Detection and Response*).
+> - **CARMEN** vigila la **red** (APT); **CLAUDIA** es su complemento en el **endpoint** (sensores en los equipos; malware complejo y movimiento lateral); **microCLAUDIA** reparte **vacunas** contra el ransomware con un agente ligero para Windows.
+> - **GLORIA** fue el SIEM del CCN; hoy el SIEM es **MÓNICA** (NG SIEM) y GLORIA queda como **gestor de logs**.
+> - **EMMA** está discontinuada; queda su módulo **EMMA-VAR** (**V**igilancia en los **A**ccesos **R**emotos): comprueba la seguridad del equipo que se conecta por VPN y no lo deja entrar si no es seguro.
+> - **CSIRT** (*Computer Security Incident Response Team*) es el equipo de respuesta **de una organización** (el extintor); **CERT** (*Computer Emergency Response Team*) es el equipo **nacional o sectorial** al que se llama cuando el CSIRT no da abasto (los bomberos). En España: **CCN-CERT** para el **sector público** e **INCIBE-CERT** para **ciudadanos y empresas privadas**. El teléfono de ayuda en ciberseguridad del INCIBE es el **017**.
+
 ---
 
 ## 3. CPD — Centro de Procesamiento de Datos
@@ -360,6 +370,7 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 - Ataques: SQL injection, XSS (defensa CSP), hijacking, phishing (QRishing), pharming (DNS), spoofing, DoS (teardrop, SYN flood, ICMP/Smurf, UDP flood), DDoS (botnets).
 - Red Team (ofensivo), Blue Team (defensivo), Purple Team (compartir).
 - CCN: ADA (MARIA + MARTA), AMPARO, ANA (On Premise/Central), ANGELES, ATENEA, CARLA, CARMEN (DMZ, APT, IPS), CCNDroid, CLARA, CLAUDIA, microCLAUDIA, ELENA, ELSA, EMMA, GLORIA (SIEM), INES, IRIS, LORETO, LUCIA (SAT-SARA, SAT-INET), MÓNICA (NG SIEM), OLVIDO, metaOLVIDO, PILAR (Magerit), REYES, ROCIO, VANESA.
+- *(Complemento)* AMPARO empieza, INES sigue. CLARA = autoevaluación de categoría básica (Windows y Linux). MARGA = documentación para acreditar sistemas con información clasificada. MARIA estático (EPP), MARTA dinámico (EDR); EDR ampliado = XDR. GLORIA → MÓNICA. EMMA-VAR = vigilancia de accesos remotos. CSIRT (organización) frente a CERT (nacional); CCN-CERT público, INCIBE-CERT privados, teléfono 017.
 - CPD: rack 19", 1u = 1,75"; pasillos fríos/calientes (TIA 942); 21 ºC con 50 % HR; luz artificial; NFPA 75; SAI + grupos electrógenos; cableado TIA 568; CPD de respaldo (sala blanca = igual; sala de backup = menos servicio).
 - **Tiers**: I 99,671 % (28,8 h/año, sin redundancia); II 99,741 % (22 h, N+1); III 99,982 % (1,6 h, N+1, energía 1 activa + 1 pasiva); IV 99,995 % (0,4 h, 2 activas, 2 (N+1)).
 - EPO (corte de emergencia); PUE = 1/DCiE (1 a 2, 1 mejor); CUE tiende a 0; WUE (agua); ERE (reutilización de energía); OCE (consumos).

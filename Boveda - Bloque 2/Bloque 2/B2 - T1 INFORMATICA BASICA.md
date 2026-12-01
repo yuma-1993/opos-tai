@@ -437,6 +437,18 @@ Cuantos más modos de direccionamiento soporta un procesador, más flexible es a
 | Interfaz         | Modo carácter             | Gráfica                               |
 | Particionamiento | MBR (hasta 4 particiones) | GPT (más de 4 particiones)            |
 
+> [!complemento] Complemento · Conocimiento general (Claude): firmware, qué hace la BIOS/UEFI y Secure Boot
+> **Firmware** es el software grabado en una **memoria no volátil** (ROM, EEPROM, Flash) de un dispositivo. Trabaja **pegado al hardware** y hace de puente entre este y el software de más alto nivel. Ejemplos: la BIOS/UEFI de un PC, el firmware de un router o el de un disco.
+>
+> | | Firmware | Software «normal» (aplicaciones) |
+> |---|---|---|
+> | Dónde está guardado | Memoria no volátil del propio dispositivo: no se pierde al apagar | Disco (HDD/SSD). Se carga en RAM para ejecutarse y desaparece de la RAM al apagar |
+> | Nivel | Muy cerca del hardware: arranque, periféricos, sensores | Alto nivel, normalmente sobre un sistema operativo |
+> | Cambios | Se **actualiza** («flashear») de vez en cuando; no se instala ni se desinstala como una aplicación | Se instala, actualiza y desinstala con facilidad |
+>
+> - La **BIOS/UEFI** se ejecuta al encender, **antes de que esté cargado el sistema operativo**. Inicializa y comprueba el hardware (POST), gestiona funciones básicas como la energía y la temperatura y **lanza el sistema operativo** (le cede el control al gestor de arranque). **Es configurable**: se entra en su menú (*setup*) al arrancar para cambiar, por ejemplo, el orden de arranque, y los ajustes se guardan en la NVRAM/CMOS.
+> - **Secure Boot** (arranque seguro): es una función de **UEFI**. Antes de ejecutar el gestor de arranque, comprueba que esté **firmado digitalmente** con una clave de confianza; si no lo está, no arranca. Se generalizó con **Windows 8** (2012), que la exigía activada en los equipos certificados. Fue polémica porque al principio complicaba arrancar Linux y otros sistemas no firmados por Microsoft.
+
 ### 12. Memoria
 
 **Jerarquía de memorias según velocidad (de más a menos rápida):**
@@ -491,6 +503,18 @@ Registros → Caché → Memoria Principal → Resto
 |---|---|
 | **Von Neumann** | **Una única memoria** para instrucciones y datos |
 | **Harvard** | **Memoria separada** para instrucciones y datos. Mejor seguridad y rendimiento |
+
+> [!complemento] Complemento · Conocimiento general (Claude): historia y generaciones de computadores
+> - **1936, Alan Turing**: la **máquina de Turing**, un modelo formal de computador. Con ella demostró que **hay problemas que ninguna máquina puede resolver** (problemas indecidibles, como el de la parada).
+> - **1938, Claude Shannon**: demostró que las operaciones del **álgebra de Boole** se pueden hacer con **circuitos de conmutación** (relés), la base de todo circuito digital.
+> - **1939–1944, Howard Aiken** (Harvard, con IBM): el **Mark I**, computador **electromecánico**. De ahí viene el nombre de la arquitectura Harvard.
+>
+> | Generación | Tecnología | Rasgos |
+> |---|---|---|
+> | **1ª** (≈1940–1956) | **Válvulas de vacío** | Memorias de líneas de retardo de mercurio, aritmética de punto fijo, **sin sistema operativo**, reloj de milisegundos |
+> | **2ª** (≈1956–1964) | **Transistores** | Memorias de **núcleos de ferrita**, coma flotante, registros índice, procesadores de E/S, **monitores por lotes** (*batch*), reloj de microsegundos |
+> | **3ª** (≈1964–1971) | **Circuitos integrados** (SSI y MSI) | Memorias de circuitos integrados (SRAM), **microprogramación** con CPU de varios chips, primeras cachés y memoria virtual, multiprogramación |
+> | **4ª** (≈1971–) | **Microprocesador** (LSI, VLSI): la CPU entera en **un solo chip** | **Microordenadores** y ordenadores personales |
 
 ### 14. Medidas de rendimiento de una computadora
 
@@ -565,6 +589,7 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 - Jerarquía memoria: Registros > Caché > Memoria Principal > Resto.
 - Write through = inmediato. Write back = diferido (al salir de caché).
 - BIOS = MBR/carácter. UEFI = GPT/gráfico.
+- *(Complemento)* Firmware = software grabado en memoria no volátil, pegado al HW (BIOS/UEFI, router). La BIOS/UEFI corre antes del SO, es configurable y lanza el SO. Secure Boot (UEFI, Windows 8) = solo arranca un gestor de arranque firmado.
 - Latencia total RAM = ACTIVE + RAS + CAS.
 - ETL (Extract, Transform, Load) lleva los datos de los TPS al DWH. Kettle/PDI (Java), SSIS (Microsoft).
 - Unidades: crumb 2 bits, nibble 4, byte 8. KB = 1000 B (SI); KiB = 1024 B (ISO/IEC 80000-13).
@@ -577,6 +602,7 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 - ISO 8601: Z = UTC, T = hora local (según el PDF), W = semana.
 - Von Neumann = memoria única. Harvard = datos e instrucciones separados. Cúbit = bit cuántico.
 - MIPS = millones de instrucciones/s (potencia). MFLOPS = millones de operaciones en coma flotante/s (rendimiento).
+- *(Complemento)* Turing 1936 (máquina de Turing, problemas indecidibles); Shannon 1938 (Boole con circuitos de conmutación); Aiken, Mark I (Harvard + IBM, electromecánico). Generaciones: 1ª válvulas, 2ª transistores (ferrita, batch), 3ª circuitos integrados SSI/MSI (microprogramación, caché), 4ª microprocesador en un chip (microordenadores).
 - Flinn: SISD, SIMD, MISD, MIMD. MMU traduce virtual→física (TLB). Virtualización CPU: Intel VT-x, AMD-V.
 - 🧩 Boole: XNOR = 1 si A y B son **iguales** (equivalencia), XOR = 1 si son distintos; NAND = 0 solo con 1·1; NOR = 1 solo con 0+0; NAND y NOR son universales; De Morgan: (A+B)′ = A′·B′ y (A·B)′ = A′+B′.
 
