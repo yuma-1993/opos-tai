@@ -265,6 +265,19 @@ Sin partes móviles, basado en memoria **Flash NAND**: almacena datos en celdas 
   - **GT** = GigaTransfer. En cada transmisión hay **bits de control**, por eso la velocidad real (útil) es menor: **GT/s > Gbps**.
 - **U.2**: interfaz orientada a **servidores**, permite conectar SSD NVMe con conector similar a SAS/SATA. Ventaja clave: **hot-swapping** (sustitución en caliente sin apagar el equipo), típico en entornos de alta disponibilidad.
 
+> [!complemento] Complemento · Conocimiento general (Claude): PCIe en GB/s, claves de M.2, SAS frente a SATA, Optane y memoria primaria/secundaria
+> | PCIe | GT/s por carril | GB/s por carril y dirección (aprox.) |
+> |---|---|---|
+> | 1.0 / 2.0 | 2,5 / 5 | 0,25 / 0,5 |
+> | 3.0 / 4.0 | 8 / 16 | **1** / **2** |
+> | 5.0 / 6.0 / 7.0 | 32 / 64 / 128 | **4** / **8** / **16** |
+>
+> - Cálculo: **una dirección** = GB/s por carril × nº de carriles; **total full-duplex** = × 2; **en Gb/s** = × 8. Ejemplos con x4: PCIe 4.0 = 8 GB/s por dirección y 16 GB/s en total; PCIe 6.0 = 32 GB/s = 256 Gb/s por dirección y 512 Gb/s en total.
+> - **Claves de M.2**: **M = hasta x4** (SSD NVMe; también SATA); **B = x2** (SATA, USB, módems); **A = x2** y **E** (Wi-Fi y Bluetooth). Los primeros SSD usaban **SATA** (~600 MB/s); los actuales, **NVMe** (*Non-Volatile Memory Express*).
+> - **SAS frente a SATA**: SAS = 10.000-15.000 rpm, **full-duplex**, MTBF más alto, gestión de errores avanzada, **expansores**, **acepta discos SATA** (al revés no), más caro. SATA = 5.400-7.200 rpm, **half-duplex**, doméstico. Conector SATA: dos piezas en L con un **hueco** entre datos (7 contactos) y alimentación (15); el SAS es **continuo** (el hueco está cerrado, lo que impide meterlo en un cable SATA). IDE = *Integrated Drive Electronics* = PATA (mismo estándar); ATA = *AT Attachment*.
+> - **Intel Optane** (memoria **3D XPoint**, con Micron, 2017-2022): **no volátil**, más rápida que la NAND y más lenta que la DRAM; pensada para llenar el hueco entre memoria primaria y secundaria. Se abandonó porque solo la fabricaba Intel y no era rentable, Micron dejó 3D XPoint en 2021 y exigía plataformas específicas.
+> - **Primaria** (principal) = la que **alimenta al procesador** (registros, caché, RAM y **ROM**, que no es volátil pero sí primaria). **Secundaria** = guarda sin corriente y hay que cargarla en la RAM (HDD, SSD, pendrive, ópticos).
+
 > [!note] Cuadro resumen mental (apuntes propios)
 > ```
 > Óptico:  CD/DVD (ISO9660+Joliet) → UDF → Blu-ray → HVD
@@ -624,6 +637,7 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 - HDD: CHS (físico) vs LBA (lineal, actual). Interfaces: IDE/PATA → SATA (doméstico) / SCSI → SAS (profesional).
 - *(Complemento)* Búsqueda = llegar a la pista; latencia media = media vuelta (llegar al sector); acceso = búsqueda + latencia. RAM: acceso (dirección → dato) < ciclo (hasta poder empezar la siguiente operación). USB-C = 24 pines. USB-PD: 100 W → 240 W (3.1, 48 V).
 - SSD: SLC > MLC > TLC > QLC (a más bits/celda, más barato pero más lento y menos duradero). NVMe va sobre PCIe, mucho más rápido que SATA.
+- *(Complemento)* PCIe por carril y dirección: 3.0 = 1 GB/s, 4.0 = 2, 5.0 = 4, 6.0 = 8, 7.0 = 16 (1.0 = 250 MB/s, 2.0 = 500). Ancho de banda = × carriles (una dirección), × 2 (las dos), × 8 (Gb/s). M.2: clave M = x4 (SSD NVMe), B = x2 (SATA/USB), A/E = Wi-Fi y Bluetooth. SAS full-duplex y acepta SATA; SATA half-duplex. Optane (3D XPoint) = no volátil entre DRAM y NAND, abandonada en 2022. ROM = memoria primaria aunque no sea volátil.
 - RAID 0 = velocidad, sin redundancia. RAID 1 = espejo, 50% capacidad. RAID 5 = paridad rotada, el más usado. RAID 6 = doble paridad, tolera 2 fallos. RAID 10 > RAID 01 en resistencia a fallos. JBOD ≠ RAID (sin redundancia ni límite por disco pequeño).
 - CRT (haz+fósforo) → LCD (cristal líquido) → LED (LCD con luz LED) → OLED (píxel = su propia luz).
 - CMYK (sustractivo, impresión) vs RGB (aditivo, pantallas).

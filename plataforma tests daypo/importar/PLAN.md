@@ -78,6 +78,7 @@ Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<
 | Lectura de «networking 0» (componentes de una red, PAN…GAN, SAN/NAS, SOHO y ONT, MAC/IPv4/IPv6, Bluetooth y sus clases, SAI, DSL/script/VBA) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v7, ~122 KB) |
 | Lectura de «networking 1» (MAC/IPv4/IPv6 en bits, máscaras de clase, versiones SSL/TLS, cada ataque y Heartbleed, biblioteca/librería, protocolos por capa OSI, LDAP) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v8, ~135 KB). Complementos en B4-T7.1 y B4-T8 |
 | Lectura de «networking 2» (siglas de ~30 protocolos con sus distractores, HTTPS/S-HTTP, puerto sw/hw, ARP/RARP y su capa, LDAP y X.500, versiones de SNMP, CVE) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v9, ~148 KB). Complementos en B4-T4, B4-T5 y B4-T7.2 |
+| Lectura de «tecnologia 1» (memoria primaria/secundaria, ROM, Intel Optane, IDE/PATA/SCSI/SATA/SAS, conector SAS, NVMe, PCIe con cálculo de ancho de banda, claves de M.2) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v10, ~164 KB). Complemento en B2-T2 |
 | Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
 | Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
 
