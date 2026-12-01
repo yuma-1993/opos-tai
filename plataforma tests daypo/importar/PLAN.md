@@ -85,6 +85,19 @@ Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<
 | Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
 | Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
 
+### Pendiente: segundo documento de lecturas (01-12-2026)
+
+El documento `daypo_banco/lecturas` ya ocupa unos 203 KB de 256 KiB (13 lecturas): no caben más lecturas largas. Las nuevas irán en `daypo_banco/lecturas2` (y `lecturas3` de reserva), con `orden: 1000` (1001), `items: []` e `info: [...]`, y copia en `respaldo-plataforma/daypo_lecturas2.json`.
+
+**Antes hay que publicar la página con `parche_lecturas2.py`.** La versión en vivo se suscribe solo a `lecturas` y, al llegar su primera actualización (que llega nada más cargar), **sustituye todas las lecturas** por las de ese documento: las de `lecturas2` desaparecerían. El parche cambia esa línea para escuchar `lecturas`, `lecturas2` y `lecturas3` y juntar sus lecturas. Está probado en una copia: solo cambia esa línea, respeta los finales de línea mezclados y Edge confirma que la sintaxis es correcta. No se publicó el 01-12 porque la herramienta exige leer entera la página (711 KB, 7.773 líneas) antes de publicar, y se dejó para una conversación nueva.
+
+Pasos en la conversación nueva:
+1. `Artifact read` de la web (sin `path`) y leer con Read **todas** las líneas del archivo que guarda.
+2. `python parche_lecturas2.py <ese archivo> <salida>.html` y publicar `<salida>.html` en la misma URL (versión 61).
+3. Crear `daypo_banco/lecturas2` con la siguiente lectura («preparacion tai bloque 3 numero 2») y comprobar en la web que salen las de los dos documentos.
+
+`parche_leer.py` ya incluye esta suscripción, por si hay que reaplicar el botón entero.
+
 Para añadir la lectura de otro test: escribir `lecturas/<título exacto de la subpestaña>.md` y añadir un objeto más al array `info` del documento `daypo_banco/lecturas` (y a su copia en `respaldo-plataforma/`). No hace falta publicar la página.
 
 Versión 60 (30-11-2026): la página se suscribe además al documento `daypo_banco/lecturas` (`onSnapshot`), así que una lectura nueva aparece aunque el banco venga de una copia antigua. Se vio que, tras subir dos lecturas nuevas, solo salía la primera.

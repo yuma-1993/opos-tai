@@ -9,7 +9,14 @@ def rep(a, b):
     s = s.replace(a, b)
 # 1) cargar lecturas (campo info:[{sec,titulo,md}] en documentos de daypo_banco)
 rep("    D.bank = trozos.flatMap(t=>t.items||[]);\n",
-    "    D.bank = trozos.flatMap(t=>t.items||[]);\n    D.info = {}; trozos.forEach(t=>(t.info||[]).forEach(x=>{ if (x && x.sec && x.md) D.info[x.sec] = x; }));\n")
+    "    D.bank = trozos.flatMap(t=>t.items||[]);\n    D.info = {}; trozos.forEach(t=>(t.info||[]).forEach(x=>{ if (x && x.sec && x.md) D.info[x.sec] = x; }));\n"
+    # suscripción en vivo a lecturas, lecturas2 y lecturas3 (ver parche_lecturas2.py)
+    "    if (!D.subInfo){ D.subInfo = true; D.infoDoc = {}; const base = D.info; "
+    "['lecturas','lecturas2','lecturas3'].forEach(id=>{ try{ S.db.doc('daypo_banco/'+id).onSnapshot(x=>{ "
+    "D.infoDoc[id] = (x && x.exists && x.data() && x.data().info) || []; "
+    "const n = Object.assign({}, base); "
+    "Object.keys(D.infoDoc).sort().forEach(k=>D.infoDoc[k].forEach(it=>{ if (it && it.sec && it.md) n[it.sec] = it; })); "
+    "D.info = n; if (S.vista==='daypo' && !D.T) render(); }, ()=>{}); }catch(e){} }); }\n")
 # 2) vista de lectura y botón
 rep("  return tabs + `<section class=\"panel\"><h2>${ban ? 'Test Daypo' : esc(D.sec)}</h2>",
     "  const inf = D.info && D.info[D.sec];\n"
