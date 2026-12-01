@@ -596,6 +596,19 @@ No es un único estándar sino una **familia de estándares** gestionada por el 
 | USB 3.2 | — | 20 Gbps | conector Type-C |
 | USB 4.0 | — | 40 Gbps (simétrico); **80 Gbps** (generación simétrica mejorada); **120 Gbps** (modo asimétrico) | — |
 
+> [!complemento] Complemento · Conocimiento general (Claude): todos los nombres de USB, sus MB/s y las velocidades de FireWire
+> | USB | Velocidad | MB/s (÷ 8) |
+> |---|---|---|
+> | 1.x Low-Speed / Full-Speed | 1,5 / 12 Mb/s | 0,19 / 1,5 |
+> | 2.0 High-Speed | 480 Mb/s | 60 |
+> | 3.0 = 3.1 Gen 1 = 3.2 Gen 1x1 (*SuperSpeed*) | 5 Gb/s | 625 |
+> | 3.1 Gen 2 = 3.2 Gen 2x1 (*SuperSpeed+*) | 10 Gb/s | 1.250 |
+> | 3.2 Gen 1x2 / 3.2 Gen 2x2 | 10 / 20 Gb/s | 1.250 / 2.500 |
+> | **USB4** | **20 o 40 Gb/s** | 2.500 / 5.000 |
+> | **USB4 v2** (asimétrico) | **80 Gb/s** (**120/40**) | 10.000 (15.000/5.000) |
+>
+> En USB 3.2, **Gen** = velocidad por carril (Gen 1 = 5, Gen 2 = 10 Gb/s) y **x** = nº de carriles (los x2 necesitan USB-C). Las cifras de 80 y 120 Gb/s son de **USB4 v2** (2022), no del USB4 original. **FireWire** (nombre de Apple para **IEEE 1394**; i.LINK en Sony): **S100, S200, S400** (FireWire 400), **S800** (FireWire 800, IEEE 1394b), **S1600, S3200**: el número son los Mb/s → 12,5 / 25 / 50 / 100 / 200 / 400 MB/s. **IEEE** = *Institute of Electrical and Electronics Engineers*.
+
 #### Suministro de energía
 
 - **USB Power Delivery (PD)**: estándar de USB-IF para negociar y entregar más potencia eléctrica a través del cable USB (no solo datos).
@@ -644,3 +657,4 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 - PDL: PostScript (Adobe), PCL (HP), XPS (Microsoft/ECMA-388), PDF (ISO 32000-1).
 - Resoluciones: 720p ×1,5 = 1080p; ×2 = QHD; 1080p ×2 = 4K; 4K ×2 = 8K.
 - Conectividad: FireWire (obsoleto) → Thunderbolt (PCIe+DisplayPort combinados, USB-C desde TB3) → USB (universal, con tunneling, PD para energía).
+- *(Complemento)* USB: 1,5 / 12 Mb/s (1.x) → 480 Mb/s (2.0) → 5 Gb/s (3.0 = 3.1 Gen 1 = 3.2 Gen 1x1) → 10 (Gen 2x1 y Gen 1x2) → 20 (Gen 2x2) → USB4 20/40 → USB4 v2 80 (asimétrico 120/40). MB/s = Mb/s ÷ 8. FireWire = IEEE 1394: S100…S3200 = esos Mb/s (S400 = FireWire 400, S800 = FireWire 800).
