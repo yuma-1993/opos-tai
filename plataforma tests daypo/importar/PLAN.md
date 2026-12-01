@@ -76,6 +76,7 @@ Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<
 | Lectura de «test wifi específico» (generaciones, bandas, QAM/OFDMA, MIMO, BSS Coloring, MLO, BSS/ESS/SSID/BSSID, WiGig, handover) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v5, ~98 KB) |
 | Lectura de «chicas del CCN-CERT» (herramientas del CCN por familias, EPP/EDR/XDR, SIEM, CERT/CSIRT, INCIBE-CERT 017) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v6, ~109 KB) |
 | Lectura de «networking 0» (componentes de una red, PAN…GAN, SAN/NAS, SOHO y ONT, MAC/IPv4/IPv6, Bluetooth y sus clases, SAI, DSL/script/VBA) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v7, ~122 KB) |
+| Lectura de «networking 1» (MAC/IPv4/IPv6 en bits, máscaras de clase, versiones SSL/TLS, cada ataque y Heartbleed, biblioteca/librería, protocolos por capa OSI, LDAP) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v8, ~135 KB). Complementos en B4-T7.1 y B4-T8 |
 | Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
 | Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
 

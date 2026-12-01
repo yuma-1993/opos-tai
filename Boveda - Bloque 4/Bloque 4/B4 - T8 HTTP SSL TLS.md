@@ -244,6 +244,30 @@ Lista del PDF (solo se citan los nombres):
 - Ataque POODLE
 - Ataque de truncamiento
 
+> [!complemento] Complemento · Conocimiento general (Claude): versiones de SSL/TLS, qué hace cada ataque y Heartbleed
+> | Versión | Estado hoy |
+> |---|---|
+> | SSL 1.0 | Nunca se publicó |
+> | SSL 2.0 (1995) / SSL 3.0 (1996) | **Prohibidos** (RFC 6176, 2011 / RFC 7568, 2015, tras POODLE) |
+> | TLS 1.0 (1999) / TLS 1.1 (2006) | **Obsoletos** (RFC 8996, 2021) |
+> | **TLS 1.2** (2008) | Seguro bien configurado (sin compresión, *cipher suites* fuertes) |
+> | **TLS 1.3** (2018) | El recomendado: solo cifrados AEAD (sin CBC ni RSA para el intercambio de claves), *handshake* de 1 ida y vuelta |
+>
+> | Ataque | Contra qué | Idea |
+> |---|---|---|
+> | Renegociación (2009) | Renegociación de SSL 3.0 y TLS | Mete datos del atacante al principio de una sesión legítima |
+> | Reversión de versiones (*downgrade*) | Quien acepte versiones viejas | Obliga a bajar a una versión débil |
+> | **BEAST** (2011) | SSL 3.0 y **TLS 1.0** | Vector de inicialización de CBC predecible |
+> | **CRIME** (2012) | Compresión **de TLS** | El tamaño comprimido revela trozos del secreto (cookies) |
+> | **BREACH** (2013) | Compresión **de HTTP** | La idea de CRIME con gzip de HTTP |
+> | Lucky 13 (2013) | CBC en TLS 1.0-1.2 | Temporización al comprobar el relleno |
+> | **POODLE** (2014) | **SSL 3.0** | Fallo del relleno (*padding*) de CBC: fallo **del protocolo** |
+> | **Heartbleed** (2014) | **OpenSSL** 1.0.1-1.0.1f | Fallo **de la implementación**: la extensión *Heartbeat* no comprobaba la longitud pedida y devolvía hasta **64 KB de memoria** del servidor (claves privadas, contraseñas), sin dejar rastro |
+> | **FREAK** (2015) | **RSA** «de exportación» | Fuerza claves RSA de 512 bits |
+> | **Logjam** (2015) | **Diffie-Hellman** «de exportación» | Fuerza DH de 512 bits |
+> | Sweet32 (2016) | Bloques de 64 bits (3DES, Blowfish) | Con mucho tráfico se repiten bloques |
+> | Truncamiento | Cierre de la conexión | Corta la sesión antes de tiempo sin que se note |
+
 ---
 
 ## 6. Algoritmos criptográficos
@@ -413,6 +437,7 @@ El portal **Valide** y la aplicación **@Firma** permiten la firma de documentos
 - PKCS: #1 RSA, #3 DH, #5 contraseñas, #7 mensaje (público, S/MIME), #8 clave privada, #10 solicitud, #11 cryptoki, #12 intercambio personal (privada), #13 curva elíptica, #15 formato de dispositivo.
 - 🧩 Simétricos: DES (bloque de 64 y clave de 56, 16 rondas Feistel), 3DES, AES (bloque de 128, clave de 128/192/256, **10/12/14 rondas**), IDEA (128), RC5, Blowfish (64 / 32–448), Twofish y Serpent (finalistas del concurso AES), Camellia, CAST. Asimétricos: RSA, DSA (solo firma), DH, ElGamal (logaritmo discreto), ECC.
 - *(Complemento)* Firmar = privada del emisor; cifrar = pública del receptor. Claves para n personas: simétricas n(n−1)/2 (10 → 45), asimétricas 2n (10 → 20). PGP = Zimmermann 1991; GPG = libre (OpenPGP). Esteganografía = ocultar que hay un mensaje.
+- *(Complemento)* SSL 2.0/3.0 prohibidos; TLS 1.0/1.1 obsoletos (2021); TLS 1.2 y 1.3 seguros (1.3 el recomendado). Heartbleed = fallo de **OpenSSL** (implementación, Heartbeat, 64 KB de memoria); POODLE = fallo **del protocolo** SSL 3.0. CRIME = compresión TLS / BREACH = compresión HTTP; BEAST = TLS 1.0; FREAK = RSA de exportación / Logjam = DH de exportación; Sweet32 = bloques de 64 bits.
 
 ---
 
