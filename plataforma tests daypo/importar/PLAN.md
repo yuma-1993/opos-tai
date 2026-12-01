@@ -81,6 +81,7 @@ Cada subpestaña puede llevar una lectura desarrollada. La fuente es `lecturas/<
 | Lectura de «tecnologia 1» (memoria primaria/secundaria, ROM, Intel Optane, IDE/PATA/SCSI/SATA/SAS, conector SAS, NVMe, PCIe con cálculo de ancho de banda, claves de M.2) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v10, ~164 KB). Complemento en B2-T2 |
 | Lectura de «Virtualización, hipervisor, tipo 1, tipo 2» (tipos y sinónimos, catálogo de productos, completa/parcial/paravirtualización/emulación, anillos, sabores, Docker, orquestación/coreografía, VDI/escritorio remoto, consolidación, temas colados) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v11, ~187 KB). Complemento en B4-T3.2.1 |
 | Lectura de «usb y firewire» (todas las versiones de USB con sus nombres Gen NxM, Mb/s y MB/s, FireWire S100-S3200, IEEE) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v12, ~193 KB). Complemento en B2-T2 |
+| Lectura de «prefijos ip-6» (interoperabilidad, PDU, loopback, abreviatura con `::`, direcciones especiales, multicast en vez de broadcast, 6to4 y NAT64) | ✅ escrita y subida el 01-12-2026 (`daypo_banco/lecturas`, v13, ~203 KB). Complemento en B4-T7.1 |
 | Página con el botón (`parche_leer.py`: 3 trozos; carga `info`, añade el botón y la vista de lectura con `mdNota`, más «Volver» y «Hacer el test») | ✅ publicada el 30-11-2026 (versión 59 de la web) |
 | Comprobarlo en la web: Test Daypo → «libertades del software libre» → «📖 Leer la teoría de este test» | ⏳ falta que lo pruebe el usuario |
 
