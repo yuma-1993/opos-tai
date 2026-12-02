@@ -85,7 +85,13 @@ Orden propuesto, según preguntas que se ganan por hora:
 | 2026-12-02 | B1-T2 | Arts. 71 (inviolabilidad, inmunidad, Sala de lo Penal del TS), 77 (peticiones por escrito) y 95 CE (tratados: previa revisión constitucional). | 53 % → 73 % (automática) |
 | 2026-12-02 | B1-T1 | Art. 57 CE (orden de sucesión: línea → grado → sexo → edad). | 54 % → 63 % (automática; a mano ~11/11) |
 
-Todas estas notas se subieron a la web (`notas/`): B1-T8 y B1-T9.1 en la versión 2, B1-T7, B1-T5 y B1-T4.1 en la 2, B1-T3 en la 3, y B1-T1 y B1-T2 en la 3. Quedan **T6.1** (Anexo III de eIDAS, Ley 56/2007) y **T9.2** (CIRCABC, nodo eIDAS, PID), que tienen poco de ley. El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
+| 2026-12-02 | B1-T4.1 (2ª vez) | Aviso del **RDL 42/2026, de 24 de noviembre**, que reforma los permisos (arts. 48 y 49): nacimiento de 20 semanas (34 en monoparentalidad, 6 + 11 + 3), fallecimiento de primer grado 10 días hábiles, permiso parental de 8 semanas. Pendiente de convalidación. | — |
+| 2026-12-02 | B1-T6.1 | Arts. 4.2, 6 y 8 Ley 6/2020 (vigencia ≤ 5 años y pseudónimos); arts. 7, 8, 9 y 11 RD 255/2025 (certificados del DNIe de 2 años); art. 1 Ley 56/2007 (lenguas oficiales); Anexo III de eIDAS tal como lo cita el INAP. **La copia de la ley era la del RD 1553/2005, derogado el 2-4-2025**: se cambió por el RD 255/2025 en `leyes/` y en la web. | 82 % → 82 % (automática; a mano ~16/17) |
+| 2026-12-02 | B1-T9.2 | Callouts de conocimiento general: nodo eIDAS (SAML 2.0), PID (SOA, servicios, «patrimonio» no está) y CIRCABC. | 25 % → 41 % (automática; a mano ~12/12) |
+
+Todas estas notas se subieron a la web (`notas/`): B1-T8 y B1-T9.1 en la versión 2, B1-T7, B1-T5 y B1-T4.1 en la 2, B1-T3 en la 3, y B1-T1 y B1-T2 en la 3. Después se hicieron T6.1 y T9.2: **la auditoría del Bloque 1 está completa**. Los cursos de B1-T1, T2, T4.1 y T8 se rehicieron con lo añadido.
+
+Al volver a descargar las leyes el 02-12-2026 (`descargar_leyes.py`) solo había cambiado el TREBEP (arts. 48 y 49, RDL 42/2026). Además, el RD del DNI ya era el derogado. Las dos cosas están subidas a la colección `leyes`. El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
 
 Notas para seguir:
 - Los anexos de los reales decretos no están en `leyes/*.json`. Se pueden sacar de la API del BOE: `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/texto`, en los bloques `ai`, `ai-2`…
