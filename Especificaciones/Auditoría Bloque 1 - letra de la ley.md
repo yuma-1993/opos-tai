@@ -82,7 +82,10 @@ Orden propuesto, según preguntas que se ganan por hora:
 | 2026-12-02 | B1-T4.1 | Arts. 8, 78 y 95.2 vigente (a, b, f, o) TREBEP; art. 18 Ley 53/1984. | 33 % → 100 % |
 | 2026-12-02 | B1-T3 | Arts. 97, 98.1, 103, 106, 107 y 113 CE (y la diferencia con la cuestión de confianza, art. 112). Art. 107: el Consejo de Estado es consultivo del Gobierno, no depende del Congreso. | 70 % → 90 % |
 
-Todas estas notas se subieron a la web (`notas/`): B1-T8 y B1-T9.1 en la versión 2, B1-T7, B1-T5 y B1-T4.1 en la 2, y B1-T3 en la 3. Faltan **T2 y T1** (arts. 57, 71, 77 y 95 CE), que tienen cambios del usuario sin commit, y luego T6.1 y T9.2. El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
+| 2026-12-02 | B1-T2 | Arts. 71 (inviolabilidad, inmunidad, Sala de lo Penal del TS), 77 (peticiones por escrito) y 95 CE (tratados: previa revisión constitucional). | 53 % → 73 % (automática) |
+| 2026-12-02 | B1-T1 | Art. 57 CE (orden de sucesión: línea → grado → sexo → edad). | 54 % → 63 % (automática; a mano ~11/11) |
+
+Todas estas notas se subieron a la web (`notas/`): B1-T8 y B1-T9.1 en la versión 2, B1-T7, B1-T5 y B1-T4.1 en la 2, B1-T3 en la 3, y B1-T1 y B1-T2 en la 3. Quedan **T6.1** (Anexo III de eIDAS, Ley 56/2007) y **T9.2** (CIRCABC, nodo eIDAS, PID), que tienen poco de ley. El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
 
 Notas para seguir:
 - Los anexos de los reales decretos no están en `leyes/*.json`. Se pueden sacar de la API del BOE: `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/texto`, en los bloques `ai`, `ai-2`…

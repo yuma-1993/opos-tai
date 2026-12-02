@@ -290,6 +290,15 @@ Titulares del refrendo:
 - Los Ministros refrendarán los Reales Decretos.
 - El Presidente del Congreso, en los casos de propuesta de candidato y nombramiento del Presidente del Gobierno, y disolución de las Cortes si no se invistiese ningún candidato en dos meses.
 
+> [!complemento] Letra de la ley · art. 57 CE — sucesión en la Corona (BOE consolidado)
+> - **57.1**: «La sucesión en el trono seguirá el orden regular de **primogenitura y representación**, siendo preferida siempre **la línea anterior a las posteriores**; **en la misma línea, el grado más próximo al más remoto**; **en el mismo grado, el varón a la mujer**, y **en el mismo sexo, la persona de más edad** a la de menos».
+> - **57.2**: el Príncipe heredero tiene la dignidad de **Príncipe de Asturias** desde su nacimiento o desde que se produzca el llamamiento.
+> - **57.3**: extinguidas todas las líneas, **las Cortes Generales** proveerán a la sucesión.
+> - **57.4**: quien se case **contra la expresa prohibición del Rey y de las Cortes** queda excluido, por sí y sus descendientes.
+> - **57.5**: las abdicaciones, renuncias y dudas sobre la sucesión se resuelven por **ley orgánica**.
+>
+> Orden de los criterios: **línea → grado → sexo → edad**. Pregunta INAP: «en la misma línea…» → «el grado más próximo al más remoto».
+
 ### Artículo 62 — Funciones del Rey
 
 a) Sancionar y promulgar las leyes.
@@ -359,6 +368,7 @@ La Constitución Española separa la función pública de la Regencia de la func
 - Regencia: minoría de edad o incapacidad; 1ª forma = familiar; 2ª forma = electiva por las Cortes. Suple, no sustituye.
 - Tutor: función privada (distinta de la Regencia); orden: designado en testamento → padre/madre viudo → Cortes.
 - Estados: Alarma (Gobierno, 15 días, sin suspender derechos) → Excepción (Gobierno + autorización Congreso, 30 días, suspende varios derechos) → Sitio (mayoría absoluta Congreso, sin plazo, máxima suspensión).
+- 🧩 Art. 57 CE: primogenitura y representación; línea anterior > posterior; en la misma línea, grado más próximo > más remoto; en el mismo grado, varón > mujer; en el mismo sexo, más edad > menos. Abdicaciones y dudas: ley orgánica.
 
 <!-- fallos:inicio -->
 > [!warning] Fallos en simulacros (3)

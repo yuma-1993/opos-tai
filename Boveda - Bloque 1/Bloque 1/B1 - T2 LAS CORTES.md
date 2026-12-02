@@ -71,6 +71,16 @@ d) Magistrados, Jueces y Fiscales en activo.
 e) Militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo.
 f) Miembros de las Juntas Electorales.
 
+> [!complemento] Letra de la ley · arts. 71 y 77 CE — prerrogativas y peticiones (BOE consolidado)
+> - **71.1 Inviolabilidad**: «Los Diputados y Senadores gozarán de inviolabilidad **por las opiniones manifestadas en el ejercicio de sus funciones**».
+> - **71.2 Inmunidad**: «Durante el período de su mandato… gozarán asimismo de inmunidad y **sólo podrán ser detenidos en caso de flagrante delito**. No podrán ser inculpados ni procesados **sin la previa autorización de la Cámara respectiva**» (el suplicatorio).
+> - **71.3 Aforamiento**: «En las causas contra Diputados y Senadores será competente la **Sala de lo Penal del Tribunal Supremo**».
+> - **71.4**: perciben una asignación **fijada por las respectivas Cámaras**.
+> - **77.1**: «Las Cámaras pueden recibir peticiones individuales y colectivas, **siempre por escrito**, quedando **prohibida la presentación directa por manifestaciones ciudadanas**».
+> - **77.2**: las Cámaras pueden remitir las peticiones al Gobierno, y este «está **obligado a explicarse** sobre su contenido, siempre que las Cámaras lo exijan».
+>
+> Par que se confunde: la **inviolabilidad** protege las **opiniones** y es perpetua; la **inmunidad** protege frente a la **detención y el proceso** y dura solo el mandato.
+
 ---
 
 ## La elaboración de las leyes (procedimiento legislativo)
@@ -319,6 +329,12 @@ Las disposiciones generales pueden ser con fuerza de ley ([[Decreto-Ley vs Decre
 
 **Los Tratados Internacionales**: son normas con rango de ley cuando requieren autorización de las Cortes. Su control corresponde al Tribunal Constitucional.
 
+> [!complemento] Letra de la ley · art. 95 CE — tratados contrarios a la Constitución (BOE consolidado)
+> - **95.1**: «La celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución **exigirá la previa revisión constitucional**».
+> - **95.2**: «**El Gobierno o cualquiera de las Cámaras** puede requerir al Tribunal Constitucional para que declare si existe o no esa contradicción».
+>
+> El tratado no se ratifica «con reservas» ni lo anula después el TC: primero se **reforma la Constitución** (conocimiento general: así se hizo en 1992, cuando se reformó el art. 13.2 para poder ratificar el Tratado de Maastricht, tras la declaración del TC de 1 de julio de 1992).
+
 ### El Derecho comunitario europeo
 
 No es un derecho internacional: el derecho nacional no puede modificarlo con normas posteriores.
@@ -376,6 +392,9 @@ Los reglamentos propiamente dichos se ordenan según esta jerarquía:
 - Ley ordinaria: mayoría simple ambas Cámaras. Ley orgánica: mayoría absoluta Congreso + mayoría simple Senado.
 - Decreto-Ley: urgencia, provisional, convalidación en 30 días hábiles. Decreto Legislativo: delegación de las Cortes (Ley de Bases→Texto Articulado; Ley Ordinaria→Texto Refundido).
 - UE: Reglamento (directamente aplicable) / Directiva (obliga al fin, no a la forma) / Decisión (obligatoria para destinatarios concretos) / Recomendación (no vinculante).
+- 🧩 Art. 71 CE: inviolabilidad = opiniones en el ejercicio de sus funciones; inmunidad = solo detenidos en flagrante delito y sin procesar sin autorización de la Cámara; causas ante la Sala de lo Penal del TS.
+- 🧩 Art. 77 CE: peticiones individuales y colectivas siempre por escrito; prohibida la presentación directa por manifestaciones ciudadanas.
+- 🧩 Art. 95 CE: tratado contrario a la CE → previa revisión constitucional; el Gobierno o cualquiera de las Cámaras pueden preguntar al TC.
 
 <!-- fallos:inicio -->
 > [!warning] Fallos en simulacros (1)
