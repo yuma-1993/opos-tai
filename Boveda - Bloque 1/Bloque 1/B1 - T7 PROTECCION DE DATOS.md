@@ -23,10 +23,19 @@ preguntas_examen: 1.57
 
 ## Marco normativo: RGPD y Ley Orgánica 3/2018
 
+Base legal: **arts. 1 a 3 LO 3/2018** (objeto, ámbito y datos de fallecidos) y **arts. 1 a 3 RGPD**.
+
 La LO 3/2018 tiene por objeto **adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679** y **garantizar los derechos digitales de la ciudadanía conforme al artículo 18 de la Constitución**. Se aplica a cualquier tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.
 
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > Un *Reglamento* de la UE (el 2016/679) es de aplicación directa en todos los Estados miembros desde su entrada en vigor (25/5/2018), sin necesidad de transponerlo mediante una ley nacional — a diferencia de una *Directiva*. Aun así, el propio RGPD deja márgenes de desarrollo a cada Estado (edad de consentimiento del menor, régimen sancionador, figuras como el DPO en el sector público, etc.), y es ahí donde entra la LO 3/2018. Que sea una **Ley Orgánica** y no una ley ordinaria tiene su propia razón constitucional: el derecho que desarrolla ([[Derecho al honor, la intimidad y la propia imagen|art. 18 CE]], dentro de la Sección 1ª del Capítulo II del Título I) exige LO para su desarrollo, tal y como recoge [[B1 - T1 CONSTITUCION]] en el art. 81 CE.
+
+> [!complemento] Letra de la ley · art. 3 LO 3/2018 — datos de las personas fallecidas (BOE consolidado)
+> - 3.1: «Las personas vinculadas al fallecido por **razones familiares o de hecho** así como sus **herederos** podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el **acceso** a los datos personales de aquella y, en su caso, su **rectificación o supresión**». **Excepción**: no pueden hacerlo «cuando la persona fallecida lo hubiese **prohibido expresamente** o así lo establezca una ley». La prohibición «no afectará al derecho de los herederos a acceder a los datos de **carácter patrimonial** del causante».
+> - 3.2: también pueden pedirlo «las personas o instituciones a las que el fallecido hubiese **designado expresamente**», con arreglo a sus instrucciones. Los requisitos los fijará un **real decreto**.
+> - 3.3: en caso de fallecimiento de **menores**, también «sus **representantes legales** o, en el marco de sus competencias, el **Ministerio Fiscal**, que podrá actuar de oficio o a instancia de cualquier persona física o jurídica interesada». En el de **personas con discapacidad**, además, quienes tuvieran designadas **funciones de apoyo**.
+>
+> El art. 96 (testamento digital, más abajo) repite el mismo esquema para los **contenidos** que gestionan los prestadores de servicios de la sociedad de la información.
 
 ---
 
@@ -184,6 +193,15 @@ El registro se pondrá a disposición de la autoridad de control que lo solicite
 
 El responsable y el encargado del tratamiento cooperarán con la autoridad de control.
 
+> [!complemento] Letra de la ley · art. 32.1 RGPD — seguridad del tratamiento (BOE consolidado)
+> El responsable y el encargado aplicarán medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo, «que en su caso incluya, entre otros:
+> a) la **seudonimización y el cifrado** de datos personales;
+> b) la capacidad de garantizar la **confidencialidad, integridad, disponibilidad y resiliencia** permanentes de los sistemas y servicios de tratamiento;
+> c) la capacidad de **restaurar la disponibilidad y el acceso** a los datos personales de forma rápida en caso de incidente físico o técnico;
+> d) un proceso de **verificación, evaluación y valoración regulares** de la eficacia de las medidas…».
+>
+> Trampa INAP 2024: la b) es **C-I-D + resiliencia**. Los distractores cambiaban resiliencia por **trazabilidad** o integridad por **autenticidad**, que son dimensiones del ENS, no del art. 32 RGPD.
+
 ### Notificación y comunicación de violaciones de seguridad
 
 > [!important] Plazo de 72 horas
@@ -211,6 +229,29 @@ Cuando sea probable que un tipo de tratamiento (en particular por usar nuevas te
 - Las actividades principales consistan en el tratamiento a gran escala de categorías especiales de datos y de datos de condenas e infracciones penales.
 
 Un grupo empresarial podrá nombrar un único DPO, siempre que sea fácilmente accesible desde cada establecimiento. El DPO podrá ser empleado del responsable/encargado o desempeñar sus funciones mediante contrato de servicios. El responsable o encargado publicará los datos de contacto del DPO y los comunicará a la autoridad de control.
+
+> [!complemento] Letra de la ley · art. 34.1 LO 3/2018 — entidades que deben tener DPD «en todo caso» (BOE consolidado)
+> Además de los supuestos del art. 37.1 RGPD (los tres de arriba), deberán designar DPD:
+> a) Los **colegios profesionales** y sus consejos generales.
+> b) Los **centros docentes** de cualquier nivel y las **Universidades** públicas y privadas.
+> c) Las entidades que exploten redes y presten servicios de **comunicaciones electrónicas**, cuando traten habitual y sistemáticamente datos a gran escala.
+> d) Los **prestadores de servicios de la sociedad de la información** cuando elaboren a gran escala **perfiles** de los usuarios.
+> e) Las **entidades de crédito** (art. 1 Ley 10/2014).
+> f) Los **establecimientos financieros de crédito**.
+> g) Las entidades **aseguradoras y reaseguradoras**.
+> h) Las **empresas de servicios de inversión**.
+> i) Los distribuidores y comercializadores de **energía eléctrica y gas natural**.
+> j) Las responsables de **ficheros comunes de solvencia** patrimonial y crédito, de prevención del **fraude** y de prevención del **blanqueo** de capitales.
+> k) Las de **publicidad y prospección comercial** que traten preferencias o elaboren perfiles.
+> l) Los **centros sanitarios** obligados a mantener historias clínicas. **Se exceptúan los profesionales de la salud** que, aun estando obligados, **ejerzan su actividad a título individual**.
+> m) Las de emisión de **informes comerciales** sobre personas físicas.
+> n) Los operadores de **juego** por canales electrónicos.
+> ñ) Las empresas de **seguridad privada**.
+> o) Las **federaciones deportivas** cuando traten datos de menores.
+>
+> 34.2: los demás pueden designarlo **voluntariamente**. 34.3: designaciones, nombramientos y ceses se comunican «en el plazo de **diez días**» a la AEPD o a la autoridad autonómica, «tanto en los supuestos en que se encuentren obligadas… como en el caso en que sea voluntaria».
+>
+> Pregunta INAP 2018: ¿quién **no** está obligado? → «Los profesionales de la salud que ejerzan su actividad a título individual».
 
 **Designación y comunicación**: los responsables y encargados comunicarán en el plazo de **diez días** a la [[AEPD (Agencia Española de Protección de Datos)|AEPD]] (o autoridad autonómica) las designaciones, nombramientos y ceses de los DPO. La AEPD mantendrá una lista actualizada de DPO accesible por medios electrónicos.
 
@@ -252,6 +293,24 @@ Las multas administrativas serán efectivas, proporcionadas y disuasorias.
 |---|---|---|
 | Primer tramo | Máximo **10.000.000 €**, o el **2%** del volumen de negocio anual si es empresa (se opta por la de mayor cuantía) | Incumplimiento de las obligaciones del responsable y del encargado, o de los organismos de certificación, o de la autoridad de control |
 | Segundo tramo | Máximo **20.000.000 €**, o el **4%** del volumen de negocio anual si es empresa (se opta por la de mayor cuantía) | Incumplimiento de los principios básicos del tratamiento, de los derechos de los interesados, de la transferencia de datos a un tercer país, de cualquier obligación del derecho de la UE, o de las resoluciones de la autoridad de control |
+
+> [!complemento] Letra de la ley · arts. 72 a 74 y 78 LO 3/2018 — prescripción (BOE consolidado)
+> **Infracciones** (las cuentas se hacen por gravedad):
+>
+> | Gravedad | Prescriben | Ejemplo literal de la lista |
+> |---|---|---|
+> | Muy graves (art. 72) | a los **tres años** | «El tratamiento de datos personales vulnerando los principios y garantías establecidos en el artículo 5» RGPD |
+> | Graves (art. 73) | a los **dos años** | «El tratamiento de datos personales de un menor de edad sin recabar su consentimiento…» |
+> | Leves (art. 74) | **al año** | infracciones «de carácter meramente formal», p. ej. no facilitar toda la información de los arts. 13 y 14 RGPD |
+>
+> **Sanciones** (art. 78.1; aquí las cuentas se hacen **por importe**):
+> a) «Las sanciones por importe **igual o inferior a 40.000 euros**, prescriben en el plazo de **un año**».
+> b) «… entre **40.001 y 300.000** euros prescriben a los **dos años**».
+> c) «… **superior a 300.000** euros prescriben a los **tres años**».
+>
+> El plazo de las sanciones empieza a contar desde el día siguiente a aquel en que sea **ejecutable** la resolución o haya transcurrido el plazo para recurrirla (78.2).
+>
+> Pregunta INAP 2019 (LI y PI): ≤ 40.000 € → **un año**.
 
 ---
 
@@ -308,6 +367,8 @@ El responsable estará obligado a bloquear los datos cuando proceda a su rectifi
 
 ## Derechos digitales (Título X, LO 3/2018)
 
+Base legal: **arts. 79 a 97 LO 3/2018** (Título X, «Garantía de los derechos digitales»). La numeración literal está en el callout de debajo de la lista.
+
 Garantía de los derechos digitales — catálogo completo de la fuente:
 
 - Los derechos en la Era digital.
@@ -330,6 +391,13 @@ Garantía de los derechos digitales — catálogo completo de la fuente:
 - Derecho al olvido en servicios de redes sociales y servicios equivalentes.
 - Derecho de portabilidad en servicios de redes sociales y servicios equivalentes.
 
+> [!complemento] Letra de la ley · arts. 79 a 97 LO 3/2018 — títulos literales con su número (BOE consolidado)
+> 79 Los derechos en la Era digital · 80 Neutralidad de Internet · 81 Acceso universal a Internet · 82 Seguridad digital · 83 Educación digital · 84 Protección de los menores en Internet · 85 Rectificación en Internet · 86 Actualización de informaciones en medios de comunicación digitales · 87 Intimidad y uso de dispositivos digitales en el ámbito laboral · 88 Desconexión digital en el ámbito laboral · 89 Intimidad frente a videovigilancia y grabación de sonidos en el lugar de trabajo · 90 Intimidad ante sistemas de geolocalización en el ámbito laboral · 91 Derechos digitales en la negociación colectiva · 92 Protección de datos de los menores en Internet · 93 Olvido en búsquedas de Internet · 94 Olvido en redes sociales y servicios equivalentes · 95 Portabilidad en redes sociales y servicios equivalentes · **96 Testamento digital** · 97 Políticas de impulso de los derechos digitales.
+>
+> **Art. 79**: «Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son **plenamente aplicables en Internet**. Los **prestadores de servicios de la sociedad de la información** y los proveedores de servicios de Internet **contribuirán a garantizar su aplicación**».
+>
+> Trampa INAP 2022 (LI y PI): «Derecho a la **igualdad y a la no discriminación en el entorno digital**» **no** está en el Título X. Suena a derecho digital, pero no figura en la lista.
+
 De estos, la fuente desarrolla con más detalle:
 
 **Protección de datos de los menores en Internet**: los centros educativos y las personas físicas o jurídicas que desarrollen actividades con menores garantizarán la protección de su interés superior y sus derechos fundamentales, especialmente el derecho a la protección de datos, en la publicación o difusión de sus datos a través de servicios de la sociedad de la información. Si la publicación o difusión es en RRSS o equivalentes, deberá contarse con el consentimiento del menor o sus representantes legales.
@@ -341,6 +409,17 @@ De estos, la fuente desarrolla con más detalle:
 **Derecho de portabilidad en servicios de redes sociales y servicios equivalentes**.
 
 **Derecho al testamento digital**: mediante real decreto se establecerán los requisitos y condiciones para acreditar la validez y vigencia.
+
+> [!complemento] Letra de la ley · art. 96 LO 3/2018 — testamento digital (BOE consolidado)
+> 96.1: «El **acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas** se regirá por las siguientes reglas:
+> a) Las personas vinculadas al fallecido por **razones familiares o de hecho**, así como sus **herederos** podrán dirigirse a los prestadores… al objeto de acceder a dichos contenidos e impartirles las instrucciones que estimen oportunas sobre su **utilización, destino o supresión**». Excepción: si el fallecido lo **prohibió expresamente** o lo establece una ley, salvo el derecho de los herederos a los contenidos que formen parte del **caudal relicto**.
+> b) «El **albacea testamentario** así como aquella persona o institución a la que el fallecido hubiese **designado expresamente** para ello también podrá solicitar, con arreglo a las instrucciones recibidas, el acceso…».
+> c) «En caso de personas fallecidas **menores de edad**, estas facultades podrán ejercerse también por sus **representantes legales** o… por el **Ministerio Fiscal**…».
+> d) En caso de fallecimiento de **personas con discapacidad**, también quienes tuvieran designadas **funciones de apoyo**.
+>
+> 96.2: esas personas pueden decidir el **mantenimiento o eliminación de los perfiles** en redes sociales, salvo que el fallecido decidiera otra cosa. Si se pide eliminar el perfil, el responsable del servicio «deberá proceder **sin dilación**».
+>
+> Preguntas INAP: 2025 → el testamento digital es «el **acceso a contenidos** gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas». 2024 → la falsa era «personas fallecidas **mayores** de edad… representantes legales o Ministerio Fiscal»: la ley dice **menores**.
 
 **Derecho a la desconexión digital en el ámbito laboral**: los trabajadores y empleados públicos tendrán derecho a la desconexión digital para garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar. Se preserva este derecho también en el trabajo a distancia, total o parcial, y en el domicilio del empleado vinculado al uso de herramientas tecnológicas con fines laborales.
 
@@ -409,6 +488,9 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 | **Usuarios** | Empleados que usan los ficheros de datos personales para introducir nuevos datos, realizar consultas o redactar informes. |
 | **Afectado o titular de los datos** | Persona física titular de los datos tratados. Dispone de derechos como conocer la identidad del responsable y la finalidad del tratamiento. |
 
+> [!warning] Parte de esta tabla es del régimen anterior al RGPD
+> «Inscribir los ficheros ante el Registro General de Protección de Datos» y el «Responsable de seguridad… solo obligatorio si existen ficheros de nivel medio y alto» vienen de la LO 15/1999 y del RD 1720/2007. Con el RGPD **ya no se inscriben ficheros**: lo que se exige es el **registro de actividades de tratamiento** (art. 30 RGPD, arriba), y tampoco existen los «niveles» básico, medio y alto. Pregunta INAP 2018: «¿sigue siendo obligatoria la inscripción de ficheros a la AEPD?» → **No**.
+
 ---
 
 ## 🔑 Resumen ultra-rápido
@@ -430,3 +512,10 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 - Derechos digitales (Título X LO 3/2018): neutralidad de Internet, acceso universal, educación digital, protección de menores, olvido en buscadores y RRSS, testamento digital, desconexión digital laboral, geolocalización laboral, entre otros.
 - AEPD: autoridad independiente, Ente de Derecho Público, relación con el Gobierno vía Ministerio de Justicia, Presidente con mandato de 5 años renovable una vez.
 - Figuras: Responsable, Encargado, DPO, Corresponsable, Responsable de seguridad, Usuarios, Afectado.
+- 🧩 Fallecidos (art. 3 LOPDGDD): familiares o de hecho y herederos piden acceso, rectificación o supresión, salvo prohibición expresa (los herederos conservan lo patrimonial); designados expresamente; menores → representantes legales o Ministerio Fiscal; discapacidad → quienes presten apoyo.
+- 🧩 Testamento digital (art. 96) = acceso a contenidos de prestadores de servicios de la sociedad de la información sobre fallecidos; mismo esquema + albacea testamentario; perfiles en redes: mantener o eliminar sin dilación.
+- 🧩 Art. 79: los derechos de la CE y de los tratados son plenamente aplicables en Internet; los prestadores contribuyen a garantizarlos. Título X = arts. 79–97 (no incluye «igualdad y no discriminación en el entorno digital»).
+- 🧩 Art. 32.1 RGPD: seudonimización y cifrado; confidencialidad, integridad, disponibilidad y **resiliencia**; restaurar el acceso; verificación periódica.
+- 🧩 DPD obligatorio también en la lista del art. 34 LOPDGDD (colegios profesionales, centros docentes y universidades, banca, seguros, energía, centros sanitarios —no el profesional sanitario individual—, juego online, seguridad privada, federaciones con menores…). Comunicación en 10 días.
+- 🧩 Prescripción: infracciones muy graves 3 años, graves 2, leves 1 (arts. 72–74); sanciones ≤ 40.000 € 1 año, 40.001–300.000 € 2 años, > 300.000 € 3 años (art. 78).
+- 🧩 Ya no se inscriben ficheros en la AEPD (régimen LO 15/1999): ahora hay registro de actividades de tratamiento.

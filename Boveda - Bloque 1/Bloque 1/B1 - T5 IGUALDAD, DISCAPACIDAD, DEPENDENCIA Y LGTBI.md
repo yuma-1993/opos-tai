@@ -235,6 +235,25 @@ Se apoya en los **artículos 49 y 50 de la Constitución** — dentro de los [[P
 > [!example] Pregunta de examen
 > Según la Ley de Dependencia, ésta se define como: **Estado de carácter permanente en que se encuentren las personas que por distintas razones y ligadas a la falta o a la pérdida de autonomía física, mental, intelectual o sensorial, precisan de la atención de otra u otras personas o ayudas importantes para realizar actividades básicas de la vida diaria.** (Las otras tres opciones del examen describían situaciones de temporalidad, cuidados no profesionales para "información" o incapacidad temporal por enfermedad común/profesional, que no corresponden a esta definición legal.)
 
+> [!warning] Reforma de la Ley 39/2006 por la Ley 4/2026, de 1 de octubre
+> El texto consolidado del BOE (actualizado a 12-11-2026) recoge una reforma amplia de la Ley de Dependencia hecha por la **Ley 4/2026**:
+> - las «**actividades básicas** de la vida diaria» (ABVD) pasan a llamarse «**actividades de la vida diaria**» (AVD) en toda la ley;
+> - cambia la **definición de dependencia** (art. 2.2);
+> - cambia la redacción del **Grado II** (art. 26.1.b).
+>
+> La definición de la tabla y la pregunta de examen de arriba (INAP 2018) son de la **redacción anterior**. Para un examen convocado después de la reforma, vale la nueva. Conviene saberse las dos y reconocer cuál es cuál.
+
+> [!complemento] Letra de la ley · arts. 2.2, 2.3, 26 y 30 Ley 39/2006, redacción vigente tras la Ley 4/2026 (BOE consolidado)
+> - **2.2 Situación de dependencia**: «el **estado de carácter permanente** en el que las personas, debido a **dificultades que afectan a su autonomía**, precisan de **cuidados y apoyos** de otra u otras personas o ayudas importantes para realizar **actividades de la vida diaria**. Las situaciones de dependencia pueden estar asociadas a la **edad, la discapacidad o la enfermedad** y también pueden estar originadas o verse agravadas por **factores sociales o contextuales**…».
+> - **2.3 AVD**: reconocer personas y objetos; orientarse; entender y ejecutar órdenes o tareas sencillas; el cuidado personal; las actividades domésticas; la movilidad dentro y fuera del hogar; la comunicación y las relaciones interpersonales; la gestión y el cuidado de la salud, o la gestión de la economía doméstica…
+> - **26.1 Grados**:
+>   - a) **Grado I. Dependencia moderada**: ayuda para varias AVD «**al menos una vez al día** o tiene necesidades de apoyo **intermitente o limitado**».
+>   - b) **Grado II. Dependencia severa**: «**dos o tres veces al día**, pero no requiere el apoyo permanente de una **persona cuidadora** o tiene necesidades de apoyo **extenso**».
+>   - c) **Grado III. Gran dependencia**: «**varias veces al día** y, por su pérdida total de autonomía física, mental, intelectual o sensorial, necesita el apoyo **indispensable y continuo** de otra persona o tiene necesidades de apoyo **generalizado**».
+> - **30 Revisión**: «El grado de dependencia será revisable, a **instancia de la persona interesada, de sus representantes o de oficio** por las Administraciones públicas competentes, por alguna de las siguientes causas: a) **Mejoría o empeoramiento** de la situación de dependencia. b) **Error de diagnóstico** o en la aplicación del correspondiente baremo».
+>
+> Pregunta INAP 2022 (art. 30): «el grado de dependencia será revisable…» → «**Todas las respuestas anteriores son correctas**», porque se puede pedir a instancia del interesado, de sus representantes o de oficio.
+
 **Principios más relevantes**: carácter público de las prestaciones del **[[SAAD (Sistema para la Autonomía y Atención a la Dependencia)|Sistema para la Autonomía y Atención a la Dependencia (SAAD)]]**; las personas en **gran dependencia** son atendidas de manera preferente.
 
 ### Derechos y titulares
@@ -332,6 +351,9 @@ La **presidencia** es nombrada por el Gobierno mediante Real Decreto, entre pers
 
 ### Principio de igualdad de trato y discriminación directa/indirecta
 
+> [!warning] Este contenido es de la LO 3/2007, no de la Ley 15/2022
+> Desde aquí hasta el final de «Planes y seguimiento», el texto corresponde a la **Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres**: art. 3 (principio de igualdad de trato), arts. 6 y 7 (discriminación y acoso), 8 (embarazo), 9 (represalias), 10 (nulidad), 11 (acciones positivas), 12 y 13 (tutela y prueba), 17 a 19 (Plan Estratégico, informe al Parlamento, impacto de género) y 45 y 46 (planes de igualdad). La fuente lo puso bajo la Ley 15/2022, pero el INAP lo pregunta citando la LO 3/2007: 7 preguntas reales entre 2018 y 2025.
+
 El principio de igualdad de trato entre mujeres y hombres supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, y especialmente las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil. Es un principio informador del ordenamiento jurídico, y como tal se integra en la interpretación y aplicación de las normas jurídicas.
 
 Este principio opera en dos niveles distintos de la Constitución: como valor superior del ordenamiento jurídico (art. 1 CE, ver [[Título Preliminar]]) y como derecho fundamental subjetivo directamente exigible (art. 14 CE, ver [[Igualdad ante la ley]]).
@@ -370,8 +392,22 @@ Los actos y cláusulas de los negocios jurídicos que constituyan o causen discr
 
 Un **plan de igualdad** es un conjunto ordenado de medidas, tras un diagnóstico de situación, para alcanzar la igualdad de trato y oportunidades y eliminar la discriminación por sexo. Fija: los objetivos concretos de igualdad, las estrategias y prácticas para conseguirlos, y sistemas eficaces de seguimiento y evaluación. Incluye la totalidad de la empresa, sin perjuicio de acciones especiales por centro de trabajo. Existe un **Registro de Planes de Igualdad de las Empresas**, integrado en los Registros de convenios y acuerdos colectivos de trabajo.
 
+> [!complemento] Letra de la ley · LO 3/2007 — artículos preguntados (BOE consolidado)
+> | Art. | Texto |
+> |---|---|
+> | **6.1** | «Se considera **discriminación directa** por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable». |
+> | **8** | «Constituye **discriminación directa** por razón de sexo todo trato desfavorable a las mujeres relacionado con el **embarazo o la maternidad**». |
+> | **9** | Indemnidad frente a represalias: «También se considerará **discriminación por razón de sexo** cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de **queja, reclamación, denuncia, demanda o recurso**, de cualquier tipo, destinados a impedir su discriminación…». |
+> | **13.1** | En los procedimientos por discriminación por razón de sexo «corresponderá a la **persona demandada** probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad». No se aplica a los procesos **penales** (13.2). |
+> | **45.2** | «En el caso de las empresas de **cincuenta o más trabajadores**, las medidas de igualdad… deberán dirigirse a la elaboración y aplicación de un **plan de igualdad**». También es obligatorio cuando lo establezca el **convenio colectivo** (45.3) o cuando la autoridad laboral sustituya así sanciones accesorias (45.4); para las demás es **voluntario** (45.5). |
+> | **49** | «Para impulsar la adopción **voluntaria** de planes de igualdad, el Gobierno establecerá **medidas de fomento**, especialmente dirigidas a las **pequeñas y las medianas empresas**, que incluirán el apoyo técnico necesario». |
+> | **51** | Criterios de actuación de las AAPP: a) remover obstáculos en el acceso al empleo público y la carrera; b) facilitar la **conciliación**; c) fomentar la **formación en igualdad**; d) promover la **presencia equilibrada** en los órganos de selección y valoración; e) medidas efectivas frente al **acoso sexual y por razón de sexo**; f) «medidas efectivas para eliminar cualquier **discriminación retributiva**, directa o indirecta, por razón de sexo»; g) **evaluar periódicamente** la efectividad del principio de igualdad. |
+> | **DA 1ª** | «Se entenderá por **composición equilibrada** la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo **no superen el sesenta por ciento ni sean menos del cuarenta por ciento**». |
+>
+> Preguntas INAP: el art. 8 (embarazo → discriminación **directa**, 2019), el art. 9 (represalias → discriminación por razón de sexo, 2022), el art. 49 (**medidas de fomento para pymes**, 2022), el art. 51 (**discriminación retributiva**, 2019), el plan de igualdad (**50 o más** trabajadores o convenio, 2019) y la composición equilibrada (**60/40**, 2018).
+
 > [!note] Ampliación (conocimiento general, no viene del PDF)
-> La Ley 15/2022 se enmarca en el desarrollo español de directivas europeas de igualdad de trato y no discriminación (por origen racial o étnico, por religión, discapacidad, edad u orientación sexual en el empleo, y entre mujeres y hombres). Conviene no confundirla con la LO 3/2007, para la igualdad efectiva de mujeres y hombres, que es una norma distinta centrada específicamente en la igualdad de género y que no aparece citada en este PDF.
+> La Ley 15/2022 se enmarca en el desarrollo español de directivas europeas de igualdad de trato y no discriminación (por origen racial o étnico, por religión, discapacidad, edad u orientación sexual en el empleo, y entre mujeres y hombres). Conviene no confundirla con la LO 3/2007, para la igualdad efectiva de mujeres y hombres, que es una norma distinta centrada específicamente en la igualdad de género. El PDF no la cita por su nombre, pero buena parte de este apartado es suya (ver el aviso de «Principio de igualdad de trato»).
 
 ---
 
@@ -444,6 +480,9 @@ Las AAPP garantizan el derecho a recibir de forma inmediata una protección inte
 > [!important] Carga de la prueba en la Ley 4/2023
 > En esta ley, **la carga de la prueba corresponde a la parte interesada** (la persona que alega la discriminación), a diferencia de la Ley 15/2022, donde la carga recae sobre la persona demandada. Es un contraste que se presta a confusión entre ambas normas y aparece así, literalmente, en la fuente.
 
+> [!warning] Corrección: la fuente se equivoca (art. 66 Ley 4/2023)
+> La ley dice lo contrario que el callout de arriba. Art. 66.1: cuando la persona interesada «alegue discriminación… y **aporte indicios fundados** sobre su existencia, **corresponderá a la parte demandada** o a quien se impute la situación discriminatoria la aportación de una **justificación objetiva y razonable, suficientemente probada**». Es la misma inversión de la carga que en la LO 3/2007 (art. 13) y la Ley 15/2022: quien alega aporta indicios y la parte demandada prueba.
+
 Las cláusulas de contratos o negocios jurídicos discriminatorias por razón LGTBI son nulas y se tienen por no puestas. Se prevé protección específica en situaciones especiales: personas LGTBI menores de edad, con discapacidad o en situación de dependencia, extranjeras, mayores, intersexuales y en situación de sinhogarismo.
 
 ### Título IV — Infracciones y sanciones
@@ -456,6 +495,14 @@ El procedimiento sancionador se inicia **siempre de oficio**. La **Dirección Ge
 | Grave | Realizar actos discriminatorios | Multas | 2 años | 1 año |
 | Muy grave | Acoso y represalias | Multas y retirada de subvenciones | 3 años | 2 años |
 
+> [!complemento] Letra de la ley · arts. 79 y 81 Ley 4/2023 (BOE consolidado)
+> **Leves (79.2)**: a) expresiones vejatorias en la prestación de servicios; b) no facilitar la labor o **negarse parcialmente** a colaborar con la inspección; c) daños o deslucimiento de bienes de personas LGTBI o de centros y monumentos LGTBI.
+> **Graves (79.3)**: a) **no retirar** las expresiones vejatorias de webs o redes, una vez conocidas, por parte del prestador de servicios de la sociedad de la información; b) actos o cláusulas que supongan **trato menos favorable**; c) «La **obstrucción o negativa absoluta** a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley».
+> **Muy graves (79.4)**: acoso discriminatorio; **represalias**; negativa a atender a las víctimas; **terapias de conversión**; materiales educativos que presenten a personas como superiores o inferiores; espectáculos que inciten; denegación de acceso a bienes y servicios (incluida la vivienda); modificación genital en menores de 12 años; **victimización secundaria**.
+> **Prescripción (art. 81)**: infracciones muy graves 3 años, graves 2 años, leves **9 meses**; sanciones muy graves 2 años, graves 1 año, leves **6 meses**. Coincide con la tabla.
+>
+> Pregunta INAP 2025 (reserva LI y PI): grave → «la **obstrucción o negativa absoluta** a la actuación de los servicios de inspección». Ojo con el par: negarse **parcialmente** es **leve**; la negativa **absoluta** es **grave**.
+
 ---
 
 ## 🔑 Resumen ultra-rápido
@@ -465,3 +512,7 @@ El procedimiento sancionador se inicia **siempre de oficio**. La **Dirección Ge
 - **Ley 39/2006 (dependencia)**: arts. 49-50 CE. Dependencia = necesidad de ayuda para ABVD por edad/enfermedad/discapacidad. Titulares: españoles, 5 años de residencia (2 inmediatos). SAAD con 3 niveles de protección (mínimo AGE / convenio AGE-CCAA / adicional CCAA). Grados I moderada / II severa / III gran dependencia (2 niveles cada uno). Baremo referenciado en CIF (OMS). Gestión de valoración/prestaciones siempre pública, no delegable. Comité Consultivo: 36 miembros (6+6+6+9+9).
 - **Ley 15/2022 (igualdad de trato)**: Autoridad Independiente, presidencia por RD, mayoría absoluta del Congreso, mandato 5 años sin renovación. Discriminación directa/indirecta por sexo. Acoso sexual y por razón de sexo siempre discriminatorios. Actos discriminatorios: nulos y sin efecto. Carga de la prueba: la persona demandada. Planes de igualdad obligatorios en empresas ≥50 trabajadores.
 - **Ley 4/2023 (LGTBI/trans)**: si no está en esta ley, se acude a la Ley 15/2022. Rectificación registral del sexo: ≥16 años directamente, 14-16 con representantes legales, 12-14 con autorización judicial. 4 fases del procedimiento. Efectos constitutivos desde la inscripción; reversible a los 6 meses. Carga de la prueba: la parte interesada (contraste con la Ley 15/2022). Infracciones: leves 9m/6m, graves 2a/1a, muy graves 3a/2a (prescripción infracción/sanción).
+- 🧩 **Corrección**: en la Ley 4/2023 (art. 66) quien alega aporta indicios y **la parte demandada justifica**, igual que en la LO 3/2007 (art. 13) y la Ley 15/2022.
+- 🧩 Ley 4/2023, art. 79: negarse **parcialmente** a colaborar con la inspección = leve; **obstrucción o negativa absoluta** = grave.
+- 🧩 **LO 3/2007** (lo que la fuente puso bajo la Ley 15/2022): embarazo/maternidad = discriminación **directa** (art. 8); represalias = discriminación por razón de sexo (art. 9); plan de igualdad obligatorio con **50 o más** trabajadores o si lo dice el convenio (art. 45); fomento para **pymes** (art. 49); AAPP: eliminar la **discriminación retributiva** (art. 51.f); composición equilibrada **60/40** (DA 1ª).
+- 🧩 Dependencia tras la **Ley 4/2026**: ABVD → «actividades de la vida diaria»; nueva definición (dificultades que afectan a la autonomía, cuidados y apoyos; edad, discapacidad o enfermedad + factores sociales o contextuales). Revisión del grado (art. 30): a instancia del interesado, de sus representantes o de oficio, por mejoría o empeoramiento o por error.

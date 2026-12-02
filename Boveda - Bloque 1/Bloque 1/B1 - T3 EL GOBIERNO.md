@@ -33,6 +33,15 @@ El Gobierno **dirige la política interior y exterior**, la **Administración ci
 
 **Composición**: Presidente, Vicepresidentes (en su caso), Ministros y demás miembros que establezca la ley, como los [[Ministros sin cartera]]. Para el ejercicio de sus funciones, el Gobierno además está formado por el **[[Consejo de Ministros]]** y las **[[Comisiones Delegadas del Gobierno|Comisiones Delegadas]]**.
 
+> [!complemento] Letra de la ley · arts. 97, 98.1 y 103 CE (BOE consolidado)
+> - **97**: «El Gobierno **dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado**. Ejerce la **función ejecutiva y la potestad reglamentaria** de acuerdo con la Constitución y las leyes».
+> - **98.1**: «El Gobierno se compone del **Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley**».
+> - **103.1**: «La Administración Pública **sirve con objetividad los intereses generales** y actúa de acuerdo con los principios de **eficacia, jerarquía, descentralización, desconcentración y coordinación**, con **sometimiento pleno a la ley y al Derecho**».
+> - **103.2**: los órganos de la Administración del Estado «son creados, regidos y coordinados de acuerdo con la ley».
+> - **103.3**: la ley regulará el estatuto de los funcionarios, el acceso a la función pública según los principios de **mérito y capacidad**, la sindicación, las incompatibilidades y las garantías de imparcialidad.
+>
+> Para el 103.1, los cinco principios en orden: **E-J-D-D-C** (eficacia, jerarquía, descentralización, desconcentración, coordinación). Pregunta INAP 2019.
+
 > [!important] Composición obligatoria vs. potestativa
 > Presidente y Ministros son **obligatorios**; los Vicepresidentes son **potestativos** ("en su caso").
 
@@ -253,6 +262,9 @@ El **Consejo de Estado** es un órgano de naturaleza jurídica cuya función es 
 
 Los órganos constitucionales son aquellos que deben dar cuenta al Consejo de Ministros, al Congreso de los Diputados o al Senado.
 
+> [!complemento] Letra de la ley · art. 107 CE (BOE consolidado)
+> «El Consejo de Estado es el **supremo órgano consultivo del Gobierno**. Una **ley orgánica** regulará su composición y competencia» (LO 3/1980). La Constitución lo vincula al **Gobierno**, no al Congreso: el dato de la fuente que se comenta abajo no tiene apoyo en el texto constitucional.
+
 > [!note] Nota sobre la fuente
 > El PDF afirma literalmente que el Consejo de Estado "depende del Congreso". Se transcribe tal cual, siguiendo la misma práctica que en [[B1 - T1 CONSTITUCION]] con la referencia "(121)" y en [[B1 - T2 LAS CORTES]] con el art. 53 del recurso de inconstitucionalidad. Dato de conocimiento general, no verificado en el PDF: el Consejo de Estado, regulado por Ley Orgánica 3/1980, es un órgano consultivo del **Gobierno** (no del Congreso) que actúa con autonomía orgánica y funcional, sin depender jerárquicamente de ningún poder — su vínculo administrativo más habitual es con la Presidencia del Gobierno, no con las Cortes. Se deja constancia de la posible imprecisión sin corregir el texto original.
 
@@ -442,6 +454,16 @@ El ejercicio de la iniciativa legislativa y la potestad reglamentaria se rige po
 - Los actos, la inactividad y las actuaciones materiales en vía de hecho están sujetos a la **Jurisdicción Contencioso-Administrativa**.
 - La actuación del Gobierno con valor de ley es impugnable ante el **Tribunal Constitucional**.
 
+> [!complemento] Letra de la ley · arts. 106 y 113 CE — control judicial y moción de censura (BOE consolidado)
+> - **106.1**: «**Los Tribunales** controlan la **potestad reglamentaria** y la **legalidad de la actuación administrativa**, así como el sometimiento de ésta a los fines que la justifican». (Pregunta INAP 2018: «corresponde… **a los Tribunales**».)
+> - **106.2**: los particulares tienen derecho a ser **indemnizados** por toda lesión en sus bienes y derechos, **salvo fuerza mayor**, siempre que sea consecuencia del **funcionamiento de los servicios públicos**.
+> - **113.1**: «El **Congreso** de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por **mayoría absoluta** de la moción de censura».
+> - **113.2**: «deberá ser propuesta al menos por la **décima parte de los Diputados**, y habrá de incluir un **candidato a la Presidencia** del Gobierno» (moción **constructiva**).
+> - **113.3**: «no podrá ser votada hasta que transcurran **cinco días** desde su presentación. En los **dos primeros días** de dicho plazo podrán presentarse **mociones alternativas**».
+> - **113.4**: si no se aprueba, sus signatarios **no podrán presentar otra durante el mismo período de sesiones**.
+>
+> Preguntas INAP: 2024 (113.1, mayoría absoluta del Congreso) y 2019 (113.2, décima parte de los Diputados). Para no confundirla con la cuestión de confianza (art. 112): esa la plantea el **Presidente**, previa deliberación del Consejo de Ministros, y se gana por **mayoría simple**.
+
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > La Jurisdicción Contencioso-Administrativa (JC-A) es el orden judicial especializado en revisar la actuación de las Administraciones Públicas (no de particulares entre sí); es donde se recurren, por ejemplo, actos administrativos o la inactividad de un órgano. Que los actos del Gobierno con **rango de ley** vayan al Tribunal Constitucional y el resto de su actuación administrativa vaya a la JC-A es coherente con la doble naturaleza del Gobierno: es a la vez órgano político-constitucional (cuando legisla vía Decreto-ley o Decreto Legislativo) y cúspide de la Administración General del Estado (cuando dicta actos administrativos).
 
@@ -466,6 +488,10 @@ El ejercicio de la iniciativa legislativa y la potestad reglamentaria se rige po
 - Estados: Alarma (CM declara, decreto, 15 días, prórroga con autorización Congreso) → Excepción (CM solicita autorización previa al Congreso, 30 días máx.) → Sitio (Gobierno propone, Congreso aprueba por mayoría absoluta, sin plazo fijado). Declara sitio el Congreso, no el Senado.
 - Gobierno en funciones: cesa por elecciones, pérdida de confianza, dimisión/fallecimiento del Presidente. Limita su gestión al despacho ordinario; no puede el Presidente proponer disolución/cuestión de confianza/referéndum; no puede el Gobierno aprobar PGE ni presentar proyectos de ley. Delegaciones legislativas suspendidas.
 - Iniciativa legislativa y potestad reglamentaria: entrada en vigor 20 días (o 2 enero/1 julio si hay nuevas obligaciones económicas). Jerarquía: RD Presidente/CM > Orden Ministerial. Control: político (Cortes), JC-A (actos/inactividad), Tribunal Constitucional (actuación con valor de ley).
+- 🧩 Art. 103.1 CE: objetividad + eficacia, jerarquía, descentralización, desconcentración y coordinación + sometimiento pleno a la ley y al Derecho.
+- 🧩 Art. 106 CE: los Tribunales controlan la potestad reglamentaria y la legalidad administrativa; indemnización por el funcionamiento de los servicios públicos, salvo fuerza mayor.
+- 🧩 Art. 107 CE: el Consejo de Estado es el supremo órgano consultivo del **Gobierno** (LO 3/1980).
+- 🧩 Moción de censura (art. 113): la propone 1/10 de los Diputados con candidato; mayoría absoluta del Congreso; 5 días antes de votarse (alternativas en los 2 primeros); si fracasa, sus firmantes no repiten en el mismo período de sesiones.
 
 <!-- fallos:inicio -->
 > [!warning] Fallos en simulacros (6)

@@ -77,7 +77,12 @@ Orden propuesto, según preguntas que se ganan por hora:
 | 2026-12-02 | B1-T8 | Arts. 11, 14, 30, 31 y 40–44 Ley 39/2015; arts. 42–45 RD 203/2021; art. 156 Ley 40/2015; art. 13, anexo II (medidas por dimensión) y anexo IV (glosario) del RD 311/2022; art. 6 y DA 1ª (23 NTI) del RD 4/2010. Aviso: el correo y el móvil solo sirven para avisos, no para notificar (art. 41.1). | 33 % → 87 % |
 | 2026-12-02 | B1-T9.1 | Arts. 2, 7, 10 y 11 RD 203/2021. Aviso: los apartados 1.1, 1.2, 1.4, 1.5 y la titularidad del PAG siguen el RD 1671/2009, ya derogado. Sigue faltando la Resolución de 14-12-2015 de Cl@ve, que no está en `leyes/`. | 0 % → 66 % |
 
-Las dos notas se subieron a la web (`notas/B1-T8` y `notas/B1-T9.1`, versión 2). El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
+| 2026-12-02 | B1-T7 | Arts. 1–3, 34, 72–74, 78, 79 y 96 LOPDGDD; títulos de los arts. 79–97; art. 32.1 RGPD (resiliencia). Aviso: la inscripción de ficheros y el responsable de seguridad por niveles son del régimen anterior. | 47 % → 94 % |
+| 2026-12-02 | B1-T5 | LO 3/2007 arts. 6, 8, 9, 13, 45, 49, 51 y DA 1ª (60/40). Aviso: lo que la fuente pone bajo la Ley 15/2022 es de la LO 3/2007. Ley 39/2006 arts. 2.2, 2.3, 26 y 30. Aviso: la **Ley 4/2026, de 1 de octubre** cambió la definición de dependencia, ABVD → AVD y el Grado II. Ley 4/2023 arts. 79 y 81. **Corrección:** la carga de la prueba (art. 66) recae en la parte demandada, no en la interesada como decía la fuente. | 58 % → 63 % (automática; a mano ~16/19) |
+| 2026-12-02 | B1-T4.1 | Arts. 8, 78 y 95.2 vigente (a, b, f, o) TREBEP; art. 18 Ley 53/1984. | 33 % → 100 % |
+| 2026-12-02 | B1-T3 | Arts. 97, 98.1, 103, 106, 107 y 113 CE (y la diferencia con la cuestión de confianza, art. 112). Art. 107: el Consejo de Estado es consultivo del Gobierno, no depende del Congreso. | 70 % → 90 % |
+
+Todas estas notas se subieron a la web (`notas/`): B1-T8 y B1-T9.1 en la versión 2, B1-T7, B1-T5 y B1-T4.1 en la 2, y B1-T3 en la 3. Faltan **T2 y T1** (arts. 57, 71, 77 y 95 CE), que tienen cambios del usuario sin commit, y luego T6.1 y T9.2. El curso de B1-T8 ya existía y **no** se actualiza solo: habría que rehacerlo.
 
 Notas para seguir:
 - Los anexos de los reales decretos no están en `leyes/*.json`. Se pueden sacar de la API del BOE: `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/<BOE-A-…>/texto`, en los bloques `ai`, `ai-2`…
