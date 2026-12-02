@@ -193,8 +193,12 @@ colección `dificiles` de la base de datos del artifact y se vuelcan a
 `Boveda - Bloque 2/_dificiles.md` (solo lectura, lo reescribe
 `.claude/scripts/opos_dificiles.mjs` al usar `/opos`; ver «Lo que me
 cuesta» en `.claude/commands/opos.md`). `/socratico`, `opos-dia` y
-`opos-memoriza` leen ese archivo para priorizar. Pendiente: exportar
-a Anki.
+`opos-memoriza` leen ese archivo para priorizar. «Crear 5 preguntas»
+genera preguntas tipo test que se contestan ahí mismo (desde la web
+v62): se corrigen al pulsar, la última respuesta se guarda en cada
+pregunta (`res` dentro de `preguntas` del documento de `dificiles`),
+«Volver a intentarlo» la deja en blanco, y si aciertas todas sale
+«¿ya lo dominas?». Pendiente: exportar a Anki.
 
 ### Claude en cualquier parte (plataforma web)
 

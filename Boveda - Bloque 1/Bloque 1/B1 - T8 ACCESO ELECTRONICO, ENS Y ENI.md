@@ -35,6 +35,11 @@ Los pliegos de prescripciones administrativas o técnicas de los contratos que c
 > [!important] Regulación
 > **Real Decreto 311/2022**, del ENS (también Ley 40/2015). También aplica a sistemas de información de **entidades privadas** cuando presten servicios a entidades públicas.
 
+> [!complemento] Letra de la ley · art. 156.2 Ley 40/2015 (BOE consolidado)
+> «El Esquema Nacional de Seguridad tiene por objeto **establecer la política de seguridad** en la utilización de medios electrónicos en el ámbito de la presente Ley, y está constituido por los **principios básicos y requisitos mínimos** que garanticen adecuadamente la seguridad de la información tratada.»
+>
+> Su gemelo, el ENI, está en el art. 156.1 (ver más abajo, «Qué es y ámbito de aplicación» del ENI).
+
 > [!note] Ver también [[B1 - T6.1 SOCIEDAD DE LA INFORMACION#Marco normativo de la Administración Electrónica|Tema 6.1, "Marco normativo de la Administración Electrónica"]], donde la tabla de jerarquía de normas señala que es el **artículo 156 de la Ley 40/2015** el que crea tanto el ENI como el ENS como los dos instrumentos gemelos de la Administración Electrónica.
 
 ### Principios básicos (7)
@@ -83,6 +88,8 @@ La política de seguridad se establecerá de acuerdo con los principios básicos
 
 ### Organización e implantación del proceso de seguridad
 
+Base legal: **art. 13 RD 311/2022** (y principio de diferenciación de responsabilidades, art. 11).
+
 | Responsable | Función |
 |---|---|
 | Responsable de la información | Determina los requisitos de la información tratada. |
@@ -91,6 +98,16 @@ La política de seguridad se establecerá de acuerdo con los principios básicos
 | Responsable del sistema | Implementa la seguridad en el sistema y supervisa la operación diaria del mismo. |
 
 > [!important] El responsable de la seguridad debe ser **distinto** del responsable del sistema — no debe existir dependencia jerárquica entre ambos.
+
+> [!complemento] Letra de la ley · art. 13.2 y 13.3 RD 311/2022 (BOE consolidado)
+> a) «El **responsable de la información** determinará los requisitos de la información tratada».
+> b) «El **responsable del servicio** determinará los requisitos de los servicios prestados».
+> c) «El **responsable de la seguridad** determinará las decisiones para satisfacer los requisitos de seguridad de la información y de los servicios, supervisará la implantación de las medidas necesarias para garantizar que se satisfacen los requisitos y reportará sobre estas cuestiones».
+> d) «El **responsable del sistema**, **por sí o a través de recursos propios o contratados**, se encargará de desarrollar la forma concreta de implementar la seguridad en el sistema y de la supervisión de la operación diaria del mismo, pudiendo delegar en administradores u operadores bajo su responsabilidad».
+>
+> 13.3: «El responsable de la seguridad será distinto del responsable del sistema, no debiendo existir dependencia jerárquica entre ambos». Si por falta justificada de recursos coinciden, «deberán aplicarse **medidas compensatorias**».
+>
+> Pregunta INAP 2025: «¿a quién le corresponde, por sí o a través de recursos propios o contratados, desarrollar la forma concreta de implementar la seguridad?» → **al responsable del sistema**.
 
 En servicios externalizados, el prestatario designará un **[[POC (Punto de Contacto)|POC]]** (Punto o Persona de Contacto), Responsable de Seguridad de la organización.
 
@@ -150,6 +167,16 @@ Funciones del CSIRT:
 **Ciclo de vida de servicios y sistemas**: las especificaciones de seguridad se incluirán en el ciclo de vida de los servicios y sistemas, para garantizar de forma real y efectiva el cumplimiento del ENS.
 **Mecanismos de control**: actualización permanente.
 **Formación**: el CCN y el Instituto Nacional de Administración Pública desarrollarán programas de formación.
+
+> [!complemento] Letra de la ley · Anexo IV (Glosario) RD 311/2022 (BOE consolidado)
+> | Término | Definición literal |
+> |---|---|
+> | **Incidente de seguridad** (ciberincidente o incidente) | «suceso inesperado o no deseado con consecuencias en detrimento de la seguridad de las redes y sistemas de información». |
+> | **Ciberincidente** | «Incidente relacionado con la seguridad de las tecnologías de la información y las comunicaciones que se produce en el ciberespacio». |
+> | **Ciberataque** | «cualquier conducta **dolosa** de individuos u organizaciones, conocidos o no, desarrollada a través del ciberespacio contra sistemas de información, con el propósito de sustraer, alterar, abusar, desestabilizar, inutilizar, destruir o eliminar activos». |
+> | **Compromiso de la seguridad** | «incidente de seguridad en el que, debido a una **violación de las medidas técnicas u organizativas** de seguridad, una información o un servicio quedan **expuestos, o potencialmente expuestos, a un acceso no autorizado**». |
+>
+> Pregunta INAP 2025 (LI y PI): la definición de la última fila se preguntó tal cual, con «Ciberincidente», «Ciberataque» y «Categoría de seguridad de un sistema» como distractores → **compromiso de la seguridad**.
 
 ### Procedimientos de determinación de la conformidad
 
@@ -213,6 +240,20 @@ Se aplicarán a las dimensiones de seguridad y la categoría de seguridad del si
 | Medidas de protección [mp] | Se centran en proteger activos concretos. | 36 |
 
 > [!important] Total: **73 medidas de seguridad** (4 + 33 + 36).
+
+> [!complemento] Letra de la ley · Anexo II RD 311/2022, tabla de medidas por dimensión (BOE consolidado)
+> El INAP pregunta «¿qué medida afecta a la dimensión X?». Medidas cuya columna de dimensiones es **solo** esa dimensión o la incluye de forma característica:
+>
+> | Dimensión | Medidas (código y nombre literal) |
+> |---|---|
+> | **D** Disponibilidad | op.pl.4 Dimensionamiento/gestión de la capacidad · **op.cont.1 Análisis de impacto** · op.cont.2 Plan de continuidad · op.cont.3 Pruebas periódicas · op.cont.4 Medios alternativos · mp.if.4 Energía eléctrica · mp.if.5 Protección frente a incendios · mp.if.6 Protección frente a inundaciones · mp.info.6 Copias de seguridad · mp.s.4 Protección frente a denegación de servicio |
+> | **T** Trazabilidad | op.exp.8 **Registro de la actividad** (solo T) · mp.info.4 **Sellos de tiempo** (solo T) · op.acc.1 Identificación (T, A) |
+> | **A** Autenticidad | mp.eq.2 **Bloqueo de puesto de trabajo** (solo A) · op.acc.1 Identificación (T, A) |
+> | **I** Integridad (con A) | mp.com.3 Protección de la integridad y de la autenticidad · mp.info.3 Firma electrónica (I, A) |
+> | **C** Confidencialidad | mp.com.2 Protección de la confidencialidad · mp.si.1 Marcado de soportes · mp.si.5 Borrado y destrucción · mp.info.2 Calificación de la información · mp.info.5 Limpieza de documentos · mp.si.2 **Criptografía** (C, I) · mp.eq.4 Otros dispositivos conectados a la red |
+> | **C, I, T, A** a la vez | op.acc.2 Requisitos de acceso · op.acc.3 Segregación de funciones y tareas · op.acc.4 Proceso de gestión de derechos de acceso · op.acc.5 y op.acc.6 Mecanismos de autenticación |
+>
+> Preguntas INAP: Trazabilidad → **Sellos de tiempo** (2019); Disponibilidad → **Análisis de impacto** (2025), con «Registro de la actividad» (T), «Requisitos de acceso» (CITA) y «Bloqueo de puesto de trabajo» (A) como distractores; la de **Criptografía** (2022) es de confidencialidad.
 
 ### Desarrollo, certificación y herramientas del ENS
 
@@ -319,6 +360,8 @@ Los sistemas preexistentes tendrán **24 meses** para adecuarse al ENS. Se obten
 
 ## Notificaciones electrónicas
 
+Base legal: **arts. 40 a 46 Ley 39/2015** (notificación) y **arts. 41 a 45 RD 203/2021** (cómo se practican las electrónicas). La letra de los artículos que más se preguntan está en los callouts naranjas de este apartado.
+
 Preferentemente por medios electrónicos. Serán válidas siempre que permitan tener constancia de su **envío**, **recepción** por interesado o representante, **fechas y horas**, **contenido íntegro** e **identidad fidedigna** del remitente y destinatario. La acreditación se incorporará al expediente.
 
 **Práctica de las notificaciones a través de medios electrónicos**: comparecencia en la sede electrónica es el acceso por interesado o representante al contenido de la notificación.
@@ -334,6 +377,32 @@ Preferentemente por medios electrónicos. Serán válidas siempre que permitan t
 - Con carácter previo al acceso a su contenido, el interesado deberá visualizar un aviso del carácter de dicho acceso.
 - El sistema de información correspondiente dejará constancia de dicho acceso con indicación de fecha y hora.
 
+> [!complemento] Letra de la ley · arts. 40 a 44 Ley 39/2015 (BOE consolidado)
+> | Art. | Lo que dice (literal en lo que se pregunta) |
+> |---|---|
+> | **40.2** | «Toda notificación deberá ser cursada dentro del plazo de **diez días** a partir de la fecha en que el acto haya sido dictado, y deberá contener el **texto íntegro** de la resolución, con indicación de si pone fin o no a la vía administrativa, la expresión de los recursos que procedan…, el órgano ante el que hubieran de presentarse y el plazo para interponerlos». |
+> | **41.1** | «Las notificaciones se practicarán **preferentemente por medios electrónicos** y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía». Excepciones en papel: a) comparecencia espontánea en las oficinas de asistencia en materia de registro pidiendo la notificación en ese momento; b) entrega directa por un empleado público cuando sea necesario para la eficacia de la actuación. |
+> | **41.1** (avisos) | El interesado puede identificar un dispositivo y/o un correo electrónico «que servirán para el envío de los **avisos** regulados en este artículo, pero **no para la práctica de notificaciones**». |
+> | **41.2** | «En ningún caso se efectuarán por medios electrónicos»: a) cuando el acto vaya acompañado de elementos **no susceptibles de conversión** en formato electrónico; b) las que contengan **medios de pago** a favor de los obligados, tales como **cheques**. |
+> | **41.6** | Se envía aviso al dispositivo o correo comunicado. «La falta de práctica de este aviso **no impedirá** que la notificación sea considerada plenamente válida». |
+> | **41.7** | Notificado por distintos cauces → fecha de notificación = **la que se hubiera producido en primer lugar**. |
+> | **42.2** | En papel, en el domicilio: si no está el interesado, puede hacerse cargo «cualquier persona **mayor de catorce años** que se encuentre en el domicilio y haga constar su identidad». Si nadie la recoge, el intento «se repetirá **por una sola vez** y en una hora distinta dentro de los **tres días siguientes**»; si el primero fue antes de las **quince horas**, el segundo será después, y viceversa, con al menos **tres horas** de diferencia. |
+> | **43.1** | «Las notificaciones por medios electrónicos se practicarán mediante **comparecencia en la sede electrónica** de la Administración u Organismo actuante, a través de la **dirección electrónica habilitada única** o mediante **ambos sistemas**, según disponga cada Administración u Organismo». |
+> | **43.2** | Se entienden practicadas «en el momento en que se produzca el **acceso a su contenido**». Si es obligatoria o elegida: «se entenderá **rechazada** cuando hayan transcurrido **diez días naturales** desde la puesta a disposición… sin que se acceda a su contenido». |
+> | **43.4** | Se puede acceder a las notificaciones desde el **Punto de Acceso General** electrónico, «que funcionará como un portal de acceso». |
+> | **44** | «Cuando los interesados en un procedimiento sean **desconocidos**, se **ignore el lugar** de la notificación o bien, intentada ésta, **no se hubiese podido practicar**, la notificación se hará por medio de un anuncio publicado en el **"Boletín Oficial del Estado"**». Antes, de forma **facultativa**, puede publicarse en el boletín de la CA o de la provincia, en el tablón de edictos del Ayuntamiento del último domicilio o en el Consulado. |
+>
+> Pregunta INAP 2024 (LI y PI): los distractores cambiaban «diez días» por **quince**, «preferentemente por medios electrónicos» por **en papel** y «mayor de catorce años» por **dieciséis**. La correcta era la del art. 44 (anuncio en el BOE).
+
+> [!warning] Corrección a la nota (art. 41.1 Ley 39/2015)
+> La línea de arriba «Notificación mediante recepción en dirección de correo electrónico» no encaja con la ley vigente: el correo electrónico y el móvil que da el interesado sirven **solo para avisos**, «pero no para la práctica de notificaciones». Las electrónicas se practican **solo** por comparecencia en sede o por la DEHú (art. 43.1). Pregunta INAP 2018: «La práctica de las notificaciones por medios electrónicos se realizará…» → mediante comparecencia en sede, DEHú o ambos; las opciones con móvil o correo eran falsas.
+
+> [!complemento] Letra de la ley · arts. 42 a 45 RD 203/2021 (BOE consolidado)
+> - **Acuse (art. 42.3)**: la comparecencia en sede y la DEHú «conlleva la puesta a disposición del interesado de un **acuse de recibo**»; contiene como mínimo «la identificación del acto notificado y la persona destinataria, la fecha y hora en la que se produjo la puesta a disposición y la fecha y hora del acceso a su contenido o del rechazo».
+> - **Ámbito estatal (art. 42.5)**: toda notificación de un emisor estatal «se pondrá a disposición del interesado a través de la **Dirección Electrónica Habilitada única**»; la sede propia es **complementaria**.
+> - **DEHú (art. 44.1-2)**: es «el sistema de información para la notificación electrónica cuya gestión corresponde al Ministerio de Asuntos Económicos y Transformación Digital en colaboración con el Ministerio de Política Territorial y Función Pública», y «se aloja en la **sede electrónica del PAGe** de la Administración General del Estado».
+> - **Aviso previo al acceso (arts. 44.5 y 45.1)**: antes de abrir la notificación se informa de que el acceso, el rechazo expreso «o bien la presunción de rechazo por haber transcurrido el plazo de **diez días naturales**… dará por efectuado el trámite de notificación y se continuará el procedimiento».
+
 **NOTIFIC@**: sistema de gestión de notificaciones que concentra peticiones de emisión de notificaciones a ciudadanos y empresas. Actúa de intermediario.
 
 > [!note] Ver también [[B1 - T9.2 SERVICIOS COMUNES#Comunicaciones y notificaciones al ciudadano|Tema 9.2, "Comunicaciones y notificaciones al ciudadano"]], donde la Dirección Electrónica Habilitada única y "Notifica" (el mismo servicio que aquí aparece como NOTIFIC@) se catalogan junto con SIM, el servicio de avisos por SMS/correo.
@@ -347,6 +416,13 @@ Preferentemente por medios electrónicos. Serán válidas siempre que permitan t
 Regulado en el **RD 4/2010** y la **Ley 40/2015**. El objetivo del ENI es poder **compartir información**. Formato y Semántica.
 
 **Ámbito de aplicación**: AGE, CCAA, EELL y Sector Público Institucional.
+
+> [!complemento] Letra de la ley · art. 156.1 Ley 40/2015 y art. 6 RD 4/2010 (BOE consolidado)
+> **Art. 156.1 Ley 40/2015**: «El Esquema Nacional de Interoperabilidad comprende el **conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones** que deberán ser tenidos en cuenta por las Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la interoperabilidad».
+>
+> **Art. 6 RD 4/2010**: «La interoperabilidad se entenderá contemplando sus dimensiones **organizativa, semántica y técnica**»… «Todo ello sin olvidar la **dimensión temporal** que ha de garantizar el acceso a la información a lo largo del tiempo».
+>
+> Trampa INAP 2018: el distractor «conjunto de principios básicos y requisitos mínimos… política de seguridad» es la definición del **ENS** (art. 156.2), no la del ENI. Clave: ENI = **criterios y recomendaciones**; ENS = **principios básicos y requisitos mínimos**.
 
 > [!note] Al igual que el ENS (ver más arriba), el ENI nace del **artículo 156 de la Ley 40/2015** — ver [[B1 - T6.1 SOCIEDAD DE LA INFORMACION#Marco normativo de la Administración Electrónica|Tema 6.1, "Marco normativo de la Administración Electrónica"]].
 
@@ -411,6 +487,39 @@ Contenido de un expediente electrónico:
 
 ### Normas técnicas de interoperabilidad
 
+Base legal: **disposición adicional primera del RD 4/2010** (lista cerrada de NTI «de obligado cumplimiento por parte de las Administraciones Públicas»).
+
+> [!complemento] Letra de la ley · DA 1ª.1 RD 4/2010 — las 23 NTI (letras a–v, con ñ) (BOE consolidado)
+> | Letra | Norma Técnica de… |
+> |---|---|
+> | a | **Catálogo de estándares** |
+> | b | **Documento electrónico** |
+> | c | **Digitalización de documentos** |
+> | d | **Expediente electrónico** |
+> | e | **Política de firma electrónica y de certificados de la Administración** |
+> | f | **Protocolos de intermediación de datos** |
+> | g | **Relación de modelos de datos** que tengan el carácter de comunes en la Administración… |
+> | h | **Política de gestión de documentos electrónicos** |
+> | i | **Requisitos de conexión a la Red de comunicaciones** de las Administraciones Públicas españolas |
+> | j | **Procedimientos de copiado auténtico y conversión** entre documentos electrónicos, así como desde papel… |
+> | k | **Modelo de Datos para el intercambio de asientos entre las Entidades Registrales** |
+> | l | **Reutilización de recursos de información** |
+> | m | **Inventario y codificación de objetos administrativos** |
+> | n | **Transferencia e Ingreso** de documentos y expedientes electrónicos |
+> | ñ | **Valoración y Eliminación** de documentos y expedientes electrónicos |
+> | o | **Preservación de documentación electrónica** |
+> | p | **Tratamiento y preservación de bases de datos** |
+> | q | **Plan de Direccionamiento** (direccionamiento IP de la Red de las AAPP) |
+> | r | **Reutilización de activos en modo producto y en modo servicio** |
+> | s | **Modelo de datos… de los registros de funcionarios habilitados** |
+> | t | **Modelo de datos… de los registros electrónicos de apoderamientos** |
+> | u | **Sistema de Referencia de documentos y repositorios de confianza** |
+> | v | **Política de firma electrónica y de certificados en el ámbito estatal** |
+>
+> Las aprueba el Ministerio para la Transformación Digital y de la Función Pública, a propuesta de la Comisión Sectorial de Administración Electrónica, y se publican por Resolución de la Secretaría de Estado de Función Pública (DA 1ª.2). En ciberseguridad y criptografía es competente el **Centro Criptológico Nacional** (DA 1ª.3).
+>
+> Distractores INAP que **no** son NTI: «Plan de Seguridad para gestión de ciberataques» (2025), «Protocolo de gestión de recursos de la Administración» (2019), «Política de Reutilización de Formatos utilizados por Gestores Documentales» (2018). Todos suenan bien, pero no están en esta lista.
+
 **Digitalización de documentos**:
 - Requisitos de la imagen: en b/n, color o grises, y con una resolución mínima de **200 ppp**.
 - Formatos admitidos: Catálogo de Estándares.
@@ -438,7 +547,7 @@ Contenido de un expediente electrónico:
 >
 > Desarrollo legal completo (Ley 6/2020, tipos de servicios cualificados, niveles de seguridad de identificación qaa/LoA, tipos de firma eIDAS) en [[B1 - T6.1 SOCIEDAD DE LA INFORMACION#Ley 6/2020, de servicios electrónicos de confianza|Tema 6.1]].
 
-**Protocolos de Intermediación de datos**: App Web + WS SOAP.
+**Protocolos de Intermediación de datos**: App Web + WS SOAP. Pregunta INAP 2022 sobre esta NTI: «Los intercambios de información **se podrán implementar a través de servicios web**» (correcta).
 - **Plataforma de Intermediación de Datos (PID-SVD)**: servicios de verificación y consulta. Residencia, desempleo, títulos oficiales, TGSS, AEAT, etc.
 - **SCSP**: Sustitución de Certificados en Soporte Papel. Es un envoltorio común: Formato XML común + Formato XML específico. Conjunto de especificaciones orientadas al intercambio de datos.
 
@@ -465,6 +574,40 @@ Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Pú
 | **PAG** | Punto de Acceso General. Portal de la AGE (administracion.gob.es). Punto único de acceso a todas las AAPP: AGE, CCAA, EELL y UE. Desarrollo legal completo (titularidad, dominios, canales) en [[B1 - T9.1 INSTRUMENTOS DE ACCESO#9. Punto de Acceso General de la AGE (PAG)\|Tema 9.1, apartado 9]]. |
 | **Archivo Único Electrónico** | Permite almacenar por medios electrónicos todos los documentos utilizados en las actuaciones administrativas. |
 | **Registro Electrónico Común** | Registro genérico donde presentar cualquier solicitud, escrito y comunicación dirigida a la AGE y OOPP. |
+
+> [!complemento] Letra de la ley · art. 11.2 Ley 39/2015 — cuándo se exige firma (BOE consolidado)
+> 11.1: «será suficiente con que los interesados acrediten previamente su **identidad**» para cualquier actuación del procedimiento.
+> 11.2: «Las Administraciones Públicas **sólo** requerirán a los interesados el uso obligatorio de **firma** para:
+> a) Formular **solicitudes**.
+> b) Presentar **declaraciones responsables o comunicaciones**.
+> c) Interponer **recursos**.
+> d) **Desistir** de acciones.
+> e) **Renunciar** a derechos.»
+>
+> Lista cerrada de 5. Distractores INAP que **no** exigen firma: «Conocer el estado de la tramitación» (2024), «Consultar datos fiscales» (2018), «Acceso a notificaciones» (2019).
+
+> [!complemento] Letra de la ley · art. 14 Ley 39/2015 — derecho y obligación de relacionarse electrónicamente (BOE consolidado)
+> 14.1: «Las **personas físicas podrán elegir en todo momento** si se comunican con las Administraciones Públicas… a través de medios electrónicos o no, salvo que estén obligadas… El medio elegido… **podrá ser modificado por aquella en cualquier momento**».
+> 14.2: «En todo caso, **estarán obligados**… al menos, los siguientes sujetos:
+> a) Las **personas jurídicas**.
+> b) Las **entidades sin personalidad jurídica**.
+> c) Quienes ejerzan una actividad profesional para la que se requiera **colegiación obligatoria**… (incluidos **notarios y registradores** de la propiedad y mercantiles).
+> d) Quienes **representen** a un interesado que esté obligado…
+> e) Los **empleados de las Administraciones Públicas** para los trámites… por razón de su condición de empleado público.»
+> 14.3: por **reglamento** se puede obligar a ciertos colectivos de personas físicas que, por capacidad económica, técnica, dedicación profesional u otros motivos, tengan acceso a los medios electrónicos.
+>
+> Trampa INAP 2018: «podrán elegir **al principio** del procedimiento y la opción se mantendrá hasta el final» es falso: se elige **en todo momento** y se puede cambiar **en cualquier momento**.
+
+> [!complemento] Letra de la ley · arts. 30 y 31 Ley 39/2015 — plazos y registro electrónico (BOE consolidado)
+> - **Horas (30.1)**: son **hábiles** («todas las horas del día que formen parte de un día hábil»); se cuentan de hora en hora y de minuto en minuto y **no pueden superar veinticuatro horas** (si no, se expresan en días).
+> - **Días (30.2)**: «se entiende que éstos son **hábiles**, excluyéndose del cómputo los **sábados, los domingos y los declarados festivos**». Si una ley o el Derecho de la UE los fija en días naturales, se hará constar en las notificaciones.
+> - **Desde cuándo (30.3)**: «a partir del **día siguiente** a aquel en que tenga lugar la notificación o publicación del acto», o desde el siguiente a la estimación o desestimación por silencio.
+> - **Meses o años (30.4)**: también desde el día siguiente; concluyen «el **mismo día** en que se produjo la notificación… en el mes o el año de vencimiento»; si no hay día equivalente, «el **último día del mes**».
+> - **Último día inhábil (30.5)**: «se entenderá prorrogado al **primer día hábil siguiente**».
+> - **Hábil en un sitio e inhábil en otro (30.6)**: «se considerará **inhábil en todo caso**».
+> - **Registro electrónico (31.2.a)**: «Permitirá la presentación de documentos **todos los días del año durante las veinticuatro horas**». Presentar en día inhábil = presentado «en la **primera hora del primer día hábil siguiente**» (31.2.b). Rige la **fecha y hora oficial de la sede electrónica** de acceso.
+>
+> Pregunta INAP 2019 (art. 30): días **hábiles**, contados **desde el día siguiente**. La de 2025 PI sobre el antiguo RD 209/2003 (registros telemáticos «durante las 24 horas de todos los días del año») tiene hoy su equivalente en el art. 31.2.a.
 
 ---
 
@@ -575,3 +718,12 @@ Los certificados **[[Certificado TLS-SSL (X.509)|X.509]]** definen su estructura
 - Formatos de firma: CAdES (binario, ficheros grandes), XAdES (XML, eCoFirma), PAdES (PDF, verificable sin herramientas externas), OOXML/ODF (Office).
 - XMLDSIG (W3C): precursor de XAdES, 3 versiones (Enveloping, Enveloped, Detached), muy usado en cabeceras SOAP (WS-Security).
 - X.509 + ASN.1: codificación Base64/ASCII → PEM (.pem/.crt/.cer/.key) o PKCS#7 (.p7b/.p7c); codificación binaria → DER (.der/.cer) o PKCS#12 (.pfx/.p12).
+- 🧩 Art. 156 Ley 40/2015: ENI = «criterios y recomendaciones» (seguridad, conservación y normalización de la información, formatos y aplicaciones); ENS = «principios básicos y requisitos mínimos» + política de seguridad.
+- 🧩 Art. 13 RD 311/2022: responsable del sistema = implementa la seguridad «por sí o a través de recursos propios o contratados» y supervisa la operación diaria.
+- 🧩 Glosario ENS: compromiso de la seguridad = violación de medidas → información o servicio expuestos (o potencialmente) a acceso no autorizado; ciberataque = conducta dolosa.
+- 🧩 Anexo II ENS: D → análisis de impacto, continuidad, copias, DoS; T → registro de la actividad, sellos de tiempo; A → bloqueo de puesto; C → criptografía, borrado, marcado.
+- 🧩 23 NTI (DA 1ª RD 4/2010, letras a–v con ñ). No existen: «plan de seguridad para ciberataques», «protocolo de gestión de recursos», «reutilización de formatos de gestores documentales».
+- 🧩 Notificaciones (Ley 39/2015): cursar en 10 días (40.2); preferentemente electrónicas (41.1); correo/móvil solo para avisos; nunca electrónicas si hay cheques o elementos no convertibles (41.2); papel: mayor de 14 años, 2º intento en 3 días con 3 h de diferencia y al otro lado de las 15 h (42.2); electrónicas por sede, DEHú o ambas (43.1); rechazo a los 10 días naturales (43.2); infructuosa → anuncio en el BOE (44).
+- 🧩 Firma obligatoria solo para 5 cosas (art. 11.2): solicitudes, declaraciones responsables/comunicaciones, recursos, desistir, renunciar.
+- 🧩 Art. 14: personas físicas eligen y cambian en todo momento; obligadas: jurídicas, entidades sin personalidad, colegiados (notarios, registradores), sus representantes y empleados públicos.
+- 🧩 Plazos (art. 30): días hábiles (sin sábados, domingos ni festivos), desde el día siguiente; meses: mismo día del mes de vencimiento; último día inhábil → siguiente hábil. Registro electrónico: 24 h, 365 días (31.2.a).
