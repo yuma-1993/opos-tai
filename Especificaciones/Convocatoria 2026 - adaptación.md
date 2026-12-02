@@ -12,6 +12,18 @@ fecha: 2026-12-02
 
 Fuente: `examenes/_banco/bases_2026_anexoV_TAI-LI.txt` (Anexo V de 2026, extraído del BOE). El de 2025 es `bases_2025_anexoV_TAI-LI.txt`.
 
+## Fuentes revisadas (02-12-2026)
+- **BOE-A-2026-24839** (Resolución de 24-11-2026, BOE del 26-11): normas comunes y Anexo V.
+- **Página del INAP** de la convocatoria TAI-LI 2026. Solo enlaza:
+  - la convocatoria del BOE;
+  - `TAI_L_Normas_Especificas_2026.pdf`: es **idéntico** al Anexo V del BOE (comparado frase a frase);
+  - el portal de inscripción y la guía de inscripción.
+  No hay criterios de la CPS, fecha de examen ni correcciones de errores. Cuando publiquen criterios de corrección, hay que volver a mirarla.
+- **Calendario:**
+  - **inscripción del 27-11-2026 al 29-12-2026**;
+  - la fecha del examen no está fijada; todos los ejercicios únicos de la convocatoria se celebran el mismo día y a la misma hora (norma 8.6);
+  - la fase de oposición tiene que hacerse en el plazo de **un año** desde la publicación (norma 7.1), es decir, antes del 26-11-2027 salvo causa justificada.
+
 ## Qué cambia
 
 ### Ley aplicable
