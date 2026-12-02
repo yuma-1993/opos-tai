@@ -197,6 +197,10 @@ Capítulo II, Sección 2ª — De los [[Derechos y deberes de los ciudadanos (Se
 | 37 | Negociación colectiva laboral // medidas de conflicto colectivo |
 | 38 | Libertad de empresa |
 
+> [!complemento] Letra del art. 30.4 CE (texto de la Constitución en el BOE; INAP 2019)
+> «**Mediante ley podrán regularse** los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.»
+> Trampas: no dice «real decreto», ni «ser de obligado cumplimiento», ni «eliminarse». Es una **ley** y el verbo es **regularse**.
+
 Capítulo III — [[Principios rectores de la política social y económica]]:
 
 | Art. | Contenido |
@@ -351,6 +355,7 @@ La Constitución Española separa la función pública de la Regencia de la func
 
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Art. 30.4 CE: «Mediante **ley** podrán **regularse** los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública».
 - CE aprobada por Cortes 31/10/1978, referéndum 6/12/1978 (87%), sancionada 27/12/1978, BOE y entrada en vigor 29/12/1978.
 - Norma Fundamental del Estado (art. 9.1). División de poderes de Montesquieu: ejecutivo/legislativo/judicial.
 - Estructura: Preliminar (1-9) + Título I (10-55) = parte dogmática. Títulos II-IX = parte orgánica. Título X = parte modificativa.
