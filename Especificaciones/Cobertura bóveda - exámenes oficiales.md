@@ -268,3 +268,12 @@ Se revisó a mano cada candidato con grep. Los huecos reales se escribieron en l
   - B4: T1.1, T3.2.1, T3.3, T4, T5, T6.1, T6.2, T7.1, T7.2, T8 y T10.
 - **Al repetir `cobertura.py`:** la «falta real» baja de **153 a 87** (se resuelven 72: 15 en B2, 30 en B3 y 27 en B4). Las 87 que quedan son sobre todo falsos positivos del script (la precisión medida era ~45 %) y preguntas de detalle muy suelto.
 - **Notas resincronizadas** en la colección `notas` de la web: 36 documentos, más `opos_meta/notas` con B3-T2.
+
+## Segunda pasada (02-12-2026, tarde)
+
+- **Las 87 que quedaban:** revisadas a mano. Solo 4 eran huecos reales (B3-T4.2 y el art. 30.4 CE en B1-T1); el resto ya estaba en las notas.
+- **Supuestos (316 preguntas sin tema):** se miden con `cob_sup.py` (copiado en `examenes/_banco/cobertura/`). El supuesto I se compara con todo B2+B3 y el supuesto II con todo B2+B4.
+  - Supuesto I: 23 candidatos y 5 huecos reales (PHP, POA, tailgating, MDM, SFTP/FTPS).
+  - Supuesto II: 34 candidatos y 10 huecos reales (comandos de Linux y Windows, AD DS, defacement, APT, deduplicación, SIP con NAT).
+- **«Concepto sí» (174):** 7 huecos reales (Copy-Item, SSLSessionCacheTimeout, Fraggle, huella de AutoFirma, SCTP, `ip helper-address`, `repadmin`).
+- **Lo que queda sin medir:** 14 preguntas de la primera parte sin tema y lo nuevo del programa de 2026, que no tiene exámenes anteriores con los que compararse.
