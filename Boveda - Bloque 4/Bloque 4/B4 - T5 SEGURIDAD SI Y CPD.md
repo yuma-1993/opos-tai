@@ -404,8 +404,18 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 > | *Dumpster diving* | Buscar información en la basura |
 
 ---
+> [!complemento] Defacement, APT y la tríada CIA en un incidente (conocimiento general de Claude: no viene del PDF; INAP 2018 LI y 2024 LI, supuesto II)
+> - **Defacement** (desfiguración): un **ataque a un servidor web que cambia su apariencia**, con la página sustituida por un mensaje del atacante. Afecta a la **integridad**.
+> - **APT** (*Advanced Persistent Threat*): **ataque selectivo de ciberespionaje o cibersabotaje**, a menudo **patrocinado o dirigido por un Estado** u organización con muchos recursos. Es sigiloso, dura meses y avanza por **movimiento lateral**. Contra ellas, el CCN ofrece CARMEN (en la red) y CLAUDIA (en el puesto).
+> - **Analizar un incidente con la tríada CIA**:
+>   - si la base de datos **no está accesible**, falla la **disponibilidad**;
+>   - si el fichero está **corrupto**, falla la **integridad**;
+>   - si alguien **ha leído** lo que no debía, falla la **confidencialidad**.
+
+---
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Defacement = cambiar la apariencia de una web (integridad). APT = ataque selectivo y persistente, a menudo de un Estado (movimiento lateral). BD caída = disponibilidad; fichero corrupto = integridad.
 - 🧩 Tailgating/piggybacking = colarse detrás de alguien autorizado. Pretexto = historia inventada. Quid pro quo = algo a cambio. Baiting = cebo (USB).
 - 🧩 TIA-942-B: **EDA = equipos finales (servidores)**, MDA principal, HDA horizontal. PUE = total del CPD ÷ equipos TI (1 = ideal). ITIL = buenas prácticas de gestión de servicios TI. BYOD = tu dispositivo. **Vishing = teléfono**, smishing = SMS, whaling = directivos, pharming = DNS.
 - Proteger activos (información y servicio). Guía **CCN-STIC-400**.
