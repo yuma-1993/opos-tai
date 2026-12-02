@@ -242,7 +242,7 @@ Las preguntas nuevas del test por tema llevan `estilo:2`.
 
 Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las derivadas y a `opos-simulacro`.
 
-- **Leyes:** 24 normas en `examenes/_banco/leyes/` (`descargar_leyes.py`, con un `.json` y un `.txt` por norma, y `temas.json` con el tema → normas y artículos). En la web están en la colección `leyes`: 31 documentos más `_indice`.
+- **Leyes:** 28 normas en `examenes/_banco/leyes/` (`descargar_leyes.py`, con un `.json` y un `.txt` por norma, y `temas.json` con el tema → normas y artículos). En la web están en la colección `leyes`: 36 documentos más `_indice`.
 - **Actualizar:** si cambia una ley, vuelve a ejecutar el script y vuelve a subir los documentos.
 - **Fuera de este sistema:** B1-T4.3 (Agenda 2030) y B1-T6.2 (Agenda Digital) no son leyes y siguen saliendo de la nota. eIDAS (Reglamento 910/2014) no está: el BOE no tiene su texto consolidado.
 
