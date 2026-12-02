@@ -151,7 +151,9 @@ formato de la convocatoria del 22-12-2025 y los criterios de la CPS del
   máximo de 80 + 5 de reserva.
 - **Supuesto práctico**: se añade si entran temas del Bloque 3
   (Supuesto I) o del Bloque 4 (Supuesto II). Si entran los dos, hay que
-  elegir uno, como en el examen real.
+  elegir uno, como en el examen real. Desde la convocatoria de 2026 los
+  supuestos son de los bloques II+III y II+IV: si entran temas del
+  Bloque 2, unas 5 de las 20 preguntas salen de ellos.
 - **Preguntas**: son nuevas y salen solo de las notas, con el estilo
   INAP.
 - **Entrega**: dos PDF en `examenes/simulacros/<fecha>_<temas>/`.
@@ -273,7 +275,7 @@ Lista aparte (pestaña «★ Imprescindibles» y pestaña dentro de cada tema) p
 
 ### Pestaña /opos · Hoy (plataforma web)
 
-Centrada en los temas 🔥🔥🔥 (importancia 3 en `FUEGO`: los que más caen). El plan de hoy, los próximos repasos, el contador de la pestaña y las dudas pendientes solo cuentan esos temas. Los 🔥🔥🔥 que aún no tienen fila en `_repasos.md` salen como «sin empezar · Fase 0». Los repasos y dudas de los demás temas no se borran: quedan plegados en «Otros temas» y «Dudas de otros temas» por si se quiere uno concreto.
+Centrada en los temas 🔥🔥🔥 y 🔥🔥🔥🔥 (importancia ≥ 3 en `FUEGO`: los que más caen y, con 4, lo nuevo del programa de 2026: B2-T6, B1-T7, B1-T8, B2-T2, B3-T9 y B4-T3.2.1). El plan de hoy, los próximos repasos, el contador de la pestaña y las dudas pendientes solo cuentan esos temas. Los 🔥🔥🔥 que aún no tienen fila en `_repasos.md` salen como «sin empezar · Fase 0». Los repasos y dudas de los demás temas no se borran: quedan plegados en «Otros temas» y «Dudas de otros temas» por si se quiere uno concreto.
 
 ### 📊 Cómo voy (plataforma web)
 

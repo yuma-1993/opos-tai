@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold">Cuadro de cargos AGE: ¿quién nombra y qué nivel?</text>
+
+<rect x="20" y="45" width="370" height="30" rx="6" fill="#e3eefa" stroke="#16222e"/>
+<text x="205" y="65" text-anchor="middle" font-weight="bold">Real Decreto del Consejo de Ministros</text>
+<text x="205" y="95" text-anchor="middle">Altos cargos (sin nivel numérico)</text>
+<rect x="20" y="105" width="370" height="95" rx="6" fill="#ffffff" stroke="#16222e"/>
+<text x="35" y="127">- Secretario de Estado</text>
+<text x="35" y="147">- Subsecretario, Secretario General</text>
+<text x="35" y="167">- Delegado del Gobierno, Director General</text>
+<text x="35" y="187">- Secretario General Técnico</text>
+
+<rect x="410" y="45" width="370" height="30" rx="6" fill="#fff1d6" stroke="#16222e"/>
+<text x="595" y="65" text-anchor="middle" font-weight="bold">Resolución (cargos con nivel)</text>
+
+<rect x="410" y="85" width="370" height="60" rx="6" fill="#e2f4e5" stroke="#1b7a2f" stroke-width="3"/>
+<text x="425" y="107" font-weight="bold">Subdelegado del Gobierno: NIVEL 30</text>
+<text x="425" y="130">Resolución del Delegado del Gobierno</text>
+
+<rect x="410" y="155" width="370" height="60" rx="6" fill="#ffffff" stroke="#16222e"/>
+<text x="425" y="177">Subdirector General Adjunto: nivel 29</text>
+<text x="425" y="200">Resolución del Subsecretario</text>
+
+<rect x="410" y="225" width="370" height="60" rx="6" fill="#ffffff" stroke="#16222e"/>
+<text x="425" y="247">Director Insular: nivel 29/28 (R.P.T.)</text>
+<text x="425" y="270">Resolución del Delegado del Gobierno</text>
+
+<text x="20" y="235" font-weight="bold">Opciones del simulacro:</text>
+<text x="20" y="257" fill="#b3261e">a) Delegado, nivel 29: nivel incorrecto</text>
+<text x="20" y="279" fill="#b3261e">b) Real Decreto CM, nivel 30: nombramiento incorrecto</text>
+<text x="20" y="301" fill="#b3261e">c) Subsecretario, nivel 30: nombra al nivel 29</text>
+<text x="20" y="323" fill="#1b7a2f" font-weight="bold">d) Delegado, nivel 30: CORRECTA</text>
+
+<path d="M595 215 L595 215" stroke="#16222e"/>
+<rect x="410" y="305" width="370" height="60" rx="6" fill="#fff1d6" stroke="#16222e"/>
+<text x="425" y="327">Subdirector General: nivel 30</text>
+<text x="425" y="348" font-size="14">(Orden Ministro / Res. Sec. Estado / Res. Subsecretario)</text>
+
+<rect x="20" y="385" width="760" height="55" rx="6" fill="#e3eefa" stroke="#16222e"/>
+<text x="400" y="408" text-anchor="middle">Niveles 29 y 30: libre designación. Nivel 28: concurso de méritos.</text>
+<text x="400" y="430" text-anchor="middle">Subdelegado y Director Insular los nombra el Delegado; el Adjunto, el Subsecretario.</text>
+<line x1="205" y1="333" x2="205" y2="333" stroke="#16222e"/>
+</svg>

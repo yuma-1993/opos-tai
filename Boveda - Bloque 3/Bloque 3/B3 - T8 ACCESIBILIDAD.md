@@ -243,6 +243,17 @@ Determina la accesibilidad de los **sitios web y aplicaciones para dispositivos 
 | Intranets y extranets | **23/09/2019** |
 | Apps (móviles) | **23/06/2021** |
 
+> [!complemento] Letra del RD 1112/2018: contenido accesible y plazos de las quejas (texto consolidado del BOE, BOE-A-2018-12699, consultado el 02-12-2026; INAP 2024 y 2025)
+> - **Art. 3.2:** «El contenido accesible de los sitios web y de las aplicaciones para dispositivos móviles incluye» la información textual y no textual, los documentos y formularios descargables, los contenidos multimedia pregrabados de base temporal, las formas de interacción bidireccional, «el tratamiento de formularios digitales y la cumplimentación de los procesos de identificación, autenticación, firma y pago», «con independencia de la plataforma tecnológica que se use para su puesta a disposición del público». Las definiciones están en el **art. 4** (el «contenido», en el 4.e).
+>   - Trampas: **no** incluye el diseño de los dispositivos (pantallas, teclados). **Sí** incluye los descargables y los procesos de identificación, firma y pago, aunque los gestione un tercero.
+> - **Art. 12 (solicitudes de información accesible y quejas):**
+>   - Se presentan y registran conforme a la **Ley 39/2015**.
+>   - «Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de **veinte días hábiles**» (12.3).
+>   - El plazo se puede **suspender** para pedir aclaraciones, con un plazo de **diez días hábiles** (12.4).
+>   - Si no hay respuesta, se entiende que la solicitud **no ha sido aceptada** o que la queja no ha sido considerada (12.6).
+> - **Art. 13 (reclamación):** se puede reclamar si han pasado **veinte días hábiles** sin respuesta, y la unidad responsable contesta en **dos meses** como máximo.
+> - Matiz: la **STC 100/2019** declaró que varios apartados de los arts. 12 y 13 (entre ellos el 12.3) **no son legislación básica**, porque invaden competencias autonómicas. Siguen valiendo para la AGE, y el INAP los pregunta tal cual.
+
 > [!important] Actualización 20/05/2026 (entrada del 03/04/2026)
 > **El RD 1112/2018 no aplica a empresas con más de 100 empleados o que facturen más de 6 millones de euros.** (Se transcribe literalmente el enunciado del listado de actualizaciones; el sentido exacto del umbral conviene contrastarlo con la norma antes del examen.)
 
@@ -437,6 +448,7 @@ Concepto: **la seguridad desde el inicio de la aplicación**. Herramienta de ayu
 
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 RD 1112/2018: el contenido accesible incluye los descargables y los procesos de identificación, autenticación, firma y pago (art. 3.2). Quejas: respuesta en **20 días hábiles** (art. 12.3), aclaraciones en 10, el silencio es desestimación; reclamación tras 20 días hábiles, se resuelve en 2 meses.
 - WAI (W3C): **UAAG 2.0** (user agents; 5 principios) · **ATAG 2.0** (herramientas de autor; 2 partes × 4 principios) · **ACT** (formato de **entrada**, reglas) · **EARL** (formato de **salida**, RDF) · **ARIA 1.2** (interfaces complejas, widgets, AJAX) · **WCAG 2.2** (contenido web).
 - WAI-ARIA: `role` (landmarks: main, banner, navigation, search; **article NO**), `tabindex` (teclado), `aria-live` (regiones dinámicas), `aria-*` de estado para widgets.
 - WCAG: **4 principios** (perceptible, operable, comprensible, robusto), **13 pautas**, **86 criterios** (la 2.1 tenía 78) y +580 técnicas.

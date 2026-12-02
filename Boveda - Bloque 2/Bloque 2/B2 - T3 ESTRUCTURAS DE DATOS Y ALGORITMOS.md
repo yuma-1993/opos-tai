@@ -137,6 +137,15 @@ Los **[[Recorridos de árbol (Preorden, Inorden, Postorden)|recorridos en profun
   - **[[Árbol Binario de Búsqueda (ABB)]]**: su recorrido **inorden (IRD)** devuelve los elementos **ordenados**.
   - **Árbol de Fibonacci**: es un caso particular de AVL.
 - **Árboles equilibrados (autobalanceables)**: FE es -1, 0 o +1. Ejemplos: **AVL, AA, Rojo-Negro, Splay, Árbol B o multicamino**.
+
+> [!complemento] Propiedades del árbol rojo-negro (conocimiento general de Claude: no viene del PDF; INAP 2025)
+> Es un **árbol binario de búsqueda** autobalanceado en el que cada nodo es rojo o negro:
+> 1. **La raíz es negra** (respuesta oficial de INAP 2025).
+> 2. Las hojas nulas (NIL) se consideran negras.
+> 3. **Si un nodo es rojo, sus dos hijos son negros**: no puede haber dos rojos seguidos.
+> 4. **Desde cualquier nodo, todos los caminos hasta sus hojas tienen el mismo número de nodos negros** (la «altura negra»). Son negros, no rojos: ese es el distractor.
+>
+> Al ser binario, ningún nodo tiene más de 2 subárboles. Con estas reglas, el camino más largo mide como mucho el doble que el más corto: búsqueda, inserción y borrado en **O(log n)**. Es menos estricto que el AVL (rota menos al insertar) y lo usan, por ejemplo, el `TreeMap` de Java y el `std::map` de C++.
 - **[[Árbol B, B+ y B-estrella|Árbol B]]**: muy usado en **bases de datos y sistemas de ficheros**.
   - Cada nodo puede tener **más de 2 hijos**. Orden M: cada nodo tiene como máximo M hijos.
   - Mantiene los datos **ordenados**.
@@ -483,8 +492,40 @@ Cuando los números se meten en los casilleros/*buckets*, se insertan ordenados.
 
 ---
 
+> [!complemento] Formatos que ha preguntado el INAP: PDF, ODF, CSV, JSON y JPEG (conocimiento general de Claude: no viene del PDF; INAP 2018, 2019, 2022 y 2025)
+> - **Familia PDF (ISO):**
+>
+>   | Estándar | Para qué |
+>   |---|---|
+>   | **PDF/A** | **Archivo** y conservación a largo plazo |
+>   | **PDF/UA** | **Accesibilidad** universal |
+>   | **PDF/X** | **Imprenta**: páginas finales listas para imprimir |
+>   | **PDF/E** | **Ingeniería**: documentos de flujos de trabajo técnicos |
+>   | PDF/VT | Impresión de datos variables |
+>
+>   **PDF/I no existe.** La FALSA de 2022 atribuía a «PDF/I» lo que hace PDF/X.
+> - **OpenDocument (ODF) 1.0** se aprobó como **ISO/IEC 26300:2006**. Hoy está vigente la versión 1.2 (ISO/IEC 26300:2015). OOXML es ISO/IEC 29500 y ECMA-376.
+> - **CSV según la RFC 4180:**
+>   - **Un registro por línea**, con fin de línea **CRLF**.
+>   - Los campos que contienen **comas, comillas dobles o saltos de línea** van **entre comillas dobles**.
+>   - Una comilla doble dentro de un campo se escribe **duplicada** (`""`).
+>   - Puede haber una línea de cabecera opcional.
+>   - El tipo MIME es **`text/csv`**, no `application/csv`.
+> - **JSON válido:**
+>   - Las claves y las cadenas van **siempre entre comillas dobles**: `{"nombre": "Juana", "apellido": "Ruiz"}`.
+>   - **No valen** las comillas simples, las claves sin comillas ni el `;` como separador.
+>   - Tampoco se admiten comentarios ni una coma al final.
+> - **JPEG original**: compresión **con pérdida** y **grado de compresión ajustable** (calidad), con millones de colores (24 bits). **No admite transparencia** (eso es PNG o GIF).
+> - **Listas enlazadas:**
+>   - En una lista **simple**, cada nodo tiene un único enlace y el último apunta a nulo.
+>   - En una lista **circular**, el último nodo se une al primero. Decir que en una lista simple el primero y el último están unidos es FALSO.
+>   - Una **cola** (FIFO) se puede implementar con una estructura dinámica, una lista enlazada.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 PDF/A archivo · PDF/UA accesibilidad · PDF/X imprenta · PDF/E ingeniería · **PDF/I no existe**. ODF = ISO/IEC 26300. CSV (RFC 4180): CRLF, comillas dobles si hay coma, comilla o salto de línea; `text/csv`. JSON solo con comillas dobles. JPEG con pérdida y calidad ajustable, sin transparencia.
 - **TAD** = qué hace (interfaz, puro); **EEDD** = cómo lo implementa (concreto). Stack≈LIFO, Queue≈FIFO. Lista no es posicional: 3º elemento = `head(tail(tail(Lista)))`.
 - **Tabla Hash**: función Hash decide posición (ej. `x mod 250`); colisiones si tabla pequeña o función mala.
 - **Montículo (Heap)**: O(n log n) inserción/borrado; max-heap = raíz mayor que todo lo de abajo; base de Priority Queue, HeapSort y Dijkstra.

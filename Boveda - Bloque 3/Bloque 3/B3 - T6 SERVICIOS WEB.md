@@ -94,6 +94,28 @@ Para **envío de datos binarios**. Incluido en la **v1.2 de la WS-I BP**. Usa **
 > [!important] Qué es de quién
 > W3C: WSDL y SOAP. **OASIS**: UDDI y WS-Security. WS-I Basic Profile: el conjunto de los tres documentos (WSDL, UDDI, SOAP); MTOM va en su v1.2.
 
+> [!complemento] Otros estándares WS-*, WSIL y XOP (conocimiento general de Claude: no viene del PDF; añadido por preguntas INAP 2019–2022 que la nota no respondía)
+> | Estándar | De quién | Para qué |
+> |---|---|---|
+> | **WS-Addressing** | W3C | Direccionar mensajes SOAP sin depender del transporte: `To`, `ReplyTo`, `FaultTo`, `MessageID`, *EndpointReference* |
+> | **WS-Policy** | W3C | Expresar las **políticas** (requisitos y capacidades) de un servicio, p. ej. «exige cifrado» |
+> | **WS-SecurityPolicy** | OASIS | Las políticas de seguridad concretas, escritas con WS-Policy |
+> | **WS-Trust** | OASIS | **Emitir, renovar y validar tokens** de seguridad (servicio STS, *Security Token Service*) |
+> | **WS-SecureConversation** | OASIS | **Establecer y compartir contextos de seguridad** y **obtener claves** de esos contextos, para una sesión de varios mensajes sin repetir la autenticación (INAP 2022) |
+> | **WS-Federation** | OASIS | **Federar identidades** entre dominios de confianza (inicio de sesión único), sobre WS-Trust |
+> | **WS-ReliableMessaging** | OASIS | Entrega fiable: como mucho una vez, al menos una vez, en orden |
+> | **WS-Discovery** | OASIS | Descubrir servicios por multidifusión en la red local |
+> | **WS-BPEL** | OASIS | Orquestar procesos de negocio con servicios web |
+>
+> - **WSIL** (*Web Services Inspection Language*, IBM y Microsoft, 2001): **método alternativo (y complementario) a UDDI para descubrir servicios web**. El proveedor deja en su propio sitio un documento XML (`inspection.wsil`) que lista sus servicios y apunta a sus WSDL: descubrimiento **descentralizado**, sin registro central (INAP 2022 LI y PI).
+> - Distractores de esa pregunta: «publicar y encontrar información sobre servicios» = **UDDI**; «organización para la interoperabilidad entre plataformas» = **WS-I**; «modelo de programación y despliegue de servicios web en Java EE» = **JSR 109**.
+> - **XOP** (*XML-binary Optimized Packaging*, W3C): la técnica en que se apoya **MTOM**. Saca los datos binarios del XML y los sustituye por un elemento `xop:Include href="cid:…"` que apunta a una parte MIME aparte. El conjunto (XML optimizado + partes binarias, normalmente en un `multipart/related`) se llama **XOP Package** (respuesta oficial INAP 2022).
+
+> [!complemento] Arquitectura cliente/servidor multinivel (conocimiento general de Claude: no viene del PDF; INAP 2022 PI)
+> Se reparte la aplicación en capas (presentación, lógica de negocio, datos), cada una en su servidor.
+> - **Ventajas:** flexibilidad y modularidad, **escalabilidad** (se añaden recursos a la capa que lo necesite), **extensibilidad** (nuevas funciones sin tocar los clientes), mantenimiento y seguridad (los datos no quedan expuestos al cliente).
+> - **Inconvenientes:** más complejidad y **más comunicaciones entre capas**, es decir, más tráfico de red y latencia. Por eso «menor coste de comunicaciones» es la afirmación **INCORRECTA**.
+
 ---
 
 ## 4. WSDL
@@ -258,6 +280,13 @@ wsimport -d . -p es.igae.calculadora.cliente -keep url_del_wsdl?WSDL
   ]
 }
 ```
+
+> [!complemento] Lo que REST no es (conocimiento general de Claude: no viene del PDF; INAP 2018, 2019 y 2024)
+> - **No impone formato:** JSON es lo habitual, pero también **XML**, HTML, texto o YAML. El tipo se negocia con las cabeceras `Content-Type` y `Accept`. «En REST no se puede usar XML» es falso.
+> - **No usa UDDI:** UDDI (registro y descubrimiento) es del mundo SOAP/WSDL.
+> - **No funciona sobre FTP:** REST se implementa sobre **HTTP** (sus métodos y sus códigos de estado).
+> - **Está orientado a recursos**, cada uno con su URI. Que el servidor **no guarde el estado del cliente entre peticiones** es la respuesta correcta típica.
+> - **WSDL 2.0** (Recomendación W3C de 2007) es un **lenguaje XML para describir servicios web a partir de un modelo abstracto** de lo que ofrecen (interfaz, operaciones, mensajes), que luego se concreta en *binding* y *endpoint*. No es un protocolo de mensajería: eso es SOAP («envelope»). Tampoco son los métodos HTTP ni el *handshake* sobre TCP, que es WebSocket.
 
 - **JAX-RS** es el API de Java para servicios REST (Apache CXF, Jersey, RESTeasy (JBoss), Restlet). Jersey, RESTeasy y Restlet están dentro de los servidores de aplicación (Weblogic, Websphere).
 - Se crea un servicio para obtener información o para gestionar usuarios (altas/bajas/consultas), **mapeado con los verbos HTTP**.
@@ -431,6 +460,8 @@ Modelo de arquitectura de software que gestiona la **comunicación entre servici
 - Seguridad REST: OAuth (token opaco) / JWT (Header.Payload.Signature, Base64, HMAC con clave del servidor, claims IANA: sub, exp, iat) / HTTP Basic / TLS. Stateless: se manda el token en cada petición (`Authorization: Bearer`).
 - JAX-RS: `@Path`, `@GET/@PUT/@POST/@DELETE/@HEAD`, `@Produces` (respuesta), `@Consumes` (petición), `@PathParam`, `@QueryParam`, `@MatrixParam`, `@CookieParam`, `@HeaderParam`, `@FormParam`, `@DefaultValue`, `@Context`. Implementaciones: CXF, Jersey, RESTeasy, Restlet.
 - Documentación de APIs: WADL, WSDL 2.0, RAML, Swagger/OpenAPI.
+- 🧩 WS-*: Addressing y Policy (W3C); Trust (tokens, STS), **SecureConversation (contextos de seguridad y sus claves)**, Federation (identidad federada), ReliableMessaging, Discovery y BPEL (OASIS). **WSIL** = alternativa descentralizada a UDDI. **XOP** = base de MTOM; el conjunto es el **XOP Package**.
+- 🧩 Multinivel: escalable, modular y extensible, pero **más comunicaciones**, no menos. REST admite XML, no usa UDDI ni FTP.
 - GraphQL: Query (consultar) y Mutation (alterar); Lighthouse (PHP/Laravel), Apollo Client (JS). gRPC: IDL ≈ WSDL, Protobuf, binario sobre HTTP/2; Kubernetes↔contenedores y CRI.
 - SOA: estilo de arquitectura que reutiliza elementos mediante interfaces de servicio en red con lenguaje común (manifiesto SOA); servicio = actividad de negocio con resultado específico. ESB: middleware que integra sistemas heterogéneos y transforma mensajes entre estándares.
 - .NET: SOAP `.asmx` (`WebService` + `[WebMethod]`, WCF), REST Web API (`ApiControler`, devuelve status codes).

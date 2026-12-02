@@ -419,8 +419,20 @@ El portal **Valide** y la aplicación **@Firma** permiten la firma de documentos
 
 ---
 
+> [!complemento] Mensajes del handshake de TLS 1.3 y contenido del certificado (RFC 8446 y conocimiento general de Claude; INAP 2018, 2022 PI y 2025)
+> - **Mensajes del handshake en TLS 1.3 (RFC 8446):**
+>   - **ClientHello**, **ServerHello** y **HelloRetryRequest** (el servidor pide otro ClientHello con otro grupo de claves).
+>   - EncryptedExtensions, CertificateRequest, Certificate, CertificateVerify y Finished.
+>   - Después del handshake: NewSessionTicket, EndOfEarlyData y KeyUpdate.
+>   - **HelloRequest ya no existe en TLS 1.3**: era de TLS 1.2. Es la respuesta de «cuál NO es».
+> - **Ventaja principal de TLS 1.3**: completa el handshake en **un solo viaje de ida y vuelta (1-RTT)**, frente a los 2-RTT de TLS 1.2, y permite **0-RTT** al reanudar una sesión con PSK. Sigue usando certificados.
+> - **Un certificado SSL/TLS NO contiene la clave privada.** Lleva la **clave pública**, el sujeto (dominio), la **autoridad certificadora** emisora, el periodo de validez (fecha de emisión y caducidad), el número de serie y la firma de la CA (ver §7.2).
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 TLS 1.3: ClientHello, ServerHello, HelloRetryRequest… **HelloRequest NO existe (era de 1.2)**. Handshake 1-RTT (0-RTT al reanudar). El certificado lleva la clave pública, nunca la privada.
 - Internet: Tier-1 (backbone, carriers, internacional), Tier-2 (nacional, tránsito con Tier-1), Tier-3 (local, ISP). Peering entre iguales gratis; tránsito entre niveles de pago. BGP entre AS, IGP dentro; ASN lo da IANA-RIR. IXP (nivel 2, neutro, cooperativas: ESPANIX, CATNIX, DE-CIX); CDN (Akamai, Cloudflare, CDNJS) enganchados a IXP.
 - HTTP/1.1: sin estado (cookies), orientado a carácter como FTP/SMTP/POP3, petición-respuesta. URI = URL (localizar) + URN (identificar).
 - Seguros: GET, HEAD, TRACE, OPTIONS. Idempotentes: esos + PUT + DELETE. POST no es idempotente. PATCH = PUT parcial. CONNECT = túnel HTTPS vía proxy.

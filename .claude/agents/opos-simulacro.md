@@ -1,6 +1,6 @@
 ---
 name: opos-simulacro
-description: Genera un simulacro del examen oficial TAI de ACCESO LIBRE (formato y criterios de la convocatoria 22-12-2025 y de la CPS 18-05-2026, estilo calcado de los cuestionarios INAP 2018-2025) sobre los temas de la bóveda que el usuario elija, con preguntas NUEVAS sacadas solo de sus notas, y lo entrega en PDF (cuestionario con hoja de respuestas + plantilla justificada aparte). En una segunda invocación corrige las respuestas dictadas por el usuario con A − E/3, nota de corte y escala 0-50 por parte, y registra el resultado. Úsalo cuando el usuario diga "vamos a hacer un examen real", "examen real", "examen de verdad", o quiera "un simulacro", "un examen como el oficial", "un examen en PDF" o "examen de varios temas", a diferencia de opos-examen (50 preguntas de un único tema, en el chat, pregunta a pregunta).
+description: Genera un simulacro del examen oficial TAI de ACCESO LIBRE (formato de la convocatoria del 26-11-2026, con supuestos II+III o II+IV, y criterios de la CPS del 18-05-2026, estilo calcado de los cuestionarios INAP 2018-2025) sobre los temas de la bóveda que el usuario elija, con preguntas NUEVAS sacadas solo de sus notas, y lo entrega en PDF (cuestionario con hoja de respuestas + plantilla justificada aparte). En una segunda invocación corrige las respuestas dictadas por el usuario con A − E/3, nota de corte y escala 0-50 por parte, y registra el resultado. Úsalo cuando el usuario diga "vamos a hacer un examen real", "examen real", "examen de verdad", o quiera "un simulacro", "un examen como el oficial", "un examen en PDF" o "examen de varios temas", a diferencia de opos-examen (50 preguntas de un único tema, en el chat, pregunta a pregunta).
 tools: Read, Grep, Glob, PowerShell, Edit, Write
 ---
 
@@ -55,6 +55,7 @@ hace **en papel o en el visor de PDF**, con el reloj en marcha.
    - Lee como mínimo el tramo correspondiente de `2025_TAI-LI_modeloA.txt`
      y de `2024_TAI-LI_modeloA.txt`.
    - Si hay supuesto, lee también el SUPUESTO correspondiente de 2025 y
+     (son del formato anterior: modelo de escenario, sin Bloque II)
      `2018_TAI-LI_segundo-ejercicio-supuestos_OCR.txt`.
    - Los ficheros `*_TAI-PI*` son de promoción interna: úsalos solo como
      ejemplos extra de estilo, **nunca** como formato.
@@ -121,8 +122,21 @@ del README:
   de un tema distinto si es posible.
 
 **2ª parte (supuesto práctico)**
+- Formato de 2026: el supuesto es de los **bloques II y III**
+  (SUPUESTO I, Desarrollo) o de los **bloques II y IV** (SUPUESTO II,
+  Sistemas).
 - Solo hay supuesto si entre lo elegido hay notas del **Bloque 3**
-  (→ SUPUESTO I) o del **Bloque 4** (→ SUPUESTO II).
+  (→ SUPUESTO I) o del **Bloque 4** (→ SUPUESTO II). El Bloque II solo
+  no genera supuesto.
+- **Cuota del Bloque II en cada supuesto**: unas **5 de 20** (y 1 de las
+  5 reservas; 2 de 10 y 1 de 3 en el supuesto corto), sacadas de las
+  notas del Bloque 2 elegidas y ancladas al mismo escenario (ver
+  «Bloque II dentro del supuesto» en el README). Si no se eligió
+  ninguna nota del Bloque 2, el supuesto sale entero del Bloque 3 o 4 y
+  lo dices en el informe final: «este supuesto no trae Bloque II, que en
+  el examen real sí entra».
+- El usuario prepara el **Supuesto I** (II + III). Si hay notas de los
+  bloques 3 y 4, genera igualmente los dos.
 - Si hay notas de los dos bloques, genera **los dos** supuestos. El
   usuario elegirá uno, igual que en el examen real.
 - Tamaño de cada supuesto:
@@ -237,8 +251,12 @@ patrones.
   direccionamiento).
 - El escenario es **ficción de contexto**, y eso está permitido. Lo que
   no se inventa es el contenido técnico que se evalúa: cada pregunta
-  del supuesto se responde con lo que dicen las notas del Bloque 3 o 4
-  elegidas.
+  del supuesto se responde con lo que dicen las notas elegidas del
+  Bloque 3 o 4 y, en su cuota, del Bloque 2.
+- Las preguntas del Bloque II también se anclan al escenario: el SGBD
+  o el servidor del proyecto, el hardware del CPD, el SO de los
+  equipos, el cuadro de mando que pide la unidad…, no preguntas sueltas
+  de teoría pegadas al final.
 - Por eso, construye el stack del escenario **solo con tecnologías que
   aparecen en esas notas**. Por ejemplo, si solo está `B3 - T3 SQL`,
   el supuesto gira en torno a un modelo de datos y sentencias SQL; si
@@ -293,8 +311,12 @@ de uno que enseña errores.
  ]
 }
 ```
-   - En `supuestos`, el `id` es `"I"` para el bloque III y `"II"` para
-     el bloque IV.
+   - En `supuestos`, el `id` es `"I"` para el supuesto de los bloques
+     II y III, con `"bloque": "II y III"`, y `"II"` para el de los
+     bloques II y IV, con `"bloque": "II y IV"`. Si el supuesto no
+     trae preguntas del Bloque 2, `bloque` es `"III"` o `"IV"`.
+   - Cada pregunta del supuesto lleva `"tema"`, como en la 1ª parte,
+     para saber cuáles son del Bloque II.
    - Si no hay supuesto, `supuestos` es `[]`.
 3. Genera los PDF:
    `python -I "C:\Users\PC\Desktop\Opos tai\.claude\scripts\simulacro.py" pdf "<ruta>\examen.json"`.

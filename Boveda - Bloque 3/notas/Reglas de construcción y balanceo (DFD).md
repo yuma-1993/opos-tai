@@ -11,4 +11,10 @@ Reglas de construcción de un [[DFD - Diagrama de Flujo de Datos|DFD]], muy preg
 > [!important] Flujo prohibido
 > Almacén ↔ Almacén directamente. Nunca puede haber una flecha entre dos almacenes sin que medie un proceso. Un almacén es pasivo, no tiene "vida propia". Si los datos tienen que moverse de un almacén a otro, hace falta un proceso que los lea, los procese (aunque sea mínimamente) y los vuelva a escribir.
 
+> [!complemento] Reglas de consistencia al explosionar un proceso (conocimiento general de Claude, metodología estructurada y Métrica v3; INAP 2018 LI y PI)
+> - Al explosionar un proceso **no pueden faltar** flujos de entrada o salida que tenía el proceso padre, **ni aparecer flujos nuevos** que no tuviera.
+> - Todos los elementos del DFD hijo tienen que estar conectados, directa o indirectamente, con los flujos del proceso de origen.
+> - **Las entidades externas no se descomponen**: solo se explosionan los procesos, y a veces flujos y almacenes. «Las entidades externas deben descomponerse en cada explosión» es la **INCORRECTA**.
+> - La descomposición es **top-down**, no *bottom-up*. El **diagrama de contexto** es el nivel más alto y **delimita la frontera entre el sistema y el exterior**. El **flujo de datos** es el que representa el movimiento de los datos; el almacén los guarda.
+
 [[B3 - T1.1 ENTIDAD RELACION]]

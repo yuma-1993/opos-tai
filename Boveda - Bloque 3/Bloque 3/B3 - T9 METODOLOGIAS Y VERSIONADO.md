@@ -307,6 +307,20 @@ Jenkins también aparece como imagen Docker en [[B4 - T3.2.2 VIRTUALIZACION - DO
 > [!important] Actualización 20/05/2026 (entrada del 16/09/2025)
 > Errata corregida: es **Mockito** (no "Mokito").
 
+> [!complemento] Más herramientas, *pull request* y tipos de prueba que no existen (conocimiento general de Claude: no viene del PDF; INAP 2022, 2024 y 2025)
+> | Herramienta | Qué hace |
+> |---|---|
+> | **Selenium WebDriver** | **Automatiza pruebas en el navegador** (supuesto de 2022) |
+> | **Cucumber** | Pruebas **BDD**: los escenarios se escriben en lenguaje natural (**Gherkin**: *Given / When / Then*) |
+> | **Avocado** | Marco de **pruebas automatizadas** en Python (de Red Hat) |
+> | **TestLink** | **Gestión de pruebas**: planes, casos de prueba y resultados |
+> | **Jest**, Mocha, Jasmine | Pruebas unitarias de JavaScript |
+> | **OneTrust** | **No es de pruebas**: es una plataforma de **privacidad y cumplimiento** (RGPD, gestión del consentimiento de cookies). Respuesta de «cuál NO es de pruebas» (INAP 2025) |
+>
+> - **Control de versiones:** Git, Subversion (SVN), CVS y Mercurial. **GitHub y GitLab** son plataformas sobre Git. Selenium y Cucumber son de pruebas, no de versiones (distractor de 2024).
+> - **Pull request** (*merge request* en GitLab): **una propuesta para fusionar un conjunto de cambios de una rama en otra**, que el equipo revisa y comenta antes de aceptarla. Es una función de la plataforma (GitHub, GitLab), no un comando de Git. No confundir con `git pull` (traer e integrar), `git tag` (etiquetar) ni con un *rollback*.
+> - Las pruebas que «examinan las interfaces entre grupos de componentes» son las de **integración**. Las «pruebas circunstanciales» **no existen** (distractor de 2025).
+
 ---
 
 ## 4. Herramientas CASE
@@ -551,6 +565,7 @@ Ver PaaS/IaaS en [[B4 - T3.2.1 VIRTUALIZACION]].
 
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Cucumber = BDD/Gherkin; Avocado = framework de pruebas; TestLink = gestión de pruebas; **OneTrust NO es de pruebas** (privacidad). Pull request = propuesta para fusionar una rama en otra. Las «pruebas circunstanciales» no existen.
 - Metodologías: **estructuradas** (SSADM, Merise) · **proceso** (Métrica 3) · **objetos** (Booch = diseño, OMT = análisis, OOSE/Jacobson = casos de uso → **RUP** → OpenUP, Agile UP) · **ágiles** (XP, SCRUM, FDD, KANBAN). Manifiesto Ágil = 12 principios. Kanban = To do / Doing / Done (Trello).
 - **RUP**: dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental (no cascada). Fases: **Inicio, Elaboración, Construcción, Transición**.
 - **Métrica 3**: 3 procesos (**PSI**, **Desarrollo** = EVS/ASI/DSI/CSI/IAS, **MSI**); interfaces transversales: Calidad, Proyectos, Configuración, Seguridad. Proceso → actividades → tareas. Sesiones: entrevistas (individual), reuniones (global), **JAD** (usuario), **JRP** (alta dirección). Participantes: directivo, jefe de proyecto, consultor, analista, programador.

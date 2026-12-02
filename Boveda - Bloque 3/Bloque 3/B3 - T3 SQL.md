@@ -438,6 +438,23 @@ Tipos: de fila o de sentencia. ¿Cuándo se disparan?
 > [!important]
 > **INSTEAD OF** anula la sentencia disparadora y solo tiene efecto el cuerpo del trigger. Ejemplo de uso: seguridad, convertir un DELETE en un INSERT en una tabla de auditoría.
 
+> [!complemento] Cabecera ANSI, errores en el trigger y eventos programados (conocimiento general de Claude: no viene del PDF; INAP 2019, 2024 y 2025)
+> - **Cabecera ANSI:** `CREATE TRIGGER nombre {BEFORE | AFTER | INSTEAD OF} {INSERT | DELETE | UPDATE [OF columna]} ON tabla [REFERENCING OLD AS … NEW AS …] [FOR EACH ROW | FOR EACH STATEMENT] [WHEN (condición)]`.
+>   - Bien: `CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados` y `CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento`.
+>   - Mal: `ON TABLE`, `OF TABLE`, `IN Empleados`, `CREATE NEW TRIGGER`, o el momento (`BEFORE`) detrás de la tabla.
+> - **Si un trigger da error, se cancela también la sentencia que lo disparó**, y sus cambios se deshacen. No hay que programar esa cancelación. Por eso «un error en el trigger no cancela automáticamente la operación» es la **INCORRECTA**.
+> - **Eventos** (MySQL/MariaDB): tareas que el SGBD ejecuta solo en un **momento programado**. Es el «cron» de la base de datos, frente al trigger, que salta con un INSERT, UPDATE o DELETE.
+>   ```sql
+>   CREATE EVENT limpiar_logs
+>     ON SCHEDULE EVERY 1 DAY STARTS '2027-01-01 03:00:00'   -- o: ON SCHEDULE AT <fecha y hora>
+>     ON COMPLETION NOT PRESERVE                            -- valor por defecto
+>     DO DELETE FROM logs WHERE fecha < NOW() - INTERVAL 30 DAY;
+>   ```
+>   - La temporalidad va en **`ON SCHEDULE`**: `AT` para una sola vez, `EVERY` para repetir.
+>   - Con **`ON COMPLETION NOT PRESERVE`**, que es lo que se aplica si no se dice nada, **el evento se borra solo** cuando ya no le quedan ejecuciones. Con `PRESERVE` se conserva. «Hay que eliminarlo manualmente» es la **INCORRECTA** (INAP 2024 PI).
+>   - Necesita el planificador activo: `SET GLOBAL event_scheduler = ON;`.
+> - Sobre las anomalías de concurrencia: las reales son las **sucias, no repetibles y fantasma**. «Lecturas hundidas» no existe (INAP 2022).
+
 > [!note] Ampliación (conocimiento general, no viene del PDF)
 > Usos típicos de los triggers, más allá de la auditoría del ejemplo: aplicar reglas de negocio complejas que un simple CHECK no puede expresar, mantener datos derivados/agregados sincronizados automáticamente, o replicar cambios hacia otra tabla/sistema.
 

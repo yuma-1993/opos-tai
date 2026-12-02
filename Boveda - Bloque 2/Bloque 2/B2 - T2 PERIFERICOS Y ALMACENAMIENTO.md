@@ -700,8 +700,35 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 
 ---
 
+> [!complemento] Paneles LCD, resoluciones, Lightning y SSD (conocimiento general de Claude: no viene del PDF; INAP 2019, 2022 y 2024)
+> - **Tipos de panel LCD:**
+>
+>   | Panel | Rasgos |
+>   |---|---|
+>   | **TN** (*Twisted Nematic*) | El más rápido y barato, pero con peores ángulos de visión y color |
+>   | **IPS** (*In-Plane Switching*) | **Los mejores colores y ángulos de visión** |
+>   | **VA** (*Vertical Alignment*) | El mejor contraste (negros profundos), un término medio |
+>
+>   «VN», «TA» o «PSI» no existen: son los distractores. OLED no es LCD porque no tiene retroiluminación.
+> - **Resoluciones:**
+>
+>   | Nombre | Píxeles |
+>   |---|---|
+>   | HD | 1280 × 720 |
+>   | Full HD | 1920 × 1080 |
+>   | **WQHD / QHD (2K)** | **2560 × 1440** |
+>   | 4K UHD | 3840 × 2160 |
+>   | 8K UHD | 7680 × **4320** |
+>
+>   En el examen de 2024, «HD = 1920 × 1080» y «8K = 7680 × 3840» eran **falsas**.
+> - **Lightning**: conector de **carga y datos de Apple** (2012, iPhone 5). Desde el iPhone 15 (2023) Apple lo sustituye por **USB-C**, por la norma de la UE del cargador común. «iUSB» e «iFirewire» no existen.
+> - **SSD** = ***Solid State Drive***: almacenamiento en **memoria flash no volátil**, sin partes móviles.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 Paneles LCD: TN (rápido y barato), **IPS (colores y ángulos)**, VA (contraste). WQHD = 2560 × 1440; Full HD = 1920 × 1080; 8K = 7680 × 4320. Lightning = conector de Apple. SSD = Solid State Drive (flash no volátil).
 - Interrupción = el periférico avisa a la CPU (vs. polling = la CPU pregunta constantemente).
 - Cadena: Controlador (detecta) → IRQ (avisa) → PIC (arbitra y traduce a offset) → CPU (busca ISR en tabla de vectores) → ISR/driver (ejecuta, lee del controlador directamente).
 - Offset del teclado = 09H. La PIC no ejecuta nada, solo enruta.

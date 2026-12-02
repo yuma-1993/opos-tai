@@ -87,6 +87,21 @@ Comprobar cada pieza que supone el formato o el programa de 2025:
 | Web: Exámenes reales, derivadas, Daypo | Preguntas antiguas | Siguen valiendo como práctica. Avisar cuando la ley haya cambiado (permisos, DNIe) |
 | `_repasos.md` y la pestaña /opos | Temas existentes | Añadir filas para los temas nuevos |
 
+#### Estado de la parte B (02-12-2026)
+
+Decisión del usuario: **lo nuevo del programa de 2026 lleva 🔥🔥🔥🔥** (nivel 4, por encima de los 🔥🔥🔥 de siempre). Las llamas van de 0 a 4.
+
+| Pieza | Hecho |
+|---|---|
+| `opos-simulacro` | Supuestos II+III / II+IV; unas 5 de 20 preguntas (y 1 reserva) del Bloque II ancladas al escenario; campo `bloque` en el JSON |
+| `simulacro.py` | Texto nuevo de las instrucciones del cuestionario (probado) |
+| `examenes/_banco/README.md` | Formato 2026 y tabla programa → bóveda (no está en git) |
+| Web (v63, copia previa en `respaldo-plataforma/web/…_antes-de-convocatoria-2026.html`) | Tema B2-T6 en el catálogo; `FUEGO` con nivel 4 para B2-T6 (~2,5 preguntas estimadas), B1-T7, B1-T8, B2-T2, B3-T9 y B4-T3.2.1, con el motivo en el título de las llamas; todo lo que miraba «🔥🔥🔥» (Hoy, Al límite, aviso de relectura) mira ahora «≥ 3»; Calendario ×1,8 para 🔥🔥🔥🔥; 🎯 Prioridades y 📊 Cómo voy con fila B2-T6 estimada; simulacro web con preguntas del Bloque II dentro del supuesto y aviso si no se eligen temas del B2 |
+| Roadmap, Calendario, `_repasos.md` | No hace falta tocar: salen solos de `FUEGO` y `TEMAS` (los 🔥≥3 sin fila salen como «sin empezar») |
+| Exámenes reales, derivadas, Daypo | Sin cambios: siguen valiendo como práctica |
+
+Pendiente: comprobar en la web que B2-T6 aparece y que el simulacro con temas del B2 genera el supuesto mixto.
+
 ## Ya hecho (02-12-2026)
 - El Anexo V de 2026 está guardado en `examenes/_banco/`.
 - La memoria `convocatoria-2026` resume estos cambios.

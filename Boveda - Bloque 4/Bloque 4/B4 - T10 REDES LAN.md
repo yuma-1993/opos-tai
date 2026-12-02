@@ -345,8 +345,30 @@ ANSI, a través del IEEE, define los estándares 802 para la estandarización de
 
 ---
 
+> [!complemento] Lo que el INAP ha preguntado de LAN inalámbrica, bus y 802.1Q (conocimiento general de Claude: no viene del PDF; INAP 2019, 2022 y 2025)
+> - **Bluetooth: piconet y scatternet.** Una **piconet** es 1 maestro con hasta **7 esclavos activos**. Una **scatternet** es **un grupo de piconets** interconectadas: un dispositivo participa en dos piconets y hace de puente. No es una MAN ni una red Wi-Fi.
+> - **Portal cautivo**: **página web que gestiona el acceso de los usuarios a una red**, generalmente inalámbrica (hoteles, aeropuertos). Hasta que te identificas o aceptas condiciones, el tráfico se redirige a esa página.
+> - **Seguridad Wi-Fi:** WEP < WPA < WPA2 < WPA3. «WEP es más seguro que WPA2» es la INCORRECTA. 2,4 GHz llega más lejos que 5 GHz e interfiere con Bluetooth (ver [[B4 - T6.2 REDES MOVILES]]).
+> - **KRACK** (*Key Reinstallation Attack*, Mathy Vanhoef, 2017):
+>   - Ataca el **4-way handshake** de **WPA2**, es decir, su proceso de negociación de claves.
+>   - Fuerza a **reinstalar una clave que ya está en uso**, así que **la misma clave** se usa con **valores nonce que ya se usaron**. La opción INCORRECTA dice «distinta clave».
+>   - En la pregunta de 2022, el INAP dio por buena «afecta únicamente a WPA2».
+>   - **WPA3** responde a KRACK, entre otros: sustituye la PSK por **SAE** (*Dragonfly*).
+> - **Terminadores en topología de bus**: una resistencia en cada extremo del cable (50 Ω en coaxial) que **absorbe la energía de la señal al final del cable y evita las interferencias por reflexión**. Sin ellos, la señal rebota y colisiona.
+> - **Campos de la etiqueta 802.1Q** (4 bytes, entre la MAC de origen y el Tipo):
+>
+> | Campo | Bits | Qué hace |
+> |---|---|---|
+> | **TPID** (*Tag Protocol Identifier*) | 16 | Vale **0x8100**: indica que la trama va etiquetada |
+> | **PCP** (*Priority Code Point*) | 3 | **8 niveles de prioridad (Class of Service, 802.1p)**: respuesta de INAP 2025 |
+> | **DEI** (antes **CFI**) | 1 | Marca la trama como descartable si hay congestión |
+> | **VID** (*VLAN ID*) | 12 | Identificador de la VLAN (4096 valores) |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Scatternet = grupo de piconets (1 maestro + 7 esclavos). Portal cautivo = web que da acceso a la red. KRACK = reinstala la misma clave en el 4-way handshake de WPA2 (nonces reutilizados). Terminador = absorbe la señal y evita la reflexión. 802.1Q: TPID 16 · **PCP 3 (8 prioridades)** · DEI/CFI 1 · VID 12.
 - Tipos: difusión (hub) vs punto a punto (simplex, half-duplex, full-duplex). Por distancia: PAN (10-100 m, 802.15), LAN (802.3, 300 m–1 km), MAN (10-100 km), WAN (Frame Relay, ATM, PPP, MPLS, HDLC).
 - *(Complemento)* CAN = campus; GAN = global (Internet); SAN = red de almacenamiento (profesional) frente a NAS = aparato con discos en la red. SOHO = LAN pequeña con router doméstico (router + switch + AP + firewall; puerto WAN → ONT = PTO). Host (trabajo útil) frente a electrónica de red (conectividad). Bluetooth clase 1 = 100 mW y 100 m, clase 2 = 2,5 mW y 10 m, clase 3 = 1 mW y 1 m.
 - Acceso al medio: controlado (reserva, polling, token: Token-Bus 802.4 / Token-Ring 802.5 con MAU), aleatorio (Aloha, Aloha ranurado, CSMA, CSMA/CD en Ethernet half-duplex, CSMA/CA en Wi-Fi), canalización (FDMA frecuencia, TDMA tiempo, CDMA código).

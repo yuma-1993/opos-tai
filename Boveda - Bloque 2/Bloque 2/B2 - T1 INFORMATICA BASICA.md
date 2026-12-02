@@ -575,8 +575,27 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 
 ---
 
+> [!complemento] Registros de la CPU (conocimiento general de Claude: no viene del PDF; INAP 2024 PI)
+> | Registro | Qué guarda |
+> |---|---|
+> | **Registro de instrucción (IR / RI)** | **La instrucción que se acaba de leer** de memoria, mientras la unidad de control la decodifica y la ejecuta (respuesta oficial) |
+> | **Contador de programa (PC)** | **La dirección de la siguiente instrucción** que se va a ejecutar (es el distractor de esa pregunta) |
+> | **MAR** (registro de dirección de memoria) | La dirección de memoria a la que se va a acceder |
+> | **MDR / MBR** (registro de datos de memoria) | El dato que se lee de memoria o que se va a escribir |
+> | **Acumulador** | Resultado intermedio de la ALU |
+> | **Registro de estado (flags)** | Indicadores del último resultado: cero, signo, acarreo, desbordamiento |
+>
+> **Ciclo de instrucción:** el PC da la dirección → se lee la instrucción y pasa al **IR** → el PC se incrementa → se decodifica → se ejecuta.
+> **Otras respuestas de examen:**
+> - **ARM** es una arquitectura de microprocesadores **RISC** (ver arriba).
+> - La **taxonomía de Flynn** clasifica las computadoras paralelas por el flujo de **instrucciones y datos**.
+> - La **DRAM** (RAM dinámica) es **volátil**. USB, flash y discos ópticos no lo son.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 **IR = la instrucción que se acaba de leer; PC = la dirección de la siguiente.** MAR = dirección y MDR = dato de memoria. ARM = RISC. DRAM = volátil.
 - Pirámide SI: TPS (operativo) → MIS (informes) → DSS (OLAP, análisis) → EIS (dashboards, ML). Sube abstracción, baja volumen.
 - BI = paraguas. Data Mining = técnica de extracción de patrones. DWH = origen de los datos.
 - OLAP: tabla de hechos + tablas de dimensión. Slice = 1 dimensión, Dice = varias.

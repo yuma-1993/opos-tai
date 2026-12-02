@@ -377,8 +377,22 @@ changeType: add                              <- añadir al árbol una nueva entr
 
 ---
 
+> [!complemento] Active Directory y seguridad de puertos en switches (conocimiento general de Claude: no viene del PDF; INAP 2018 y 2025)
+> - **Jerarquía de Active Directory, de mayor a menor: bosque → árbol → dominio → unidad organizativa (UO).**
+>   - **Bosque**: el conjunto de árboles; comparte esquema y catálogo global.
+>   - **Árbol**: dominios con un espacio de nombres DNS contiguo.
+>   - **Dominio**: frontera de administración y de replicación.
+>   - **UO**: contenedor dentro de un dominio para delegar la administración y aplicar GPO.
+> - **Port security en switches** (Cisco): limita qué direcciones MAC pueden usar un puerto.
+>   - Una **MAC *sticky*** es una dirección **aprendida dinámicamente que pasa a la configuración en ejecución** (*running-config*) y **puede guardarse** en la de inicio para que **sobreviva a un reinicio**.
+>   - Distractores: apagar el puerto al recibir una BPDU es **BPDU Guard**; pasar directamente a *forwarding* sin esperar a Spanning Tree es **PortFast**.
+> - SNMP: **GetBulk** (SNMPv2) recupera de una vez muchos datos de una tabla MIB grande (ver §2.4).
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 AD: **bosque → árbol → dominio → UO**. MAC sticky = aprendida dinámicamente, pasa a running-config y puede guardarse para sobrevivir al reinicio (BPDU Guard y PortFast son otra cosa).
 - Funciones: diseño, usuarios (LDAP), dispositivos (VLAN, subnetting), seguridad, almacenamiento (SAN/NAS), backup (LTO), impresión (IPP), VoIP/videoconferencia (Asterisk), monitorización (SNMP).
 - SNMP: sobre **UDP**, pila **TCP/IP** (no OSI), deriva de **SGMP**; modelo **Gestor (NMS) - Agente**.
 - RFC: **1155** SMI (árbol, tipos, OBJECT-TYPE), **1156** MIB 1, **1157** protocolo/PDUs, **1213** MIB 2, **2578** SMI v2.

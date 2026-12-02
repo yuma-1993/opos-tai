@@ -286,6 +286,8 @@ preguntas_examen: 0
 | **Esquema en estrella** | Una tabla de hechos en el centro y las dimensiones alrededor, **desnormalizadas**. El más simple y rápido |
 | **Esquema en copo de nieve** | Como la estrella, pero las dimensiones están **normalizadas** en varias tablas (producto → categoría → familia). Ocupa menos, pero necesita más JOIN |
 | **Constelación** (o galaxia) | Varias tablas de hechos que comparten dimensiones |
+| **Dimensión *outrigger*** (Kimball) | **Una tabla de dimensión enlazada desde otra tabla de dimensión**, no desde la de hechos. Por ejemplo, la dimensión Cliente apunta a la dimensión Fecha para su «fecha de alta» (INAP 2025). Distractores: hechos enlazados con hechos, dimensión enlazada con hechos (eso es lo normal) |
+| Otras dimensiones de Kimball | **Conformada** (la comparten varios data marts con el mismo significado), **degenerada** (una clave que vive en la tabla de hechos sin tabla propia, como el nº de factura), **basura** o *junk* (agrupa indicadores sueltos), **de rol** o *role-playing* (la misma dimensión con varios papeles: fecha de pedido y fecha de envío) |
 | **[[Dimensión lentamente cambiante (SCD)\|Dimensión lentamente cambiante]]** (SCD) | Cómo guardar los cambios de una dimensión (un cliente se muda): **tipo 1** sobrescribe (se pierde la historia), **tipo 2** añade una fila nueva con fechas de vigencia (guarda la historia), **tipo 3** añade una columna con el valor anterior |
 
 ### 8.4 Data mart, data lake y ETL/ELT

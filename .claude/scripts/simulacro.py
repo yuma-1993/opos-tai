@@ -12,7 +12,8 @@ Formato de respuestas (separadas por espacios o comas, mayúsculas o minúsculas
   SR1c          reserva del supuesto
 También vale una ráfaga posicional por parte: P:acb-d...  S:ba-c...
 
-Criterios aplicados (TAI-LI, criterios CPS 18-05-2026 y Anexo V de la convocatoria 22-12-2025):
+Criterios aplicados (TAI-LI, criterios CPS 18-05-2026 y Anexo V de la convocatoria 26-11-2026):
+  2ª parte: un supuesto a elegir entre dos, de los bloques II y III (SUPUESTO I) o II y IV (SUPUESTO II).
   puntuación directa por parte = A - E/3; blanco no penaliza.
   1ª parte apta si directa >= 50 % de la máxima (la CPS puede bajarlo hasta el 30 %).
   2ª parte solo se evalúa si la 1ª es apta; corte real por ranking (mín. 30 %): aquí orientativo.
@@ -133,14 +134,18 @@ def instrucciones(ex):
          f"En la primera parte deberá contestar un cuestionario de <b>{n1}</b> preguntas de respuesta múltiple"
          + (f" y <b>{r1}</b> preguntas adicionales de reserva, que serán valoradas en el caso de que se anule alguna de las anteriores." if r1 else ".")),
     ]
+    def bloques(s):  # "II y III" -> "bloques II y III"; "III" -> "bloque III"
+        b = s.get("bloque", "")
+        return ("bloques " if " y " in b else "bloque ") + b
     if sup:
         if len(sup) > 1:
             li.append("La segunda parte consiste en la resolución de un supuesto de carácter práctico <b>a elegir entre dos</b> "
-                      "propuestos, correspondientes a los bloques III y IV del programa (SUPUESTO I y SUPUESTO II). "
+                      f"propuestos, correspondientes a los bloques {sup[0].get('bloque', '')} o bien {sup[1].get('bloque', '')} "
+                      f"del programa (SUPUESTO {sup[0]['id']} y SUPUESTO {sup[1]['id']}). "
                       "<b>MUY IMPORTANTE: marque en la hoja de respuestas el supuesto elegido</b> para que puedan ser corregidas las preguntas.")
         else:
             s = sup[0]
-            li.append(f"La segunda parte consiste en la resolución de un supuesto de carácter práctico (SUPUESTO {s['id']}, bloque {s['bloque']}).")
+            li.append(f"La segunda parte consiste en la resolución de un supuesto de carácter práctico (SUPUESTO {s['id']}, {bloques(s)}).")
         li.append(f"Cada supuesto consta de <b>{len(sup[0]['preguntas'])}</b> preguntas"
                   + (f" y <b>{len(sup[0].get('reserva', []))}</b> preguntas adicionales de reserva." if sup[0].get("reserva") else "."))
     li += [

@@ -359,8 +359,43 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 
 ---
 
+> [!complemento] CPD, ITIL, dispositivos móviles e ingeniería social (conocimiento general de Claude: no viene del PDF; INAP 2019, 2024 y 2025)
+> - **Zonas de un CPD según ANSI/TIA-942-B:**
+>
+>   | Zona | Qué hay |
+>   |---|---|
+>   | **Entrance Room** (sala de entrada) | Donde entran los operadores de telecomunicaciones |
+>   | **MDA** (*Main Distribution Area*) | Distribución principal: *routers* y *switches* del núcleo |
+>   | **IDA** (*Intermediate Distribution Area*) | Distribución intermedia (opcional, en CPD grandes) |
+>   | **HDA** (*Horizontal Distribution Area*) | Distribución horizontal hacia los racks |
+>   | **ZDA** (*Zone Distribution Area*) | Punto de consolidación opcional |
+>   | **EDA** (*Equipment Distribution Area*) | **Los equipos finales: servidores, mainframes, almacenamiento** (respuesta de INAP 2025) |
+>
+> - **TIA-942 define 4 Tiers: Tier I es el de menor disponibilidad y Tier IV el de mayor** (ver §3.2).
+> - **PUE** = **energía total que consume el CPD ÷ energía que consumen los equipos de TI**. Cuanto más cerca de 1, mejor. No mide un equipo concreto ni compara con los equipos «no TI».
+> - **ITIL**: **colección de buenas prácticas para la gestión de servicios de TI** (hoy ITIL 4, de AXELOS). No es una metodología de riesgos (eso es MAGERIT) ni una librería Java.
+> - **Modalidades de gestión de dispositivos móviles:**
+>   - **BYOD** (*Bring Your Own Device*): **el usuario usa su propio dispositivo** para trabajar.
+>   - **CYOD**: el usuario elige entre los dispositivos que ofrece la empresa.
+>   - **COPE**: el dispositivo es de la empresa, pero se permite el uso personal.
+>   - **COBO**: el dispositivo es de la empresa y solo para trabajo.
+> - **Mínimo privilegio** (ENS, RD 311/2022): **conceder a cada usuario únicamente los permisos estrictamente necesarios para sus funciones**. Ver [[B1 - T8 ACCESO ELECTRONICO, ENS Y ENI]].
+> - **Variantes de phishing:**
+>
+>   | Ataque | Canal o blanco |
+>   |---|---|
+>   | **Vishing** | **Llamadas telefónicas** (*voice*) |
+>   | **Smishing** | **SMS** |
+>   | **Whaling** | Directivos («peces gordos») |
+>   | *Spear phishing* | Una persona u organización concreta |
+>   | **Pharming** | Redirige a una web falsa manipulando el **DNS** o el fichero `hosts` |
+>   | QRishing | Códigos QR |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 TIA-942-B: **EDA = equipos finales (servidores)**, MDA principal, HDA horizontal. PUE = total del CPD ÷ equipos TI (1 = ideal). ITIL = buenas prácticas de gestión de servicios TI. BYOD = tu dispositivo. **Vishing = teléfono**, smishing = SMS, whaling = directivos, pharming = DNS.
 - Proteger activos (información y servicio). Guía **CCN-STIC-400**.
 - **SGSI**: ISO/IEC 27001 y 27002, ciclo **PDCA**. **ENS**: obligatorio en Admón Pública; análisis de riesgos con **MAGERIT** (+ Pilar/µPilar), OCTAVE, CRAMM, MEHARI, SP800-30, UNE 71504, EBIOS. **Common Criteria** EAL 1-7 (eDNI). Otras: ISM3, Cobit, SOGP, TLLJO, ITIL.
 - **Tríada CIA**: Confidencialidad y Integridad (dato), Disponibilidad (servicio). Más: trazabilidad, autenticidad (no repudio, origen).
