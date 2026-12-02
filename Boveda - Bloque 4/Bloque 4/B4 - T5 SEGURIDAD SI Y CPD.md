@@ -393,8 +393,20 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 
 ---
 
+> [!complemento] Ingeniería social física y por pretexto (conocimiento general de Claude: no viene del PDF; INAP 2024 PI, supuesto I)
+> | Técnica | En qué consiste |
+> |---|---|
+> | **Tailgating / piggybacking** | **Colarse en una zona protegida detrás de alguien autorizado**, aprovechando que abre la puerta (respuesta oficial). Se evita con esclusas, tornos y concienciación |
+> | **Pretexto** (*pretexting*) | Inventar una identidad o una historia creíble («soy de soporte») para sacar información |
+> | **Quid pro quo** | Ofrecer algo a cambio de la información o del acceso: ayuda técnica falsa, un regalo |
+> | **Cebo** (*baiting*) | Dejar un USB infectado o una descarga atractiva para que la víctima pique |
+> | *Shoulder surfing* | Mirar por encima del hombro cómo alguien teclea el PIN o la contraseña |
+> | *Dumpster diving* | Buscar información en la basura |
+
+---
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Tailgating/piggybacking = colarse detrás de alguien autorizado. Pretexto = historia inventada. Quid pro quo = algo a cambio. Baiting = cebo (USB).
 - 🧩 TIA-942-B: **EDA = equipos finales (servidores)**, MDA principal, HDA horizontal. PUE = total del CPD ÷ equipos TI (1 = ideal). ITIL = buenas prácticas de gestión de servicios TI. BYOD = tu dispositivo. **Vishing = teléfono**, smishing = SMS, whaling = directivos, pharming = DNS.
 - Proteger activos (información y servicio). Guía **CCN-STIC-400**.
 - **SGSI**: ISO/IEC 27001 y 27002, ciclo **PDCA**. **ENS**: obligatorio en Admón Pública; análisis de riesgos con **MAGERIT** (+ Pilar/µPilar), OCTAVE, CRAMM, MEHARI, SP800-30, UNE 71504, EBIOS. **Common Criteria** EAL 1-7 (eDNI). Otras: ISM3, Cobit, SOGP, TLLJO, ITIL.
