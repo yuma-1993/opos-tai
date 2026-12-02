@@ -218,8 +218,17 @@ Productos: **SonicWall, FortiNet**.
 
 ---
 
+> [!complemento] Ataques Fraggle y Smurf (conocimiento general de Claude: no viene del PDF; INAP 2018 PI, supuesto II)
+> - **Fraggle**:
+>   - el atacante envía mucho tráfico **UDP echo** (puerto 7; también chargen, el 19) a una **dirección de broadcast**;
+>   - pone como IP de **origen falsificada la de la víctima**, así que todas las respuestas la inundan.
+> - **Smurf**: lo mismo, pero con **ICMP echo** (ping). Fraggle es su variante UDP.
+> - Los dos son DoS por **amplificación**. Se evitan sin reenviar *broadcasts* dirigidos (`no ip directed-broadcast`) y filtrando las IP de origen falsificadas.
+
+---
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Fraggle = UDP echo a broadcast con la IP de la víctima como origen (Smurf = lo mismo con ICMP).
 - Firewalls: filtrado de paquetes (IP y puertos, ≈ iptables), circuit-level (sesión, TCP handshake), application level gateway / proxy (Squid, Nginx, Varnish, HAProxy), stateful (conntrack), next generation (IPS, WAF/ModSecurity/OWASP, UTM).
 - NetFilter = firewall de Linux; frontends: iptables, firewalld (`firewall-cmd`), nftables, ufw. Netfilter no es el proxy.
 - Arquitecturas: Screening Router (router expuesto), Screened Host (bastion host), Dual-Homed Host (2 tarjetas, nivel de aplicación, sin routing), Screened Subnet/DMZ (DMZ -> interna prohibida, PAT en router externo, 1 o más bastion hosts).

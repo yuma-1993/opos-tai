@@ -366,8 +366,14 @@ ANSI, a través del IEEE, define los estándares 802 para la estandarización de
 
 ---
 
+> [!complemento] Relay DHCP en Cisco: `ip helper-address` (conocimiento general de Claude: no viene del PDF; INAP 2025, supuesto II)
+> - El DHCPDISCOVER es un ***broadcast***, y los routers no reenvían broadcasts. Si el servidor DHCP está en **otra VLAN o subred**, hay que poner un **agente de retransmisión** (*DHCP relay*).
+> - En Cisco se configura en la interfaz que da a los clientes, por ejemplo la **SVI** de la VLAN: `interface vlan 10` → **`ip helper-address 10.30.20.5`**, la IP del servidor DHCP. El router convierte el broadcast en un unicast hacia el servidor.
+
+---
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 DHCP en otra subred: `ip helper-address <IP del servidor DHCP>` en la SVI o interfaz de los clientes (relay).
 - 🧩 Scatternet = grupo de piconets (1 maestro + 7 esclavos). Portal cautivo = web que da acceso a la red. KRACK = reinstala la misma clave en el 4-way handshake de WPA2 (nonces reutilizados). Terminador = absorbe la señal y evita la reflexión. 802.1Q: TPID 16 · **PCP 3 (8 prioridades)** · DEI/CFI 1 · VID 12.
 - Tipos: difusión (hub) vs punto a punto (simplex, half-duplex, full-duplex). Por distancia: PAN (10-100 m, 802.15), LAN (802.3, 300 m–1 km), MAN (10-100 km), WAN (Frame Relay, ATM, PPP, MPLS, HDLC).
 - *(Complemento)* CAN = campus; GAN = global (Internet); SAN = red de almacenamiento (profesional) frente a NAS = aparato con discos en la red. SOHO = LAN pequeña con router doméstico (router + switch + AP + firewall; puerto WAN → ONT = PTO). Host (trabajo útil) frente a electrónica de red (conectividad). Bluetooth clase 1 = 100 mW y 100 m, clase 2 = 2,5 mW y 10 m, clase 3 = 1 mW y 1 m.
