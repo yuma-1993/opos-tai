@@ -637,6 +637,69 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 
 ---
 
+## Parte VI — Elementos de videoconferencia
+
+> [!complemento] Conocimiento general de Claude · apartado nuevo por la convocatoria 2026 (programa II.2)
+> El programa de 2026 añade al tema II.2 «**Elementos de videoconferencia**». Ni el PDF ni el Temario complementario lo tratan, así que todo este apartado es conocimiento general. Los **protocolos** (H.323, SIP, RTP/RTCP y sus puertos) ya están en [[B4 - T7.2 TCP IP - PROTOCOLOS|B4-T7.2]] y la centralita **Asterisk** en [[B4 - T4 ADMON REDES|B4-T4]]: aquí se resumen y se centra en los periféricos.
+
+### 1. Periféricos de captura y reproducción
+
+| Elemento | Qué hay que saber |
+|---|---|
+| **Cámara** (webcam) | **Resolución** (720p, 1080p, 4K; ver resoluciones en la parte IV) y **fotogramas por segundo** (30 fps lo normal, 60 fps más fluido). **Campo de visión** (FOV, en grados: más ancho para salas). Sensor **CMOS** (el habitual hoy) o CCD. **Enfoque automático**, corrección de luz (WDR/HDR). Las de sala son **PTZ** (*Pan-Tilt-Zoom*: giro horizontal, inclinación vertical y zoom), con seguimiento automático de quien habla (*auto-framing*) |
+| **Micrófono** | Por patrón de captación: **omnidireccional** (recoge de todas partes; para el centro de una mesa) o **direccional / cardioide** (recoge de delante y rechaza el resto; para una persona). Formatos: de diadema, de solapa, de mesa, de techo. Los **arrays de micrófonos** con *beamforming* «apuntan» electrónicamente a quien habla |
+| **Altavoz** y **auriculares** | Auriculares o cascos con micrófono (*headset*) para el puesto individual: evitan el eco. Altavoz con micrófono integrado (*speakerphone*) o **barra de videoconferencia** (cámara + micrófonos + altavoces en una pieza) para salas pequeñas |
+| **Pantalla** | Monitor o televisor; en salas, a menudo **doble pantalla** (personas en una, contenido compartido en otra). **Pizarras digitales interactivas** para trabajar sobre el contenido |
+| **Equipo de sala** (*codec*) | Equipo dedicado que codifica y descodifica audio y vídeo y gestiona la llamada (salas tipo Microsoft Teams Rooms, Zoom Rooms, Cisco Webex) |
+
+> [!important] Procesado de audio: lo que más se pregunta en la práctica
+> - **[[Cancelación de eco acústico (AEC)|Cancelación de eco acústico]]** (AEC): evita que el micrófono vuelva a enviar lo que sale por el altavoz y los demás se oigan a sí mismos.
+> - **Supresión de ruido**: quita ruidos de fondo (teclado, ventilador).
+> - **Control automático de ganancia** (AGC): iguala el volumen de quien habla cerca y lejos.
+> - **Pulsar para hablar** o silenciar el micrófono cuando no se habla.
+
+### 2. Conectividad de los periféricos
+
+| Conexión | Uso |
+|---|---|
+| **[[USB]]** | La más habitual. Las cámaras y micrófonos que siguen las clases estándar **UVC** (*USB Video Class*) y **UAC** (*USB Audio Class*) funcionan **sin instalar controladores** (*plug and play*) en Windows, macOS y Linux |
+| **Bluetooth** | Auriculares y altavoces inalámbricos (perfiles de manos libres) |
+| **HDMI** / DisplayPort / USB-C | Pantallas y compartir el portátil en la sala |
+| **Red** (Ethernet, Wi-Fi) | Equipos de sala; las cámaras PTZ IP pueden alimentarse por **PoE** (*Power over Ethernet*) |
+
+### 3. Infraestructura, protocolos y códecs
+
+| Elemento | Qué es |
+|---|---|
+| **[[MCU (unidad de control multipunto)\|MCU]]** (unidad de control multipunto) | Servidor que une a **3 o más participantes**: recibe todos los flujos, los mezcla y devuelve uno a cada uno. En videoconferencia web moderna se usa más el **SFU** (*Selective Forwarding Unit*), que reenvía los flujos sin mezclarlos |
+| **H.323** | Familia de normas de la **UIT-T** para multimedia sobre redes IP, la clásica de las salas. Elementos: terminales, **gatekeeper** (control de admisión y direcciones), **gateway** (pasarela a otras redes, p. ej. telefonía) y MCU |
+| **SIP** | Protocolo de la **IETF**, textual (parecido a HTTP), para **iniciar, modificar y terminar sesiones**; puerto **5060** (5061 con TLS) |
+| **RTP / RTCP** | **RTP** transporta el audio y el vídeo en tiempo real (sobre **UDP**); **RTCP** informa de la calidad. **SRTP** es la versión cifrada |
+| **[[WebRTC]]** | Videoconferencia **desde el navegador sin instalar nada** (API de JavaScript), cifrada por obligación |
+| **[[Contenedor vs Codec (audio-vídeo)\|Códecs de vídeo]]** | **H.264/AVC** (el más extendido), **H.265/HEVC** (la mitad de ancho de banda para la misma calidad), **VP8/VP9** (Google, libres), **AV1** (libre, el más eficiente) |
+| **[[Códecs de audio de voz (G.711, G.722, G.729, Opus)\|Códecs de audio]]** | **G.711** (calidad telefónica, sin comprimir: 64 kbit/s), **G.722** (banda ancha, «HD voice»), **G.729** (muy comprimido), **Opus** (libre, el de WebRTC) |
+
+> [!example] Pregunta real (2018 LI, n.º 95)
+> «¿Cuál de los siguientes protocolos **NO** tiene relación directa con la telefonía IP?»: H.323, SIP y RTP sí; **NETCDF** no (es un formato de datos científicos).
+
+### 4. Calidad de la llamada
+
+| Parámetro | Qué es | Referencia |
+|---|---|---|
+| **Ancho de banda** | Lo que ocupa la llamada; crece con la resolución y los fps | Del orden de 1–4 Mbit/s por flujo HD |
+| **Latencia** (retardo) | Lo que tarda la voz en llegar | La recomendación **UIT-T G.114** aconseja no pasar de **150 ms** en un sentido |
+| **Jitter** (fluctuación) | Variación del retardo entre paquetes; se compensa con un *buffer* de jitter | — |
+| **Pérdida de paquetes** | Paquetes que no llegan (en UDP no se reenvían): cortes y imagen congelada | — |
+| **QoS** (calidad de servicio) | Dar prioridad al tráfico de voz y vídeo en la red: marcas **DSCP**, **VLAN** separadas para voz | Ver [[B4 - T10 REDES LAN|B4-T10]] |
+
+### 5. Software y buenas prácticas
+
+- **Plataformas**: Microsoft **Teams**, **Zoom**, Cisco **Webex**, Google **Meet**; **Jitsi Meet** es software libre.
+- **Seguridad y privacidad**: **cifrado** (extremo a extremo cuando se puede), salas con contraseña y **sala de espera**, no publicar los enlaces, **tapa física** de la cámara y piloto de cámara encendida, cuidado con lo que se ve al **compartir pantalla**. En la Administración, las herramientas deben cumplir el [[B1 - T8 ACCESO ELECTRONICO, ENS Y ENI|ENS]] (bóveda del Bloque 1).
+- **Administración del puesto**: controladores y firmware al día, elegir el dispositivo de audio y vídeo correcto en la aplicación, probar antes de la reunión, usar auriculares para evitar el eco.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
 - Interrupción = el periférico avisa a la CPU (vs. polling = la CPU pregunta constantemente).

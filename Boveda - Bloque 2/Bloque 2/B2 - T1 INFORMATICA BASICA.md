@@ -98,7 +98,7 @@ Lenguaje para consultar cubos OLAP, igual que SQL consulta tablas relacionales, 
 
 ### 6. ETL: cómo llegan los datos al DWH
 
-- El **DWH** recibe y consolida los datos de los **TPS** mediante herramientas **ETL** (*Extract, Transform and Load*).
+- El **DWH** recibe y consolida los datos de los **TPS** mediante herramientas **[[ETL vs ELT|ETL]]** (*Extract, Transform and Load*).
 - En Java, **Kettle** es un ETL integrado en la suite **Pentaho Data Integration (PDI)**.
 - En Microsoft: **SQL Server Integration Services (SSIS)**.
 - Flujo completo: TPS → ETL → DWH → (cubos OLAP / Data Mining / BI) → informes.

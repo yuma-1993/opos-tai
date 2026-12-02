@@ -156,6 +156,60 @@ Para las tareas DSI 4.1–4.7 de diseño orientado a objetos, ver [[B3 - T4.1 PA
 > [!important] Scrum vs XP (confusiones típicas)
 > **Scrum** = roles PO / SM / Team, sprints de 7–30 días, backlogs, eventos. **XP** = prácticas técnicas (pair programming, TDD, refactoring, integración continua, 40 h/semana) y requisitos en historias de usuario agrupadas en épicas.
 
+### 1.5 Enfoques clásicos frente a ágiles
+
+> [!complemento] Conocimiento general de Claude · apartado nuevo por la convocatoria 2026 (programa III.9: «enfoques clásicos y ágiles»)
+> El PDF clasifica las metodologías (tabla del apartado 1), pero no explica los **modelos de ciclo de vida clásicos** ni compara los dos enfoques. Lo que sigue es conocimiento general.
+>
+> **Modelos de ciclo de vida clásicos** (o «predictivos»):
+>
+> | Modelo | Idea | Ventaja | Inconveniente |
+> |---|---|---|---|
+> | **[[Modelo en cascada\|En cascada]]** (*waterfall*; Royce, 1970) | Fases **secuenciales**: requisitos → análisis → diseño → codificación → pruebas → mantenimiento. No se empieza una fase hasta acabar la anterior | Sencillo, mucha documentación, fácil de planificar | Los requisitos se congelan al principio; el cliente no ve nada hasta el final; los errores se descubren tarde |
+> | **[[Modelo en V\|En V]]** | Cascada en la que cada fase de **definición** tiene su nivel de **pruebas**: requisitos ↔ aceptación, análisis ↔ sistema, diseño ↔ integración, codificación ↔ unitarias | Planifica las pruebas desde el principio | Igual de rígido que la cascada |
+> | **Incremental** | El sistema se entrega **por partes** (incrementos) que se van sumando | Entregas útiles pronto | Hace falta una buena arquitectura desde el principio |
+> | **Iterativo** | Se repite el ciclo varias veces y en cada **iteración** se mejora el producto | Se aprende con cada vuelta | Difícil saber cuándo se acaba |
+> | **[[Modelo en espiral\|En espiral]]** (Boehm, 1986) | Iterativo con **análisis de riesgos** en cada vuelta; cada vuelta tiene 4 cuadrantes: **objetivos**, **riesgos**, **desarrollo y pruebas**, **planificación** de la siguiente | Bueno para proyectos grandes y arriesgados | Complejo y caro; necesita expertos en riesgos |
+> | **Prototipado** | Se hace un **prototipo** para aclarar los requisitos con el usuario: **desechable** (se tira) o **evolutivo** (acaba siendo el producto) | Requisitos más claros | El cliente puede confundir el prototipo con el producto final |
+> | **RAD** (desarrollo rápido de aplicaciones) | Plazos muy cortos con herramientas de generación y componentes reutilizables | Rapidez | Calidad y escalabilidad |
+>
+> RUP y Métrica 3 son metodologías **completas** (dicen qué hacer, quién y con qué productos), no solo modelos de ciclo de vida. Métrica 3 admite desarrollo estructurado y orientado a objetos; RUP es iterativo e incremental.
+>
+> | | **Clásicos** (predictivos) | **Ágiles** (adaptativos) |
+> |---|---|---|
+> | Requisitos | Se fijan al principio | Cambian y se aceptan durante todo el proyecto |
+> | Planificación | Completa al principio | Por iteraciones cortas |
+> | Entregas | Una al final | Frecuentes, de software que funciona |
+> | Documentación | Abundante, es un entregable | La necesaria |
+> | Cliente | Al principio y en la aceptación | Implicado todo el tiempo |
+> | Medida del progreso | Fases y documentos terminados | Software que funciona |
+> | Equipo | Jerárquico, roles especializados | Pequeño y autoorganizado |
+> | Encaja en | Requisitos estables, contratos cerrados, sistemas críticos | Requisitos inciertos o cambiantes |
+>
+> **[[Manifiesto Ágil]]** (2001), **4 valores** («valoramos más lo de la izquierda»):
+> 1. **Individuos e interacciones** sobre procesos y herramientas.
+> 2. **Software funcionando** sobre documentación extensiva.
+> 3. **Colaboración con el cliente** sobre negociación contractual.
+> 4. **Respuesta ante el cambio** sobre seguir un plan.
+>
+> **Los 12 principios** (traducción oficial al español de agilemanifesto.org). Completan los 7 del PDF de arriba:
+> 1. Nuestra mayor prioridad es **satisfacer al cliente** mediante la **entrega temprana y continua** de software con valor.
+> 2. Aceptamos que **los requisitos cambien, incluso en etapas tardías** del desarrollo. Los procesos ágiles aprovechan el cambio para proporcionar ventaja competitiva al cliente.
+> 3. Entregamos **software funcional frecuentemente**, entre **dos semanas y dos meses**, con preferencia al periodo de tiempo más corto posible.
+> 4. Los **responsables de negocio y los desarrolladores trabajamos juntos de forma cotidiana** durante todo el proyecto.
+> 5. Los proyectos se desarrollan en torno a **individuos motivados**. Hay que darles el entorno y el apoyo que necesitan, y **confiarles** la ejecución del trabajo.
+> 6. El método más eficiente y efectivo de comunicar información al equipo de desarrollo y entre sus miembros es la **conversación cara a cara**.
+> 7. El **software funcionando es la medida principal de progreso**.
+> 8. Los procesos ágiles promueven el **desarrollo sostenible**. Los promotores, desarrolladores y usuarios debemos ser capaces de mantener un **ritmo constante** de forma indefinida.
+> 9. La atención continua a la **excelencia técnica y al buen diseño** mejora la agilidad.
+> 10. La **simplicidad**, o el arte de **maximizar la cantidad de trabajo no realizado**, es esencial.
+> 11. Las mejores arquitecturas, requisitos y diseños emergen de **equipos auto-organizados**.
+> 12. A intervalos regulares el equipo **reflexiona** sobre cómo ser más efectivo para a continuación ajustar y perfeccionar su comportamiento en consecuencia.
+
+> [!important] Así lo pregunta el INAP: cambia una palabra
+> - **2019 PI**: el que **no** es principio: «el arte de maximizar la cantidad de trabajo **realizado**» (es «**no** realizado», principio 10).
+> - **2024 PI**: el que **sí** es principio: «son bienvenidos los requisitos cambiantes, incluso si llegan tarde». Las falsas: negocio y desarrollo en una reunión **semanal** (es **cotidiana**), la **documentación** como medida del progreso (es el **software funcionando**) y equipos **bien jerarquizados** (son **auto-organizados**).
+
 ---
 
 ## 2. Integración continua (CI/CD)
@@ -190,6 +244,21 @@ Se define un **pipeline** de tareas, un circuito (1, 2, 3, 4 y 5):
 | **5** | Se **despliega** el desarrollo. Por ejemplo, cualquier servidor de JEE: **JBoss, WildFly, WebSphere**, etc. Puede integrarse con **Ansible** para desplegar (ver [[B4 - T1.4 ADMON SSOO - ANSIBLE]] y [[Playbook (Ansible)]]) |
 
 Jenkins también aparece como imagen Docker en [[B4 - T3.2.2 VIRTUALIZACION - DOCKER]].
+
+> [!complemento] Conocimiento general de Claude · «modelos de integración continua» (programa III.9 de 2026)
+> El PDF usa «CD» para el **despliegue** continuo. En realidad hay **[[Integración continua, entrega continua y despliegue continuo|tres niveles]]**, y «CD» puede significar cualquiera de los dos últimos:
+>
+> | Nivel | Qué se automatiza | ¿Llega solo a producción? |
+> |---|---|---|
+> | **Integración continua** (CI) | Cada cambio que se sube al repositorio se **compila y se prueba** automáticamente (pasos 1–4 del circuito). Los desarrolladores integran **a menudo**, al menos a diario | No |
+> | **Entrega continua** (*continuous delivery*) | Además, el software queda **siempre listo para desplegar**: se empaqueta y se despliega en entornos de prueba o preproducción | **No**: el paso a producción es **manual** (alguien lo aprueba) |
+> | **Despliegue continuo** (*continuous deployment*) | Todo cambio que pasa las pruebas va **a producción automáticamente** | **Sí**, sin intervención humana |
+>
+> **Buenas prácticas de CI**: un único repositorio y una rama principal estable, integrar al menos una vez al día, la construcción y las pruebas automáticas y **rápidas**, arreglar **de inmediato** una construcción rota, ejecutar la *pipeline* en un entorno parecido al de producción y que todo el equipo vea el estado.
+>
+> **Herramientas**, además de las del PDF: **GitLab CI/CD** (`.gitlab-ci.yml`), **GitHub Actions** (`.github/workflows/*.yml`), Azure DevOps Pipelines, Tekton y **Argo CD** (despliegue en Kubernetes según lo que dice el repositorio: *GitOps*). Los ficheros de *pipeline* están en el apartado 6.1. Herramientas de construcción: **Maven**, **Gradle**, **npm**. Calidad: **SonarQube**. Repositorios de artefactos: **Nexus**, **Artifactory**. Contenedores: **Docker** y **Kubernetes**.
+>
+> **[[DevOps]]**: cultura y prácticas que unen **desarrollo** (*Dev*) y **operaciones** (*Ops*) con automatización (CI/CD, infraestructura como código) y mejora continua. **DevSecOps** añade la **seguridad** en todas las fases de la *pipeline* (análisis de código, de dependencias y de imágenes).
 
 ---
 
@@ -500,6 +569,9 @@ Ver PaaS/IaaS en [[B4 - T3.2.1 VIRTUALIZACION]].
 - 🧩 **Corrección**: `git fetch` trae **todas las ramas** del remoto (actualiza `origin/*` y `FETCH_HEAD`) **sin integrar**; `--all` = **todos los remotos**. `pull` = fetch + merge (o `--rebase`).
 - 🧩 `switch`/`restore` (modernos), `stash` (guardar aparte), `cherry-pick` (un commit), `reflog` (recuperar), `tag -a` + `push origin tag`. merge (no reescribe) frente a rebase (reescribe; no en ramas compartidas). Modelo de Git = **Objects (blob, tree, commit, tag) + References + Index + Reflogs**.
 - 🧩 Ficheros: `README.md` (propósito y cómo arrancar), `.gitignore`, `LICENSE`, `CONTRIBUTING.md`, `CODEOWNERS` (revisores automáticos). CI: **GitHub Actions → `.github/workflows/*.yml|.yaml`** (workflow, on, jobs, runs-on, steps uses/run); GitLab → `.gitlab-ci.yml`; Jenkins → `Jenkinsfile` (`pipeline { agent; stages { stage { steps } } }`).
+- 🧩 Clásicos: cascada (secuencial, Royce 1970), V (cada fase con su prueba), incremental, iterativo, espiral (Boehm 1986, riesgos en cada vuelta), prototipado (desechable/evolutivo), RAD. Ágiles: requisitos cambiantes, entregas frecuentes, cliente implicado, equipos autoorganizados.
+- 🧩 Manifiesto Ágil: 4 valores (individuos, software funcionando, colaboración con el cliente, respuesta al cambio) y 12 principios. Trampas INAP: «trabajo **no** realizado», «cotidiana», «software funcionando = medida del progreso», «auto-organizados».
+- 🧩 CI = compilar y probar cada cambio · entrega continua = listo para producción, paso manual · despliegue continuo = a producción automático. GitLab CI, GitHub Actions, Argo CD (GitOps). DevSecOps = seguridad en la pipeline.
 
 **Conexiones con otros conceptos TAI:**
 - [[RUP (Rational Unified Process)]], [[Diagrama de casos de uso (UML)]] y [[B3 - T4.2 UML]] — RUP como proceso dirigido por casos de uso y UML como notación.

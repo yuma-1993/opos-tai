@@ -294,6 +294,34 @@ Detalle de algunas guías:
 
 **Perfil de cumplimiento específico**: conjunto de medidas de seguridad que, como consecuencia del preceptivo análisis de riesgos, resulten de aplicación a una entidad o sector de actividad concreta y para una determinada categoría de seguridad.
 
+### Guías CCN-STIC de la serie 800
+
+> [!complemento] Conocimiento general de Claude · apartado nuevo por la convocatoria 2026 (programa I.8: «Guías CCN-STIC 800»)
+> La **serie 800** son las guías del **CCN** que desarrollan el **ENS** (RD 311/2022). El programa de 2026 las nombra expresamente. La tabla recoge solo las guías cuyo número y título se han podido contrastar el 02-12-2026 en las páginas del CCN y del CCN-CERT y en otros listados públicos, junto con la plantilla oficial del INAP para la 836. La web del CCN-CERT no permitió descargar el catálogo completo. **No están comprobadas** las demás (812 a 816, 818 a 822, 824 y siguientes).
+>
+> | Guía | Título | Paso del ciclo del ENS (arriba) |
+> |---|---|---|
+> | **800** | **Glosario** de términos y abreviaturas del ENS | — |
+> | **801** | **Responsabilidades y funciones** en el ENS | 2. Roles |
+> | **802** | **Auditoría** del ENS | 7. Auditar |
+> | **803** | **Valoración** de los sistemas en el ENS (la versión nueva distingue servicios finalistas e instrumentales) | 3. Categorizar |
+> | **804** | Guía de **implantación** del ENS (medidas de seguridad) | 5. Declaración de aplicabilidad |
+> | **805** | **Política de seguridad** de la información | 1. Política |
+> | **806** | **Plan de adecuación** al ENS | 6. Implantar |
+> | **807** | **Criptología** de empleo en el ENS | 6. Implantar |
+> | **808** | **Verificación del cumplimiento** del ENS | 7. Auditar |
+> | **809** | **Declaración y certificación de conformidad** con el ENS (distintivos) | 8. Mejorar / conformidad |
+> | **810** | Creación de un **CERT/[[CSIRT]]** | Respuesta a incidentes |
+> | **811** | **Interconexión** en el ENS | 6. Implantar |
+> | **817** | **Gestión de ciberincidentes** (clasificación, peligrosidad y notificación al CCN-CERT) | Respuesta a incidentes |
+> | **823** | **Cloud computing** (servicios en la nube) en el ENS | Ver [[B4 - T3.2.1 VIRTUALIZACION|B4-T3.2.1 §6]] |
+> | **825** | ENS y certificación **ISO/IEC 27001** | Conformidad |
+> | **836** | Seguridad en **redes privadas virtuales (VPN)** | Ver [[B4 - T9 SEGURIDAD EN REDES Y VPN|B4-T9]] |
+> | **883B** | Perfil de cumplimiento específico para ayuntamientos de menos de 20 000 habitantes (ya en la tabla de arriba) | — |
+>
+> - **Pregunta real 2022 PI, n.º 49**: «¿Qué guía CCN-STIC trata sobre la "Seguridad en Redes Privadas Virtuales"?»: **836** (los distractores eran 837, 814 y 812).
+> - **Truco**: las del **principio** de la serie siguen el **ciclo del ENS**: glosario (800) → quién (801) → auditoría (802) → valorar (803) → implantar (804) → política (805) → plan de adecuación (806). De la **810 en adelante** son guías temáticas (interconexión, incidentes, nube, VPN…), y las **88x** son perfiles de cumplimiento.
+
 > [!note] Tabla de valoración de activos (fuente)
 > El PDF incluye una plantilla ilustrativa de tabla de valoración con columnas "Denominación del activo esencial", "Tipo", C, I, T, A, D, y una fila de "Valor máximo del nivel registrado en las dimensiones de seguridad", sin datos rellenados — se referencia aquí su estructura, sin inventar valores.
 
@@ -727,3 +755,4 @@ Los certificados **[[Certificado TLS-SSL (X.509)|X.509]]** definen su estructura
 - 🧩 Firma obligatoria solo para 5 cosas (art. 11.2): solicitudes, declaraciones responsables/comunicaciones, recursos, desistir, renunciar.
 - 🧩 Art. 14: personas físicas eligen y cambian en todo momento; obligadas: jurídicas, entidades sin personalidad, colegiados (notarios, registradores), sus representantes y empleados públicos.
 - 🧩 Plazos (art. 30): días hábiles (sin sábados, domingos ni festivos), desde el día siguiente; meses: mismo día del mes de vencimiento; último día inhábil → siguiente hábil. Registro electrónico: 24 h, 365 días (31.2.a).
+- 🧩 Serie CCN-STIC 800 = guías del CCN para el ENS: 800 glosario, 801 responsabilidades, 802 auditoría, 803 valoración, 804 implantación, 805 política, 806 plan de adecuación, 807 criptología, 808 verificación, 809 conformidad, 811 interconexión, 817 ciberincidentes, 823 cloud, 825 ISO 27001, **836 VPN** (2022 PI).

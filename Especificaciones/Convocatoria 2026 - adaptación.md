@@ -61,6 +61,18 @@ Consecuencia: **el Bloque II (Tecnología básica) entra ahora en el supuesto**,
 4. Revisar B3-T9.
 5. Después: `opos-conceptos` para las notas sueltas; sincronizar `notas/` en la web; actualizar la tabla programa → bóveda en `examenes/_banco/README.md` y `FUEGO` (importancia) en la web si hay temas nuevos.
 
+#### Estado de la parte A (02-12-2026)
+
+| Paso | Hecho | Dónde |
+|---|---|---|
+| 1. Reglamento de IA | Sí | Leyes nuevas en `examenes/_banco/leyes/`: `RIA` (Reglamento 2024/1689, DOUE-L-2024-81079, 113 artículos y 13 anexos), `OMNIBUSIA` (**Reglamento 2026/1744, «Ómnibus digital sobre IA», en vigor desde el 27-07-2026**, que modifica el RIA; solo hay PDF en boe.es), `AESIA` (RD 729/2023) y `SANDBOXIA` (RD 817/2023). El texto del RIA es el original: los artículos tocados por el Ómnibus llevan `aviso`. Subidas a la colección `leyes` (`_indice` v3) y a `temas.json` (B1-T7). Apartado nuevo en B1-T7 desde la letra de la ley. La **ley orgánica española de IA no está en el BOE** (proyecto publicado en el BOCG el 12-06-2026; puede haber caducado con la disolución de las Cortes, sin verificar): revisar antes del examen |
+| 2. B2-T6 | Sí | Nota nueva `B2 - T6 INTELIGENCIA ARTIFICIAL Y BI.md`. No hay fuente (ni PDF ni Temario complementario): todo es conocimiento general, marcado `[!complemento]`. Enlaza con B2-T1, donde ya estaban BI, cubos y operaciones OLAP y ETL |
+| 3. Cloud, videoconferencia, CCN-STIC 800 | Sí | B4-T3.2.1 §6 (cloud), B2-T2 parte VI (videoconferencia), B1-T8 «Guías CCN-STIC de la serie 800». En la serie 800 solo van las guías contrastadas (800–811, 817, 823, 825, 836); la web del CCN-CERT bloquea las descargas automáticas |
+| 4. B3-T9 | Sí | Faltaban los modelos clásicos (cascada, V, espiral…), la comparación con los ágiles, los 12 principios del Manifiesto Ágil (dos preguntas INAP los retuercen) y CI frente a entrega y despliegue continuos: añadidos en 1.5 y al final del apartado 2 |
+| 5. Después | En parte | Colección `notas` sincronizada (B1-T7, B1-T8, B2-T2, B2-T6 nueva, B3-T9, B4-T3.2.1, y `opos_meta/notas` con B2-T6). Tabla programa → bóveda de `examenes/_banco/README.md` rehecha entera para 2026. `opos-conceptos` hecho: 38 notas sueltas nuevas (11 en B1, 18 en B2, 5 en B3 y 4 en B4), `CCN-STIC.md` ampliada y enlaces en B1-T7, B1-T8, B2-T1, B2-T2, B2-T6, B3-T9 y B4-T3.2.1, que se han vuelto a sincronizar en `notas`. **Pendiente: `FUEGO`**: está fijo en el código de la página, y la lista de temas de la web probablemente también, así que B2-T6 no saldrá como tema hasta que se vuelva a publicar; se decide en la parte B junto con el peso de los temas sin histórico |
+
+Otros cambios del programa de 2026 que no estaban en la tabla de arriba: IV.2 añade «**virtualización de puestos de usuario**» (ya hay algo en B4-T3.2.1 §2.4, VDI) y II.5 pasa a «SGBD relacionales, orientados a objetos y NoSQL» (B2-T5 ya tiene BDOO desde el 30-11).
+
 ### Parte B: auditoría de la plataforma
 Comprobar cada pieza que supone el formato o el programa de 2025:
 
