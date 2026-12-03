@@ -273,6 +273,34 @@ Para no perder las preguntas acertadas por suerte. En el simulacro web, el test 
 
 Lista aparte (pestaña «★ Imprescindibles» y pestaña dentro de cada tema) para lo que cae seguro y cuesta memorizar. Se marca seleccionando texto y pulsando la estrella «★ Imprescindible» junto a la burbuja de Claude. Claude (Sonnet 5.5) prepara una **ficha** a partir de la nota —dato literal, 1-3 preguntas de recuerdo, truco mnemotécnico y con qué se confunde— y cada cita se **verifica por código** contra el texto de la nota (chip «✓ literal en tu nota» o aviso); la ficha no se guarda hasta que el usuario la revisa y la acepta. «✨ Sugerir imprescindibles» propone candidatos de un tema apoyándose en los exámenes reales (`examenes_banco`, subidos literalmente desde `examenes/_banco`). Estudio: repaso, test tipo examen (preguntas nuevas creadas por Claude en estilo INAP, fieles a la nota; los exámenes viejos solo marcan estilo y temas) y recuerdo libre corregido por Claude; «🎬 Mini vídeo» por tema. Calendario intenso (1, 2, 4, 7, 12, 20, 35, 60 días) que se adapta a aciertos y fallos, «grabado» tras 3 aciertos seguidos en ≥2 modos y en días distintos, y mantenimiento a 30/60/90/120 días; fecha de examen opcional que comprime el calendario. Datos en `imprescindibles` e `imp_cfg`. Pendiente: volcado a la bóveda y exportar a Anki.
 
+### Menú y 🔥 Temas clave (plataforma web)
+
+Desde la web v64 (03-12-2026) el menú va en **6 grupos**. Al pulsar un grupo se abre una segunda fila con sus pestañas, y el grupo recuerda la última que se usó. Cada grupo muestra la suma de lo que toca hoy (Anki, Al límite, Imprescindibles, Dudosas y Cuaderno de errores).
+
+| Grupo | Pestañas |
+|---|---|
+| 🏠 Hoy | /opos |
+| 🔥 Temas clave | — |
+| 📚 Estudiar | Temas y tests, Vídeos, Técnica de examen |
+| ✍️ Practicar | Simulacro, Exámenes reales, Test Daypo |
+| 🔁 Repasar | Anki, Al límite, Imprescindibles, Mis artículos, Lo que me cuesta, Dudosas, Cuaderno de errores |
+| 📊 Seguimiento | Cómo voy, Prioridades, Calendario |
+
+Los grupos están en `MENU_G`. Si se añade una pestaña, hay que meterla en un grupo.
+
+**🔥 Temas clave** (`#clave`) es la referencia directa de lo que hay que estudiar sobre todo:
+
+- arriba, los 🔥🔥🔥🔥 (lo nuevo de 2026);
+- debajo, los 🔥🔥🔥 (los que más caen).
+
+Cada tema muestra:
+
+- **Estado:** último test, apartados leídos en Primera lectura, apartados con volcado en Al límite con su media, e Imprescindibles.
+- **Lo que te falta:** apartados sin leer, apartados sin volcado, pruebas en frío de hoy, repaso del test y fallos por repasar.
+- **Accesos directos:** Primera lectura, Al límite, Tests, Curso y fallos.
+
+La pestaña no guarda datos propios. Copia de la versión anterior: `respaldo-plataforma/web/tests-opos-tai_2026-12-03_antes-de-menu-agrupado.html`.
+
 ### Pestaña /opos · Hoy (plataforma web)
 
 Centrada en los temas 🔥🔥🔥 y 🔥🔥🔥🔥 (importancia ≥ 3 en `FUEGO`: los que más caen y, con 4, lo nuevo del programa de 2026: B2-T6, B1-T7, B1-T8, B2-T2, B3-T9 y B4-T3.2.1). El plan de hoy, los próximos repasos, el contador de la pestaña y las dudas pendientes solo cuentan esos temas. Los 🔥🔥🔥 que aún no tienen fila en `_repasos.md` salen como «sin empezar · Fase 0». Los repasos y dudas de los demás temas no se borran: quedan plegados en «Otros temas» y «Dudas de otros temas» por si se quiere uno concreto.
