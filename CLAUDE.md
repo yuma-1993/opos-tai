@@ -301,6 +301,27 @@ Cada tema muestra:
 
 La pestaña no guarda datos propios. Copia de la versión anterior: `respaldo-plataforma/web/tests-opos-tai_2026-12-03_antes-de-menu-agrupado.html`.
 
+### ★★ A fondo (plataforma web)
+
+Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imprescindibles»: lo que se olvida fácil y hay que practicar aplicándolo, como los símbolos de la notación Chen o la matriz de confusión con sus métricas.
+
+**Cómo se añade algo:**
+
+- seleccionando texto y pulsando «★★ A fondo», junto a la estrella;
+- con «★★ Practicar a fondo» en una ficha de ★ Imprescindibles.
+
+**Generar supuesto.** Claude (Sonnet 5.5) crea un caso nuevo cada vez, a partir de los apartados de la nota relacionados con lo marcado. Hay tres formas:
+
+1. **Figura:** un diagrama que la web dibuja en SVG con las formas numeradas (rectángulo, doble rectángulo, rombo, óvalo doble, discontinuo o subrayado, triángulo, almacén…). Se elige qué es cada número en un desplegable, y los nombres se pueden ocultar.
+2. **Cálculo:** un caso con números, con tabla y campos. La web **recalcula cada valor con su fórmula**, así que las cuentas están comprobadas. Se aceptan decimales o porcentaje.
+3. **Clasificar:** cada elemento se coloca en su categoría.
+
+**Corrección:** la hace el código al momento, con el porqué de cada respuesta. La cita de la nota se verifica.
+
+**Calendario:** todos los días hasta 3 supuestos perfectos seguidos, en días distintos. Después, a los 3, 7, 15 y 30 días. Si falla uno, vuelve a diario.
+
+Los datos están en la colección `afondo`. Pendiente: volcado a la bóveda.
+
 ### Pestaña /opos · Hoy (plataforma web)
 
 Centrada en los temas 🔥🔥🔥 y 🔥🔥🔥🔥 (importancia ≥ 3 en `FUEGO`: los que más caen y, con 4, lo nuevo del programa de 2026: B2-T6, B1-T7, B1-T8, B2-T2, B3-T9 y B4-T3.2.1). El plan de hoy, los próximos repasos, el contador de la pestaña y las dudas pendientes solo cuentan esos temas. Los 🔥🔥🔥 que aún no tienen fila en `_repasos.md` salen como «sin empezar · Fase 0». Los repasos y dudas de los demás temas no se borran: quedan plegados en «Otros temas» y «Dudas de otros temas» por si se quiere uno concreto.
