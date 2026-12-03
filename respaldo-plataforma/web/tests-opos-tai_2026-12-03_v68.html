@@ -302,6 +302,9 @@ button.kpi:hover b{color:var(--accent)}
 .af-ok{color:var(--good);font-weight:600} .af-bad{color:var(--bad);font-weight:600}
 #af-toast{position:fixed;left:16px;bottom:16px;z-index:60;max-width:min(520px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:var(--r);box-shadow:0 6px 20px rgba(0,0,0,.22);padding:10px 14px;display:none;gap:10px;align-items:center;flex-wrap:wrap}
 #af-toast.on{display:flex}
+.af-dibs{display:flex;flex-wrap:wrap;gap:12px 24px;margin:8px 0}
+.af-dib{margin:0;max-width:100%}
+.af-dib figcaption{margin-bottom:4px}
 .af-datos{display:flex;flex-wrap:wrap;gap:10px 24px;margin:6px 0}
 .af-datos table{width:auto;min-width:180px}
 #ia-fab{position:fixed;right:16px;bottom:16px;z-index:46;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);padding:10px 16px}
@@ -8097,6 +8100,7 @@ const ESQUEMA = `{
  "titulo": "título corto del caso",
  "enunciado": "el caso y lo que se pide, de 1 a 4 frases",
  "datos": [{"nombre":"SOLICITUD","cab":["nif","id_ayuda"],"filas":[["111A","A1"],["111A","A2"]]}],
+ "dibujos": [{"titulo":"Árbol del caso","tipo":"arbol","nodos":["M","P","Q","R"],"aristas":[{"de":"M","a":"P","lado":"izq"},{"de":"M","a":"Q","lado":"der"},{"de":"P","a":"R","lado":"izq"}]},{"titulo":"Red de oficinas","tipo":"grafo","dirigido":false,"nodos":["A","B","C"],"aristas":[{"de":"A","a":"B","peso":"4"},{"de":"B","a":"C","peso":"2"}]}],
  "opciones": ["categorías posibles (figura y clasificar)"],
  "nodos": [{"id":"n1","forma":"rect","texto":"CLIENTE","x":20,"y":30,"pregunta":true,"respuesta":"Entidad","porque":"…","cita":"…"}],
  "lineas": [{"de":"n1","a":"n2","estilo":"simple","etiqueta":"1:N","pregunta":false,"respuesta":"","porque":"","cita":""}],
@@ -8144,6 +8148,7 @@ Reglas:
 - Figura: x e y van de 0 a 100; deja al menos 16 de separación en x o 14 en y; atributos alrededor de su entidad; evita cruces. De 6 a 12 elementos con "pregunta": true, cubriendo el máximo de formas distintas.
 - Cálculo: los datos del caso van en el enunciado. Campos base con "formula" vacía y su "valor"; calculados con "formula" (ids de otros campos y + - * / ( )) y "valor" ya calculado. De 4 a 10 campos.
 - Clasificar: de 6 a 12 "items".
+- Árboles, grafos, listas enlazadas, pilas o colas del caso: DIBÚJALOS en "dibujos" (la web los pinta), no los describas en una tabla ni en el enunciado. "arbol": cada arista padre→hijo con "lado" "izq" o "der" si es binario (un hijo único también lleva su lado); "grafo": "dirigido" true o false y "peso" opcional en cada arista; "lista": nodos en orden, sin aristas. NO dibujes lo que el opositor tiene que deducir (por ejemplo, el árbol que debe reconstruir a partir de sus recorridos): eso se da como dato o secuencia.
 - "porque": una frase corta, fiel al material, que explica la respuesta. Sale al corregir.
 - Los nombres y los números del caso los inventas tú; las respuestas, categorías, reglas y fórmulas salen del material.`;
 }
@@ -8167,6 +8172,7 @@ Comprueba, elemento por elemento:
 4. En "figura", cada forma y cada estilo de línea es el que el material asigna a ese concepto; las respuestas encajan con la forma dibujada.
 5. En "calculo", los datos del enunciado bastan para calcular los campos y las fórmulas son las del material.
 6. Las preguntas se entienden, no dan pistas de la respuesta y no son preguntas de memoria sueltas.
+7. Los "dibujos" (árboles, grafos) coinciden con lo que dice el enunciado y no dibujan lo que el opositor debe deducir.
 
 Devuelve SOLO un objeto JSON:
 - si está bien: {"ok":true}
@@ -8186,6 +8192,11 @@ function normalizar(o, mat){
   const s = {tipo:TIPOS[o.tipo] ? o.tipo : 'figura', titulo:sl(o.titulo,90) || 'Supuesto', enunciado:sl(o.enunciado,1200), cita:sl(o.cita,400)};
   s.opciones = [...new Set(arr(o.opciones,24).map(x=>sl(x,60)).filter(Boolean))];
   const conOp = r => { r = sl(r,60); if (r && !s.opciones.includes(r)) s.opciones.push(r); return r; };
+  s.dibujos = arr(o.dibujos,3).filter(d=>d && Array.isArray(d.nodos) && d.nodos.length).map(d=>{
+    const nodos = [...new Set(arr(d.nodos,30).map(n=>sl(n && typeof n==='object' ? (n.id || n.texto) : n, 14)).filter(Boolean))], ns = new Set(nodos);
+    return {titulo:sl(d.titulo,60), tipo:['arbol','grafo','lista'].includes(d.tipo) ? d.tipo : 'grafo', dirigido:!!d.dirigido, nodos,
+      aristas:arr(d.aristas,60).filter(a=>a && ns.has(sl(a.de,14)) && ns.has(sl(a.a,14))).map(a=>({de:sl(a.de,14), a:sl(a.a,14), lado:a.lado==='izq'||a.lado==='der' ? a.lado : '', peso:sl(a.peso,8)}))};
+  });
   s.datos = arr(o.datos,4).filter(d=>d && Array.isArray(d.cab)).map(d=>({nombre:sl(d.nombre,40), cab:arr(d.cab,8).map(c=>sl(c,30)), filas:arr(d.filas,14).map(f=>arr(f,8).map(c=>sl(c,40)))}));
   s.nodos = arr(o.nodos,36).filter(n=>n && n.id).map(n=>({id:sl(n.id,20), forma:FORMAS.includes(n.forma) ? n.forma : 'rect', texto:sl(n.texto,28),
     x:Math.min(96, Math.max(4, +n.x || 50)), y:Math.min(95, Math.max(5, +n.y || 50)), pregunta:!!n.pregunta && !!sl(n.respuesta,60), respuesta:n.pregunta ? conOp(n.respuesta) : '', porque:sl(n.porque,300), cita:sl(n.cita,300)}));
@@ -8375,6 +8386,45 @@ function vItems(C, res){
   const s = C.sup; if (!s.items.length) return '';
   return `<div class="af-resp">${s.items.map((it,i)=>selFila(C, 'i:'+i, (i+1)+'. '+it.texto, it, res)).join('')}</div>`;
 }
+function svgDibujo(d){
+  const R = 22, pos = {}; let W = 600, H = 300;
+  if (d.tipo === 'arbol'){
+    const hijos = {}, tienePadre = new Set();
+    d.aristas.forEach(a=>{ (hijos[a.de] = hijos[a.de] || []).push(a); tienePadre.add(a.a); });
+    const binario = d.aristas.some(a=>a.lado);
+    let col = 0, prof = 0; const vistos = new Set();
+    const colocar = (n, p) => {
+      if (vistos.has(n)) return; vistos.add(n); prof = Math.max(prof, p);
+      const hs = hijos[n] || [];
+      if (binario){
+        const iz = hs.find(a=>a.lado==='izq'), de = hs.find(a=>a.lado==='der');
+        if (iz) colocar(iz.a, p+1); pos[n] = {c:col++, p}; if (de) colocar(de.a, p+1);
+        hs.filter(a=>!a.lado).forEach(a=>colocar(a.a, p+1));
+      } else if (!hs.length) pos[n] = {c:col++, p};
+      else { hs.forEach(a=>colocar(a.a, p+1)); const cs = hs.map(a=>pos[a.a]).filter(Boolean); pos[n] = {c:cs.reduce((s,x)=>s+x.c,0)/cs.length, p}; }
+    };
+    d.nodos.filter(n=>!tienePadre.has(n)).forEach(n=>colocar(n, 0));
+    d.nodos.forEach(n=>colocar(n, 0));
+    W = Math.max(240, col*64 + 60); H = (prof+1)*84 + 30;
+    Object.values(pos).forEach(q=>{ q.x = 30 + 32 + q.c*64; q.y = 40 + q.p*84; });
+  } else if (d.tipo === 'lista'){
+    W = Math.max(240, d.nodos.length*96 + 40); H = 110;
+    d.nodos.forEach((n,i)=>{ pos[n] = {x:60 + i*96, y:55}; });
+  } else {
+    const n = d.nodos.length, rad = Math.max(90, n*26); W = H = rad*2 + 110;
+    d.nodos.forEach((v,i)=>{ const a = -Math.PI/2 + 2*Math.PI*i/n; pos[v] = {x:W/2 + rad*Math.cos(a), y:H/2 + rad*Math.sin(a)}; });
+  }
+  const flecha = d.dirigido || d.tipo === 'lista', mk = 'afd' + Math.random().toString(36).slice(2,7);
+  const ars = d.tipo === 'lista' ? d.nodos.slice(1).map((n,i)=>({de:d.nodos[i], a:n, peso:''})) : d.aristas;
+  const lin = ars.map(a=>{ const p = pos[a.de], q = pos[a.a]; if (!p || !q) return '';
+    const dx = q.x-p.x, dy = q.y-p.y, L = Math.hypot(dx,dy) || 1, ux = dx/L, uy = dy/L;
+    const x1 = p.x + ux*R, y1 = p.y + uy*R, x2 = q.x - ux*(R + (flecha ? 4 : 0)), y2 = q.y - uy*(R + (flecha ? 4 : 0));
+    const mx = (p.x+q.x)/2 - uy*13, my = (p.y+q.y)/2 + ux*13 + 5;
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"${flecha ? ` marker-end="url(#${mk})"` : ''}/>${a.peso ? `<text x="${mx}" y="${my}" text-anchor="middle" style="font-size:14px;font-weight:700;fill:var(--accent)">${esc(a.peso)}</text>` : ''}`; }).join('');
+  const nod = Object.entries(pos).map(([n,q])=>`<g class="afs"><circle cx="${q.x}" cy="${q.y}" r="${R}"/><text x="${q.x}" y="${q.y+5}" text-anchor="middle" style="font-family:var(--mono);font-weight:700">${esc(n)}</text></g>`).join('');
+  return `<figure class="af-dib">${d.titulo ? `<figcaption class="small"><b>${esc(d.titulo)}</b></figcaption>` : ''}<svg class="afsvg" viewBox="0 0 ${W} ${H}" style="width:${Math.min(W,760)}px;max-width:100%" role="img" aria-label="${esc((d.titulo || 'Dibujo') + ': ' + d.nodos.join(', '))}"><defs><marker id="${mk}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>${lin}${nod}</svg></figure>`;
+}
+const vDibujos = s => s.dibujos && s.dibujos.length ? `<div class="af-dibs">${s.dibujos.map(svgDibujo).join('')}</div>` : '';
 function vDatos(s){
   if (!s.datos || !s.datos.length) return '';
   return `<div class="af-datos">${s.datos.map(d=>`<div class="tablewrap"><table><caption class="small" style="text-align:left;font-weight:600;padding-bottom:4px">${esc(d.nombre)}</caption><thead><tr>${d.cab.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${d.filas.map(f=>`<tr>${f.map(c=>`<td class="mono">${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join('')}</div>`;
@@ -8396,7 +8446,7 @@ function vSup(){
   const rev = s.revisado ? (s.revisado.length ? `<details><summary class="small muted" style="cursor:pointer">🔎 La revisión corrigió ${s.revisado.length} cosa${s.revisado.length>1?'s':''}</summary><ul class="small">${s.revisado.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>` : '<span class="chip good">🔎 revisado contra tu nota</span>') : '';
   const repBox = C.rep ? `<section class="panel"><label class="small" for="af-fallo"><b>¿Qué está mal?</b> (una respuesta que no es la de tu nota, una pregunta ambigua, un dato que no está en la nota…)</label><textarea id="af-fallo" data-afv="fallo" rows="3">${esc(C.fallo || '')}</textarea><div class="nav"><button class="btn" data-af="fallo-ok">Anotar el fallo y anular este supuesto</button><button class="btn sec" data-af="fallo-x">Cancelar</button></div></section>` : '';
   return `<section class="osec">${head}
-    <section class="panel"><div class="ia-meta"><span class="chip acc">${esc(TIPOS[s.tipo] || s.tipo)}</span>${rev}</div><h3 style="text-transform:none;letter-spacing:0;color:var(--fg);font-size:1rem">${esc(s.titulo)}</h3><p>${esc(s.enunciado)}</p>${vDatos(s)}
+    <section class="panel"><div class="ia-meta"><span class="chip acc">${esc(TIPOS[s.tipo] || s.tipo)}</span>${rev}</div><h3 style="text-transform:none;letter-spacing:0;color:var(--fg);font-size:1rem">${esc(s.titulo)}</h3><p>${esc(s.enunciado)}</p>${vDibujos(s)}${vDatos(s)}
       ${s.cita ? `<p class="small">${s.citaOk ? '<span class="chip good">✓ literal en tu nota</span>' : '<span class="chip warn">cita no encontrada literal en tu nota: compruébalo</span>'} <span class="muted">«${esc(s.cita)}»</span></p>` : ''}</section>
     ${vFigura(C, res)}${vCalculo(C, res)}${vItems(C, res)}${vPreguntas(C, res)}
     ${res ? `<section class="panel"><div class="result"><span class="big">${res.ok}/${res.tot}</span><span>${res.p} %${res.ok === res.tot ? ' · <b class="up">¡Perfecto!</b>' : ''}</span></div>

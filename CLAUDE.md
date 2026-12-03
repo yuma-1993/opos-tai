@@ -324,7 +324,7 @@ Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imp
 2. **Cálculo:** un caso con números, con tabla y campos. La web **recalcula cada valor con su fórmula**, así que las cuentas están comprobadas. Se aceptan decimales o porcentaje.
 3. **Clasificar:** cada elemento se coloca en su categoría.
 
-4. **Caso con preguntas** (desde la web v68): tablas de datos pequeñas y preguntas de 4 opciones que se resuelven aplicando el concepto, por ejemplo álgebra relacional o SQL.
+4. **Caso con preguntas** (desde la web v68): tablas de datos pequeñas y preguntas de 4 opciones que se resuelven aplicando el concepto, por ejemplo álgebra relacional o SQL. Desde la v70, los árboles, grafos (dirigidos o con pesos) y listas enlazadas del caso los dibuja la web en SVG en vez de describirlos en una tabla; lo que hay que deducir (por ejemplo, el árbol a reconstruir) no se dibuja.
 
 **Corrección:** la hace el código al momento, con el porqué de cada respuesta. La cita de la nota se verifica.
 
