@@ -4046,9 +4046,11 @@ async function contexto(h, base){
     if (prio) partes.push(`NOTA DEL TEMA ${h.tema} (${TEMA[h.tema] ? TEMA[h.tema].titulo : ''})${enPrio ? '' : ' — puede que no contenga el texto consultado'}:\n"""\n${extraer(h.tema, toks, 45000)}\n"""`);
     if (!enPrio){
       await cargarTodas();
-      const r = Object.keys(IA.nc).filter(id=>id!==h.tema).map(id=>({id, sc:puntuar(IA.nc[id], toks)})).filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc).slice(0,2);
+      const ids = Object.keys(IA.nc), nn = ids.map(id=>norm(IA.nc[id])), N = ids.length || 1;
+      const peso = {}; toks.forEach(w=>{ const df = nn.filter(n=>n.includes(w)).length; peso[w] = df ? Math.log((N+1)/df) : 0; });
+      const r = ids.map((id,k)=>({id, sc:toks.reduce((s,w)=>{ let i = -1, c = 0; while (c < 5 && (i = nn[k].indexOf(w, i+1)) >= 0) c++; return s + (c ? (1 + Math.log(c)) * peso[w] : 0); }, 0)})).filter(x=>x.id!==h.tema && x.sc>0).sort((a,b)=>b.sc-a.sc).slice(0,2);
       for (const x of r) partes.push(`FRAGMENTOS DE LA NOTA ${x.id} (${TEMA[x.id] ? TEMA[x.id].titulo : ''}):\n"""\n${extraer(x.id, toks, 14000)}\n"""`);
-      if (!h.tema && r[0] && r[0].sc >= 3) mejor = r[0].id;
+      if (!h.tema && r[0] && r[0].sc >= 2) mejor = r[0].id;
     }
   }
   return {texto: partes.join('\n\n') || '(No hay notas disponibles para esta consulta: avísame de que respondes solo con conocimiento general.)', mejor};
@@ -4069,8 +4071,11 @@ function turnos(h, ctx){
 }
 
 /* ----- hilos ----- */
+const RX_TC = /\bB([1-4])\s?-\s?T(\d+(?:\.\d+){0,2})\b/g;
+function temasCitados(s){ const c = {}; for (const m of String(s||'').matchAll(RX_TC)){ const id = `B${m[1]}-T${m[2]}`; if (TEMA[id]) c[id] = (c[id]||0) + 1; } return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(x=>x[0]); }
 function nuevoHilo(p){
-  return {id:newId(), texto:p ? p.texto : '', ctxLocal:p ? p.ctx : '', tema:(p && p.tema) ? p.tema : (S.vista==='temas' && S.tema) ? S.tema : '', temaAuto:false, vista:S.vista, lugar:lugar(), msgs:[], ts:Date.now(), upd:Date.now(), nota:false};
+  const cod = p ? (temasCitados(p.texto)[0] || temasCitados(p.ctx)[0] || '') : '';
+  return {id:newId(), texto:p ? p.texto : '', ctxLocal:p ? p.ctx : '', tema:(p && p.tema) ? p.tema : (S.vista==='temas' && S.tema) ? S.tema : cod, temaAuto:!(p && p.tema) && !(S.vista==='temas' && S.tema) && !!cod, vista:S.vista, lugar:lugar(), msgs:[], ts:Date.now(), upd:Date.now(), nota:false};
 }
 function guardar(h){
   h.upd = Date.now();
@@ -4088,6 +4093,14 @@ function explicar(p){
   preguntar(IA.cur, p.pregunta || `Explícame qué es esto: «${p.texto}»`, true);
 }
 IA.explicar = explicar;
+document.addEventListener('change', e=>{
+  const el = e.target; if (!el || !el.dataset || !el.dataset.iaTema) return;
+  const h = IA.cur; if (!h || !TEMA[el.value]) return;
+  h.tema = el.value; h.temaAuto = false; guardar(h);
+  const d = S.difMap && S.difMap['ia__' + h.id];
+  if (d && puedeEscribir()){ const {_id, ...doc} = d; doc.tema = h.tema; S.difMap[_id] = {...d, tema:h.tema}; S.dif = S.dif.map(x=>x._id===_id ? S.difMap[_id] : x); S.db.doc('dificiles/'+_id).set(doc).catch(()=>{}); }
+  pintar();
+});
 IA.contexto = contexto; IA.cargarNota = cargarNota; IA.cargarTodas = cargarTodas; IA.lugar = lugar;
 async function preguntar(h, texto, auto){
   if (IA.busy) return;
@@ -4106,6 +4119,7 @@ async function preguntar(h, texto, auto){
     if (!h.msgs[h.msgs.length-1].t){ h.msgs.pop(); h.msgs.pop(); if (!auto) IA.restore = texto; }
   }
   IA.busy = false; IA.ctl = null;
+  if (!h.tema || h.temaAuto){ const ult = h.msgs[h.msgs.length-1], cit = ult && ult.r==='a' ? temasCitados(ult.t) : []; if (cit[0] && cit[0] !== h.tema){ h.tema = cit[0]; h.temaAuto = true; } }
   if (h.msgs.length) guardar(h);
   pintar();
   if (IA.restore){ $('ia-in').value = IA.restore; IA.restore = ''; }
@@ -4136,7 +4150,7 @@ function vHilo(){
     return `<div class="bub"${i===n-1?' id="ia-last"':''}>${m.t ? md(m.t) : '<p class="muted">Leyendo tus notas y pensando…</p>'}</div>`;
   }).join('');
   return `${h.texto ? `<blockquote class="ia-q">${esc(h.texto.length>400 ? h.texto.slice(0,400)+'…' : h.texto)}</blockquote>` : ''}
-    <div class="ia-meta">${h.tema ? `<span class="chip acc">${esc(h.tema)}${TEMA[h.tema] ? ' · '+esc(TEMA[h.tema].titulo) : ''}${h.temaAuto ? ' (probable)' : ''}</span>` : ''}${lugarCorto ? `<span class="chip">${esc(lugarCorto)}</span>` : ''}</div>
+    <div class="ia-meta"><select data-ia-tema="1" aria-label="Tema de la consulta" title="Si el tema no es este, cámbialo: también se corrige en «Lo que me cuesta»" style="width:auto;max-width:100%;font-size:.8rem;padding:2px 6px">${h.tema ? '' : '<option value="">Sin tema: elige uno…</option>'}${[1,2,3,4].map(b=>`<optgroup label="Bloque ${b}">${TEMAS.filter(t=>t.b===b).map(t=>`<option value="${esc(t.id)}" ${h.tema===t.id ? 'selected' : ''}>${esc(t.id)} · ${esc(t.titulo)}${h.tema===t.id && h.temaAuto ? ' (probable)' : ''}</option>`).join('')}</optgroup>`).join('')}</select>${lugarCorto ? `<span class="chip">${esc(lugarCorto)}</span>` : ''}</div>
     <div class="chat">${bubs}</div>${err}${acc}
     ${!n && !IA.busy && h.texto ? '<div class="ia-acc"><button type="button" class="btn" data-ia="reintentar">Explicar de nuevo</button></div>' : ''}`;
 }
