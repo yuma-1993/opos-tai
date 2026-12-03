@@ -324,7 +324,18 @@ Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imp
 2. **Cálculo:** un caso con números, con tabla y campos. La web **recalcula cada valor con su fórmula**, así que las cuentas están comprobadas. Se aceptan decimales o porcentaje.
 3. **Clasificar:** cada elemento se coloca en su categoría.
 
+4. **Caso con preguntas** (desde la web v68): tablas de datos pequeñas y preguntas de 4 opciones que se resuelven aplicando el concepto, por ejemplo álgebra relacional o SQL.
+
 **Corrección:** la hace el código al momento, con el porqué de cada respuesta. La cita de la nota se verifica.
+
+**Generación (v68):**
+
+1. **Tema:** se toma del tema abierto o del código `B3-T1.2` que aparezca en el texto. Si no hay ninguno, se deduce, y siempre se puede cambiar en la ficha.
+2. **Enfoque:** Claude identifica el concepto a practicar (título, «qué practicar» y palabras clave) ignorando los restos de la pantalla. Con eso se eligen los apartados `##` y `###` de la nota.
+3. **Creación:** cada elemento preguntado lleva una cita literal, comprobada por código. Si más del 40 % de las citas no son literales, se rehace.
+4. **Revisión:** una segunda pasada contrasta el supuesto con la nota y lo corrige o lo rechaza.
+
+**«⚠️ Tiene un fallo»** anula el supuesto, también si ya estaba corregido, y deshace su efecto en la racha. El fallo se guarda en `fallos` y se pasa a los siguientes supuestos.
 
 **Calendario:** todos los días hasta 3 supuestos perfectos seguidos, en días distintos. Después, a los 3, 7, 15 y 30 días. Si falla uno, vuelve a diario.
 
