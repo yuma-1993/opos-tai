@@ -50,7 +50,7 @@ Consecuencia: **el Bloque II (Tecnología básica) entra ahora en el supuesto**,
 | **B2-T6 (nuevo)** | Fundamentos de **IA**, tecnologías y áreas de aplicación, uso responsable y riesgos; **inteligencia de negocio y cuadros de mando; OLTP y OLAP** | No existe la nota. Hay algo de OLAP y BI en B2-T1 y B3-T1.x. **Nada de OLTP.** |
 | B3-T9 | Metodologías **clásicas y ágiles**; **integración continua** | B3-T9 ya trata metodologías y CI/CD. Falta comprobar si cubre lo de «clásicos frente a ágiles» y las herramientas de CI. |
 | B4-T3 | **Cloud computing**: IaaS, PaaS, SaaS; nubes privadas, públicas e híbridas | Algo en B3-T9 y B4-T3.2.1 (virtualización). No hay apartado propio. |
-| Otros | El resto del programa es igual, con cambios de redacción | Falta verificar con detalle: el diff de los bloques IV.6 a IV.10 sale «nuevo» por cómo se cortó el texto de 2025. |
+| Otros | El resto del programa es igual, con cambios de redacción | **Verificado el 03-12-2026:** IV.6 a IV.10 son **iguales** en 2025 y 2026, según el texto del BOE-A-2025-26262, anexo V (IV.7, IV.8 e IV.10 coinciden literalmente; IV.6 e IV.9, en todos los fragmentos cotejados). El diff los daba como «nuevos» porque la copia local `bases_2025_anexoV_TAI-LI.txt` está cortada en IV.5, en un salto de página del BOE. |
 
 ## Plan
 
@@ -106,3 +106,14 @@ Pendiente: comprobar en la web que B2-T6 aparece y que el simulacro con temas de
 - El Anexo V de 2026 está guardado en `examenes/_banco/`.
 - La memoria `convocatoria-2026` resume estos cambios.
 - La auditoría del Bloque 1 contra la letra de la ley está terminada (`Auditoría Bloque 1 - letra de la ley.md`).
+
+## Preguntas antiguas con normativa cambiada (revisado el 03-12-2026)
+
+Se buscaron en los 10 exámenes (2018–2025) las preguntas que citan normas derogadas o cambiadas: Ley 59/2003, RD 3/2010, Ley 11/2007, Ley 30/1992, RD 1671/2009, RD 1553/2005, LOPD 15/1999, EBEP 7/2007, permisos del TREBEP, WCAG 2.0/2.1 e ISO 27001:2013. **Ninguna tiene hoy una respuesta que haya dejado de valer:**
+
+- **2019 LI 14** (los certificados del DNIe duran 24 meses): sigue siendo correcta, porque el art. 11.3 del RD 255/2025 fija dos años.
+- **2019 PI 1** (art. 11 del RD 1553/2005, derogado): el RD 255/2025 mantiene el mismo contenido del chip. Solo cambia el nombre: los certificados «reconocidos» pasan a llamarse «cualificados». Está en la nota B1-T6.1.
+- **WCAG 2.1** (5 preguntas): WCAG 2.2 conserva los principios y las pautas de la 2.1, así que siguen valiendo.
+- **Agenda Digital** (2 preguntas): el programa de 2026 sigue diciendo «La Agenda Digital para España».
+
+Por eso **no se añade un aviso en la web**: no hay ninguna pregunta que lo necesite. Hay que repetir esta revisión si se convalida o se deroga el RDL 42/2026 (permisos), si cambia la LOPDGDD o el ENS, o si se publica WCAG 3.0 como norma.
