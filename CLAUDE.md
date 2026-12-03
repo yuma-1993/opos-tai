@@ -301,6 +301,14 @@ Cada tema muestra:
 
 La pestaña no guarda datos propios. Copia de la versión anterior: `respaldo-plataforma/web/tests-opos-tai_2026-12-03_antes-de-menu-agrupado.html`.
 
+### 📄 Nota (plataforma web)
+
+Desde la web v67, la primera pestaña de cada tema es **📄 Nota**: la nota `.md` completa, pintada como en Obsidian (callouts con su color, tablas, listas y enlaces). Sale de la copia de la colección `notas`, así que hay que volver a sincronizar si se edita la nota.
+
+- **Navegación:** «Ir a un apartado…» salta a cada `##`. «⛶ Ancho completo» oculta la lista de temas. También hay «↑ Arriba».
+- **Selección de texto:** funciona igual que en el resto de la web (✨, ★ y ★★).
+- **Acceso:** también desde cada ficha de 🔥 Temas clave.
+
 ### ★★ A fondo (plataforma web)
 
 Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imprescindibles»: lo que se olvida fácil y hay que practicar aplicándolo, como los símbolos de la notación Chen o la matriz de confusión con sus métricas.
