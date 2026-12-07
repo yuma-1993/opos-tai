@@ -339,7 +339,13 @@ Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imp
 
 **👨‍🏫 Preparador (web v71):** cada respuesta tiene «🤔 Dudo». Al corregir, «Repasar con el preparador» recorre lo fallado, lo dejado en blanco y lo acertado con duda, punto a punto:
 
-1. **Diagnóstico:** por qué contestaste eso, y una explicación centrada en ese error con una cita de la nota verificada.
+1. **Explicación en 4 tarjetas (web v73):**
+   - **📖 Lo que dice tu nota:** el trozo de la nota con la cita resaltada y su apartado; el código lo localiza en la nota.
+   - **💡 La explicación:** la idea en una frase, de 3 a 5 puntos y una analogía.
+   - **🔎 En tu supuesto:** las tablas del caso con las filas que importan resaltadas, o el diagrama con el elemento resaltado, y la regla aplicada paso a paso con los datos.
+   - **🎯 Dónde fallaste:** el diagnóstico, por qué tu opción parecía buena y una regla para el examen.
+
+   Los dibujos los genera Claude como especificación y la web los pinta: arrays paso a paso, comparativas, flujos, tablas resaltadas, barras, árboles y grafos. No hay imágenes de IA generativa.
 2. **«Explícamelo tú»:** lo explicas con tus palabras y Claude lo comprueba.
 3. **Comprobación:** una pregunta nueva sobre el mismo error, resuelta dos veces por separado (si no coinciden, se rehace). Si fallas, te lo explica de otra forma y te pone otra, hasta 3.
 4. **Al terminar:** ⚑ Me cuesta y ＋ Anki por cada error.
