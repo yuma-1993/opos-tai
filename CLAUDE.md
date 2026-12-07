@@ -337,9 +337,18 @@ Pestaña dentro de 🔁 Repasar (web v66), para los «imprescindibles de los imp
 
 **«⚠️ Tiene un fallo»** anula el supuesto, también si ya estaba corregido, y deshace su efecto en la racha. El fallo se guarda en `fallos` y se pasa a los siguientes supuestos.
 
+**👨‍🏫 Preparador (web v71):** cada respuesta tiene «🤔 Dudo». Al corregir, «Repasar con el preparador» recorre lo fallado, lo dejado en blanco y lo acertado con duda, punto a punto:
+
+1. **Diagnóstico:** por qué contestaste eso, y una explicación centrada en ese error con una cita de la nota verificada.
+2. **«Explícamelo tú»:** lo explicas con tus palabras y Claude lo comprueba.
+3. **Comprobación:** una pregunta nueva sobre el mismo error, resuelta dos veces por separado (si no coinciden, se rehace). Si fallas, te lo explica de otra forma y te pone otra, hasta 3.
+4. **Al terminar:** ⚑ Me cuesta y ＋ Anki por cada error.
+
+Cada error queda en el campo `errores` del documento de `afondo`. Los siguientes supuestos traen una trampa para hasta 3 errores activos (campo `err` del elemento). Un error se supera acertándolo sin dudar 3 días distintos seguidos; fallar lo pone a 0. Las sesiones están en `afondo_prep`. Se vuelcan a `_fallos.md` con `opos_fallos.mjs <fallos> <afondo>`.
+
 **Calendario:** todos los días hasta 3 supuestos perfectos seguidos, en días distintos. Después, a los 3, 7, 15 y 30 días. Si falla uno, vuelve a diario.
 
-Los datos están en la colección `afondo`. Pendiente: volcado a la bóveda.
+Los datos están en la colección `afondo` (y `afondo_prep` para el preparador).
 
 ### Pestaña /opos · Hoy (plataforma web)
 

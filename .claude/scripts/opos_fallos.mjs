@@ -1,5 +1,7 @@
 // Vuelca la colección "fallos" (Cuaderno de errores de la plataforma web) a la bóveda.
-// Uso: node .claude/scripts/opos_fallos.mjs <carpeta_exportada>
+// Uso: node .claude/scripts/opos_fallos.mjs <carpeta_exportada> [<carpeta_exportada_afondo>]
+// El 2º argumento (opcional) es la exportación de la colección "afondo": añade a _fallos.md
+// los errores que anotó el preparador de ★★ A fondo.
 // La carpeta es la de ArtifactData list con out_dir (un <doc_id>.json por fallo, o una subcarpeta "fallos").
 // Escribe:
 //   - "Boveda - Bloque 2/_fallos.md": registro único (se reescribe entero; la fuente de verdad es la web).
@@ -25,10 +27,16 @@ const bloqueDe = t => (/^B(\d)-/.exec(t) || [])[1];
 const tipoDe = f => f.tipo || f.tipoIA || '';
 const txtOp = (f, l) => (f.opciones && f.opciones[l]) || '';
 
-const fallos = fs.readdirSync(dir).filter(f => f.endsWith('.json'))
-  .map(f => ({ id: f.slice(0, -5), ...JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) }))
-  .sort((a, b) => (a.sim || '').localeCompare(b.sim || '') || (a.ts || 0) - (b.ts || 0));
-if (!fallos.length) { console.log('La colección fallos está vacía: nada que volcar.'); process.exit(0); }
+const leer = d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.json'))
+  .map(f => ({ id: f.slice(0, -5), ...JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')) })) : [];
+const fallos = leer(dir).sort((a, b) => (a.sim || '').localeCompare(b.sim || '') || (a.ts || 0) - (b.ts || 0));
+
+// errores del preparador de ★★ A fondo (opcional: 2º argumento, la carpeta exportada de la colección "afondo")
+let dirAf = process.argv[3];
+if (dirAf && fs.existsSync(path.join(dirAf, 'afondo'))) dirAf = path.join(dirAf, 'afondo');
+const errAf = (dirAf ? leer(dirAf) : []).flatMap(a => (a.errores || []).map(e => ({ ...e, concepto: a.titulo, tema: e.tema || a.tema || '' })))
+  .sort((a, b) => (a.estado === 'superado') - (b.estado === 'superado') || (a.tema || '').localeCompare(b.tema || '', 'es', { numeric: true }));
+if (!fallos.length && !errAf.length) { console.log('La colección fallos está vacía: nada que volcar.'); process.exit(0); }
 
 // nombre del archivo de la nota de tema (sin .md) para enlazar: B1-T3 -> "B1 - T3 EL GOBIERNO"
 const notaTema = id => {
@@ -62,6 +70,15 @@ let reg = `# Cuaderno de errores
 | Próximo repaso | Tema | Simulacro | Pregunta | Tipo | Confirmado | Repasos (ok/total) | Id |
 |---|---|---|---|---|---|---|---|
 ${orden.map(f => `| ${f.sig || 'hoy'} | ${celda(f.tema)} | ${celda(f.sim)} | ${f.k}: ${corta(f.enunciado)} | ${TIPOS[tipoDe(f)] || '—'} | ${f.tipo ? 'Sí' : 'No'} | ${(f.repasos || []).filter(r => r.ok).length}/${(f.repasos || []).length}${cron(f) ? ' (crónico)' : ''} | ${f.id} |`).join('\n')}
+`;
+if (errAf.length) reg += `
+## ★★ A fondo: errores que anotó el preparador
+
+Errores de razonamiento detectados por el preparador («👨‍🏫 Repasar con el preparador») al corregir los supuestos de ★★ A fondo. Cada supuesto nuevo trae una trampa para los activos; se superan acertándolos sin dudar 3 días distintos seguidos. Activos: ${errAf.filter(e => e.estado !== 'superado').length} · superados: ${errAf.filter(e => e.estado === 'superado').length}.
+
+| Estado | Tema | Concepto | Error | Desde | Veces | Días acertando |
+|---|---|---|---|---|---|---|
+${errAf.map(e => `| ${e.estado === 'superado' ? `superado ${e.fechaSup || ''}` : 'activo'} | ${celda(e.tema)} | ${corta(e.concepto, 60)} | ${corta(e.tipo, 120)} | ${e.d || ''} | ${e.veces || 1} | ${(e.aciertos || []).length}/3 |`).join('\n')}
 `;
 fs.writeFileSync(path.join(raiz, 'Boveda - Bloque 2', '_fallos.md'), reg);
 
@@ -115,4 +132,4 @@ const anki = fallos.map(f => {
 fs.mkdirSync(path.join(raiz, 'examenes', 'anki'), { recursive: true });
 fs.writeFileSync(path.join(raiz, 'examenes', 'anki', 'fallos.txt'), anki + '\n');
 
-console.log(`Fallos: ${fallos.length} · _fallos.md reescrito · ${notas} notas por simulacro · ${avisos} avisos en notas de tema · examenes/anki/fallos.txt`);
+console.log(`Fallos: ${fallos.length} · errores de A fondo: ${errAf.length} · _fallos.md reescrito · ${notas} notas por simulacro · ${avisos} avisos en notas de tema · examenes/anki/fallos.txt`);
