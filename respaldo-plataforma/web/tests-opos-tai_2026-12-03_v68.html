@@ -8107,6 +8107,31 @@ async function cambiarTema(id, tema){
   await guardar({...x, tema, material:material(tema, busqueda(x))});
 }
 
+/* ----- variedad y dificultad: la web elige el escenario, los enfoques y el nivel ----- */
+const ESCENARIOS = ['un hospital público','la biblioteca municipal','una aerolínea','la Agencia Tributaria','el padrón de un ayuntamiento','una tienda online','un gimnasio','una universidad','la red de autobuses de una ciudad','una plataforma de series en streaming','una clínica veterinaria','un taller mecánico','el servicio público de empleo','una cadena de supermercados','un registro civil','una liga de fútbol aficionado','un banco','un museo','una empresa de mensajería','un festival de música','la DGT (vehículos, conductores y multas)','un hotel','una ONG de voluntariado','un colegio','una farmacia','una academia de cursos online','un parque de bomberos','una oficina de correos','un laboratorio de análisis clínicos','un ministerio y sus oficinas provinciales','una red de bicicletas de alquiler','una empresa de reformas','un aeropuerto','una protectora de animales','un centro de salud','una sede electrónica de la Administración'];
+const ENFOQUES = ['calcular o predecir el resultado de aplicar el concepto a los datos','ir al revés: dado un resultado, deducir qué operación, regla, elemento o dato lo produce','detectar el error en una solución que propone un compañero','qué cambia si se modifica un dato (se añade, se borra o se cambia una fila, un valor o un elemento)','comparar dos alternativas parecidas aplicadas a los mismos datos','casos límite: vacío, NULL, duplicados, ceros o valores repetidos','elegir la opción que cumple un requisito concreto del caso','completar el hueco de una solución a medias'];
+const NIVEL_TXT = {
+  1:'NIVEL 1 de 3 · FÁCIL (es su primer intento o acaba de fallar). Caso corto y directo, con pocos datos: tablas de 3 o 4 filas, diagramas de 6 o 7 elementos, de 3 a 5 campos, 6 items o 4 o 5 preguntas. Cada pregunta aplica la regla UNA vez, sin trampas ni casos límite. Distractores plausibles, pero claramente distinguibles si se conoce la regla. Objetivo: que fije la regla básica.',
+  2:'NIVEL 2 de 3 · MEDIO (ya hizo un supuesto perfecto). Datos algo más ricos: tablas de 5 a 7 filas, diagramas de 8 a 10 elementos, de 5 a 7 campos, 8 a 10 items o 5 o 6 preguntas. Mete 1 o 2 casos límite (filas sin pareja, NULL, duplicados, ceros, formas menos habituales) y al menos una pregunta de «qué pasa si…» o hecha al revés. Los distractores son errores típicos.',
+  3:'NIVEL 3 de 3 · DIFÍCIL (ya lleva dos perfectos seguidos o está en mantenimiento). Varios casos límite combinados; preguntas que encadenan dos pasos o que van al revés (dado el resultado, deducir los datos o la operación); diagramas de 10 a 12 elementos con todas las formas del material, también las raras; cálculos inversos. Distractores muy cercanos: el resultado de cometer UN error sutil. Sigue siendo de ESTE concepto y fiel al material: difícil no significa rebuscado ni ajeno a la nota.'};
+const NIVEL_NOM = {1:'fácil', 2:'medio', 3:'difícil'};
+const nivelDe = x => (x.racha||0) >= 3 ? 3 : Math.min(x.racha||0, 2) + 1;
+function elegir(lista, usados, n){
+  const recientes = new Set(usados), libres = lista.filter(e=>!recientes.has(e)), base = libres.length >= n ? libres : lista;
+  return barajar(base).slice(0, n);
+}
+function planSup(x){
+  const h = (x.historial||[]).slice(-12);
+  return {nivel:nivelDe(x), escenario:elegir(ESCENARIOS, h.map(e=>e.esc).filter(Boolean), 1)[0],
+    enfoques:elegir(ENFOQUES, h.slice(-3).flatMap(e=>e.enf||[]), 2)};
+}
+function resumenSup(s){
+  return sl([s.enunciado, ...s.preguntas.map(q=>q.texto), ...s.items.map(i=>i.texto), ...s.campos.map(c=>c.etiqueta), ...s.nodos.map(n=>n.texto),
+    ...(s.datos||[]).map(d=>d.nombre + ' ' + d.cab.join(' '))].join(' | '), 900);
+}
+const palabras = t => new Set(nq(t).split(/[^a-z0-9ñ]+/).filter(w=>w.length > 3));
+function parecido(a, b){ const A1 = palabras(a), B1 = palabras(b); if (!A1.size || !B1.size) return 0; let c = 0; A1.forEach(w=>{ if (B1.has(w)) c++; }); return c / (A1.size + B1.size - c); }
+
 /* ----- generar el supuesto ----- */
 const ESQUEMA = `{
  "tipo": "figura" | "calculo" | "clasificar" | "test",
@@ -8123,8 +8148,9 @@ const ESQUEMA = `{
  "preguntas": [{"texto":"…","opciones":["…","…","…","…"],"respuesta":"…","porque":"…","cita":"…"}],
  "cita": "frase copiada LITERALMENTE del material que sostiene el supuesto"
 }`;
-function promptGen(x, mat, aviso2){
-  const prev = (x.historial||[]).slice(-6).map(h=>'- '+h.titulo).join('\n') || '(ninguno)';
+function promptGen(x, mat, aviso2, plan){
+  const prev = (x.historial||[]).slice(-6).map(h=>`- «${h.titulo}»${h.esc ? ' (escenario: ' + h.esc + ')' : ''}${h.res ? ': ' + h.res : ''}`).join('\n') || '(ninguno)';
+  plan = plan || planSup(x);
   const fallos = (x.fallos||[]).slice(-6).map(f=>`- En «${f.titulo}»: ${f.texto}`).join('\n');
   const errs = errActivos(x);
   const errTxt = errs.length ? `\nERRORES DEL OPOSITOR QUE TIENE QUE SUPERAR (los detectó su preparador en supuestos anteriores):\n${errs.map(e=>`- [${e.id}] ${e.tipo}${e.detalle ? ' — ' + e.detalle : ''}`).join('\n')}\nIncluye al menos un elemento preguntado que sea una TRAMPA para cada uno de estos errores: si lo repite, falla ese elemento. Marca ese nodo, línea, campo, item o pregunta con "error":"<id>". No lo anuncies en el texto.\n` : '';
@@ -8140,8 +8166,15 @@ MATERIAL DE SU NOTA (ÚNICA fuente de las respuestas correctas, de los nombres d
 ${mat}
 """
 
-SUPUESTOS QUE YA HIZO (no repitas el caso ni los nombres):
+SUPUESTOS QUE YA HIZO (con lo que se le preguntó). El nuevo tiene que ser CLARAMENTE DISTINTO: otro escenario, otros nombres, otros datos, otra estructura de tablas y otras preguntas. No hagas una variación del mismo caso cambiando los nombres:
 ${prev}
+
+${NIVEL_TXT[plan.nivel]}
+
+ESCENARIO OBLIGATORIO: ${plan.escenario}. Adáptalo al concepto con naturalidad (inventa las tablas, entidades o cifras que pegarían en ese escenario).
+ENFOQUES OBLIGATORIOS para las preguntas (en lo que permita la forma; en figura o clasificar, aplícalos al montar el caso):
+- ${plan.enfoques.join('\n- ')}
+Si el concepto admite más de una forma (figura, calculo, clasificar, test), no uses siempre la misma: mira las de los supuestos anteriores.
 ${fallos ? `\nFALLOS QUE EL OPOSITOR HA SEÑALADO EN SUPUESTOS ANTERIORES (no los repitas):\n${fallos}\n` : ''}${errTxt}${aviso2 ? `\nAVISO SOBRE TU INTENTO ANTERIOR: ${aviso2}\n` : ''}
 Elige la forma que mejor obliga a APLICAR el concepto:
 - "figura": notaciones gráficas (símbolos de Chen o entidad-relación, DFD…). Dibujas el diagrama de un caso realista con formas numeradas y el opositor dice qué representa cada número.
@@ -8255,11 +8288,13 @@ async function generar(id){
     let mat = material(x.tema, busqueda(x)) || x.material || '';
     if (!mat) throw Object.assign(new Error('No encuentro la nota de este tema en la web. Cambia el tema en la ficha o pide a Claude «sincroniza las notas».'), {final:true});
     let sup = null, err = null, aviso2 = '';
-    const eids = new Set(errActivos(x).map(e=>e.id));
+    const eids = new Set(errActivos(x).map(e=>e.id)), plan = planSup(x), prevRes = (x.historial||[]).slice(-8).map(h=>h.res || h.titulo || '');
     for (let k = 0; k < 3 && !sup; k++){
       try{
         paso(k ? 'Rehaciendo el supuesto…' : 'Claude está creando el supuesto…');
-        let s1 = normalizar(await llamar(promptGen(x, mat, aviso2), tok), mat, eids);
+        let s1 = normalizar(await llamar(promptGen(x, mat, aviso2, plan), tok), mat, eids);
+        const sim = Math.max(0, ...prevRes.map(r=>parecido(resumenSup(s1), r)));
+        if (sim > 0.5 && k < 2){ aviso2 = 'Se parece demasiado a un supuesto anterior: cambia de escenario, de datos y de preguntas de verdad.'; continue; }
         paso('Revisando el supuesto contra tu nota…');
         let rv = null; try{ rv = await llamar(promptRev(x, mat, s1), tok); }catch(e){ if (e.cancel) throw e; }
         if (rv && rv.ok === false){
@@ -8267,7 +8302,7 @@ async function generar(id){
           else { aviso2 = 'El revisor lo rechazó: ' + arr(rv.problemas,4).join(' | '); continue; }
         } else if (rv) s1.revisado = [];
         if (s1.citasTot && s1.citasMal / s1.citasTot > 0.4 && k < 2){ aviso2 = 'Muchas citas no eran literales del material: cópialas letra por letra.'; continue; }
-        sup = s1;
+        sup = s1; sup.plan = plan;
       }catch(e){ if (e.cancel) return; if (e.final) throw e; err = e; }
     }
     if (!sup) throw err || new Error('No se pudo crear un supuesto fiable. Inténtalo otra vez.');
@@ -8300,7 +8335,7 @@ async function registrar(id, res, sup){
   const x = porId(id); if (!x) return;
   if (A.cur && A.cur.id === id) A.cur.prev = {racha:x.racha||0, etapa:x.etapa||0, dueDia:x.dueDia||'', estado:x.estado||'nuevo', ultDia:x.ultDia||'', n:(x.historial||[]).length, errores:x.errores||[]};
   const perfecto = res.ok === res.tot;
-  const y = {...x, historial:[...(x.historial||[]), {d:hoy(), p:res.p, ok:perfecto, titulo:sup.titulo, tipo:sup.tipo}].slice(-40)};
+  const y = {...x, historial:[...(x.historial||[]), {d:hoy(), p:res.p, ok:perfecto, titulo:sup.titulo, tipo:sup.tipo, ...(sup.plan ? {nivel:sup.plan.nivel, esc:sup.plan.escenario, enf:sup.plan.enfoques} : {}), res:resumenSup(sup)}].slice(-40)};
   if (perfecto){
     if (y.ultDia !== hoy()){ y.racha = (y.racha||0) + 1; y.ultDia = hoy(); if (y.racha > 3) y.etapa = Math.min((y.etapa||0) + 1, IVL.length-1); }
     y.estado = y.racha >= 3 ? 'clavado' : 'practicando';
@@ -8785,7 +8820,7 @@ function vSup(){
   const rev = s.revisado ? (s.revisado.length ? `<details><summary class="small muted" style="cursor:pointer">🔎 La revisión corrigió ${s.revisado.length} cosa${s.revisado.length>1?'s':''}</summary><ul class="small">${s.revisado.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>` : '<span class="chip good">🔎 revisado contra tu nota</span>') : '';
   const repBox = C.rep ? `<section class="panel"><label class="small" for="af-fallo"><b>¿Qué está mal?</b> (una respuesta que no es la de tu nota, una pregunta ambigua, un dato que no está en la nota…)</label><textarea id="af-fallo" data-afv="fallo" rows="3">${esc(C.fallo || '')}</textarea><div class="nav"><button class="btn" data-af="fallo-ok">Anotar el fallo y anular este supuesto</button><button class="btn sec" data-af="fallo-x">Cancelar</button></div></section>` : '';
   return `<section class="osec">${head}
-    <section class="panel"><div class="ia-meta"><span class="chip acc">${esc(TIPOS[s.tipo] || s.tipo)}</span>${rev}</div><h3 style="text-transform:none;letter-spacing:0;color:var(--fg);font-size:1rem">${esc(s.titulo)}</h3><p>${esc(s.enunciado)}</p>${vDibujos(s)}${vDatos(s)}
+    <section class="panel"><div class="ia-meta"><span class="chip acc">${esc(TIPOS[s.tipo] || s.tipo)}</span>${s.plan ? `<span class="chip ${s.plan.nivel === 1 ? 'good' : s.plan.nivel === 2 ? 'warn' : 'bad'}" title="Sube con la racha: 1 fácil, 2 medio, 3 difícil">Nivel ${s.plan.nivel} · ${NIVEL_NOM[s.plan.nivel]}</span>` : ''}${rev}</div><h3 style="text-transform:none;letter-spacing:0;color:var(--fg);font-size:1rem">${esc(s.titulo)}</h3><p>${esc(s.enunciado)}</p>${vDibujos(s)}${vDatos(s)}
       ${s.cita ? `<p class="small">${s.citaOk ? '<span class="chip good">✓ literal en tu nota</span>' : '<span class="chip warn">cita no encontrada literal en tu nota: compruébalo</span>'} <span class="muted">«${esc(s.cita)}»</span></p>` : ''}</section>
     ${vFigura(C, res)}${vCalculo(C, res)}${vItems(C, res)}${vPreguntas(C, res)}
     ${res ? `<section class="panel"><div class="result"><span class="big">${res.ok}/${res.tot}</span><span>${res.p} %${res.ok === res.tot ? ' · <b class="up">¡Perfecto!</b>' : ''}</span></div>
@@ -8809,7 +8844,7 @@ function card(x){
       ${A.edit === x._id ? `<div class="af-row"><input type="text" data-afv="titulo" value="${esc(x.titulo)}" maxlength="80" aria-label="Nombre"><button class="btn sec" data-af="ren-ok" data-id="${esc(x._id)}">Guardar</button></div>` : `<h3 class="ct" style="text-transform:none;letter-spacing:0;color:var(--fg);font-size:1rem">${esc(x.titulo)}</h3>`}
       ${A.enf[x._id] ? '<p class="small muted">Claude está identificando el concepto…</p>' : x.foco ? `<p class="small muted">Qué practicar: ${esc(x.foco)}</p>` : ''}
       <div class="af-row" style="margin-top:4px"><span class="small muted">Tema:</span>${selTemaAf(x)}</div>
-      <div class="ia-meta" style="margin-top:4px"><span class="chip ${e[1]}">${e[0]}</span>${chipDue(x)}<span class="chip">racha ${Math.min(x.racha||0,3)}/3${(x.racha||0) > 3 ? ' · mantenimiento' : ''}</span>${h.length ? `<span class="dots" aria-label="Últimos supuestos">${h.slice(-8).map(r=>`<i class="dot ${r.ok ? 'a' : 'f'}" title="${esc(r.d)} · ${r.p} %"></i>`).join('')}</span>` : ''}${(x.fallos||[]).length ? `<span class="chip">${x.fallos.length} fallo${x.fallos.length>1?'s':''} señalado${x.fallos.length>1?'s':''}</span>` : ''}${errAct(x).length ? `<span class="chip warn">🎯 ${errAct(x).length} error${errAct(x).length>1?'es':''} por superar</span>` : ''}</div></div>
+      <div class="ia-meta" style="margin-top:4px"><span class="chip ${e[1]}">${e[0]}</span>${chipDue(x)}<span class="chip">racha ${Math.min(x.racha||0,3)}/3${(x.racha||0) > 3 ? ' · mantenimiento' : ''}</span><span class="chip" title="El nivel sube con la racha y vuelve al 1 si fallas">próximo: nivel ${nivelDe(x)} · ${NIVEL_NOM[nivelDe(x)]}</span>${h.length ? `<span class="dots" aria-label="Últimos supuestos">${h.slice(-8).map(r=>`<i class="dot ${r.ok ? 'a' : 'f'}" title="${esc(r.d)} · ${r.p} %"></i>`).join('')}</span>` : ''}${(x.fallos||[]).length ? `<span class="chip">${x.fallos.length} fallo${x.fallos.length>1?'s':''} señalado${x.fallos.length>1?'s':''}</span>` : ''}${errAct(x).length ? `<span class="chip warn">🎯 ${errAct(x).length} error${errAct(x).length>1?'es':''} por superar</span>` : ''}</div></div>
       <div class="nav"><button class="btn" data-af="gen" data-id="${esc(x._id)}" ${x.tema ? '' : 'disabled title="Elige primero el tema"'}>Generar supuesto</button></div></div>
     ${(x.errores||[]).length ? `<details><summary class="small muted" style="cursor:pointer">👨‍🏫 Errores que anotó el preparador (${x.errores.length})</summary><ul class="small">${x.errores.map(e=>`<li>${e.estado === 'superado' ? '<span class="chip good">superado</span>' : `<span class="chip warn">${(e.aciertos||[]).length}/3</span>`} ${esc(e.tipo)} <span class="muted">· desde ${esc(e.d || '')}</span></li>`).join('')}</ul><p class="small muted">Cada supuesto nuevo trae una trampa para los que siguen activos (hasta 3 a la vez). Se superan acertándolos sin dudar 3 días distintos seguidos.</p></details>` : ''}
     <details><summary class="small muted" style="cursor:pointer">Lo que marcaste</summary><blockquote class="ia-q">${esc(x.texto)}</blockquote></details>
@@ -8821,7 +8856,7 @@ window.vAf = () => {
   const L = A.L.slice().sort((a,b)=>(debeHoy(b)-debeHoy(a)) || ((a.dueDia||'') < (b.dueDia||'') ? -1 : 1));
   return `<section class="osec"><h2>★★ A fondo</h2>
     <p class="muted small">Los imprescindibles de los imprescindibles: lo que se olvida fácil y hay que practicar aplicándolo, como los símbolos de la notación Chen, la matriz de confusión o las operaciones del álgebra relacional. «Generar supuesto» crea un caso nuevo a partir de tu nota (un diagrama numerado, un caso con números, una lista para clasificar o un caso con datos y preguntas), una segunda pasada lo revisa contra la nota y la web lo corrige al momento.</p>
-    <p class="small muted">Se añade seleccionando un texto y pulsando «★★ A fondo», o con «★★ Practicar a fondo» en una ficha de ★ Imprescindibles. Calendario: todos los días hasta 3 supuestos perfectos seguidos (en días distintos); después, a los 3, 7, 15 y 30 días. Si fallas uno, vuelve a diario. Si un supuesto está mal, «⚠️ Tiene un fallo» lo anula sin que cuente.</p>
+    <p class="small muted">Se añade seleccionando un texto y pulsando «★★ A fondo», o con «★★ Practicar a fondo» en una ficha de ★ Imprescindibles. Calendario: todos los días hasta 3 supuestos perfectos seguidos (en días distintos); después, a los 3, 7, 15 y 30 días. Si fallas uno, vuelve a diario. La dificultad sube con la racha: el primero es fácil (nivel 1), el segundo medio y el tercero difícil; si fallas, vuelves al nivel 1. Cada supuesto usa un escenario y unos enfoques distintos de los anteriores. Si un supuesto está mal, «⚠️ Tiene un fallo» lo anula sin que cuente.</p>
     <p class="small muted">Al corregir, «👨‍🏫 Repasar con el preparador» repasa contigo lo fallado, lo que dejaste en blanco y lo que acertaste marcando «🤔 Dudo»: averigua por qué te pasó, te lo explica con tu nota, te pide que lo expliques tú y te pone preguntas nuevas hasta que lo aciertas. Cada error queda anotado y los siguientes supuestos traen una trampa para él hasta que lo aciertes 3 días distintos seguidos.</p>
     <div class="kpis"><div class="kpi"><b>${A.L.length}</b><span>en A fondo</span></div><div class="kpi"><b>${A.L.filter(debeHoy).length}</b><span>tocan hoy</span></div><div class="kpi"><b>${A.L.filter(x=>x.estado==='clavado').length}</b><span>clavados</span></div></div>
     ${A.msg ? `<p class="small down" role="status">${esc(A.msg)}</p>` : ''}</section>

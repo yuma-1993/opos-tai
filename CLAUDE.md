@@ -348,6 +348,8 @@ Cada error queda en el campo `errores` del documento de `afondo`. Los siguientes
 
 **Calendario:** todos los días hasta 3 supuestos perfectos seguidos, en días distintos. Después, a los 3, 7, 15 y 30 días. Si falla uno, vuelve a diario.
 
+**Variedad y dificultad (web v72):** el nivel sigue a la racha: racha 0 → nivel 1 (fácil), 1 → nivel 2 (medio), 2 o más → nivel 3 (difícil), y fallar vuelve al nivel 1. El código elige un escenario (`ESCENARIOS`, sin repetir los últimos 12) y 2 enfoques (`ENFOQUES`, distintos de los de los 3 últimos), y Claude recibe el resumen de los supuestos anteriores. Si el nuevo se parece demasiado a uno de los 8 últimos (más de 0,5 de palabras en común), se rehace. El historial guarda `nivel`, `esc`, `enf` y `res`.
+
 Los datos están en la colección `afondo` (y `afondo_prep` para el preparador).
 
 ### Pestaña /opos · Hoy (plataforma web)
