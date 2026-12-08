@@ -501,9 +501,10 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 > El programa de 2026 añade al tema 7 el «Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español». La fuente de todo el apartado es el texto oficial:
 > - **Reglamento (UE) 2024/1689**, de 13 de junio de 2024 (**[[RIA (Reglamento europeo de inteligencia artificial)|RIA]]**, en inglés *AI Act*), DOUE del 12-07-2024, en vigor desde el **1-08-2024**;
 > - **modificado por el Reglamento (UE) 2026/1744** («**[[Ómnibus digital sobre IA (Reglamento (UE) 2026-1744)|Ómnibus digital sobre IA]]**»), DOUE del 24-07-2026, en vigor desde el **27-07-2026**;
-> - **RD 729/2023** (Estatuto de la [[AESIA (Agencia Española de Supervisión de Inteligencia Artificial)|AESIA]]) y **RD 817/2023** ([[Entorno controlado de pruebas de IA (sandbox, RD 817-2023)|entorno controlado de pruebas]]).
+> - **RD 729/2023** (Estatuto de la [[AESIA (Agencia Española de Supervisión de Inteligencia Artificial)|AESIA]]) y **RD 817/2023** ([[Entorno controlado de pruebas de IA (sandbox, RD 817-2023)|entorno controlado de pruebas]]);
+> - otras normas españolas sobre algoritmos en las Administraciones: **Ley 15/2022**, art. 23, y **Ley 40/2015**, art. 41.
 >
-> Textos en `examenes/_banco/leyes/` (`RIA`, `OMNIBUSIA`, `AESIA`, `SANDBOXIA`). Ojo: el RIA es un **[[Instrumentos jurídicos de la Unión Europea (Reglamento, Directiva, Decisión, Recomendación)|reglamento]]**, igual que el [[RGPD y LOPDGDD|RGPD]]: se aplica directamente en todos los Estados miembros (art. 113) y no hay que transponerlo.
+> Textos en `examenes/_banco/leyes/` (`RIA`, `OMNIBUSIA`, `AESIA`, `SANDBOXIA`, `LITND`, `LRJSP`). Ojo: el RIA es un **[[Instrumentos jurídicos de la Unión Europea (Reglamento, Directiva, Decisión, Recomendación)|reglamento]]**, igual que el [[RGPD y LOPDGDD|RGPD]]: se aplica directamente en todos los Estados miembros (art. 113) y no hay que transponerlo.
 
 ### El enfoque basado en el riesgo
 
@@ -518,6 +519,34 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 > | Riesgo **mínimo** | Sin obligaciones específicas (códigos de conducta voluntarios) | art. 95 |
 >
 > Aparte van los **[[Modelo de IA de uso general y riesgo sistémico (RIA)|modelos de IA de uso general]]** (arts. 51 a 56), con un régimen propio y más exigente si tienen **riesgo sistémico**.
+
+### Objeto y ámbito de aplicación (arts. 1 y 2)
+
+> [!complemento] Letra de la ley · arts. 1 y 2 RIA (DOUE) + Ómnibus (art. 1.1 a 1.3)
+> **Objeto (art. 1.1)**: «mejorar el funcionamiento del **mercado interior** y promover la adopción de una inteligencia artificial (IA) **centrada en el ser humano y fiable**, garantizando al mismo tiempo un elevado nivel de protección de la **salud, la seguridad y los derechos fundamentales** consagrados en la Carta, incluidos la **democracia, el Estado de Derecho y la protección del medio ambiente**… así como prestar **apoyo a la innovación**».
+>
+> **Qué establece (art. 1.2)**: a) normas armonizadas para introducir en el mercado, poner en servicio y utilizar sistemas de IA; b) **prohibiciones** de determinadas prácticas; c) **requisitos** para los sistemas de alto riesgo y obligaciones para sus operadores; d) normas de **transparencia**; e) normas para los **modelos de IA de uso general**; f) seguimiento y **vigilancia del mercado**, **gobernanza** y garantía del cumplimiento; g) medidas de **apoyo a la innovación**, con especial atención a las **pymes** y empresas emergentes (el Ómnibus añade a las «**pequeñas empresas de mediana capitalización**»).
+>
+> **A quién se aplica (art. 2.1)**:
+> - a los **proveedores** que introduzcan en el mercado o pongan en servicio sistemas de IA, o modelos de uso general, en la Unión, «con independencia de si dichos proveedores están establecidos o ubicados en la Unión o en un **tercer país**»;
+> - a los **responsables del despliegue** establecidos o ubicados en la Unión;
+> - a los proveedores y responsables del despliegue de terceros países «cuando los **resultados de salida** generados por el sistema de IA **se utilicen en la Unión**»;
+> - a los **importadores y distribuidores**, a los **fabricantes de productos** que lo integren con su nombre o marca y a los **representantes autorizados** de proveedores de fuera de la UE;
+> - a las **personas afectadas** ubicadas en la Unión.
+>
+> **A qué NO se aplica**:
+>
+> | Exclusión | Art. |
+> |---|---|
+> | Ámbitos fuera del Derecho de la Unión; no afecta a las competencias de los Estados en **seguridad nacional** | 2.3 |
+> | Sistemas usados «**exclusivamente** con fines **militares, de defensa o de seguridad nacional**», sea cual sea la entidad que lo haga | 2.3 |
+> | Autoridades de **terceros países** y **organizaciones internacionales** que usen IA en cooperación policial y judicial con la UE, con garantías suficientes | 2.4 |
+> | Sistemas o modelos desarrollados y puestos en servicio con la **investigación y el desarrollo científicos como única finalidad** | 2.6 |
+> | Investigación, prueba o desarrollo **antes** de introducirlos en el mercado. **Las pruebas en condiciones reales sí están cubiertas** | 2.8 |
+> | Responsables del despliegue **personas físicas** en una «actividad **puramente personal de carácter no profesional**» | 2.10 |
+> | Sistemas con **licencias libres y de código abierto**, **salvo** que sean de alto riesgo o entren en el art. 5 (prohibidos) o el art. 50 (transparencia) | 2.12 |
+>
+> Además, el RIA **no afecta** al RGPD ni a las Directivas 2002/58/CE y 2016/680 (2.7; con el Ómnibus, «sin perjuicio de sus artículos **4 bis** y 59») y deja que la UE y los Estados mantengan o introduzcan normas **más favorables a los trabajadores** sobre el uso de IA por los empleadores (2.11).
 
 ### Definiciones clave (art. 3)
 
@@ -584,6 +613,72 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 >
 > **[[Evaluación de impacto relativa a los derechos fundamentales (art. 27 RIA)|Evaluación de impacto relativa a los derechos fundamentales]] (art. 27)**: antes de desplegar un sistema de alto riesgo del art. 6.2 (salvo los de infraestructuras críticas), la hacen los responsables del despliegue que sean **organismos de Derecho público** o **entidades privadas que prestan servicios públicos**, y los que evalúen la solvencia o fijen precios de seguros de vida y salud (anexo III, 5.b y 5.c). Si ya se hizo una **EIPD** del RGPD (art. 35), se puede remitir a ella (art. 27.4, redacción del Ómnibus). No confundir con la [[Evaluación de Impacto relativa a la Protección de Datos (EIPD)|EIPD]].
 
+### Requisitos de los sistemas de alto riesgo (arts. 8 a 15)
+
+> [!complemento] Letra de la ley · capítulo III, sección 2 RIA (DOUE) + Ómnibus (art. 1.9 y 1.10)
+> Los sistemas de alto riesgo «cumplirán los requisitos establecidos en la presente sección, teniendo en cuenta sus finalidades previstas, así como el **estado actual de la técnica** generalmente reconocido» (art. 8.1). Los requisitos son los de los arts. 9 a 15:
+>
+> | Art. | Requisito | Lo que dice la ley |
+> |---|---|---|
+> | 9 | **Sistema de gestión de riesgos** | «proceso **iterativo continuo** planificado y ejecutado durante **todo el ciclo de vida**». Etapas: a) determinar y analizar los riesgos conocidos y previsibles; b) estimarlos y evaluarlos, también ante un «**uso indebido razonablemente previsible**»; c) evaluar otros riesgos con los datos de la **vigilancia poscomercialización** (art. 72); d) adoptar medidas. Hay que fijarse en si afecta a **menores de dieciocho años** y otros colectivos vulnerables (9.9) |
+> | 10 | **Datos y gobernanza de datos** | Los conjuntos de **entrenamiento, validación y prueba** serán «pertinentes, suficientemente **representativos** y, en la mayor medida posible, **carecerán de errores** y estarán **completos**» (10.3), y se examinarán y corregirán los **sesgos** (10.2 f y g). El tratamiento de categorías especiales de datos para corregir sesgos estaba en el 10.5: el Ómnibus **suprime el 10.5** y lo pasa al **art. 4 bis** |
+> | 11 | **Documentación técnica** | Se elabora **antes** de la introducción en el mercado o puesta en servicio y se mantiene actualizada; como mínimo, lo del **anexo IV**. Las pymes y, con el Ómnibus, las pequeñas empresas de mediana capitalización pueden usar un **formulario simplificado** |
+> | 12 | **Conservación de registros** | Permitirán técnicamente el «**registro automático de acontecimientos**» («**archivos de registro**») a lo largo de todo el ciclo de vida, para la **trazabilidad** |
+> | 13 | **Transparencia** y comunicación de información a los responsables del despliegue | Transparencia suficiente para que el responsable del despliegue «**interprete y use correctamente** sus resultados de salida»; van acompañados de **instrucciones de uso** |
+> | 14 | **Supervisión humana** | Podrán «ser vigilados de manera efectiva por **personas físicas**», con herramientas de **interfaz humano-máquina**. La persona debe poder: entender sus capacidades y limitaciones; ser consciente del «**sesgo de automatización**» (confiar en exceso en los resultados); interpretarlos; **decidir no usarlo** o descartar o revertir sus resultados; e **interrumpirlo** «pulsando un **botón de parada**» (14.4) |
+> | 15 | **Precisión, solidez y ciberseguridad** | Nivel adecuado durante todo el ciclo de vida. Solidez con **redundancia técnica** («copias de seguridad o planes de prevención contra fallos»); si siguen aprendiendo, evitar los **bucles de retroalimentación**; ciberseguridad frente al «**envenenamiento de datos**», el «**envenenamiento de modelos**», los «**ejemplos adversarios**» o «evasión de modelos» y los ataques a la confidencialidad (15.5) |
+>
+> **Identificación biométrica remota** (anexo III, 1.a): no se toma ninguna decisión basada en la identificación «salvo si **al menos dos personas físicas**… han verificado y confirmado por separado dicha identificación» (14.5). No se exige en policía, migración, control fronterizo o asilo si el Derecho lo considera desproporcionado.
+
+> [!tip] Truco (de Claude) para los 7 requisitos, en el orden de la vida del sistema
+> **Antes de construirlo**: riesgos (9) y datos (10) · **El papeleo**: documentación (11) y registros (12) · **Al usarlo**: transparencia (13) y supervisión humana (14) · **Cómo funciona**: precisión, solidez y ciberseguridad (15).
+> Trampa: la supervisión humana (art. 14) es un **requisito del sistema** que diseña el proveedor; el **responsable del despliegue** es quien la encarga a personas con «competencia, formación y autoridad» (art. 26.2).
+
+### Obligaciones de los proveedores y de los responsables del despliegue (arts. 16, 26, 43 a 49, 71 y 73)
+
+> [!complemento] Letra de la ley · capítulo III, secciones 3 y 5, y arts. 71 y 73 RIA (DOUE)
+> **Proveedor de un sistema de alto riesgo (art. 16)**: cumplir los requisitos de la sección 2; poner en el sistema su **nombre, marca y dirección de contacto**; tener un **sistema de gestión de la calidad** (art. 17); conservar la documentación (art. 18) y los archivos de registro que controle (art. 19); someterlo a la **evaluación de la conformidad** (art. 43) **antes** de introducirlo en el mercado; redactar la **declaración UE de conformidad** (art. 47); poner el **marcado CE** (art. 48); **registrarlo** (art. 49.1); adoptar medidas correctoras; demostrar la conformidad si lo pide la autoridad; y cumplir los requisitos de **accesibilidad** (Directivas 2016/2102 y 2019/882).
+>
+> **Responsable del despliegue de un sistema de alto riesgo (art. 26)**:
+>
+> | Obligación | Apdo. |
+> |---|---|
+> | Usarlo **con arreglo a las instrucciones de uso** | 26.1 |
+> | Encargar la **supervisión humana** a personas físicas con «la **competencia, la formación y la autoridad** necesarias» | 26.2 |
+> | Que los **datos de entrada** sean pertinentes y suficientemente representativos, si los controla | 26.4 |
+> | Vigilar su funcionamiento; si presenta un riesgo, informar al proveedor y a la autoridad de vigilancia del mercado y **suspender su uso**; los **incidentes graves**, primero al proveedor | 26.5 |
+> | Conservar los archivos de registro que controle «de **al menos seis meses**» | 26.6 |
+> | Si es **empleador**: informar a los **representantes de los trabajadores** y a los trabajadores afectados **antes** de usarlo en el lugar de trabajo | 26.7 |
+> | Si es **autoridad pública**: registrarse (art. 49) y **no usar** un sistema que no esté en la **base de datos de la UE**, informando al proveedor o distribuidor | 26.8 |
+> | Identificación biométrica remota **en diferido** (búsqueda de un sospechoso): pedir autorización a una autoridad **judicial o administrativa** antes o, como mucho, en **cuarenta y ocho horas** | 26.10 |
+> | Si toma o ayuda a tomar **decisiones sobre personas físicas** (anexo III): **informarles** de que están expuestas a un sistema de alto riesgo | 26.11 |
+>
+> **Evaluación de la conformidad (art. 43)**:
+> - **Anexo III, punto 1 (biometría)**: si el proveedor aplicó las normas armonizadas o especificaciones comunes, elige entre **control interno (anexo VI)** o evaluación con **organismo notificado (anexo VII)**; si no las aplicó, **anexo VII** obligatorio.
+> - **Anexo III, puntos 2 a 8**: «control interno a que se refiere el **anexo VI**, que **no contempla la participación de un organismo notificado**».
+> - **Anexo I, sección A** (productos): el procedimiento de su propia legislación de producto, que incluye los requisitos del RIA.
+> - Toda **modificación sustancial** obliga a una evaluación nueva (43.4); los cambios ya previstos por el proveedor en la evaluación inicial no lo son.
+>
+> **Certificados (art. 44.2)**: validez máxima de **cinco años** (anexo I) o **cuatro años** (anexo III), prorrogables por los mismos periodos tras una nueva evaluación.
+> **Declaración UE de conformidad (art. 47)**: por escrito, **legible por máquina**, con firma **electrónica o manuscrita**, una por sistema, a disposición de las autoridades **diez años**. Con ella el proveedor «asumirá la responsabilidad» del cumplimiento.
+> **Marcado CE (art. 48)**: «visible, legible e indeleble»; si el sistema se proporciona digitalmente, **marcado CE digital**; si interviene un organismo notificado, va seguido de su **número de identificación**.
+>
+> **Registro (art. 49) y base de datos de la UE (art. 71)**:
+> - El **proveedor** registra el sistema y a sí mismo **antes** de introducir en el mercado un sistema del **anexo III**, salvo los del **punto 2** (infraestructuras críticas), que se registran **a nivel nacional** (49.1 y 49.5). También registra los que él mismo ha concluido que **no son de alto riesgo** por el art. 6.3 (49.2).
+> - Los responsables del despliegue que sean **autoridades públicas** se registran y registran su **utilización** (49.3).
+> - Policía, migración, asilo y fronteras (anexo III, puntos 1, 6 y 7): en una «**sección segura no pública**» (49.4).
+> - La base de datos la crea y mantiene la **Comisión** con los Estados; lo registrado según el art. 49 es **público**, fácil de consultar y **legible por máquina** (71.1 y 71.4), salvo la sección no pública.
+>
+> **Incidentes graves (art. 73)**: el **proveedor** los notifica a la **autoridad de vigilancia del mercado** del Estado donde se produjo:
+>
+> | Caso | Plazo máximo desde que se conoce |
+> |---|---|
+> | General | **15 días** |
+> | Infracción generalizada o alteración grave e irreversible de **infraestructuras críticas** (art. 3.49.b) | **2 días** |
+> | **Fallecimiento** de una persona | **10 días** |
+>
+> Se puede enviar primero una notificación incompleta y después la completa (73.5).
+
 ### Transparencia (art. 50) y modelos de uso general (arts. 51 a 56)
 
 > [!complemento] Letra de la ley · arts. 50 y 51 RIA (DOUE)
@@ -594,6 +689,34 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 > - 50.4: quien despliega un sistema que genera una **ultrasuplantación** (*deepfake*) hace público que el contenido es artificial (en obras manifiestamente creativas, satíricas o de ficción, basta con indicar que existe).
 >
 > **Art. 51 (riesgo sistémico)**: se **presume** que un modelo de uso general tiene «capacidades de gran impacto» cuando el cálculo usado para entrenarlo es «superior a **10^25**» operaciones de coma flotante (**FLOP**). La Comisión puede cambiar el umbral mediante actos delegados.
+
+> [!complemento] Letra de la ley · arts. 53 a 56 y 101 RIA (DOUE) + Ómnibus (art. 1.21)
+> **Todos los proveedores de modelos de uso general (art. 53.1)**:
+> - a) **documentación técnica** del modelo (entrenamiento, pruebas y resultados; **anexo XI**) para la **Oficina de IA** y las autoridades nacionales;
+> - b) información y documentación para los **proveedores que integren el modelo** en sus sistemas (**anexo XII**);
+> - c) directrices para cumplir los **derechos de autor**, incluida la **reserva de derechos** de la Directiva 2019/790;
+> - d) un **resumen público** «suficientemente detallado» del **contenido usado para el entrenamiento**, con el modelo de la Oficina de IA.
+>
+> **Código abierto (53.2)**: si el modelo tiene licencia libre y de código abierto y publica sus parámetros (incluidos los **pesos**), queda exento de las letras **a) y b)**, pero **no** de c) y d). La excepción **no vale** para los modelos **con riesgo sistémico**.
+>
+> **Proveedores de fuera de la UE (art. 54)**: nombran por mandato escrito un **representante autorizado** establecido en la Unión, que conserva la documentación **diez años**.
+>
+> **Además, con riesgo sistémico (art. 55.1)**: a) evaluar el modelo, con **pruebas de simulación de adversarios**; b) evaluar y mitigar los riesgos sistémicos a escala de la Unión; c) comunicar **incidentes graves** a la **Oficina de IA**; d) un nivel adecuado de **ciberseguridad** del modelo y de su infraestructura física.
+>
+> **Códigos de buenas prácticas (art. 56)**: los fomenta la **Oficina de IA**. Sirven para **demostrar** que se cumplen los arts. 53 y 55 «hasta que se publique una **norma armonizada**» (53.4 y 55.2). La Comisión evalúa si son adecuados, teniendo en cuenta el dictamen del Consejo de IA (56.6, redacción del Ómnibus).
+>
+> **Multas a los proveedores de modelos de uso general (art. 101)**: las impone la **Comisión**, hasta el **3 %** del volumen de negocios mundial o **15 000 000 €**, «si esta cifra es **superior**».
+
+### Derechos de las personas afectadas (arts. 85 a 87)
+
+> [!complemento] Letra de la ley · arts. 85, 86 y 87 RIA (DOUE)
+> | Derecho | Quién y ante quién | Art. |
+> |---|---|---|
+> | **Reclamación** | «toda persona física o jurídica» que crea que se ha infringido el RIA, ante la **autoridad de vigilancia del mercado** | 85 |
+> | **Explicación** de decisiones individuales | Quien se vea afectado por una decisión del **responsable del despliegue** basada en un sistema de alto riesgo del **anexo III** (salvo el punto 2), que produzca **efectos jurídicos** o le afecte considerablemente y perjudique su salud, seguridad o derechos fundamentales. Tiene derecho a «explicaciones **claras y significativas** acerca del **papel que el sistema de IA ha tenido** en el proceso de toma de decisiones y los **principales elementos de la decisión** adoptada» | 86 |
+> | Protección de los **denunciantes** | Se aplica la **Directiva (UE) 2019/1937** | 87 |
+>
+> No confundir con el **art. 22 RGPD**: este da derecho a **no ser objeto** de una decisión basada **únicamente** en el tratamiento automatizado (con excepciones: contrato, ley o **consentimiento explícito**) y, en esos casos, como mínimo a obtener **intervención humana**, expresar el punto de vista e impugnar la decisión. El art. 86 RIA no prohíbe la decisión: da derecho a que **te la expliquen**.
 
 ### Gobernanza, sanciones y calendario
 
@@ -639,8 +762,19 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 >
 > **Entorno controlado de pruebas** (*sandbox*), RD 817/2023, de 8 de noviembre: se ensaya el cumplimiento de requisitos por sistemas de IA de riesgo, y regula cómo se eligen los sistemas y las entidades participantes (art. 1). El RIA obliga a que cada Estado tenga **al menos uno** a escala nacional (art. 57.1); el Ómnibus retrasa la fecha a más tardar el **2-08-2027**.
 
-> [!complemento] Conocimiento general de Claude: la ley española de IA no está aprobada (comprobado el 02-12-2026)
-> El **Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial** se publicó en el Boletín Oficial de las Cortes Generales el **12-06-2026**. Regula el **régimen sancionador** español del RIA, los espacios controlados de pruebas y el uso de la IA en el sector público estatal (p. ej. un inventario de sistemas de IA usados en procedimientos administrativos). A **02-12-2026 no está en el BOE** como ley; algunas fuentes dicen que caducó al disolverse las Cortes (sin verificar). Si se aprueba antes del examen, hay que añadirla, porque cuenta la ley vigente el día del examen.
+> [!complemento] Letra de la ley · otras normas españolas vigentes sobre IA y algoritmos en las Administraciones (BOE)
+> **Ley 15/2022, integral para la igualdad de trato y la no discriminación, art. 23 «Inteligencia Artificial y mecanismos de toma de decisión automatizados»**:
+> 1. «En el marco de la **Estrategia Nacional de Inteligencia Artificial**, de la **Carta de Derechos Digitales** y de las iniciativas europeas», las Administraciones públicas **favorecerán** mecanismos para que los algoritmos que usen para tomar decisiones tengan en cuenta «criterios de **minimización de sesgos, transparencia y rendición de cuentas**, siempre que sea factible técnicamente». Estos mecanismos incluyen su **diseño y datos de entrenamiento** y abordan su **potencial impacto discriminatorio**; para ello se promoverán **evaluaciones de impacto** del posible sesgo discriminatorio.
+> 2. En los algoritmos de toma de decisiones, las Administraciones «**priorizarán la transparencia** en el diseño y la implementación y la **capacidad de interpretación** de las decisiones».
+> 3. Las Administraciones públicas **y las empresas** promoverán una IA «**ética, confiable y respetuosa con los derechos fundamentales**», siguiendo las recomendaciones de la UE.
+> 4. «Se promoverá un **sello de calidad de los algoritmos**».
+>
+> **Ley 40/2015 (LRJSP), art. 41 «[[Actuación administrativa automatizada]]»**: es «cualquier acto o actuación realizada **íntegramente a través de medios electrónicos** por una Administración Pública en el marco de un procedimiento administrativo y en la que **no haya intervenido de forma directa un empleado público**». Antes hay que fijar el órgano competente para las especificaciones, programación, mantenimiento, supervisión, control de calidad y, en su caso, **auditoría del sistema y de su código fuente**, y el órgano **responsable a efectos de impugnación**. Ver también [[B1 - T9.1 INSTRUMENTOS DE ACCESO|B1-T9.1]] (sello electrónico y CSV).
+>
+> Trampa: la Ley 15/2022 usa verbos de **fomento** («favorecerán», «priorizarán», «promoverán»), no de obligación; las obligaciones exigibles de los sistemas de IA están en el RIA.
+
+> [!complemento] Conocimiento general de Claude: no hay ley española de IA, el proyecto caducó (comprobado en la ficha del Congreso el 08-12-2026)
+> El **Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial** (expediente **121/000096**, del Gobierno) se presentó el 28-05-2026 y se publicó en el BOCG el **12-06-2026**. Regulaba el **régimen sancionador** español del RIA, los espacios controlados de pruebas y el uso de la IA en el sector público estatal (p. ej. un inventario de sistemas de IA usados en procedimientos administrativos). Se quedó en la fase de enmiendas: la ficha oficial dice «**Concluido - (Caducado)**» desde el **06-10-2026** (caducidad publicada en el BOCG D-610 del 04-11-2026). La ficha no dice el motivo. Por tanto, **no hay ley española general de IA**: la adaptación vigente es el RIA (aplicación directa) más los RD 729/2023 y 817/2023. Si se presenta y aprueba una ley nueva antes del examen, hay que añadirla, porque cuenta la ley vigente el día del examen.
 >
 > Además, las Administraciones deben tener en cuenta el ENS ([[B1 - T8 ACCESO ELECTRONICO, ENS Y ENI|B1-T8]]) y la protección de datos al usar IA: el RIA no desplaza al RGPD (art. 2.7). El Ómnibus añade el **art. 4 bis**, que permite tratar **categorías especiales de datos** solo si es «estrictamente necesario» para **detectar y corregir sesgos**, y con garantías.
 
@@ -680,4 +814,11 @@ El Presidente de la AEPD tiene un mandato de **5 años**, renovable **una vez**.
 - 🧩 Riesgo sistémico: > 10^25 FLOP de entrenamiento (art. 51.2). Transparencia: avisar de que hablas con una IA, marcar contenido sintético, avisar de deepfakes.
 - 🧩 Multas RIA: 35 M€ / 7 % (prohibidas), 15 M€ / 3 % (otras), 7,5 M€ / 1 % (información inexacta); pymes, la menor. Consejo de IA: un representante por Estado, 3 años renovable una vez; Oficina de IA en la Comisión.
 - 🧩 Fechas: prohibiciones 2-02-2025; uso general y gobernanza 2-08-2025; general 2-08-2026; alto riesgo anexo III 2-12-2027 y anexo I 2-08-2028 (Ómnibus).
-- 🧩 España: AESIA (RD 729/2023), Agencia Estatal con sede en A Coruña, adscrita vía Secretaría de Estado de Digitalización e IA; sandbox (RD 817/2023). La ley orgánica de gobernanza de la IA no está aprobada (02-12-2026).
+- 🧩 Ámbito (art. 2): proveedores aunque estén fuera de la UE, y terceros países si el resultado se usa en la UE. No se aplica a: fines exclusivamente militares, de defensa o de seguridad nacional; I+D científica como única finalidad; investigación previa al mercado (las pruebas en condiciones reales sí entran); uso personal no profesional; código abierto, salvo alto riesgo, art. 5 o art. 50.
+- 🧩 Requisitos de alto riesgo (arts. 9-15): gestión de riesgos (iterativa, todo el ciclo de vida), datos (representativos, sin errores, completos, sin sesgos), documentación técnica (anexo IV, antes del mercado), registros automáticos (logs), transparencia e instrucciones de uso, supervisión humana (sesgo de automatización, botón de parada; biometría: 2 personas verifican), precisión, solidez y ciberseguridad (envenenamiento de datos y modelos, ejemplos adversarios).
+- 🧩 Proveedor (art. 16): gestión de la calidad, evaluación de la conformidad, declaración UE (10 años, legible por máquina), marcado CE, registro en la base de datos de la UE. Conformidad (art. 43): anexo III 2-8 = control interno (anexo VI), sin organismo notificado; biometría puede requerir anexo VII. Certificados: 5 años (anexo I), 4 años (anexo III).
+- 🧩 Responsable del despliegue (art. 26): seguir las instrucciones, supervisión humana con competencia, formación y autoridad, logs al menos 6 meses, avisar a los trabajadores antes de usarlo, informar a las personas afectadas (anexo III), autoridades públicas: registrarse y no usar sistemas sin registrar. Biometría en diferido: autorización en 48 h.
+- 🧩 Incidentes graves (art. 73): 15 días; 2 días (infraestructuras críticas o infracción generalizada); 10 días (fallecimiento).
+- 🧩 Uso general (art. 53): documentación técnica, información a integradores, derechos de autor, resumen público del entrenamiento; código abierto exento solo de documentación e información, salvo riesgo sistémico. Riesgo sistémico (art. 55): simulación de adversarios, mitigar riesgos, incidentes a la Oficina de IA, ciberseguridad. Multas de la Comisión: 3 % o 15 M€, la mayor (art. 101).
+- 🧩 Derechos: reclamación ante la autoridad de vigilancia del mercado (art. 85); explicación clara y significativa del papel de la IA en la decisión (art. 86, alto riesgo del anexo III); denunciantes, Directiva 2019/1937 (art. 87). Art. 22 RGPD = derecho a no ser objeto de decisiones solo automatizadas.
+- 🧩 España: AESIA (RD 729/2023), Agencia Estatal con sede en A Coruña, adscrita vía Secretaría de Estado de Digitalización e IA; sandbox (RD 817/2023). No hay ley española general de IA: el proyecto de ley orgánica (121/000096) caducó el 06-10-2026. Ley 15/2022 art. 23: algoritmos públicos con minimización de sesgos, transparencia y rendición de cuentas, evaluaciones de impacto y sello de calidad de los algoritmos. Ley 40/2015 art. 41: actuación administrativa automatizada (sin intervención directa de un empleado público; órgano responsable a efectos de impugnación).
