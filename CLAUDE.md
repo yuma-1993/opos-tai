@@ -208,9 +208,21 @@ En toda la web, al seleccionar un texto aparece la burbuja «✨ Explicar con Cl
 
 ### Vídeos explicativos (plataforma web)
 
-Pestaña «Vídeos» (y botón «🎬 Hacer vídeo» en cada tema): se eligen los apartados (`##`) de la nota de un tema y Claude (Sonnet 5.5) genera, capítulo a capítulo, un guion de escenas fiel a la nota, de lo general a lo concreto, con analogías y pausas de recuerdo activo; una segunda pasada lo contrasta con la nota y corrige cifras, listas y datos inventados. No es vídeo de IA generativa: son escenas animadas hechas en la propia web (puntos, tablas, comparativas, flujos, datos, analogías, mnemotecnias) sincronizadas con la voz (la de Claude vía `tts`, con respaldo de la voz del navegador). Se guardan en `videos` / `video_caps` / `video_prog` (progreso y respuestas de las pausas). Las pausas falladas pasan solas a «Lo que me cuesta», y se pueden pasar a Anki. «No lo entendí» abre el panel ✨ con esa escena. Sin MP4 descargable.
+Pestaña «Vídeos» (y botón «🎬 Hacer vídeo» en cada tema): se eligen los apartados (`##`) de la nota de un tema y Claude (Sonnet 5.5) genera, capítulo a capítulo, un guion de escenas fiel a la nota, de lo general a lo concreto, con analogías y pausas de recuerdo activo; una segunda pasada lo contrasta con la nota y corrige cifras, listas y datos inventados. No es vídeo de IA generativa: son escenas animadas hechas en la propia web (puntos, tablas, comparativas, flujos, datos, analogías, mnemotecnias) sincronizadas con la voz (la de Claude vía `tts`, con respaldo de la voz del navegador). Se guardan en `videos` / `video_caps` / `video_prog` (progreso y respuestas de las pausas). Las pausas falladas pasan solas a «Lo que me cuesta», y se pueden pasar a Anki. «No lo entendí» abre el panel ✨ con esa escena. Sin MP4 descargable. Desde la web v79, los capítulos largos se escriben en dos entregas y el lector arregla el JSON mal formado o cortado; si aun así falla, «Reintentar» sigue por ese capítulo.
+
+### 🔤 La rueda (plataforma web)
+
+Desde la web v90 (14-12-2026). Es una rueda de términos: se lee una definición y hay que escribir el término de memoria. Cada letra pide un término que «empieza por» o «contiene la» letra. Se puede responder o pulsar «Paso», que la deja para la segunda vuelta. Hay reloj opcional y «Mi respuesta valía» para corregir a mano. Tiene nombre y aspecto propios, sin copiar ningún programa de televisión.
+
+- **Términos:** por apartado (`##`). Claude (Sonnet 5.5) saca de 6 a 9 de la nota, cada uno con sus variantes, una definición que no puede contener el término y una cita. El código descarta los términos cuya cita no es literal o cuya definición chiva el término. Se guardan en `rueda_terms`, con el id `<tema>__<slug del apartado>`.
+- **Mini-rueda:** al final de cada capítulo de vídeo, con hasta 8 letras. Se prepara al empezar el capítulo y sustituye a su última pausa de recuerdo. Se puede saltar y se apaga con el chip «🔤 Rueda» del reproductor.
+- **Rueda completa del tema:** hasta 25 letras, empezando por lo fallado. Se abre desde el panel de la pestaña Vídeos, que también saca los términos de los apartados que falten. Sale en el 📅 Calendario (tarea `rueda`) a los 2 días de la mini-rueda; si se acierta el 80 %, vuelve a los 7, 15, 30 y 60 días, y si no, a los 2.
+- **Fallos:** ⚑ Me cuesta (id `rueda__…`) y ＋ Anki.
+- **Datos:** `rueda_st/<tema>` (`terms` con aciertos y fallos por término, `paso`, `prox` e `hist`).
 
 ### Test Daypo (plataforma web)
+
+**Menú único (web v93, 16-12-2026):** ya no hay subpestañas ni «Test de origen». Hay un botón «🎲 Banco de tests» (todo mezclado, sin repetir preguntas) y «Elegir un test ▾», un menú con buscador y los 95 tests por bloques: se pulsa un nombre para abrirlo o se marcan varias casillas para mezclarlos. El grupo de cada test sale de su nombre (`DPG`); si uno nuevo no encaja, va a «Otros». La selección está en `S.dp.sel` (`b:<origen>` del banco, `s:<título>` importado). «Examen 1» estaba en los dos sitios: se usa la versión importada. En `daypo_res`, `sec` es el título del test importado, `banco` o `mezcla`, y `fuentes` lleva los nombres. Donde abajo dice «subpestaña», léase una entrada de ese menú.
 
 Pestaña de la web con un banco de **1.983 preguntas** importadas de los 51 XML de Daypo de `plataforma tests daypo/` (1.575 de opción múltiple y 408 de «Relaciona», sin duplicadas). Se elige el número de preguntas, el tipo y los tests de origen; el test sale al azar y se corrige con A − E/3. El banco está en la colección `daypo_banco` (10 documentos) y una copia en `respaldo-plataforma/daypo_banco.json`; los resultados, en `daypo_res`, de donde sale «repasar solo mis fallos». No entraron 65 preguntas (relacionar ambiguas o con 10 o más elementos, «ordena la frase»); las 20 con imagen están ocultas por defecto porque la imagen no está en el XML.
 
@@ -218,7 +230,7 @@ Además hay **48 tests importados aparte** (TAI 0 y 47 tests de Daypo), cada uno
 
 ### 📝 Exámenes reales (plataforma web)
 
-Pestaña junto a Test Daypo con las **1.138 preguntas** de los 10 exámenes oficiales de TAI (2018–2025, LI y PI). Las respuestas salen de las plantillas definitivas del INAP (`examenes/_banco/plantillas_oficiales.json`); las 15 anuladas no se usan. Están en la colección `examenes_q`, generada con `examenes/_banco/clasificacion/banco_web.py`.
+Pestaña junto a Test Daypo con las **1.258 preguntas** utilizables de los 11 exámenes oficiales de TAI (2018–2026, LI y PI; `2026LI` es el llamamiento extraordinario de julio de 2026). Las respuestas salen de las plantillas definitivas del INAP (`examenes/_banco/plantillas_oficiales.json`); las 15 anuladas no se usan. Están en la colección `examenes_q`, generada con `examenes/_banco/clasificacion/banco_web.py`.
 
 - **Practicar:** se filtra por año, LI/PI, 1ª parte o supuestos, bloque y tema. Los supuestos traen el texto del enunciado, pero no las figuras. Se corrige con A − E/3; tiene «Repasar mis fallos y blancos», dudosas, «＋ Anki» y resultados en `examenes_res`.
 - **Derivadas:** el objetivo es llegar a unas 2.500 preguntas. Por lotes y por tema, Claude (Sonnet 5.5) escribe 2 preguntas por cada pregunta real: una con el mismo dato preguntado de otra forma y otra con un dato vecino o una mezcla de ambos. Sale de la nota, con su cita verificada por código; si la nota no lo trae, se usa conocimiento general y aparece el aviso «falta en tu nota». Se pueden reanudar y se guardan en `derivadas`.
@@ -240,7 +252,7 @@ Las preguntas nuevas del test por tema llevan `estilo:2`.
 - los distractores son el mismo artículo con una pieza cambiada;
 - la explicación empieza con el artículo y la cita, comprobada por código, y avisa con «no está en tu nota» si la nota no lo trae.
 
-Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las derivadas y a `opos-simulacro`.
+Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las derivadas y a `opos-simulacro`. Desde la web v89 también a las **explicaciones** de los temas B1: el panel ✨ y los cuatro pasos de 📖 Primera lectura («No lo entiendo», tu versión, preguntas y cierre) reciben los artículos del BOE más parecidos a lo consultado (`leyCtx`). La ley manda sobre la nota y sobre la memoria de Claude, que ya no puede afirmar de memoria reformas o derogaciones que contradigan el texto. Origen: el 14-12-2026, Claude dijo que el recurso previo «se suprimió en 2015», cuando en realidad la LO 12/2015 lo recuperó para los Estatutos.
 
 - **Leyes:** 28 normas en `examenes/_banco/leyes/` (`descargar_leyes.py`, con un `.json` y un `.txt` por norma, y `temas.json` con el tema → normas y artículos). En la web están en la colección `leyes`: 36 documentos más `_indice`.
 - **Actualizar:** si cambia una ley, vuelve a ejecutar el script y vuelve a subir los documentos.
@@ -279,12 +291,12 @@ Desde la web v64 (03-12-2026) el menú va en **6 grupos**. Al pulsar un grupo se
 
 | Grupo | Pestañas |
 |---|---|
-| 🏠 Hoy | /opos |
+| 📅 Calendario | Calendario, Repasos de /opos |
 | 🔥 Temas clave | — |
 | 📚 Estudiar | Temas y tests, Vídeos, Técnica de examen |
 | ✍️ Practicar | Simulacro, Exámenes reales, Test Daypo |
 | 🔁 Repasar | Anki, Al límite, Imprescindibles, Mis artículos, Lo que me cuesta, Dudosas, Cuaderno de errores |
-| 📊 Seguimiento | Cómo voy, Prioridades, Calendario |
+| 📊 Seguimiento | Cómo voy, Prioridades |
 
 Los grupos están en `MENU_G`. Si se añade una pestaña, hay que meterla en un grupo.
 
@@ -384,6 +396,20 @@ Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 
 
 Pestaña de consulta con la regla de las dudas (cuándo compensa contestar con A − E/3) y 12 consejos: cómo responder durante el examen (en varias vueltas, usar unas preguntas como pista de otras, cuándo cambiar una respuesta, negaciones, reservas, pasar a la hoja por bloques), pistas para desempatar, estrategia de nota (plazas y supuesto) y técnicas de estudio (recuerdo activo, espaciado e intercalado, análisis de errores, simulacros en condiciones reales). Es estática: no guarda datos.
 
+### 🆕 Cambios legislativos 2026 (plataforma web)
+
+Pestaña de 📚 Estudiar (`#cambios`, web v88): cada artículo de las leyes del Bloque I que una reforma de 2026 ha tocado, **entero y con el texto vigente** (BOE consolidado), sin comparativas con la redacción anterior (decisión del usuario: quiere conocer el artículo completo, no qué ha cambiado). Entran:
+
+- Ley 53/1984, por el RDL 40/2026;
+- TREBEP, arts. 48 y 49, por el RDL 42/2026 (pendiente de convalidar);
+- Ley 39/2006, por la Ley 4/2026 y el RDL 36/2026;
+- RDLeg 1/2013, por la Ley 4/2026;
+- Reglamento de IA, por el Ómnibus 2026/1744. No hay texto consolidado, así que va el texto de 2024 más lo que el Ómnibus sustituye o añade, literal.
+
+Cada artículo tiene «✨ Explícame el artículo» (Sonnet 5.5): idea, apartado a apartado, datos preguntables con su cita comprobada por código, trampas y un ejemplo. Hay también «Explicar todos los de esta ley». Las explicaciones se guardan en la colección `cambios_exp` (id `<LEY>__<artículo>`). Además: buscador, «Ir a un artículo» y un test de 27 preguntas tipo INAP (A − E/3).
+
+Archivos: en `examenes/_banco/cambios_2026/`, `extraer.py` (API del BOE → `cambios.json`), `construir.py`, que genera `Boveda - Bloque 1/notas/Cambios legislativos 2026.md` y `respaldo-plataforma/web/datos/cambios.md`, y `test.json` (copiado a `datos/cambios_test.json`). `claves.md` es el resumen de cambios de la v87 y ya no se usa. Si sale otra reforma, hay que volver a ejecutar los dos scripts y publicar `datos/cambios.md`, sin tocar la página.
+
 ### 📖 Primera lectura (plataforma web)
 
 Pestaña dentro de cada tema, para **empezar un tema nuevo**: se lee la nota apartado a apartado (`##`, con los mismos ids que Al límite) con Claude (Sonnet 5.5) como compañero. Cada apartado tiene 4 pasos, y en cada momento solo se ve el paso actual:
@@ -405,6 +431,32 @@ No escribe nada en la bóveda. Pendiente: usar también el PDF del temario; hoy,
 ### Al límite (plataforma web)
 
 Pestaña de recuerdo exigente basada en las *dificultades deseables* (Bjork; Roediger y Karpicke 2006): si recordar cuesta, se almacena mejor. Sesión de 15 a 20 minutos sobre **un apartado (`##`)** de la nota: estructura de memoria → escritura libre → huecos que detecta el propio usuario → segundo intento → corrección de Claude (Sonnet 5.5) contra la nota. La nota (% de puntos de la nota recordados, sin ponderar) solo cuenta puntos cuya cita se verifica por código como literal en la nota. La dificultad (niveles 0 a 3, por apartado) sube con dos notas seguidas por encima del 85 % y baja con menos del 30 %; las pruebas en frío siguen 1, 3, 7, 15, 30, 60 y 90 días. Los fallos se enseñan y el usuario decide qué va a «⚑ Me cuesta» y a Anki. Aviso al releer un tema sin volcado reciente (solo en temas 🔥🔥🔥) y meta diaria de un apartado. El selector de tema muestra solo los 🔥🔥🔥; «Otro tema…» abre la lista completa, y las pruebas en frío ya programadas de otros temas siguen saliendo. Datos en `limite_ap`, `limite_ses`. Especificación completa y decisiones en `Especificaciones/Al límite - especificación.md`. Pendiente: plan de hoy de /opos, volcado a la bóveda y tipo test en fase avanzada.
+
+### 📍 Cáceres: notas de corte y destinos (plataforma web)
+
+Desde la web v93, cada plaza de 2025 y 2024 lleva la directa de cada parte y la nota sobre 10 ((1ª parte + supuesto × 4) / 16) de quien la cogió, sacadas de las listas de aprobados del BOE (PDF en `DESTINOS/`, constante `NT`); también hay una tabla de la nota necesaria según las plazas que salgan. No se publican nombres.
+
+Grupo propio del menú (`#dest`, web v74). El objetivo del usuario es destino por este orden: **Cáceres ciudad → resto de municipios de la provincia → provincia de Badajoz → colindantes (Salamanca, Toledo, Ávila)**, hasta 1 h 30 (2 h como mucho), por turno libre general. Todo el apartado va por esas zonas (web v75). Pestañas: «¿Me llega a Cáceres?» (calculadora), «Destinos», «Notas de corte», «Si no llega» y «Otras oposiciones». Los datos son fijos, dentro de la página (BOE e INAP, 10-12-2026): hay que actualizarlos a mano cuando salgan los nombramientos del examen de 2026. Detalle en `Especificaciones/Cáceres - notas de corte y destinos.md`.
+
+El corte real de 2026 (24 de 80) sustituye al 40 en 📊 Cómo voy y 🎯 Prioridades.
+
+### 📅 Calendario único (plataforma web)
+
+Pantalla de inicio (`#dia`, web v78): un calendario de mes o de semana que integra «Mi plan», el Calendario de tests y la pestaña Calendario (las dos últimas siguen accesibles desde «Ajustes y cómo funciona»). Al pulsar un día salen sus tareas, con tiempo, botón «Abrir» y casilla.
+
+- **Horas:** 3 h al día hasta el 31 de diciembre y 5 h desde enero (ajustable). Aparte, un bloque «Si puedes» que no se acumula. Domingos suaves (repaso y test); festivos, solo Anki.
+- **Fórmula de cada tema:** vídeo → leer apartado a apartado → tarjetas Anki → Al límite → test del tema (10 preguntas al día siguiente y 15 a la semana) → examen real (2 días después o más) → Daypo → derivadas. Además, 10 derivadas mezcladas lunes, miércoles y sábado, solo de temas con su test de reales ya hecho; y 20 minutos de errores de lunes a sábado (Cuaderno, Dudosas, Mis artículos y Lo que me cuesta, por turnos). Cada día: Anki, un repaso, estudio y lo que toque (lunes A fondo, miércoles Imprescindibles, viernes Daypo, domingo fallos o simulacro con lo ya estudiado).
+- **Temas:** los 23 de `T23` y, si sobra tiempo, los de `RES`; después, segunda vuelta de dos en dos. Los apartados y sus minutos están fijos en `SEC` (generados desde las notas): si cambian los `##` de una nota, hay que regenerarlos.
+- **Qué se marca solo** (web v80): casi todo, al terminarlo (vídeos, Primera lectura, tests, Anki, tarjetas, Al límite, A fondo…). Si algo no se marca, se pulsa el círculo. Lo no estudiado pasa al día siguiente.
+- **Datos:** `plan_dia/estado` (`m` = marcas, `h` = horas).
+
+### 🗓️ Calendario de tests (plataforma web)
+
+Pestaña de ✍️ Practicar (`#ctest`, web v76): qué test hacer cada día, con un botón que lo abre ya preparado. El plan empieza el 14-12-2026 y se calcula con la fecha de examen del Calendario (`cal_cfg`). Martes y jueves, reales por temas (solo 2018, 2019 y 2022); sábados, derivadas de los temas de la semana anterior; domingos, supuesto, simulacro o examen completo. **Reservados:** 2024, 2025 y 2026 (LI y PI) no salen hasta su día, tampoco en derivadas. Un test hecho desde aquí lleva `cal` (id de la sesión) y `partes` en `examenes_res`; las marcas a mano están en `ctest/estado`.
+
+### Estilo y sincronización (web v74)
+
+Estilo cálido (crema, verde hierba y oro; Nunito y Baloo 2), en un último `<style>` de la página, con modo oscuro. Para subir muchas notas o exámenes a la base de datos sin reescribirlos, se publican en `datos/sync.json` (`[{col,id,data}]`) con `publish_files`; la página los escribe al abrirse si `opos_meta/sync.marca` no coincide con la constante `MARCA` del script. Para otra tanda, hay que cambiar las dos cosas.
 
 ## Pendiente / próximos pasos
 
