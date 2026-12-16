@@ -413,8 +413,39 @@ La diferencia entre Tiers está en la **redundancia de componentes**. Hay **áre
 >   - si alguien **ha leído** lo que no debía, falla la **confidencialidad**.
 
 ---
+
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] NIS2, CVSS y control de acceso · conocimiento general de Claude
+> **NIS2** = Directiva (UE) **2022/2555**. Distingue entidades **esenciales** e **importantes**. Había que transponerla antes del **17-10-2024**; a finales de 2026 España seguía tramitando la ley (compruébalo antes del examen).
+>
+> | Aviso de un incidente significativo | Plazo |
+> |---|---|
+> | Alerta temprana | **24 horas** |
+> | Notificación | **72 horas** |
+> | Informe final | **1 mes** |
+>
+> | Vulnerabilidades | Qué es |
+> |---|---|
+> | **CVE** | Identificador de **una vulnerabilidad concreta** (CVE-año-número) |
+> | **CWE** | **Tipo** de debilidad |
+> | **CPE** | Nombre normalizado de un **producto** |
+> | **CVSS** | **Gravedad** de 0 a 10: baja 0,1–3,9 · media 4,0–6,9 · alta 7,0–8,9 · **crítica 9,0–10** |
+> | **KEV** | Catálogo de CISA con las que **ya se están explotando** |
+>
+> | Control de acceso | Decide según… |
+> |---|---|
+> | **DAC** | El **dueño** del recurso |
+> | **MAC** | **Etiquetas** de seguridad del sistema |
+> | **RBAC** | El **rol** |
+> | **ABAC** | **Atributos** (usuario, hora, lugar…) |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 NIS2 (Directiva 2022/2555): 24 h alerta, 72 h notificación, 1 mes informe final.
+- 🧩 CVSS crítica = 9,0–10. CVE = la vulnerabilidad; CWE = el tipo; CPE = el producto.
 - 🧩 Defacement = cambiar la apariencia de una web (integridad). APT = ataque selectivo y persistente, a menudo de un Estado (movimiento lateral). BD caída = disponibilidad; fichero corrupto = integridad.
 - 🧩 Tailgating/piggybacking = colarse detrás de alguien autorizado. Pretexto = historia inventada. Quid pro quo = algo a cambio. Baiting = cebo (USB).
 - 🧩 TIA-942-B: **EDA = equipos finales (servidores)**, MDA principal, HDA horizontal. PUE = total del CPD ÷ equipos TI (1 = ideal). ITIL = buenas prácticas de gestión de servicios TI. BYOD = tu dispositivo. **Vishing = teléfono**, smishing = SMS, whaling = directivos, pharming = DNS.

@@ -722,8 +722,43 @@ Los certificados **[[Certificado TLS-SSL (X.509)|X.509]]** definen su estructura
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] ITS frente a guías CCN-STIC · letra de la ley (disposición adicional 2.ª del RD 311/2022, redacción del RD 1125/2024)
+> | | **Instrucciones técnicas de seguridad (ITS)** | **Guías CCN-STIC** |
+> |---|---|---|
+> | Fuerza | «de **obligado cumplimiento**» | Orientan; «se incorporarán al conjunto documental utilizado para la realización de las **auditorías** de seguridad» |
+> | Quién | Las aprueba el **Ministerio** para la Transformación Digital y de la Función Pública, a propuesta de la **Comisión Sectorial de Administración Electrónica** y a iniciativa del **CCN** | Las **elabora y difunde** el **CCN**, «particularmente de la **serie 800**» |
+> | Publicación | Resolución de la **Secretaría de Estado de Función Pública** | Web del CCN |
+>
+> **ITS publicadas en el BOE**: Informe del Estado de la Seguridad (2016), Conformidad con el ENS (2016), Auditoría (2018) y Notificación de Incidentes (2018).
+
+> [!complemento] Más guías y qué herramienta va en cada fase · temario de oposicionesgratis.com (contrastado en parte; el CCN no deja ver el catálogo completo)
+> | Guía | Para qué |
+> |---|---|
+> | **815** | **Métricas e indicadores** del ENS |
+> | **824** | **Informe del Estado de Seguridad** (los datos que pide INES) |
+> | **883 A–E** | Perfiles de **Entidades Locales**: A < 5.000 hab., B < 20.000, C 20.000–75.000, D > 75.000, E diputaciones y cabildos |
+> | **890** | Perfil de **Requisitos Fundamentales de Seguridad** |
+> | **122** (¡no es de la serie 800!) | Reconocimiento de los **Órganos de Auditoría Técnica** (OAT) |
+>
+> | Fase del ENS | Guías | Herramienta del CCN |
+> |---|---|---|
+> | **Adecuación** (política, roles, categorizar, aplicabilidad) | 805, 801, 803, 806 | **INES**; análisis de riesgos con **PILAR** |
+> | **Implantación** | 804 | CLARA (comprueba la configuración) |
+> | **Conformidad, categoría BÁSICA** | 808, 809 | Autoevaluación → **Declaración** de Conformidad |
+> | **Conformidad, MEDIA o ALTA** | 802, 808, 809 | Auditoría con **AMPARO** → **Certificación** de Conformidad |
+> | **Incidentes** | 817 | **LUCIA** |
+>
+> > [!important] Quién acredita a quién
+> > Certifica una **entidad de certificación** acreditada por **ENAC** (UNE-EN ISO/IEC 17065) o, en el sector público, un **OAT** reconocido por el **CCN** (no por ENAC).
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 ITS = obligatorias (las aprueba el Ministerio, a propuesta de la Comisión Sectorial e iniciativa del CCN; BOE). Guías CCN-STIC = las hace el CCN, orientan y se usan en las auditorías.
+- 🧩 815 métricas, 824 informe de estado (INES), 883 A–E entidades locales, 890 requisitos fundamentales; la 122 (OAT) no es de la serie 800. INES adecuación · PILAR riesgos · AMPARO auditoría · LUCIA incidentes.
 - **ENS** (RD 311/2022, Ley 40/2015): protege información y servicios de las AAPP. Aplica también a privadas que dan servicio a AAPP. Se desarrolla con ITS.
 - Principios ENS (7): proceso integral, gestión basada en riesgos, prevención/detección/respuesta/conservación, líneas de defensa, vigilancia continua (nuevo en 2022), reevaluación periódica, diferenciación de responsabilidades.
 - Requisitos mínimos ENS: 15, entre ellos mínimo privilegio (antes "seguridad por defecto" en 2010).

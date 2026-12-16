@@ -593,8 +593,31 @@ Soporte hardware a nivel de CPU para dar capacidad de virtualización: **Intel V
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Leyes, unidades y pares que se confunden · conocimiento general de Claude
+> | Concepto | Qué recordar |
+> |---|---|
+> | **Ley de Moore** | El número de transistores se duplica cada ~2 años |
+> | **Ley de Amdahl** | La mejora la limita la parte **no paralelizable**: S = 1 / ((1 − p) + p/n) |
+> | ***Big endian*** | El byte **más** significativo en la dirección **más baja** |
+> | ***Little endian*** | El byte **menos** significativo en la dirección **más baja** (x86) |
+> | **SECDED** | **Corrige 1** bit erróneo y **detecta 2** (memorias ECC) |
+> | **80 PLUS** | Eficiencia de la fuente: Bronze < Silver < Gold < Platinum < Titanium |
+> | **DIKW** | Datos → Información → Conocimiento → Sabiduría |
+> | **Baudio** | **Símbolos** por segundo. bps = baudios × log₂(niveles) |
+> | **ASK / FSK / PSK / QAM** | Se modula la amplitud / la frecuencia / la fase / amplitud y fase |
+>
+> > [!example] Amdahl y baudios
+> > Programa con el 80 % paralelizable y 4 núcleos: S = 1 / (0,2 + 0,8/4) = **2,5**.
+> > 16-QAM a 1.000 baudios: log₂16 = 4 bits por símbolo → **4.000 bps**.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 Little endian: el byte menos significativo primero (x86). SECDED corrige 1 y detecta 2. Baudios = símbolos/s, no bits/s.
+- 🧩 Amdahl: S = 1/((1−p)+p/n); manda la parte secuencial.
 - 🧩 **IR = la instrucción que se acaba de leer; PC = la dirección de la siguiente.** MAR = dirección y MDR = dato de memoria. ARM = RISC. DRAM = volátil.
 - Pirámide SI: TPS (operativo) → MIS (informes) → DSS (OLAP, análisis) → EIS (dashboards, ML). Sube abstracción, baja volumen.
 - BI = paraguas. Data Mining = técnica de extracción de patrones. DWH = origen de los datos.

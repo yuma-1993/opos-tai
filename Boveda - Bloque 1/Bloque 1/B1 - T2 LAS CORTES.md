@@ -224,9 +224,19 @@ Se trata de la vulneración de la Constitución por una norma con fuerza de ley.
 - Recurso previo de inconstitucionalidad: **3 días** desde la publicación.
 - Recurso de inconstitucionalidad: **3 meses** a partir de la publicación.
 
-El Gobierno podrá impugnar ante el TC leyes de las CCAA; esto produce la **suspensión de la ley**, y el TC deberá pronunciarse en un **máximo de 5 meses**.
+El Gobierno podrá impugnar ante el TC leyes de las CCAA; esto produce la **suspensión de la ley**, y el TC deberá pronunciarse **sobre la suspensión (ratificarla o levantarla)** en un **máximo de 5 meses**.
 
 Las sentencias de inconstitucionalidad tienen **valor de cosa juzgada** y no cabe recurso alguno contra ellas.
+
+> [!complemento] Desde la letra de la ley (CE y LOTC, texto consolidado del BOE)
+> - **Recurso previo, solo contra Estatutos** (art. 79 LOTC): cabe contra los **Proyectos de Estatutos de Autonomía y las propuestas de reforma** de los mismos, una vez aprobado el texto por las Cortes Generales. Lo suprimió la LO 4/1985 y lo **recuperó la LO 12/2015**, solo para Estatutos. Plazo: **3 días desde la publicación del texto aprobado en el «Boletín Oficial de las Cortes Generales»**; suspende los trámites siguientes (y el referéndum) y el TC lo resuelve en **6 meses** improrrogables.
+> - No confundir con el **control previo de tratados internacionales** (art. 95 CE, art. 78 LOTC): es un *requerimiento* del Gobierno o de cualquiera de las Cámaras, no un recurso previo.
+> - **Recurso de inconstitucionalidad**: 3 meses desde la publicación (art. 33.1 LOTC), o **9 meses** para el Presidente del Gobierno y los órganos colegiados ejecutivos de las CCAA si se reúne la **Comisión Bilateral de Cooperación** y acuerda iniciar negociaciones (art. 33.2 LOTC).
+> - **Suspensión de leyes autonómicas** (art. 161.2 CE y art. 30 LOTC): la admisión de un recurso **no suspende** la ley, salvo que el Gobierno, por medio de su Presidente, invoque el art. 161.2 CE contra una ley de una CA. En **5 meses** el TC **ratifica o levanta la suspensión**; no es el plazo para dictar sentencia.
+> - **Cosa juzgada** (art. 164 CE): **a partir del día siguiente de su publicación** en el BOE, y no cabe recurso alguno.
+
+> [!important] Trampa típica
+> Los 5 meses del art. 161.2 CE son para **ratificar o levantar la suspensión**, no para resolver el recurso. Y el recurso previo de hoy es **solo contra Estatutos de Autonomía**.
 
 ---
 
@@ -384,7 +394,7 @@ Los reglamentos propiamente dichos se ordenan según esta jerarquía:
 - Elaboración de leyes: iniciativa (Gobierno=proyecto; resto=proposición) → Congreso (enmiendas 15 días) → Senado (2 meses, o 20 días urgente: aprueba MS / veta MA / enmienda MS) → Congreso ratifica (MA inmediato o MS tras 2 meses) → sanción y promulgación real en 15 días → BOE → vigor a los 20 días. Ley Orgánica siempre se aprueba por mayoría absoluta.
 - Cortes y Corona: proveen sucesión (57.3), excluyen por matrimonio prohibido (57.4), reconocen inhabilitación (59.2), nombran Regencia (59.3) y Tutor (60.1), presencian juramento (61.1-2).
 - Tribunal Constitucional: 12 miembros (4 Congreso, 4 Senado, 2 Gobierno, 2 CGPJ), 9 años, renovación por tercios cada 3. Presidente: 3 años, reelegible 1 vez. Competencias: recurso de inconstitucionalidad, recurso de amparo, conflictos de competencia, control de tratados.
-- Control de constitucionalidad: recurso previo (3 días), recurso de inconstitucionalidad (3 meses), cuestión de inconstitucionalidad (Jueces/Tribunales).
+- Control de constitucionalidad: recurso previo (3 días; solo contra Estatutos de Autonomía, LO 12/2015), recurso de inconstitucionalidad (3 meses; 9 con Comisión Bilateral), cuestión de inconstitucionalidad (Jueces/Tribunales). Ley autonómica impugnada por el Gobierno: suspensión, y en 5 meses el TC la ratifica o la levanta.
 - Recurso de amparo: arts. 14-29 y 30.2. Plazos: 20 días (administrativo), 30 días (judicial), 3 meses (parlamentario).
 - Conflictos de competencia: 2 meses. Positivo (dos se creen competentes) / negativo (ninguno se cree competente).
 - Defensor del Pueblo: alto comisionado de las Cortes, 5 años, defiende el Título I, no vinculante, solo sugiere.

@@ -125,6 +125,15 @@ Garantiza el derecho a la igualdad de oportunidades y trato, y el ejercicio real
 
 Desarrolla, en el plano legal, el mandato del artículo 49 de la Constitución dentro de los [[Principios rectores de la política social y económica]] (Capítulo III del Título I).
 
+> [!warning] Reforma del RDLeg 1/2013 por la Ley 4/2026, de 1 de octubre (en vigor el 23-10-2026)
+> La Ley 4/2026 cambia **47 preceptos** de esta ley. Lo de este apartado sigue la redacción anterior salvo donde lo dice un callout naranja. Lo más preguntable:
+> - los **centros especiales de empleo** pasan a llamarse **empresas para la inclusión laboral de las personas con discapacidad (EIDIS)**;
+> - la dependencia de **grado I** se asimila al **33 %** de discapacidad y la de **grados II y III** al **65 %** (art. 4.2);
+> - artículos nuevos: **7 bis** (familia, hogar y relaciones), **7 ter** (mujeres, niñas y niños con discapacidad) y **13 bis** (salud mental);
+> - nueva infracción grave y plazo del procedimiento sancionador (arts. 81 y 101).
+>
+> Todos los artículos, con lo nuevo marcado: [[Cambios legislativos 2026]].
+
 ### Definiciones
 
 | Término | Definición |
@@ -135,6 +144,12 @@ Desarrolla, en el plano legal, el mandato del artículo 49 de la Constitución d
 | Discriminación por asociación | Trato discriminatorio a una persona o grupo por su relación con otra por razón de discapacidad. |
 | Diálogo civil | Participación de organizaciones representativas de personas con discapacidad y de sus familiares. |
 
+> [!complemento] Letra de la ley · art. 2 RDLeg 1/2013, tras la Ley 4/2026 (BOE consolidado)
+> - **h) Vida independiente** (cambia): «derecho fundamentado en la autodeterminación, la igualdad de oportunidades y el control sobre la propia vida, que garantiza a las personas con discapacidad la libertad real de decidir **cómo, dónde y con quién vivir**…». Antes: «la situación en la que la persona con discapacidad ejerce el poder de decisión sobre su propia existencia…».
+> - **j) Inclusión** (antes «inclusión social»): «proceso o estado irrenunciable que asegura, desde la valoración positiva de la diversidad humana, la presencia, participación y progreso plenos de todas las personas…».
+> - **m) Ajustes razonables**: adaptaciones «del entorno físico, **cognitivo, comunicativo**, social y actitudinal» (antes, «del ambiente físico, social y actitudinal»).
+> - Nuevas: **p) Capacitismo**, **q) Desinstitucionalización**, **r) Interseccionalidad**, **s) Urgencia vital** y **t) Sordoceguera** (discapacidad visual y auditiva simultáneas de carácter severo o profundo).
+
 ### Principios
 
 Dignidad, autonomía, libertad de decisión e independencia · vida independiente · no discriminación · respeto por la diferencia · igualdad de oportunidades · igualdad entre mujeres y hombres · normalización · accesibilidad universal · diseño universal · inclusión · diálogo civil · respeto al desarrollo de la personalidad (en especial de niñas y niños) · transversalidad de las políticas.
@@ -144,6 +159,11 @@ Dignidad, autonomía, libertad de decisión e independencia · vida independient
 Personas con deficiencias físicas, mentales, intelectuales o sensoriales, previsiblemente permanentes, que al interactuar con diversas barreras puedan ver impedida su participación plena y efectiva en la sociedad en igualdad de condiciones. **Grado de discapacidad reconocido ≥ 33%.**
 
 Se equiparan a discapacidad del 33%: los pensionistas de la Seguridad Social con pensión de incapacidad permanente en grado de total, absoluta o gran invalidez, y los pensionistas de clases pasivas con pensión de jubilación o retiro por incapacidad permanente o inutilidad.
+
+> [!complemento] Letra de la ley · art. 4.2 RDLeg 1/2013, tras la Ley 4/2026 (BOE consolidado)
+> «Se considerará también, a los efectos de esta ley, que presentan una discapacidad del **33 por ciento** las personas a las que se les haya reconocido oficialmente una situación de **dependencia en grado I**, así como una discapacidad del **65 por ciento** a las personas a las que se les haya reconocido oficialmente una situación de **dependencia en grado II y III**. Esta asimilación provocará efectos exclusivamente en los ámbitos previstos por ley o por otras normas que expresamente la contemplen, **no siendo de aplicación en el ámbito tributario**.» Y al final: «la persona podrá solicitar la valoración con base en su **discapacidad real**».
+>
+> Además, la Ley 4/2026 añade el **art. 7 bis** (derecho a la familia, al matrimonio o pareja de hecho, a fundar una familia y a mantener la fertilidad), el **7 ter** (protección reforzada de mujeres, niñas y niños con discapacidad, con enfoque interseccional), el **13 bis** (atención integral y comunitaria en salud mental, basada en el consentimiento libre e informado) y el **7.6** (nadie puede ser obligado a prescindir de sus productos de apoyo ni a desactivarlos).
 
 ### Ámbito de aplicación de las medidas de igualdad, no discriminación y accesibilidad universal
 
@@ -191,6 +211,15 @@ Se aplican ajustes razonables de tiempos y puesto en las pruebas de acceso; en l
 
 **[[Centros especiales de empleo (CEE) y enclaves laborales|Centros especiales de empleo (CEE)]]**: su objetivo principal es realizar una actividad productiva y su finalidad es asegurar empleo remunerado a personas con discapacidad. Mínimo **70%** de la plantilla con discapacidad. Los CEE de iniciativa social están participados como mínimo en un 50% por entidades de carácter social. Los **enclaves laborales** consisten en el desplazamiento temporal de personas con discapacidad contratadas por un CEE a un centro de trabajo de otra empresa.
 
+> [!complemento] Letra de la ley · arts. 37 y 43 RDLeg 1/2013, tras la Ley 4/2026 (BOE consolidado): de «centros especiales de empleo» a «EIDIS»
+> - **43.1**: «Las **empresas para la inclusión laboral de las personas con discapacidad (EIDIS)** son aquellas cuyo objetivo principal es el de realizar una actividad productiva de bienes o de servicios, participando regularmente en las operaciones del mercado, y que tienen como finalidad el asegurar un empleo remunerado **y digno** para las personas con discapacidad…».
+> - **43.2**: la plantilla tendrá, «en todo caso», un **70 por ciento** de personas trabajadoras con discapacidad (no cuenta el personal sin discapacidad de los servicios de ajuste personal y social). **Sin cambio en la cifra.**
+> - **43.4**: son **de iniciativa social** las promovidas y participadas en **más de un 50 por ciento** por entidades sin ánimo de lucro o con carácter social reconocido en sus Estatutos.
+> - **37.2**: empleo **ordinario** (en empresas y Administraciones, «incluidos los servicios de empleo con apoyo y de **empleo personalizado**») y empleo **protegido** («en **empresas para la inclusión laboral** de las personas con discapacidad y en enclaves laborales»).
+> - **36**: la igualdad de trato en el empleo excluye la discriminación «directa, indirecta **o por asociación**».
+>
+> Si en un examen aparece «centro especial de empleo», es la denominación anterior a la Ley 4/2026.
+
 **Clases de servicios sociales**: apoyo familiar · orientación e información · prevención de deficiencias e intensificación de discapacidades · atención domiciliaria · vivienda · centro de día y de noche · promoción de la autonomía · residencias · apoyo en su entorno · actividades deportivas, culturales, de ocio y tiempo libre.
 
 Prestados por los poderes públicos; financiados con cargo a los Presupuestos Generales del Estado, CCAA y Entidades Locales; personal especializado; las Administraciones fomentarán el voluntariado a través de entidades sin ánimo de lucro.
@@ -209,6 +238,12 @@ El régimen de infracciones y sanciones es común en todo el territorio del Esta
 | Leves | Meramente formales | 1 año | 1 año | 301 € a 30.000 € |
 | Graves | Actos discriminatorios u omisiones; incumplimiento de accesibilidad; incumplimiento de requerimiento administrativo; presión sobre persona/entidades que hayan entablado acción legal | 3 años | 4 años | ≤ 90.000 € |
 | Muy graves | Acoso; incumplimiento reiterado; presión sobre las autoridades | 4 años | 5 años | ≤ 1.000.000 € |
+
+> [!complemento] Letra de la ley · arts. 78, 81.3 e) y 101.2 RDLeg 1/2013, tras la Ley 4/2026 (BOE consolidado)
+> - **78**: «El régimen de infracciones y sanciones que se establece en este título tiene **carácter básico**. Las comunidades autónomas desarrollarán y tipificarán… En tanto las comunidades autónomas no dispongan de régimen legal propio en esta materia, se aplicará **supletoriamente** el común del Estado». (Antes: «será común en todo el territorio del Estado y será objeto de tipificación por el legislador autonómico».)
+> - **81.3 e)**, nueva infracción **grave**: «La **exposición pública** de una persona en atención a su discapacidad ya sea en espectáculos, ferias, locales abiertos al público, **entornos digitales** o cualquier otro medio, para suscitar la **burla, la mofa o la irrisión** del público… cuando no constituya infracción penal».
+> - **101.2** (nuevo): «La resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de **un año** desde la fecha en que se dicte el acuerdo de iniciación».
+> - Las cuantías y la prescripción de la tabla no cambian.
 
 Los criterios de graduación se aplican en grado mínimo, medio y máximo. Sanciones accesorias: pérdida de ayudas en el ámbito de la infracción (máx. 1 año graves / 2 años muy graves); en muy graves, cancelación de ayudas oficiales; si la infracción muy grave la comete una institución que presta servicios sociales, inhabilitación máxima de 5 años.
 
@@ -262,6 +297,13 @@ Las personas en situación de dependencia tienen derecho, con independencia del 
 
 **Titulares**: españoles que estén en situación de dependencia en alguno de los [[Grados de dependencia|grados establecidos]] y residan en territorio español al menos 5 años (2 inmediatamente anteriores a la solicitud); para menores de 5 años, el periodo de residencia se exige a quien ejerza su guarda y custodia.
 
+> [!complemento] Letra de la ley · arts. 2, 4, 4 bis y 5 Ley 39/2006, tras la Ley 4/2026 (BOE consolidado)
+> - **Art. 2, definiciones nuevas**: **6 persona cuidadora principal** («aquella que dedica más tiempo a los cuidados y apoyos… y se identifica como tal en el Plan Individual de Atención»), 10 proyecto de vida, 11 prestaciones de base comunitaria, 12 actividades significativas, 13 entorno comunitario, 14 **restricciones**, 15 **sujeciones** (a) física o mecánica, b) farmacológica o química), 16 vida independiente, 17 prestaciones de base domiciliaria.
+> - **Art. 4.2**: entre los derechos nuevos, «a elegir su lugar de residencia y dónde y con quién vivir», «a recibir una atención **libre de sujeciones**» y a decidir sobre las **medidas de apoyo** para el ejercicio de su capacidad jurídica.
+> - **Art. 4 bis (nuevo)**: las personas **cuidadoras no profesionales** tienen derecho a información y a acompañamiento y formación; la **cuidadora principal** (la de la prestación para cuidados en el entorno familiar), además, a ser **colectivo prioritario para la política de empleo**, a medidas de **conciliación**, a que se garantice la atención si enferma gravemente o es hospitalizada, y a la Seguridad Social.
+> - **Art. 5.1 b)**: «Para las niñas y niños **menores de 6 años**» se estará a la disposición adicional 13.ª (antes, **menores de 3 años**).
+> - **Art. 5.1, último párrafo (nuevo)**: no se exige nacionalidad española ni los cinco años de residencia a los **solicitantes y beneficiarios de asilo** y de **protección temporal**.
+
 ### El SAAD y sus niveles de protección
 
 El **Sistema para la Autonomía y Atención a la Dependencia** (Ministerio de Derechos Sociales y Agenda 2030) garantiza las condiciones básicas y el contenido común de la ley.
@@ -287,15 +329,27 @@ El **Sistema para la Autonomía y Atención a la Dependencia** (Ministerio de De
 
 La cuantía de las prestaciones económicas la acuerda el Consejo Territorial del SAAD y la aprueba el Gobierno mediante Real Decreto. Las prestaciones económicas son incompatibles entre sí y con los servicios del catálogo, salvo con los servicios de prevención, promoción de la autonomía personal y teleasistencia.
 
+> [!complemento] Letra de la ley · arts. 14, 15, 18, 19, 19 bis, 25 bis y 28 Ley 39/2006, tras la Ley 4/2026 (BOE consolidado)
+> - **15.1, catálogo de servicios (ahora 9)**: «a) Servicio de prevención de la situación de dependencia. b) Servicio de **promoción de la autonomía personal**. c) Servicio de teleasistencia. d) Servicio de ayuda a domicilio. e) Servicio de **asistencia personal**. f) Servicio de centro de día y de noche. g) Servicio de **cuidados y apoyos en viviendas**. h) Servicio de atención residencial. i) Servicio de **provisión de productos de apoyo** para la autonomía personal». Antes eran 5 (prevención y promoción iban juntos).
+> - **14.1**: «La percepción de una prestación económica o de servicios será **compatible con la realización de un trabajo** por cuenta ajena o de una actividad por cuenta propia».
+> - **14.4, prioridad**: «por el grado de dependencia y, a igual grado, por el **tiempo de espera** transcurrido… y, a igual grado y tiempo de espera, por la capacidad económica».
+> - **14.6**: «Se prestará una atención **libre de sujeciones**… y se reducirá al máximo la aplicación de restricciones en todos los servicios».
+> - **18.1**: la prestación para cuidados en el entorno familiar deja de ser excepcional: se puede reconocer «cuando la persona en situación de dependencia **lo desee**, esté siendo atendida por su entorno familiar **o relacional**» y haya condiciones adecuadas de convivencia y habitabilidad.
+> - **19**: pasa a llamarse «Servicio de asistencia personal **a través de prestación económica**». **19 bis (nuevo)**: prestación económica de **cuidados y apoyos en viviendas**, para contratar el servicio del art. 24 bis.
+> - **25 bis**: el antiguo «régimen de **incompatibilidad** de las prestaciones» desaparece (el art. 25 bis es ahora el servicio de productos de apoyo). La **DA 21.ª** obliga a las CCAA a garantizar, **antes del 1 de enero de 2030**, la compatibilidad de todas las prestaciones de base domiciliaria. Por eso la frase de arriba («las prestaciones económicas son incompatibles entre sí…») es de la redacción anterior.
+> - **28.1**: el procedimiento se inicia a instancia de la persona interesada o de su representante, «estableciéndose un **plazo máximo de 3 meses** para su resolución». La **disp. final 1.ª** (cambiada por el **RDL 36/2026**, en vigor el 12-11-2026) baja de **seis a tres meses** el plazo entre la solicitud y la resolución de la prestación.
+> - **28.7**: si la persona está en situación de especial vulnerabilidad (violencia de género o sexual, aislamiento social, condiciones de salud…), «el expediente se tramitará **de urgencia**».
+> - **31.2**: la deducción de prestaciones de análoga naturaleza no se aplica al **Grado III+ de dependencia extrema**. **32.2**: la AGE garantiza una financiación equivalente al **50 %** del gasto total certificado por cada comunidad autónoma el año anterior.
+
 ### Grados de dependencia
 
 Cada grado se clasifica en dos niveles (1 y 2) según la autonomía y la intensidad del cuidado requerido.
 
 | Grado | Definición |
 |---|---|
-| I. Dependencia moderada | Necesita ayuda para varias ABVD al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado para su autonomía personal. |
-| II. Dependencia severa | Necesita ayuda para varias ABVD dos o tres veces al día, pero no requiere el apoyo permanente de un cuidador, o tiene necesidades de apoyo extenso. |
-| III. Gran dependencia | Necesita ayuda para varias ABVD varias veces al día y, por pérdida total de autonomía, necesita apoyo indispensable y continuo de otra persona, o tiene necesidades de apoyo generalizado. |
+| I. Dependencia moderada | Necesita ayuda para varias AVD (antes ABVD) al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado para su autonomía personal. |
+| II. Dependencia severa | Necesita ayuda para varias AVD dos o tres veces al día, pero no requiere el apoyo permanente de una persona cuidadora, o tiene necesidades de apoyo extenso. |
+| III. Gran dependencia | Necesita ayuda para varias AVD varias veces al día y, por pérdida total de autonomía, necesita apoyo indispensable y continuo de otra persona, o tiene necesidades de apoyo generalizado. |
 
 > [!example] Pregunta de examen
 > ¿Cuál NO es un grado de dependencia según la Ley 39/2006? a) Grado I. Dependencia moderada. b) Grado II. Dependencia severa. c) Grado III. Gran dependencia. **d) Grado IV. Dependencia continua** (no existe).
@@ -505,8 +559,20 @@ El procedimiento sancionador se inicia **siempre de oficio**. La **Dirección Ge
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] CEDAW y otros textos internacionales · conocimiento general de Claude
+> | Texto | Qué es |
+> |---|---|
+> | **CEDAW** (ONU, **1979**) | Convención sobre la eliminación de todas las formas de discriminación contra la mujer |
+> | **Convenio de Estambul** (Consejo de Europa, **2011**) | Violencia contra la mujer y violencia doméstica |
+> | **Convención sobre los derechos de las personas con discapacidad** (ONU, **2006**) | España la ratificó en 2008 |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 CEDAW = ONU, 1979 (mujer). Estambul = Consejo de Europa, 2011 (violencia contra la mujer).
 - **LO 1/2004 (violencia de género)**: art. 15 CE; definición art. 1.1 (discriminación/desigualdad/poder del hombre sobre la mujer, con o sin convivencia). Delegación del Gobierno + Observatorio Estatal (paridad 60/40, Presidencia+2 Vicepresidencias+Secretaría+36 Vocales). Acreditación: sentencia, orden de protección/medida cautelar, o informe del Ministerio Fiscal. Ayudas: 6/12/18/24 meses de subsidio según discapacidad/cargas familiares. Funcionaria: traslado forzoso, derecho preferente a nueva plaza. Pacto de Estado 2017, RDL 9/2018.
 - **RDLeg 1/2013 (discapacidad)**: texto refundido; grado ≥33%. Discriminación directa/indirecta/por asociación; diálogo civil. Cuota empresas ≥50 trabajadores: 2%. Empleo público: TREBEP 7% (2%+5%) vs RD 6/2023 10% (2%+8%). CEE: ≥70% plantilla con discapacidad. Reserva viviendas protegidas: 4%. Infracciones: leves 1a/1a, graves 3a/4a, muy graves 4a/5a (prescripción infracción/sanción); sanciones 301-30.000€ / ≤90.000€ / ≤1.000.000€. CCAA decide grado de discapacidad.
 - **Ley 39/2006 (dependencia)**: arts. 49-50 CE. Dependencia = necesidad de ayuda para ABVD por edad/enfermedad/discapacidad. Titulares: españoles, 5 años de residencia (2 inmediatos). SAAD con 3 niveles de protección (mínimo AGE / convenio AGE-CCAA / adicional CCAA). Grados I moderada / II severa / III gran dependencia (2 niveles cada uno). Baremo referenciado en CIF (OMS). Gestión de valoración/prestaciones siempre pública, no delegable. Comité Consultivo: 36 miembros (6+6+6+9+9).
@@ -516,3 +582,5 @@ El procedimiento sancionador se inicia **siempre de oficio**. La **Dirección Ge
 - 🧩 Ley 4/2023, art. 79: negarse **parcialmente** a colaborar con la inspección = leve; **obstrucción o negativa absoluta** = grave.
 - 🧩 **LO 3/2007** (lo que la fuente puso bajo la Ley 15/2022): embarazo/maternidad = discriminación **directa** (art. 8); represalias = discriminación por razón de sexo (art. 9); plan de igualdad obligatorio con **50 o más** trabajadores o si lo dice el convenio (art. 45); fomento para **pymes** (art. 49); AAPP: eliminar la **discriminación retributiva** (art. 51.f); composición equilibrada **60/40** (DA 1ª).
 - 🧩 Dependencia tras la **Ley 4/2026**: ABVD → «actividades de la vida diaria»; nueva definición (dificultades que afectan a la autonomía, cuidados y apoyos; edad, discapacidad o enfermedad + factores sociales o contextuales). Revisión del grado (art. 30): a instancia del interesado, de sus representantes o de oficio, por mejoría o empeoramiento o por error.
+- 🧩 Dependencia, más de la **Ley 4/2026** y el **RDL 36/2026**: catálogo de **9** servicios (nuevos: promoción de la autonomía, asistencia personal, cuidados y apoyos en viviendas, productos de apoyo); prestaciones compatibles con trabajar; prioridad grado → **tiempo de espera** → capacidad económica; atención libre de **sujeciones**; **cuidadora principal** y art. 4 bis; menores de **6 años**; resolución en **3 meses** (antes 6); compatibilidad domiciliaria antes del **1-01-2030**; AGE **50 %**.
+- 🧩 Discapacidad tras la **Ley 4/2026**: CEE → **EIDIS** (70 %); dependencia grado I = **33 %**, II y III = **65 %** (no en lo tributario); definiciones nuevas: capacitismo, desinstitucionalización, interseccionalidad, urgencia vital, sordoceguera; arts. 7 bis, 7 ter y 13 bis; régimen sancionador **básico**, el estatal supletorio; nueva grave: **burla pública** por discapacidad (81.3 e); sancionador en **1 año** (101.2).

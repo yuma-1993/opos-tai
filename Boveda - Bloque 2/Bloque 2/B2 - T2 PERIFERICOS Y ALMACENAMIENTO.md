@@ -726,8 +726,28 @@ Permite que un dispositivo normalmente **esclavo** (ej. un smartphone) actúe co
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Videoconferencia: detalles técnicos · conocimiento general de Claude (H.245, examen de julio de 2026)
+> | Dato | Detalle |
+> |---|---|
+> | **Perfiles Bluetooth** | **A2DP** = audio estéreo de calidad, **solo de ida** (sin micrófono). **HFP** = manos libres, **ida y vuelta**, peor calidad: por eso empeora el sonido al activar el micrófono |
+> | **WebRTC** (códecs obligatorios) | Audio **Opus y G.711**; vídeo **VP8 y H.264**. Cifrado obligatorio **DTLS-SRTP**. **STUN** averigua la IP pública, **TURN** retransmite si no hay conexión directa e **ICE** elige el camino |
+> | **Simulcast / SVC** | Simulcast = se envían **varias** copias a distinta calidad; SVC = **una** en capas. El servidor (**SFU**) reenvía la que le conviene a cada uno; una **MCU**, en cambio, **mezcla** |
+> | **DSCP** | Voz = **EF (46)**; vídeo interactivo = **AF41 (34)** |
+> | **Familia H.323** | **H.225** señalización de llamada · **H.245 control** de la comunicación multimedia (julio de 2026) · RTP/RTCP, el audio y el vídeo |
+
+> [!complemento] Almacenamiento y lectores · conocimiento general de Claude
+> - **IOPS** = operaciones de lectura y escritura por segundo. **TBW / DWPD** = resistencia de un SSD (terabytes escritos en total / escrituras completas del disco al día).
+> - **RAID 6** exige **4 discos como mínimo** y aguanta el fallo de **2** (en julio de 2026 la falsa decía 3 discos y 1 fallo).
+> - **OCR** lee texto · **OMR** lee marcas (test) · **ICR** lee escritura a mano · **EAN-13** = código de barras de 13 cifras · **QR** y DataMatrix = códigos 2D.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 A2DP = estéreo de ida; HFP = manos libres con micrófono. WebRTC obligatorios: Opus y G.711, VP8 y H.264, DTLS-SRTP. SFU reenvía, MCU mezcla. Voz DSCP EF 46. H.245 = control multimedia.
+- 🧩 RAID 6: mínimo 4 discos, aguanta 2 fallos. OCR texto, OMR marcas, ICR manuscrito.
 - 🧩 Paneles LCD: TN (rápido y barato), **IPS (colores y ángulos)**, VA (contraste). WQHD = 2560 × 1440; Full HD = 1920 × 1080; 8K = 7680 × 4320. Lightning = conector de Apple. SSD = Solid State Drive (flash no volátil).
 - Interrupción = el periférico avisa a la CPU (vs. polling = la CPU pregunta constantemente).
 - Cadena: Controlador (detecta) → IRQ (avisa) → PIC (arbitra y traduce a offset) → CPU (busca ISR en tabla de vectores) → ISR/driver (ejecuta, lee del controlador directamente).

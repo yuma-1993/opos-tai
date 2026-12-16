@@ -445,8 +445,23 @@ Modelo de arquitectura de software que gestiona la **comunicación entre servici
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Modelo de madurez de Richardson y webhooks · conocimiento general de Claude
+> | Nivel | Qué usa |
+> |---|---|
+> | **0** | Un solo URI y un solo verbo (HTTP como túnel) |
+> | **1** | **Recursos**: varios URI |
+> | **2** | **Verbos** HTTP y códigos de estado |
+> | **3** | **HATEOAS**: la respuesta trae enlaces a lo siguiente |
+>
+> **Webhook**: el servidor **avisa al cliente** con un POST cuando ocurre algo. Es lo contrario de preguntar cada cierto tiempo (*polling*).
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Richardson: 0 túnel, 1 recursos, 2 verbos, 3 HATEOAS. Webhook = el servidor te avisa.
 - Historia: RPC (sobre TCP), CORBA (ORB, Orbix, Java↔C++), RMI (Java↔Java), DCOM (Microsoft).
 - Estilos: WSDL+SOAP (W3C, XML, endpoint único) · REST (no estándar, HTTP+JSON, múltiples endpoints) · GraphQL (Facebook, el cliente elige datos, endpoint único) · gRPC (Google, RPC sobre HTTP/2 binario, rendimiento).
 - WS-I Basic Profile = 3 documentos: WSDL (descripción), UDDI (registro; de OASIS; no se usa; JAXR; páginas blancas/amarillas/verdes), SOAP (XML sobre HTTP; JAX-WS: AXIS2, CXF, JbossWS, Metro).

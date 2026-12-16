@@ -271,8 +271,28 @@ En cada nodo hay una pieza **MAP_REDUCE**. El nombre significa **reducción de m
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Más bases de datos y transacciones distribuidas · conocimiento general de Claude
+> | Concepto | Qué recordar |
+> |---|---|
+> | **Memcached** | Caché clave-valor **en memoria, sin persistencia** (Redis sí puede persistir). Puerto 11211 |
+> | **Cypher** | Lenguaje de consulta de **Neo4j** (grafos) |
+> | **JanusGraph** | Base de datos de grafos distribuida; se consulta con **Gremlin** |
+> | **NewSQL** | Relacional y ACID **pero** escalable en horizontal: Google Spanner, CockroachDB |
+> | **2PL** | Bloqueo en dos fases (crecimiento y decrecimiento): control de **concurrencia** |
+> | **2PC / 3PC** | *Commit* en dos o tres fases: transacción **distribuida**. 3PC reduce el riesgo de bloqueo |
+> | **TDE** | Cifrado transparente de los datos **en reposo** (archivos y copias) |
+>
+> > [!important] No confundir 2PL con 2PC
+> > **2PL** (*Locking*) ordena los bloqueos dentro de la base de datos. **2PC** (*Commit*) pone de acuerdo a varios nodos para confirmar.
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 2PL = bloqueos (concurrencia); 2PC = confirmar entre varios nodos.
+- 🧩 Cypher → Neo4j; Gremlin → JanusGraph. Memcached no persiste.
 - NoSQL — ventajas: productividad (esquemas flexibles, agregación), escalabilidad y volumen (sharding = partición horizontal, criterio difícil de cambiar).
 - NoSQL — desventajas: no ACID completo (BASE: Basically Available, Soft state, Eventually consistent), falta de madurez/estándares.
 - Teorema CAP (Brewer): Consistency, Availability, Partition Tolerance — máximo 2 de 3. CA=RDBMS clásico; AP=Riak/Cassandra/CouchDB/Voldemort/DynamoDB; CP=MongoDB/Redis/BigTable/BerkeleyDB/HBase.

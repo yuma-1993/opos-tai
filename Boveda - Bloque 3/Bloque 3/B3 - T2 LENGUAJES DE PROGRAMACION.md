@@ -310,8 +310,19 @@ En Java el punto de entrada es `public static void main(String[] args)` dentro d
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] BNF y EBNF · conocimiento general de Claude
+> | Notación | Qué es |
+> |---|---|
+> | **BNF** | Notación para escribir la **gramática** de un lenguaje: `<numero> ::= <digito> \| <digito><numero>` |
+> | **EBNF** | BNF ampliada: `[ ]` opcional, `{ }` repetición, `( )` agrupación |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 EBNF: `[ ]` opcional, `{ }` repetición (0 o más).
 - Generaciones: 1GL máquina · 2GL ensamblador · **3GL alto nivel (C, C++, Java, Pascal)** · 4GL (SQL) · 5GL (Prolog).
 - **Pascal no es OO**; C++, Objective-C, Java, C# y Oz sí. F#: `let` enlaza un nombre a un valor o función; `let mutable` para cambiarlo; comentarios `(* … *)`.
 - Compilador (todo, a más bajo nivel, antes) · intérprete (ejecuta directamente) · **transpilador (fuente a fuente del mismo nivel; NO es intérprete + compilador)** · compilador cruzado (para otra plataforma). **Bytecode = código intermedio**, no binario.

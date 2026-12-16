@@ -390,8 +390,24 @@ changeType: add                              <- añadir al árbol una nueva entr
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] FCAPS y herramientas de monitorización · conocimiento general de Claude
+> **FCAPS** (modelo de gestión de red de ISO): **F**allos, **C**onfiguración, **A** (*Accounting*, contabilidad), **P**restaciones y **S**eguridad.
+>
+> | Herramienta | Qué es |
+> |---|---|
+> | **NetFlow** | Flujos de tráfico, de Cisco (v5 y v9) |
+> | **IPFIX** | Estándar del **IETF** basado en NetFlow v9 |
+> | **sFlow** | Toma **muestras** de paquetes (1 de cada N) |
+> | **MRTG** | Gráficas de tráfico por SNMP |
+> | **Datadog** | Monitorización en la nube (SaaS, de pago) |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 FCAPS: fallos, configuración, contabilidad, prestaciones, seguridad. IPFIX = estándar de NetFlow; sFlow = muestreo.
 - 🧩 AD: **bosque → árbol → dominio → UO**. MAC sticky = aprendida dinámicamente, pasa a running-config y puede guardarse para sobrevivir al reinicio (BPDU Guard y PortFast son otra cosa).
 - Funciones: diseño, usuarios (LDAP), dispositivos (VLAN, subnetting), seguridad, almacenamiento (SAN/NAS), backup (LTO), impresión (IPP), VoIP/videoconferencia (Asterisk), monitorización (SNMP).
 - SNMP: sobre **UDP**, pila **TCP/IP** (no OSI), deriva de **SGMP**; modelo **Gestor (NMS) - Agente**.

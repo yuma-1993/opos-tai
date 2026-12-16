@@ -363,8 +363,165 @@ preguntas_examen: 0
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Tipos de agentes, algoritmos y evaluación · conocimiento general de Claude
+> **Agente inteligente** (Russell y Norvig): percibe su entorno con sensores y actúa sobre él con actuadores. De menos a más complejo:
+>
+> | Agente | Cómo decide |
+> |---|---|
+> | **Reactivo simple** | Regla condición → acción, solo con lo que percibe ahora |
+> | **Reactivo basado en modelo** | Además guarda un estado interno del mundo |
+> | **Basado en objetivos** | Elige lo que le acerca a una meta |
+> | **Basado en utilidad** | Elige lo que más **conviene** (compara con una función de utilidad) |
+> | **Que aprende** | Mejora con la experiencia |
+>
+> Un **sistema experto** tiene **base de conocimientos** (reglas), **base de hechos** (datos del caso), **motor de inferencia** (aplica las reglas), **módulo de explicación** e interfaz. Encadenamiento **hacia delante** = de los hechos a la conclusión; **hacia atrás** = de la hipótesis a los hechos que la prueban.
+>
+> | Otras técnicas | Idea |
+> |---|---|
+> | **Lógica difusa** (Zadeh, 1965) | Grados de verdad entre 0 y 1, no solo verdadero o falso |
+> | **Algoritmos genéticos** (Holland) | Selección, cruce y mutación de soluciones |
+> | **DBSCAN** | Clustering por **densidad**; no pide el número de grupos (k-means **sí**) y detecta ruido |
+> | ***Bagging*** | Muchos modelos **en paralelo** con muestras distintas, y se vota (*random forest*) |
+> | ***Boosting*** | Modelos **en serie**: cada uno corrige los errores del anterior (XGBoost, AdaBoost) |
+
+> [!complemento] Entrenar y evaluar: lo que falta · conocimiento general de Claude
+> | Concepto | Qué es |
+> |---|---|
+> | **Parámetros / hiperparámetros** | Los parámetros (pesos) los aprende el modelo; los hiperparámetros (tasa de aprendizaje, nº de capas) los fija la persona |
+> | **Época / lote** (*epoch / batch*) | Una pasada por todos los datos / el grupo de ejemplos tras el que se ajustan los pesos |
+> | **Validación cruzada *k-fold*** | Los datos se parten en *k* trozos; se entrena *k* veces dejando uno distinto para validar. *Leave-one-out*: k = número de ejemplos |
+> | **Contra el sobreajuste** | **Regularización** L1 (Lasso, puede anular pesos) y L2 (Ridge, los encoge), ***dropout*** (apagar neuronas al azar), ***early stopping***, aumentar los datos |
+> | **Fuga de datos** (*data leakage*) | Se cuela en el entrenamiento información que no se tendrá al predecir: resultados demasiado buenos |
+> | **Datos desbalanceados** | Sobremuestreo (**SMOTE** crea ejemplos sintéticos), submuestreo o pesos por clase |
+>
+> | Métrica | Para qué | Fórmula o idea |
+> |---|---|---|
+> | **Especificidad** | De los «no» reales, cuántos acertó | VN / (VN + FP) |
+> | **Curva ROC y AUC** | Clasificación | ROC: sensibilidad frente a tasa de falsos positivos. AUC 1 = perfecto; **0,5 = azar** |
+> | **MAE, MSE, RMSE** | **Regresión** (errores: cuanto menos, mejor) | Media del error absoluto / al cuadrado / raíz del MSE |
+> | **R²** | Regresión | Parte de la variación que explica el modelo (1 = perfecto) |
+>
+> - **Error de tipo I** = falso **positivo**; **tipo II** = falso **negativo**.
+> - **Funciones de activación**: **ReLU** = máx(0, x), la habitual en capas ocultas; **sigmoide** → entre 0 y 1; **tanh** → entre −1 y 1; **softmax** → probabilidades que suman 1 (salida con varias clases).
+>
+> > [!example] Caso resuelto: detector de solicitudes fraudulentas
+> > De 1.000 solicitudes: VP = 40, FN = 10, FP = 20, VN = 930.
+> > Exactitud = 970/1000 = **97 %** · Precisión = 40/60 = **66,7 %** · Exhaustividad = 40/50 = **80 %** · Especificidad = 930/950 = **97,9 %** · F1 = 2·0,667·0,8/(0,667+0,8) = **72,7 %**. Si lo grave es **dejar escapar** un fraude, mira la **exhaustividad**; si lo grave es **acusar** a quien no ha hecho nada, la **precisión**.
+
+> [!complemento] IA generativa: vocabulario que falta · conocimiento general de Claude
+> | Concepto | Qué es |
+> |---|---|
+> | ***Embedding*** | Representar texto o imágenes como **vectores**: lo parecido queda cerca. Se guardan en **bases de datos vectoriales** (Milvus, Qdrant, pgvector), que usa el RAG |
+> | **Temperatura** | Cuánto azar hay en la respuesta: baja = predecible; alta = creativa |
+> | ***Zero-shot / few-shot*** | Pedir sin ejemplos / con unos pocos ejemplos en el *prompt* |
+> | **RLHF** | Aprendizaje por refuerzo con **valoraciones humanas**, para ajustar el modelo |
+> | **Destilación** | Un modelo pequeño («alumno») aprende de uno grande («maestro») |
+> | **Cuantización** | Guardar los pesos con menos bits (p. ej. 32 → 8 o 4): ocupa menos y va más rápido |
+> | **LoRA** | Ajuste fino que entrena solo unos pocos parámetros añadidos |
+> | **Pesos abiertos** | Se publican los pesos del modelo; **no** es lo mismo que código abierto (faltan datos y código de entrenamiento) |
+> | **MLOps** | DevOps aplicado a la IA: versionar, desplegar, vigilar y reentrenar modelos (MLflow, Kubeflow) |
+> | ***Drift*** (deriva) | El modelo empeora con el tiempo porque los datos reales cambian |
+> | **ONNX** | Formato abierto para mover modelos entre herramientas |
+>
+> En el Reglamento de IA, se **presume riesgo sistémico** en un modelo de uso general entrenado con más de **10²⁵** operaciones (FLOP) (art. 51). Las directrices de la Comisión toman **10²³** como indicio de que un modelo es «de uso general».
+
+> [!complemento] Guía de IA en las Administraciones públicas (Gobierno, noviembre de 2026) y otras referencias · guía oficial de digital.gob.es y conocimiento general de Claude
+> **Cuatro principios irrenunciables** de la guía:
+>
+> | Principio | En una frase |
+> |---|---|
+> | **1. La IA no sustituye la decisión humana** | Asiste; la decisión administrativa final es de las personas |
+> | **2. No reduce garantías ni derechos** | Derechos fundamentales, privacidad, igualdad y buena administración |
+> | **3. Debe mejorar el servicio, no solo automatizarlo** | Valor público real |
+> | **4. La ciudadanía conserva reclamación y supervisión** | Saber que habla con una máquina y poder recurrir |
+>
+> | | **Escenario I** | **Escenario II** |
+> |---|---|---|
+> | Cuándo | Sin capacidad técnica, o lo cubre un producto del mercado | Con capacidad técnica, o el mercado no lo cubre |
+> | Cómo | Contrato de **suministros**, producto con **marcado CE** | Desarrollo propio o contrato de **servicios** |
+> | Papel de la Administración | **Responsable del despliegue** | **Proveedor** |
+>
+> > [!important] Cambio de papel
+> > Si la Administración **modifica sustancialmente** un sistema comprado, pasa a ser **proveedor** de un sistema nuevo, con todas sus obligaciones.
+>
+> | Referencia | Qué es |
+> |---|---|
+> | **4 principios éticos** (grupo de expertos de la Comisión, 2019) | Autonomía humana, prevención del daño, equidad y explicabilidad. No son los 7 requisitos |
+> | **OCDE** (2019) · **UNESCO** (2021) | Principios y Recomendación sobre ética de la IA: no vinculantes |
+> | **Consejo de Europa** (2024) | Convenio marco sobre IA y derechos humanos: primer **tratado** internacional **vinculante** |
+> | **ISO/IEC 42001** (2023) | Sistema de **gestión** de la IA: **certificable** |
+> | **ISO/IEC 23894** · **22989** | Gestión de **riesgos** de IA · **conceptos** y terminología |
+> | **NIST AI RMF** (2023) | Cuatro funciones: **gobernar, mapear, medir y gestionar** |
+> | **Caso BOSCO** (STS 1119/2025) | El Tribunal Supremo reconoce a Civio el acceso al **código fuente** del programa que decide el bono social: transparencia algorítmica |
+
+> [!complemento] SQL Server Machine Learning Services (cayó en 2022) · conocimiento general de Claude
+> - Nació como **R Services** en SQL Server **2016** (solo R). En **2017** pasa a llamarse **Machine Learning Services** y añade **Python**.
+> - Se ejecuta con el procedimiento **`sp_execute_external_script`** (parámetros `@language`, `@script`, `@input_data_1`). Antes hay que activarlo: `sp_configure 'external scripts enabled', 1`.
+> - Bibliotecas: **RevoScaleR** y olapR (R), **revoscalepy** (Python), **MicrosoftML**/microsoftml (ambos), sqlrutils.
+
+> [!complemento] Proyectos de datos, calidad e indicadores · conocimiento general de Claude
+> | Metodología | Fases |
+> |---|---|
+> | **CRISP-DM** (6, cíclica) | Comprensión del **negocio** → comprensión de los **datos** → **preparación** → **modelado** → **evaluación** → **despliegue** |
+> | **KDD** (5) | Selección → preprocesamiento → transformación → **minería de datos** → interpretación. La minería es **una fase** del KDD |
+> | **SEMMA** (SAS, 5) | Muestrear, explorar, modificar, modelar, evaluar |
+>
+> - **Pirámide DIKW**: datos → información → conocimiento → sabiduría.
+> - **Calidad del dato**: exactitud, completitud, consistencia, actualidad, validez y unicidad. Marco de referencia de gobierno del dato: **DAMA-DMBOK**.
+> - «Business intelligence»: **Hans Peter Luhn** (1958, IBM) usa el término; **Howard Dresner** (1989, Gartner) lo populariza.
+>
+> | Indicador | Qué mide |
+> |---|---|
+> | **KPI** | Si se cumple un objetivo (**rendimiento**) |
+> | **KRI** | Nivel de **riesgo** |
+> | **Adelantado** (*lead*) / **retrasado** (*lag*) | Anticipa el resultado / lo confirma cuando ya ha ocurrido |
+
+> [!complemento] OLAP y almacén de datos a fondo · conocimiento general de Claude
+> - **Codd** acuña OLAP y sus **12 reglas** en **1993**. **FASMI** (Nigel Pendse): *Fast Analysis of Shared Multidimensional Information* = rápido, analítico, compartido, multidimensional e información.
+> - ***Drill-across***: comparar **varias tablas de hechos** que comparten dimensiones. ***Drill-through***: bajar del cubo al **registro original**.
+> - **DOLAP** = OLAP de escritorio (*desktop*). **HOLAP** = detalle en relacional y agregados en cubo.
+>
+> | Medida | Se puede sumar… | Ejemplo |
+> |---|---|---|
+> | **Aditiva** | En todas las dimensiones | Importe de ventas |
+> | **Semiaditiva** | En algunas, **no en el tiempo** | Saldo, existencias |
+> | **No aditiva** | En ninguna | Porcentaje, precio medio |
+>
+> | Tabla de hechos | Una fila por… |
+> |---|---|
+> | **Transaccional** | Cada suceso |
+> | **Instantánea periódica** (*snapshot*) | Cada periodo (saldo a fin de mes) |
+> | **Instantánea acumulativa** | Cada proceso, que se actualiza al avanzar (solicitud → resolución → pago) |
+> | **Sin hechos** (*factless*) | Un suceso sin medida (asistencia a clase) |
+>
+> - **SCD**: tipo **0** = no se cambia nunca; tipo **4** = la historia, en otra tabla; tipo **6** = 1 + 2 + 3. **Tabla puente** (*bridge*): resuelve relaciones N:M entre hechos y dimensión.
+> - **Clave subrogada**: clave artificial (un número) del almacén, distinta de la del sistema origen.
+>
+> | SQL para analizar | Devuelve |
+> |---|---|
+> | `GROUP BY ROLLUP(anio, mes)` | Subtotales **jerárquicos**: (año, mes), (año) y total: **n + 1** niveles |
+> | `GROUP BY CUBE(anio, mes)` | **Todas** las combinaciones: **2ⁿ** |
+> | `GROUP BY GROUPING SETS(...)` | Solo las que se piden |
+>
+> - **Rendimiento**: **vistas materializadas** (guardan el resultado), **particionado**, índices **bitmap** (columnas con pocos valores distintos), almacenamiento **por columnas** y **MPP** (proceso masivo en paralelo).
+> - **Formatos**: **Parquet** y **ORC** = por **columnas**; **Avro** = por filas. **Delta Lake** e **Iceberg** = transacciones ACID sobre un lago (*lakehouse*).
+> - **Pruebas de rendimiento**: **TPC-C** = OLTP; **TPC-H** y TPC-DS = análisis.
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 Agentes: reactivo simple → con modelo → por objetivos → por utilidad → que aprende. Sistema experto = base de conocimientos + base de hechos + motor de inferencia.
+- 🧩 k-means pide el nº de grupos; DBSCAN no (densidad). Bagging en paralelo (random forest) / boosting en serie (XGBoost).
+- 🧩 Sobreajuste: L1/L2, dropout, early stopping. Validación cruzada k-fold. ROC/AUC: 0,5 = azar. Regresión: MAE, RMSE, R². Especificidad = VN/(VN+FP). Tipo I = falso positivo.
+- 🧩 Embedding = texto a vector. Temperatura = azar. Destilación = maestro → alumno. Cuantización = menos bits. Drift = el modelo se degrada. 10²⁵ FLOP = riesgo sistémico.
+- 🧩 Guía de IA del Gobierno (nov. 2026): no sustituye la decisión humana, no reduce garantías, mejora el servicio, reclamación y supervisión. Comprar = responsable del despliegue; desarrollar o modificar sustancialmente = proveedor.
+- 🧩 ISO/IEC 42001 gestión (certificable), 23894 riesgos. NIST AI RMF: gobernar, mapear, medir, gestionar. BOSCO = acceso al código fuente.
+- 🧩 ML Services: 2016 R, 2017 Python, `sp_execute_external_script`.
+- 🧩 CRISP-DM 6 fases (negocio, datos, preparación, modelado, evaluación, despliegue). KDD 5; la minería es una de ellas. KPI rendimiento / KRI riesgo; lead anticipa / lag confirma.
+- 🧩 OLAP: Codd 12 reglas (1993), FASMI. Drill-across = varias tablas de hechos; drill-through = al registro. ROLLUP n+1, CUBE 2ⁿ. Semiaditiva = no se suma en el tiempo (saldo). Parquet/ORC por columnas. TPC-C OLTP, TPC-H analítico.
 - IA = sistemas que hacen tareas «inteligentes». Turing 1950 (test), McCarthy 1956 (Dartmouth, el término), perceptrón 1958, Transformer 2017, ChatGPT 2022.
 - IA débil (todas las actuales) / fuerte o general (hipotética). Simbólica (reglas, explicable) / conexionista (redes, caja negra). Discriminativa / generativa.
 - IA ⊃ aprendizaje automático (aprende de datos) ⊃ aprendizaje profundo (redes con muchas capas). Flynn clasifica arquitecturas paralelas, no IA.

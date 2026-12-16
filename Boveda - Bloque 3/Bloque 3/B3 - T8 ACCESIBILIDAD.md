@@ -446,8 +446,29 @@ Concepto: **la seguridad desde el inicio de la aplicación**. Herramienta de ayu
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] OWASP Top 10:2025 · conocimiento general de Claude
+> La nota trae la lista de **2021**. La edición **2025** cambia el orden y añade dos categorías:
+>
+> | Nº | 2025 | Cambio |
+> |---|---|---|
+> | A01 | **Pérdida de control de acceso** | Sigue primera; ahora incluye **SSRF** |
+> | A02 | **Configuración de seguridad incorrecta** | Sube desde la 5ª |
+> | A03 | **Fallos en la cadena de suministro de software** | 🆕 Amplía «componentes vulnerables» |
+> | A04 | **Fallos criptográficos** | Baja desde la 2ª |
+> | A05 | **Inyección** (incluye XSS) | Baja desde la 3ª |
+> | A06 | **Diseño inseguro** | Baja desde la 4ª |
+> | A07 | **Fallos de autenticación** | Igual |
+> | A08 | **Fallos de integridad de software o datos** | Igual |
+> | A09 | **Fallos de registro y alerta** | Igual |
+> | A10 | **Mala gestión de condiciones excepcionales** | 🆕 Sustituye a SSRF |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 OWASP 2025: nº 1 control de acceso (con SSRF dentro); nuevas: cadena de suministro (A03) y condiciones excepcionales (A10).
 - 🧩 RD 1112/2018: el contenido accesible incluye los descargables y los procesos de identificación, autenticación, firma y pago (art. 3.2). Quejas: respuesta en **20 días hábiles** (art. 12.3), aclaraciones en 10, el silencio es desestimación; reclamación tras 20 días hábiles, se resuelve en 2 meses.
 - WAI (W3C): **UAAG 2.0** (user agents; 5 principios) · **ATAG 2.0** (herramientas de autor; 2 partes × 4 principios) · **ACT** (formato de **entrada**, reglas) · **EARL** (formato de **salida**, RDF) · **ARIA 1.2** (interfaces complejas, widgets, AJAX) · **WCAG 2.2** (contenido web).
 - WAI-ARIA: `role` (landmarks: main, banner, navigation, search; **article NO**), `tabindex` (teclado), `aria-live` (regiones dinámicas), `aria-*` de estado para widgets.

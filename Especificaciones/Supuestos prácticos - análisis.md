@@ -315,3 +315,22 @@ En la bóveda de B4 están casi todos los conceptos. No están: `tar`, `auditd`,
 | Docker para desarrolladores (*multi-stage*, caché, Compose) | B4-T3.2.2 | §2.3 |
 
 Pendiente: sincronizar las notas con la web (colección `notas`), la chuleta de supuesto por tecnología y el plan de estudio de la 2ª parte.
+
+## Estimación del Supuesto I con el formato de 2026 (bloques II + III) — 16-12-2026
+
+Las bases no fijan cuántas preguntas salen de cada bloque y no hay precedente del Supuesto I mixto. Es una **estimación**: Bloque III **70 %** (14 de 20) y Bloque II **30 %** (6; margen razonable, de 4 a 8).
+
+- Apoyo del 30 %: en la 1ª parte de 2019–2026 el II es entre el 29 y el 41 % de II + III; en el programa, 6 de 15 temas (40 %); en el Supuesto II de julio de 2026, todavía con el formato antiguo, 7 de 20 (35 %) eran de Windows y Linux. A la baja: en los Supuestos I de 2019–2026 solo 1 de 100 era del II.
+- Reparto dentro del III: los 5 Supuestos I de LI (100 preguntas), con más peso para lo reciente (0,5 · 0,75 · 1 · 1,5 · 1,5).
+- Reparto dentro del II: criterio de Claude a partir de su peso en la 1ª parte y de lo que encaja en un caso de desarrollo.
+
+| Bloque III | % | Bloque II | % |
+|---|---|---|---|
+| T7 Web (HTML, CSS, JS, XML, Python/PHP) | 16 | T4 Windows, Linux y móviles | 10 |
+| T5 Java, JEE y .NET | 16 | T5 SGBD, NoSQL y big data | 7 |
+| T3 SQL | 11 | T3 Estructuras y algoritmos | 6 |
+| T8 Accesibilidad y seguridad | 8 | T6 IA, BI, OLTP y OLAP | 5 |
+| T9 Git, pruebas, CI y metodologías | 7 | T1 y T2 Hardware y periféricos | 2 |
+| T6 Servicios web | 6 | | |
+| T4 Patrones y UML | 4 | | |
+| T1 y T2 Modelado y lenguajes | 2 | | |

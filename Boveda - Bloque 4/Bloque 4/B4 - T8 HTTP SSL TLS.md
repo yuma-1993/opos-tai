@@ -430,8 +430,25 @@ El portal **Valide** y la aplicación **@Firma** permiten la firma de documentos
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] TLS 1.3: nuevo RFC 9846 · conocimiento general de Claude
+> En julio de 2026 el **RFC 9846** sustituyó al **RFC 8446** como especificación de TLS 1.3. El protocolo **sigue siendo TLS 1.3**. Donde la nota dice 8446, es el número anterior: un test puede usar cualquiera de los dos.
+>
+> | Concepto | Qué recordar |
+> |---|---|
+> | **mTLS** | También el **cliente** presenta certificado |
+> | `ServerKeyExchange` | Mensaje de TLS 1.2; en **1.3 no existe** (va en la extensión `key_share`) |
+> | **HPACK** / **QPACK** | Compresión de cabeceras de **HTTP/2** / **HTTP/3** |
+> | `Content-Encoding: br` | Compresión **Brotli** |
+> | `Vary` | Dice a la caché qué cabeceras de la **petición** cambian la respuesta |
+> | `Permissions-Policy` | Qué funciones del navegador puede usar la página (cámara, ubicación) |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 TLS 1.3: RFC 9846 (2026), antes RFC 8446. HPACK → HTTP/2; QPACK → HTTP/3. mTLS = certificado también del cliente.
 - 🧩 TLS 1.3: ClientHello, ServerHello, HelloRetryRequest… **HelloRequest NO existe (era de 1.2)**. Handshake 1-RTT (0-RTT al reanudar). El certificado lleva la clave pública, nunca la privada.
 - Internet: Tier-1 (backbone, carriers, internacional), Tier-2 (nacional, tránsito con Tier-1), Tier-3 (local, ISP). Peering entre iguales gratis; tránsito entre niveles de pago. BGP entre AS, IGP dentro; ASN lo da IANA-RIR. IXP (nivel 2, neutro, cooperativas: ESPANIX, CATNIX, DE-CIX); CDN (Akamai, Cloudflare, CDNJS) enganchados a IXP.
 - HTTP/1.1: sin estado (cookies), orientado a carácter como FTP/SMTP/POP3, petición-respuesta. URI = URL (localizar) + URN (identificar).

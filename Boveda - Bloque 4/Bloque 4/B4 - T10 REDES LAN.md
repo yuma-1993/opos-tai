@@ -371,8 +371,21 @@ ANSI, a través del IEEE, define los estándares 802 para la estandarización de
 > - En Cisco se configura en la interfaz que da a los clientes, por ejemplo la **SVI** de la VLAN: `interface vlan 10` → **`ip helper-address 10.30.20.5`**, la IP del servidor DHCP. El router convierte el broadcast en un unicast hacia el servidor.
 
 ---
+
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Conmutación: VXLAN, EVPN y autonegociación · conocimiento general de Claude
+> | Concepto | Qué recordar |
+> |---|---|
+> | **VXLAN** | Redes de capa 2 sobre capa 3, con **UDP 4789**. Identificador VNI de **24 bits** (~16 millones), frente a los 12 bits de una VLAN |
+> | **EVPN** | Plano de control de VXLAN; usa **BGP** |
+> | **Autonegociación** | Los dos extremos acuerdan velocidad y dúplex. Si uno va fijo y el otro en automático, puede haber **desajuste de dúplex** |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 VXLAN: VNI de 24 bits, UDP 4789. VLAN: 12 bits.
 - 🧩 DHCP en otra subred: `ip helper-address <IP del servidor DHCP>` en la SVI o interfaz de los clientes (relay).
 - 🧩 Scatternet = grupo de piconets (1 maestro + 7 esclavos). Portal cautivo = web que da acceso a la red. KRACK = reinstala la misma clave en el 4-way handshake de WPA2 (nonces reutilizados). Terminador = absorbe la señal y evita la reflexión. 802.1Q: TPID 16 · **PCP 3 (8 prioridades)** · DEI/CFI 1 · VID 12.
 - Tipos: difusión (hub) vs punto a punto (simplex, half-duplex, full-duplex). Por distancia: PAN (10-100 m, 802.15), LAN (802.3, 300 m–1 km), MAN (10-100 km), WAN (Frame Relay, ATM, PPP, MPLS, HDLC).

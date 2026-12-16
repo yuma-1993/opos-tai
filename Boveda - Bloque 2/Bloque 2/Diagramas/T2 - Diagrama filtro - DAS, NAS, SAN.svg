@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif" font-size="14" fill="#16222e">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16222e"/></marker>
+</defs>
+<rect x="0" y="0" width="800" height="460" fill="#ffffff"/>
+<text x="400" y="26" text-anchor="middle" font-size="18" font-weight="bold">Filtro DAS / NAS / SAN (todo es general)</text>
+<text x="400" y="46" text-anchor="middle" font-size="14">Tus notas no lo desarrollan: solo rozan zoning, iSCSI y FCoE (2.1 y 12)</text>
+
+<rect x="280" y="62" width="240" height="50" rx="8" fill="#e8eef5" stroke="#16222e" stroke-width="2"/>
+<text x="400" y="84" text-anchor="middle">1. ¿Hay red entre el servidor</text>
+<text x="400" y="102" text-anchor="middle">y el almacenamiento? (general)</text>
+
+<line x1="320" y1="112" x2="140" y2="172" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="195" y="136" text-anchor="middle" font-weight="bold">NO</text>
+<line x1="480" y1="112" x2="560" y2="172" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="540" y="136" text-anchor="middle" font-weight="bold">SÍ</text>
+
+<rect x="30" y="175" width="220" height="90" rx="8" fill="#e3f4e5" stroke="#1b7a2f" stroke-width="2"/>
+<text x="140" y="205" text-anchor="middle" font-size="18" font-weight="bold">DAS</text>
+<text x="140" y="228" text-anchor="middle">Disco interno o cabina</text>
+<text x="140" y="246" text-anchor="middle">externa, sin red (general)</text>
+
+<rect x="440" y="175" width="240" height="50" rx="8" fill="#e8eef5" stroke="#16222e" stroke-width="2"/>
+<text x="560" y="197" text-anchor="middle">2. ¿Qué entrega: ficheros</text>
+<text x="560" y="215" text-anchor="middle">o bloques? (general)</text>
+
+<line x1="500" y1="225" x2="400" y2="290" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="430" y="252" text-anchor="middle" font-weight="bold">FICHEROS</text>
+<line x1="620" y1="225" x2="670" y2="290" stroke="#16222e" stroke-width="2" marker-end="url(#a)"/>
+<text x="680" y="256" text-anchor="middle" font-weight="bold">BLOQUES</text>
+
+<rect x="280" y="292" width="240" height="100" rx="8" fill="#e3f4e5" stroke="#1b7a2f" stroke-width="2"/>
+<text x="400" y="320" text-anchor="middle" font-size="18" font-weight="bold">NAS</text>
+<text x="400" y="342" text-anchor="middle">El equipo remoto gestiona</text>
+<text x="400" y="360" text-anchor="middle">el sistema de ficheros</text>
+<text x="400" y="378" text-anchor="middle">NFS, SMB/CIFS (en tus notas)</text>
+
+<rect x="545" y="292" width="245" height="120" rx="8" fill="#e3f4e5" stroke="#1b7a2f" stroke-width="2"/>
+<text x="667" y="318" text-anchor="middle" font-size="18" font-weight="bold">SAN</text>
+<text x="667" y="340" text-anchor="middle">El servidor ve un LUN y</text>
+<text x="667" y="358" text-anchor="middle">pone su sistema de ficheros</text>
+<text x="667" y="378" text-anchor="middle">iSCSI: SCSI sobre TCP/IP</text>
+<text x="667" y="396" text-anchor="middle">FCoE: sobre Ethernet (notas)</text>
+
+<rect x="30" y="300" width="230" height="120" rx="8" fill="#fdecec" stroke="#b3261e" stroke-width="2"/>
+<text x="145" y="326" text-anchor="middle" font-weight="bold">Error típico</text>
+<text x="145" y="348" text-anchor="middle">«SAN = siempre Fibre</text>
+<text x="145" y="366" text-anchor="middle">Channel»: falso, iSCSI</text>
+<text x="145" y="384" text-anchor="middle">es SAN sobre Ethernet.</text>
+<text x="145" y="404" text-anchor="middle">Decide bloques vs ficheros</text>
+
+<text x="400" y="440" text-anchor="middle">Zoning de SAN ≈ VLAN: aislar zonas lógicas (notas 2.1)</text>
+</svg>

@@ -99,3 +99,12 @@ Para añadir la lectura de otro test: escribir `lecturas/<título exacto de la s
 Versión 60 (30-11-2026): la página se suscribe además al documento `daypo_banco/lecturas` (`onSnapshot`), así que una lectura nueva aparece aunque el banco venga de una copia antigua. Se vio que, tras subir dos lecturas nuevas, solo salía la primera.
 
 Si algún día se pierde el parche (por ejemplo, al publicar una versión hecha sin él), se vuelve a aplicar así: `python parche_leer.py <archivo_en_vivo> <salida>.html`. Conserva los CRLF y avisa con un assert si algún trozo no casa.
+
+### Lecturas de los 95 tests (16-12-2026, web v94)
+
+Todos los tests tienen ya su lectura: las 14 de antes, 34 importadas nuevas y las 47 del banco. Las 81 nuevas están en `lecturas4` (45) y `lecturas5` (36), con copia en `respaldo-plataforma/`. La página escucha `lecturas` … `lecturas5`.
+
+- **Construir:** `python "plataforma tests daypo/importar/construir_lecturas.py"` (desde la raíz) lee `lecturas/*.md` y genera los documentos y `respaldo-plataforma/web/datos/sync.json`. La primera línea de cada `.md` es `<!-- título | notas -->`; si el nombre del test no vale como nombre de archivo, lleva un tercer campo con el nombre exacto.
+- **Subir:** publicar `datos/sync.json` y la página con otra `MARCA`. Los documentos se escriben la primera vez que el usuario abre la web. Si el script crea un `lecturas6`, hay que añadirlo a la suscripción de `cargarDaypo()`.
+- **Claves corregidas:** en `DPFIX` (`cargarDaypo()`), que admite `q`, `c`, `o1`, `m` (emparejamientos) y `ox` (`[índice, texto]`). Los archivos del banco no se tocan.
+- **Probado** en Edge sin ventana con una base simulada: 95 de 95 se abren, sin errores. Falta verlo en la web real.

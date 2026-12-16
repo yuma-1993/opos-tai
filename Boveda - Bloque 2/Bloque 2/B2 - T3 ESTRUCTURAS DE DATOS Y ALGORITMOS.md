@@ -523,8 +523,23 @@ Cuando los números se meten en los casilleros/*buckets*, se insertan ordenados.
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Recorridos de grafos, trie y compresión · conocimiento general de Claude
+> | Concepto | Qué recordar |
+> |---|---|
+> | **BFS** (anchura) | Usa una **cola**. Da el camino con menos aristas si no hay pesos |
+> | **DFS** (profundidad) | Usa una **pila** o recursividad |
+> | **Trie** | Árbol de **prefijos**: cada arista es un carácter (autocompletar) |
+> | **Huffman** | Compresión sin pérdida **estadística**: códigos más cortos a lo más frecuente |
+> | **LZ77** | Diccionario con **ventana deslizante** (DEFLATE de ZIP y gzip = LZ77 + Huffman) |
+> | **LZ78 / LZW** | Diccionario **explícito** que se va creando (GIF usa LZW) |
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 BFS = cola; DFS = pila. Trie = prefijos. ZIP/gzip = LZ77 + Huffman; GIF = LZW.
 - 🧩 PDF/A archivo · PDF/UA accesibilidad · PDF/X imprenta · PDF/E ingeniería · **PDF/I no existe**. ODF = ISO/IEC 26300. CSV (RFC 4180): CRLF, comillas dobles si hay coma, comilla o salto de línea; `text/csv`. JSON solo con comillas dobles. JPEG con pérdida y calidad ajustable, sin transparencia.
 - **TAD** = qué hace (interfaz, puro); **EEDD** = cómo lo implementa (concreto). Stack≈LIFO, Queue≈FIFO. Lista no es posicional: 3º elemento = `head(tail(tail(Lista)))`.
 - **Tabla Hash**: función Hash decide posición (ej. `x mod 250`); colisiones si tabla pequeña o función mala.

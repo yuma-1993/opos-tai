@@ -674,8 +674,30 @@ EXEC <nom_procedure> <lista_params>        -- separador de parámetros: ","
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Funciones y órdenes sueltas de SQL · conocimiento general de Claude
+> | Elemento | Qué hace |
+> |---|---|
+> | `NULLIF(a, b)` | Devuelve **NULL si son iguales**; si no, `a` |
+> | `COALESCE(a, b, …)` | Devuelve el **primero que no es NULL** |
+> | `ROW_NUMBER()` | Numera sin repetir: 1, 2, 3, 4 |
+> | `RANK()` | Con empate repite y **salta**: 1, 2, 2, **4** |
+> | `DENSE_RANK()` | Con empate repite y **no salta**: 1, 2, 2, **3** |
+> | `WITH RECURSIVE` | CTE recursiva (jerarquías). En SQL Server y Oracle se escribe solo `WITH` |
+> | `INFORMATION_SCHEMA` | Vistas **estándar** con los metadatos (`TABLES`, `COLUMNS`…). Oracle no lo tiene: usa `ALL_TABLES`… |
+> | `DBCC CHECKIDENT` | SQL Server: ver o **reiniciar** el valor de una columna IDENTITY |
+> | Disparador `LOGON` | SQL Server y Oracle: se dispara al **iniciar sesión** |
+>
+> > [!example] Evitar la división entre cero
+> > `SELECT total / NULLIF(unidades, 0)` → si `unidades` es 0, el resultado es NULL en vez de un error.
+
+---
+
 ## 🔑 Resumen ultra-rápido (para repaso)
 
+- 🧩 RANK salta (1,2,2,4); DENSE_RANK no (1,2,2,3); ROW_NUMBER no repite.
+- 🧩 NULLIF: iguales → NULL. COALESCE: primero no nulo. `DBCC CHECKIDENT` reinicia un IDENTITY.
 - SQL: 4GL declarativo + extensión procedural (SQL/PSM = PL/SQL en Oracle, Transact-SQL en SQL Server).
 - Hitos de estándares: ANSI-92 (el más conocido), SQL:1999 (triggers), SQL:2003 (SEQUENCE), SQL:2006 (XML), SQL:2008 (TRUNCATE), SQL:2016 (JSON).
 - SQLite: no es un SGBD, es un formato de fichero/librería local, ACID, muy usado en Android.

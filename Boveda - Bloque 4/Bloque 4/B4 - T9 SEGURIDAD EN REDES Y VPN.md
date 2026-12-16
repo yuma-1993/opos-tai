@@ -226,8 +226,23 @@ Productos: **SonicWall, FortiNet**.
 > - Los dos son DoS por **amplificación**. Se evitan sin reenviar *broadcasts* dirigidos (`no ip directed-broadcast`) y filtrando las IP de origen falsificadas.
 
 ---
+
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] Cifrado wifi, MACsec y operaciones de seguridad · conocimiento general de Claude
+> | Concepto | Qué recordar |
+> |---|---|
+> | **TKIP** → **CCMP** → **GCMP** | WPA → **WPA2** (AES) → WPA3 |
+> | **ChaCha20-Poly1305** | Cifrado autenticado que usan **WireGuard** y TLS 1.3 |
+> | **MACsec (802.1AE)** | Cifra en **capa 2**, salto a salto. 802.1X solo **autentica** |
+> | **SIEM** / **SOAR** | Reúne y correlaciona eventos / **automatiza** la respuesta |
+> | **Zeek** | Analizador de tráfico (antes «Bro») |
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 WPA2 = CCMP (AES). 802.1AE cifra (MACsec); 802.1X autentica. SIEM detecta, SOAR automatiza.
 - 🧩 Fraggle = UDP echo a broadcast con la IP de la víctima como origen (Smurf = lo mismo con ICMP).
 - Firewalls: filtrado de paquetes (IP y puertos, ≈ iptables), circuit-level (sesión, TCP handshake), application level gateway / proxy (Squid, Nginx, Varnish, HAProxy), stateful (conntrack), next generation (IPS, WAF/ModSecurity/OWASP, UTM).
 - NetFilter = firewall de Linux; frontends: iptables, firewalld (`firewall-cmd`), nftables, ufw. Netfilter no es el proxy.

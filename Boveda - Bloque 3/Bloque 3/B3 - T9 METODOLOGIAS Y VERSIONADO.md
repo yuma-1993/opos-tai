@@ -563,8 +563,53 @@ Ver PaaS/IaaS en [[B4 - T3.2.1 VIRTUALIZACION]].
 
 ---
 
+## 🧩 Ampliación (10-12-2026)
+
+> [!complemento] RACI, mantenimiento y calidad · examen extraordinario de julio de 2026 y conocimiento general de Claude
+> - **Matriz RACI** (cayó en julio de 2026): ***R**esponsible* (lo **hace**), ***A**ccountable* (**responde** de ello; **solo uno** por tarea), ***C**onsulted* (se le consulta, antes) e ***I**nformed* (se le informa, después).
+>
+> | Mantenimiento | Qué hace |
+> |---|---|
+> | **Correctivo** | Arregla errores |
+> | **Evolutivo** | Añade o cambia funciones |
+> | **Adaptativo** | Se ajusta a un **entorno** nuevo (sistema operativo, ley) |
+> | **Perfectivo** | Mejora la calidad interna o el rendimiento |
+> | **Preventivo** | Evita fallos futuros |
+>
+> - **Deuda técnica**: coste futuro de hacer hoy las cosas rápido y mal. **Refactorizar** = mejorar el código **sin cambiar lo que hace**.
+> - **Definition of Done** (la misma para todo el producto) frente a **criterios de aceptación** (propios de cada historia). **Velocidad** = puntos de historia terminados por sprint.
+> - **Formatear código**: **Prettier** (cayó en julio de 2026). SonarQube y PMD **analizan**, no formatean.
+> - **Pruebas en .NET con NUnit** (julio de 2026): `[TestFixture]` en la clase, `[Test]` en el método, `[TestCase(…)]` con parámetros, `[SetUp]`/`[TearDown]` antes/después de **cada** prueba y `[OneTimeSetUp]` una vez. En xUnit: `[Fact]` y `[Theory]`.
+
+> [!complemento] Integración continua: modelos y medidas · conocimiento general de Claude
+> | Concepto | Qué es |
+> |---|---|
+> | **GitOps** | Git es la **única fuente de verdad** del despliegue. Modelo **pull**: un agente dentro del clúster (**Argo CD**, **Flux**) lee Git y aplica. Modelo **push**: lo empuja la tubería (Jenkins, GitLab CI) |
+> | ***Build once, deploy many*** | Se compila **una vez** y el **mismo** artefacto pasa por todos los entornos |
+> | ***Quality gate*** (SonarQube) | Umbral de calidad que la tubería debe pasar; el de serie, **Sonar way**, mira solo el **código nuevo** |
+> | **Infraestructura como código** (IaC) | Servidores y redes definidos en ficheros (Terraform, Ansible) |
+> | **Jenkinsfile** | La tubería de Jenkins como código: `pipeline { agent … stages { stage(…) { steps {…} } } }` |
+>
+> | Despliegue | Cómo |
+> |---|---|
+> | **Azul-verde** | Dos entornos iguales; se cambia el tráfico de golpe y se vuelve atrás al instante |
+> | **Canario** | Primero a un pequeño porcentaje de usuarios |
+> | ***Rolling*** | Instancia a instancia |
+>
+> | Métrica **DORA** | Mide |
+> |---|---|
+> | **Frecuencia de despliegue** · **tiempo de entrega** (*lead time*) | Velocidad |
+> | **Tasa de fallos** en cambios · **tiempo de recuperación** | Estabilidad |
+>
+> Ramas: **GitFlow** (`main`, `develop`, `feature/`, `release/`, `hotfix/`) frente a **trunk-based** (todos integran a diario en una rama; es lo que mejor casa con la integración continua).
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 **RACI** = Responsible (hace), Accountable (responde, solo uno), Consulted, Informed.
+- 🧩 Mantenimiento: correctivo (errores), evolutivo (funciones), adaptativo (entorno), perfectivo (calidad), preventivo. Prettier formatea; SonarQube y PMD analizan. NUnit: `[TestFixture]` clase, `[Test]` método.
+- 🧩 GitOps: Git = fuente de verdad; pull (Argo CD, Flux) / push. DORA: frecuencia, lead time, tasa de fallos, recuperación. Azul-verde = cambio de golpe; canario = poco a poco. Trunk-based = integración diaria.
 - 🧩 Cucumber = BDD/Gherkin; Avocado = framework de pruebas; TestLink = gestión de pruebas; **OneTrust NO es de pruebas** (privacidad). Pull request = propuesta para fusionar una rama en otra. Las «pruebas circunstanciales» no existen.
 - Metodologías: **estructuradas** (SSADM, Merise) · **proceso** (Métrica 3) · **objetos** (Booch = diseño, OMT = análisis, OOSE/Jacobson = casos de uso → **RUP** → OpenUP, Agile UP) · **ágiles** (XP, SCRUM, FDD, KANBAN). Manifiesto Ágil = 12 principios. Kanban = To do / Doing / Done (Trello).
 - **RUP**: dirigido por casos de uso, centrado en la arquitectura, iterativo e incremental (no cascada). Fases: **Inicio, Elaboración, Construcción, Transición**.
