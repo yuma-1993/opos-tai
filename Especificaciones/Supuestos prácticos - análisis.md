@@ -334,3 +334,30 @@ Las bases no fijan cuántas preguntas salen de cada bloque y no hay precedente d
 | T6 Servicios web | 6 | | |
 | T4 Patrones y UML | 4 | | |
 | T1 y T2 Modelado y lenguajes | 2 | | |
+
+## Estimación de la 1ª parte y del examen completo — 16-12-2026
+
+**1ª parte (80 preguntas).** Datos: exámenes de acceso libre de 2019, 2022, 2024, 2025 y julio de 2026, con pesos 0,5 · 0,75 · 1 · 1,5 · 1,5. B2-T6 es nuevo: lleva 2,5 preguntas **estimadas**, y el resto se reduce en proporción.
+
+**Examen completo.** En nota, cada parte vale 50 puntos, así que es la media de las dos. En preguntas, son 80 + 20. El supuesto es la estimación 70/30 de arriba.
+
+| Bloque | 1ª parte | Supuesto I | Total en nota | Preguntas de 100 |
+|---|---|---|---|---|
+| I | 24,5 % (≈ 20) | 0 | 12 % | 20 |
+| II | 20,4 % (≈ 16) | 30 % | 25 % | 22 |
+| III | 28,4 % (≈ 23) | 70 % | 49 % | 37 |
+| IV | 26,7 % (≈ 21) | 0 | 13 % | 21 |
+
+| Tema | 1ª parte % | Supuesto % | Total en nota % |
+|---|---|---|---|
+| B3-T5 Java, JEE, .NET | 3,6 | 16 | 9,8 |
+| B3-T7 Web | 3,3 | 16 | 9,6 |
+| B2-T4 Sistemas operativos | 4,7 | 10 | 7,4 |
+| B3-T3 SQL | 3,5 | 11 | 7,3 |
+| B2-T5 NoSQL | 3,9 | 7 | 5,5 |
+| B3-T9 Git y metodologías | 3,9 | 7 | 5,4 |
+| B3-T8 Accesibilidad y seguridad | 2,8 | 8 | 5,4 |
+| B2-T3 Estructuras y algoritmos | 2,7 | 6 | 4,3 |
+| B3-T6 Servicios web | 2,5 | 6 | 4,2 |
+| B2-T6 IA y BI (nuevo, estimado) | 3,1 | 5 | 4,1 |
+| B3-T4 Patrones y UML | 3,2 | 4 | 3,6 |

@@ -293,7 +293,8 @@ Desde la web v64 (03-12-2026) el menú va en **6 grupos**. Al pulsar un grupo se
 
 | Grupo | Pestañas |
 |---|---|
-| 📅 Calendario | Calendario, Repasos de /opos |
+| 📅 Calendario | Calendario, Calendario del supuesto, Repasos de /opos |
+| 🔟 A fuego | — |
 | 🔥 Temas clave | — |
 | 📚 Estudiar | Temas y tests, Vídeos, Técnica de examen |
 | ✍️ Practicar | Simulacro, Exámenes reales, Test Daypo |
@@ -322,6 +323,8 @@ Desde la web v67, la primera pestaña de cada tema es **📄 Nota**: la nota `.m
 - **Navegación:** «Ir a un apartado…» salta a cada `##`. «⛶ Ancho completo» oculta la lista de temas. También hay «↑ Arriba».
 - **Selección de texto:** funciona igual que en el resto de la web (✨, ★ y ★★).
 - **Acceso:** también desde cada ficha de 🔥 Temas clave.
+
+**Segunda ampliación de B2-T6 (web v97, 17-12-2026):** la nota B2-T6 tiene al final cuatro `##` nuevos («Ampliación 2» de IA, de BI y de OLAP, y «Trampas y supuesto resuelto»), redactados a partir de los huecos frente a oposicionesgratis.com (nunca se copia su texto), con los datos delicados contrastados con el Reglamento de IA y la guía oficial. Están en `SEC` del Calendario. Los callouts plegados de Obsidian (`[!tipo]-`) también salen plegados en la web.
 
 ### ★★ A fondo (plataforma web)
 
@@ -447,10 +450,32 @@ El corte real de 2026 (24 de 80) sustituye al 40 en 📊 Cómo voy y 🎯 Priori
 Pantalla de inicio (`#dia`, web v78): un calendario de mes o de semana que integra «Mi plan», el Calendario de tests y la pestaña Calendario (las dos últimas siguen accesibles desde «Ajustes y cómo funciona»). Al pulsar un día salen sus tareas, con tiempo, botón «Abrir» y casilla.
 
 - **Horas:** 3 h al día hasta el 31 de diciembre y 5 h desde enero (ajustable). Aparte, un bloque «Si puedes» que no se acumula. Domingos suaves (repaso y test); festivos, solo Anki.
-- **Fórmula de cada tema:** vídeo → leer apartado a apartado → tarjetas Anki → Al límite → test del tema (10 preguntas al día siguiente y 15 a la semana) → examen real (2 días después o más) → Daypo → derivadas. Además, 10 derivadas mezcladas lunes, miércoles y sábado, solo de temas con su test de reales ya hecho; y 20 minutos de errores de lunes a sábado (Cuaderno, Dudosas, Mis artículos y Lo que me cuesta, por turnos). Cada día: Anki, un repaso, estudio y lo que toque (lunes A fondo, miércoles Imprescindibles, viernes Daypo, domingo fallos o simulacro con lo ya estudiado).
+- **Fórmula de cada tema:** vídeo → leer apartado a apartado → tarjetas Anki → Al límite → test del tema (10 preguntas al día siguiente y 15 a la semana) → examen real (2 días después o más) → Daypo → derivadas. Además, 10 derivadas mezcladas lunes, miércoles y sábado, solo de temas con su test de reales ya hecho; y 20 minutos de errores de lunes a sábado (Cuaderno, Dudosas, Mis artículos y Lo que me cuesta, por turnos). Cada día: Anki, la ronda de 🔟 A fuego, estudio y lo que toque (lunes A fondo, viernes Daypo, domingo fallos o simulacro con lo ya estudiado).
 - **Temas:** los 23 de `T23` y, si sobra tiempo, los de `RES`; después, segunda vuelta de dos en dos. Los apartados y sus minutos están fijos en `SEC` (generados desde las notas): si cambian los `##` de una nota, hay que regenerarlos.
 - **Qué se marca solo** (web v80): casi todo, al terminarlo (vídeos, Primera lectura, tests, Anki, tarjetas, Al límite, A fondo…). Si algo no se marca, se pulsa el círculo. Lo no estudiado pasa al día siguiente.
 - **Datos:** `plan_dia/estado` (`m` = marcas, `h` = horas).
+
+### 💻 Calendario del supuesto (plataforma web)
+
+Desde la web v95 (16-12-2026), `#sdia`: segundo calendario, complementario a 📅 Calendario y pedido expresamente por el usuario, solo para el Supuesto I de 2026 (bloques II + III). Son 45 min al día en diciembre y 60 desde enero (ajustable), **aparte** de las horas del principal; domingos y festivos, nada.
+
+- **Sesiones:** 41 (`SES`; la de sistemas operativos, B2-T4.1, se añadió en la v96), repartidas según la estimación de `Especificaciones/Supuestos prácticos - análisis.md`. Cada una: leer la nota (solo si el tema no está en el otro calendario: HTML, CSS, XML, PHP y Python, UML, normalización, sistemas operativos, Linux y Windows) → escribir el código de memoria, corregido por Claude contra la nota → supuesto corto de 8 preguntas nuevas.
+- **Espera:** una sesión no sale hasta que su tema está estudiado en el otro calendario (`finT`), salvo en los últimos 28 días. Lo no hecho pasa al día siguiente.
+- **Repasos:** cada ejercicio vuelve a los 5, 14 y 30 días, o a los 2 si la nota es menor de 7. Sábados, supuesto mezclado 70/30 (10 preguntas; 20 desde febrero).
+- **Supuestos generados:** usan `promptSimSup`; una segunda pasada los resuelve sin ver la clave y se descartan las preguntas que no coinciden. Se contestan con el motor de Exámenes reales (`cal: 'sx-…'` en `examenes_res`), no cuentan en 📊 Cómo voy. Los supuestos oficiales siguen en el calendario principal y los de 2024–2026, reservados.
+- **Datos:** `plan_dia/supuesto` (`m` marcas, `ej` notas de los ejercicios, `min` minutos) y `plan_dia/supq_…` (supuestos generados).
+
+### 🔟 A fuego (plataforma web)
+
+Desde la web v96 (16-12-2026), `#diez`, con entrada propia en el menú: ronda diaria de 15 minutos con los 10 temas que más nota dan (63 % estimado del total): B3-T5, B3-T7, B2-T4, B3-T3, B2-T5, B3-T9, B3-T8, B2-T3, B3-T6 y B2-T6.
+
+- **Ronda:** 20 preguntas (12 o 30, en Ajustes), sin opciones, mezcladas y con más sitio para lo que más pesa. Corrige el código (sin mayúsculas, tildes ni una errata en palabras largas) y hay «Mi respuesta valía». Lo fallado se repite al final y vuelve al día siguiente.
+- **Espaciado:** 2, 5, 10, 21 y 30 días. «Grabado» = 4 aciertos en días distintos, o 3 si se sabía a la primera. Los repasos van antes que lo nuevo y en los últimos 21 días no entra nada nuevo.
+- **Qué entra:** solo los temas empezados (calendarios, Primera lectura o tests), o los que se activan a mano en el mapa.
+- **Domingos:** test de 20: derivadas si hay al menos 20 de esos temas; si no, un supuesto nuevo con el generador de 💻 Calendario del supuesto.
+- **Banco:** 373 preguntas en `plataforma tests daypo/importar/afuego/banco.txt` (`pregunta ¦ respuesta;;variantes ¦ cita literal`). `construir.py` comprueba que cada cita está en su nota, calcula `pr` (en cuántos exámenes reales aparece la respuesta, para dar antes lo que más sale) y genera `respaldo-plataforma/web/datos/afuego.json`, que se publica como `datos/afuego.json`, sin tocar la página. El `id` sale del texto de la pregunta: si se cambia, se pierde su progreso.
+- **En el 📅 Calendario:** tarea `diez`. Ocupa el hueco de un repaso de Al límite y del de Imprescindibles, que pasan a «Si puedes» (con 4 h o más al día queda un Al límite obligatorio).
+- **Datos:** `plan_dia/fuego` (`e` estado por pregunta, `on` temas activados a mano, `n`, `h` historial).
 
 ### 🗓️ Calendario de tests (plataforma web)
 

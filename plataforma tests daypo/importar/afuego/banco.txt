@@ -1,0 +1,394 @@
+// «🔟 A fuego»: pregunta ¦ respuesta;;variantes ¦ cita literal de la nota
+// «»» delante = además, en ese orden. Dentro de un elemento de lista, «/» separa variantes
+// «+» delante de la respuesta = hay que decir todos los elementos (en cualquier orden)
+# java B3-T5.1
+Java: ¿qué herramienta del JDK compila el código fuente a bytecode? ¦ javac ¦ `javac` (compilador a bytecode)
+Java: ¿qué herramienta del JDK es la consola interactiva (REPL) desde Java 9? ¦ jshell ¦ `jshell` (REPL, Java 9)
+Java: ¿qué herramienta desensambla un fichero .class? ¦ javap ¦ `javap` (desensamblador)
+Java: ¿qué herramienta genera clases a partir de un XSD? ¦ xjc ¦ `xjc` (clases desde XSD)
+Java: ¿qué herramienta crea el cliente SOAP? ¦ wsimport ¦ `wsimport` (cliente SOAP)
+Java: palabra clave para que una clase herede de otra clase ¦ extends ¦ Clase→clase y interface→interface: `extends`
+Java: palabra clave para que una clase use una interfaz ¦ implements ¦ clase→interface: `implements`
+Java: ¿qué método compara el contenido de dos objetos, en vez de sus referencias? ¦ equals;;equals() ¦ `==` compara referencias; `equals` compara contenido
+Java: modificador para que un atributo no se serialice ¦ transient ¦ `transient` (no serializar)
+Java: modificador para que una variable se lea siempre de la memoria principal ¦ volatile ¦ `volatile` (lee de memoria principal)
+Java: modificador para que solo un hilo a la vez entre en un método ¦ synchronized ¦ `synchronized` (un hilo a la vez)
+Java: ¿qué visibilidad da acceso al mismo paquete y a las subclases de otro paquete? ¦ protected ¦ `protected` = mismo paquete + subclases de otro paquete
+Java: ¿qué interfaz de las colecciones NO hereda de Collection? ¦ Map ¦ `Map` NO hereda de `Collection` ni `Iterable`
+Java: ¿de qué clase heredan las excepciones unchecked? ¦ RuntimeException ¦ Unchecked (hereda de `RuntimeException`)
+Java: ¿cuál es la superclase de Error y de Exception? ¦ Throwable ¦ `Throwable` = superclase de `Error` y `Exception`
+Java: ¿qué método se llama para arrancar un hilo? ¦ start();;start ¦ se llama a `start()`, no a `run()`
+Java: ¿qué interfaz se implementa para crear un hilo sin heredar de Thread? ¦ Runnable ¦ `extends Thread` o `implements Runnable`
+Java: en los hilos, ¿qué zona de memoria es propia de cada hilo? ¦ stack;;la pila;;pila ¦ Stack propio por hilo; heap compartido
+Java: di los niveles de log de menor a mayor gravedad, de TRACE a FATAL (6) ¦ »trace;;debug;;info;;warn;;error;;fatal ¦ ALL < TRACE < DEBUG < INFO < WARN < ERROR < FATAL < OFF
+Java: ¿qué librería es la fachada de logging sobre Log4J o LogBack? ¦ SLF4J ¦ SLF4J = fachada
+Maven: ¿cuáles son las 3 coordenadas de una dependencia? ¦ +groupId;;artifactId;;version ¦ coordenadas groupId/artifactId/version
+Maven: ¿en qué fase se copia el artefacto al repositorio local .m2? ¦ install ¦ install (.m2) → deploy
+Maven: scope de una dependencia que ya pone el servidor ¦ provided ¦ provided (lo pone el servidor)
+Maven: ¿qué scope es el de por defecto? ¦ compile ¦ compile (defecto)
+Java: operador que desplaza a la derecha metiendo ceros ¦ >>> ¦ `>>` conserva signo, `>>>` entra cero
+JUnit 5: anotación que ejecuta un método antes de cada prueba ¦ @BeforeEach;;BeforeEach ¦ `@Test`, `@BeforeEach`, `@BeforeAll` (static)
+JUnit 5: ¿qué aserción comprueba que se lanza una excepción? ¦ assertThrows;;assertThrows() ¦ `assertThrows(Ex.class, () -> …)`
+java.time: clase con fecha y hora, sin zona ¦ LocalDateTime ¦ LocalDateTime (fecha y hora)
+JDBC: método que ejecuta un SELECT y devuelve un ResultSet ¦ executeQuery;;executeQuery() ¦ `executeQuery` (ResultSet
+JDBC: método que ejecuta un INSERT o UPDATE y devuelve un entero ¦ executeUpdate;;executeUpdate() ¦ `executeUpdate` (int)
+JDBC: ¿qué clase evita la inyección SQL? ¦ PreparedStatement ¦ PreparedStatement evita SQLi
+Streams: ¿qué interfaz funcional recibe filter? ¦ Predicate ¦ Predicate (filter)
+Streams: ¿qué interfaz funcional recibe map? ¦ Function ¦ Function (map)
+Java: ¿en qué versión se estabilizaron los record? ¦ 16;;java 16 ¦ `record` (16)
+# java B3-T5.2
+JEE: ¿qué API busca objetos por nombre en el árbol del servidor? ¦ JNDI ¦ JNDI (árbol de objetos
+JEE: ¿qué API gestiona las transacciones distribuidas? ¦ JTA ¦ JTA (two-phase commit
+JEE: API para servicios REST ¦ JAX-RS ¦ JAX-RS (REST)
+JEE: API para servicios SOAP ¦ JAX-WS ¦ JAX-WS (SOAP)
+JMS: ¿qué destino es 1:1, con un solo consumidor? ¦ Queue;;cola ¦ Queue 1:1 (un solo consumidor)
+JMS: ¿qué destino es 1:N, de multidifusión? ¦ Topic;;tema ¦ Topic 1:N (multidifusión)
+Servlet: los 3 métodos del ciclo de vida, en orden ¦ »init;;service;;destroy ¦ `init()` una vez → `service()` por petición
+Servlet: anotación que sustituye al mapeo en web.xml ¦ @WebServlet;;WebServlet ¦ **`@WebServlet("url")`** (no `@WebServer`)
+Servlet: ¿de qué clase se hereda normalmente? ¦ HttpServlet ¦ Se hereda `HttpServlet`, no se implementa `Servlet`
+Servlet: método que lee un parámetro de la URL ¦ getParameter;;getParameter();;request.getParameter ¦ `getParameter()` → URL
+JEE: ¿cómo se llama la cookie de sesión del servidor de aplicaciones? ¦ JSESSIONID ¦ JSESSIONID = cookie de sesión asignada por el app server
+JEE: ¿qué patrón siguen los Filters? ¦ Chain of Responsibility;;cadena de responsabilidad ¦ Filters = Chain of Responsibility
+JEE: ¿qué patrón sigue el Servlet como punto de entrada? ¦ Front Controller ¦ patrón **Front Controller**
+JEE: extensión del paquete que contiene la aplicación web ¦ .war;;war ¦ con `.war` (web) y `.jar` (EJB)
+JEE: extensión del paquete de la aplicación completa, con war y jar dentro ¦ .ear;;ear ¦ `.ear` (aplicación)
+JPA: método del EntityManager que guarda un objeto nuevo ¦ persist;;persist() ¦ EM: persist, contains, find, flush, merge, remove
+JPA: método del EntityManager que borra una entidad ¦ remove;;remove() ¦ EM: persist, contains, find, flush, merge, remove
+JPA: anotación que marca la clave primaria ¦ @Id;;Id ¦ `@Entity`, `@Id`, `@Table`, `@Column`
+JPA: lenguaje de consulta que usa clases en vez de tablas ¦ JPQL ¦ JPQL usa clases en vez de tablas
+JPA: ¿en qué fichero se configura el DataSource? ¦ persistence.xml ¦ DataSource en `persistence.xml`
+JPA: estrategia que carga solo lo pedido, al usarlo ¦ LAZY;;perezosa ¦ LAZY (solo lo pedido
+Spring: anotación que equivale a Controller + ResponseBody ¦ @RestController;;RestController ¦ **`@RestController` (= Controller + ResponseBody, JSON)**
+Spring: anotación para leer una variable de la ruta, como /citas/{id} ¦ @PathVariable;;PathVariable ¦ `@PathVariable`, `@RequestParam`, `@RequestBody`
+Spring Boot: ¿qué versión mínima de Java exige la 3.x? ¦ 17;;java 17 ¦ la 3.x exige Java 17
+JWT: ¿va firmado o cifrado por defecto? ¦ firmado ¦ JWT firmado (JWS: HS256 secreto / RS256 clave pública), no cifrado
+¿Qué protocolo añade autenticación sobre OAuth 2.0? ¦ OIDC;;OpenID Connect ¦ OIDC = autenticación sobre OAuth
+# java B3-T5.3
+.NET: ¿cómo se llama el lenguaje intermedio, equivalente al bytecode? ¦ CIL;;MSIL;;IL ¦ **CIL** (antes MSIL, ≈ bytecode)
+.NET: ¿cómo se llama el entorno de ejecución, equivalente al JRE? ¦ CLR ¦ **CLR** (≈ JRE
+.NET: gestor de paquetes ¦ NuGet ¦ NuGet ≈ dependencias (nuget.org)
+.NET: ¿qué tecnología permite la misma consulta sobre memoria, BD o XML? ¦ LINQ ¦ LINQ (desde 3.5): misma consulta sobre memoria, BD o XML
+.NET: servidor web multiplataforma que se usa en Linux ¦ Kestrel ¦ Linux → Kestrel
+.NET: equivalente a JPA ¦ Entity Framework;;EF ¦ Entity Framework (JPA, ORM, desde 3.5)
+C#: modificador que impide heredar de una clase ¦ sealed ¦ `sealed`/`NotOverridable`
+C#: modificador que permite sobrescribir un método ¦ virtual ¦ `virtual`/`Overridable` (se puede sobrescribir)
+C#: interfaz que hay que implementar para usar using ¦ IDisposable ¦ `Using` + `IDisposable` libera recursos
+C#: tipo de retorno de un método asíncrono que no devuelve valor ¦ Task;;async Task ¦ `async Task` (sin valor)
+ADO.NET: ¿qué objeto lee fila a fila, como un ResultSet? ¦ DataReader;;SqlDataReader ¦ DataReader (≈ ResultSet)
+EF Core: método que guarda los cambios en la base de datos ¦ SaveChanges;;SaveChanges();;SaveChangesAsync ¦ `DbContext`, `DbSet`, `SaveChanges`
+# web B3-T7.1
+HTML: valor de target que abre el enlace en una ventana nueva ¦ _blank;;blank ¦ `_blank` (nueva), `_self` (por defecto)
+HTML: ¿qué valor de target es el de por defecto? ¦ _self;;self ¦ `_blank` (nueva), `_self` (por defecto)
+HTML5: ¿qué etiqueta semántica solo puede estar visible una vez? ¦ main;;<main> ¦ `main` (solo uno visible)
+HTML5: etiqueta para un contenido independiente, como una noticia ¦ article;;<article> ¦ `article` (independiente)
+HTML5: prefijo de los atributos propios que se leen con dataset ¦ data-;;data-* ¦ `data-*` + Dataset API
+HTML5: atributo que valida un campo con una expresión regular ¦ pattern ¦ pattern (regex)
+HTML5: atributo que hace obligatorio un campo ¦ required ¦ placeholder, required
+HTML: etiqueta que da importancia semántica (no solo negrita) ¦ strong;;<strong> ¦ `<strong>`/`<em>` = importancia/énfasis semántico
+HTML: atributo que aísla el contenido de un iframe ¦ sandbox ¦ `<iframe sandbox>` aísla
+HTML: ¿cómo se llaman las etiquetas sin cierre, como br o img? ¦ void elements;;void;;elementos vacíos;;vacías ¦ **Void elements** (sin "/" de cierre)
+HTML5: ¿qué almacenamiento se borra al cerrar la pestaña? ¦ sessionStorage;;session storage;;session ¦ Web Storage (Session se borra al cerrar
+HTML5: API que ejecuta scripts en segundo plano ¦ Web Workers;;Web Worker;;workers ¦ **Web Workers** (segundo plano)
+¿Qué tecnología abre un canal bidireccional entre navegador y servidor? ¦ WebSocket;;WebSockets ¦ WebSocket (**bidireccional**)
+¿Qué tecnología envía datos solo del servidor al cliente? ¦ SSE;;Server-Sent Events ¦ SSE (servidor -> cliente)
+¿Qué organización mantiene hoy HTML? ¦ WHATWG ¦ WHATWG mantiene HTML
+# web B3-T7.2
+CSS: las 4 capas del modelo de caja ¦ +margin;;border;;padding;;content ¦ Margin > Border > Padding > Content
+CSS: selector de los hijos directos a de un elemento ul ¦ ul > a;;ul>a ¦ `a > b` (hijo directo)
+CSS: combinador del hermano inmediato ¦ +;;a + b;;mas ¦ `a + b` (hermano inmediato)
+CSS: combinador de los hermanos posteriores ¦ ~;;a ~ b;;virgulilla ¦ `a ~ b` (hermano posterior)
+CSS: ¿qué es más específico, un ID o una clase? ¦ ID;;el ID;;un ID ¦ inline > IDs > clases/pseudoclases/atributos > elementos/pseudoelementos
+CSS: valor de position por defecto ¦ static ¦ `static` (por defecto)
+CSS: valor de position que se coloca respecto a la ventana ¦ fixed ¦ `fixed` (respecto al documento/ventana)
+CSS: valor de position que se pega arriba al hacer scroll ¦ sticky ¦ `sticky` (se pega arriba sin desaparecer)
+CSS: propiedad y valor que ocultan un elemento pero dejan el hueco ¦ visibility: hidden;;visibility hidden ¦ `visibility: hidden` sí deja hueco
+CSS: propiedad y valor que ocultan un elemento sin dejar hueco ¦ display: none;;display none ¦ `display` (`none` no deja hueco
+CSS: función para usar una variable ¦ var();;var ¦ `--nombre: valor;` y `var(--nombre)`
+CSS: unidad relativa a la fuente del elemento raíz ¦ rem ¦ `rem` = fuente del root
+CSS: unidad relativa a la fuente del padre ¦ em ¦ `em` = fuente del padre
+CSS: ¿con cuántos dos puntos se escribe un pseudoelemento? ¦ dos;;2;;:: ¦ pseudo-elemento = parte del elemento, `::`
+# web B3-T7.3
+XML: ¿cómo se llama un XML bien formado que además cumple su DTD o XSD? ¦ válido ¦ Válido = bien formado + cumple DTD/XSD
+XML: único atributo obligatorio de la declaración ¦ version ¦ `version` obligatoria; `encoding` y `standalone` no
+XML: ¿qué gramática no tiene tipos de datos, DTD o XSD? ¦ DTD ¦ DTD: el primero, menos flexible, **sin tipos de datos**
+DTD: símbolo de «uno o más» ¦ +;;mas ¦ `+` 1..N
+DTD: símbolo de «cero o uno» ¦ ?;;interrogacion ¦ `?` 0..1
+XSD: ¿qué elemento obliga a un orden? ¦ sequence;;xs:sequence ¦ `sequence` (orden)
+XML: ¿qué API carga el árbol entero en memoria? ¦ DOM ¦ árbol en memoria, mucha memoria
+XML: ¿qué API va por eventos y es la más rápida? ¦ SAX ¦ eventos, forward-only, el más rápido
+XML: sección para texto que no se interpreta ¦ CDATA;;<![CDATA[]]> ¦ `<![CDATA[ ]]>` = texto literal
+XPath: expresión que selecciona todos los p del documento ¦ //p ¦ `//p`, `//*[@id='foo']`
+JSON: ¿admite comentarios? ¦ no ¦ sin fechas ni comentarios
+# web B3-T7.4
+JavaScript: ¿qué número tiene el estándar ECMA de JavaScript? ¦ 262;;ECMA 262;;ECMA-262 ¦ ECMA 262 = JS
+JavaScript: los 3 estados de una promesa ¦ +pending;;fulfilled;;rejected ¦ Promesas: `pending`, `fulfilled`, `rejected`
+JavaScript: palabra que espera el resultado de una promesa ¦ await ¦ `await` (espera resultado, sin `then`)
+JavaScript: operador que compara valor y tipo ¦ === ¦ `===` (valor y tipo)
+JavaScript: operador que devuelve el segundo valor solo si el primero es null o undefined ¦ ?? ¦ `??` (nullish)
+JavaScript: método que cancela el comportamiento por defecto de un evento ¦ preventDefault();;preventDefault ¦ `preventDefault()` cancela el comportamiento por defecto
+JavaScript: método que detiene el burbujeo de un evento ¦ stopPropagation();;stopPropagation ¦ `stopPropagation()` para el burbujeo
+JavaScript: las 3 fases de un evento, en orden ¦ »captura;;target;;burbujeo ¦ 1 captura (baja) → 2 target → 3 burbujeo (sube)
+JavaScript: método que pasa un objeto a cadena JSON ¦ JSON.stringify;;JSON.stringify();;stringify ¦ `JSON.stringify` (objeto → cadena)
+JavaScript: método que pasa una cadena JSON a objeto ¦ JSON.parse;;JSON.parse();;parse ¦ `JSON.parse` (cadena → objeto)
+JavaScript: método de array que añade, borra o reemplaza elementos ¦ splice;;splice() ¦ `splice` (añade/borra/reemplaza)
+JavaScript: método de array que reduce todo a un solo valor ¦ reduce;;reduce() ¦ `reduce` (un valor)
+JavaScript: ¿qué ámbito tiene una variable declarada con let? ¦ bloque;;de bloque;;el bloque ¦ `let` (bloque)
+AJAX: ¿qué valor de readyState significa «completado»? ¦ 4 ¦ 4 = completado
+¿Cómo se llama generar el HTML en el servidor en cada petición? (siglas) ¦ SSR;;Server-Side Rendering ¦ **SSR (HTML generado en el servidor en cada petición
+TypeScript: comando que lo transpila a JavaScript ¦ tsc ¦ `tsc` lo transpila a JS
+# web B3-T7.5
+PHP: gestor de paquetes ¦ Composer ¦ PHP **Composer**
+PHP: operador para concatenar cadenas ¦ .;;punto;;el punto ¦ `.` concatenación
+PHP: ORM de Laravel ¦ Eloquent ¦ Laravel → **Eloquent**
+PHP: ORM de Symfony ¦ Doctrine ¦ Symfony → **Doctrine**
+MEAN: ¿qué 4 tecnologías lo forman? ¦ +mongodb;;express;;angular;;node ¦ MEAN = MongoDB + Express + Angular (Google) + Node
+Python: ¿qué estructura es inmutable, la lista o la tupla? ¦ tupla;;la tupla;;tuple ¦ tuple (inmutable)
+Python: nombre del método constructor ¦ __init__;;init ¦ `__init__(self)`
+# so B2-T4.3
+Linux: ¿cuál es el permiso base de un fichero nuevo antes de aplicar umask? ¦ 666 ¦ fichero 666, dir 777
+Linux: ¿cuál es el permiso base de un directorio nuevo antes de aplicar umask? ¦ 777 ¦ fichero 666, dir 777
+Linux: rwxr-xr-x en octal ¦ 755 ¦ chmod 755 fichero (activar permisos rwx r_x r_x)
+Linux: ¿cuánto vale SetUID en el dígito especial de chmod? ¦ 4;;4000 ¦ SetUID (4) + SetGID (2) + Sticky (1)
+Linux: ¿cuánto vale el sticky bit en el dígito especial de chmod? ¦ 1;;1000 ¦ SetUID (4) + SetGID (2) + Sticky (1)
+Linux: comando que añade una ACL ¦ setfacl;;setfacl -m ¦ ACLs con `setfacl`/`getfacl`
+Linux: comando para crear un enlace simbólico ¦ ln -s ¦ simbólico (`ln -s`
+Linux: ¿qué enlace no puede cruzar particiones? ¦ duro;;el duro;;enlace duro;;hard;;hard link ¦ mismo i-nodo, no cruza particiones
+Linux: número de la señal SIGKILL ¦ 9 ¦ SIGKILL(9)
+Linux: número de la señal SIGTERM, la de por defecto de kill ¦ 15 ¦ SIGTERM(15)
+Linux: número de la señal SIGHUP ¦ 1 ¦ SIGHUP(1)
+Linux: ¿qué valor de nice da la máxima prioridad? ¦ -20;;menos 20 ¦ nice -20(max, root)..19(min)
+Linux: comando que deja un proceso vivo al cerrar la sesión ¦ nohup ¦ `nohup` evita SIGHUP
+Linux: los 5 campos de tiempo de crontab, en orden ¦ »minuto;;hora;;día del mes/dia;;mes;;día de la semana/semana ¦ `minuto hora dia-mes mes dia-semana usuario comando`
+Linux: línea de tiempo de crontab para cada 15 minutos (solo el primer campo) ¦ */15 ¦ `*/15` cada 15 minutos
+Linux: ¿qué opción de crontab edita las tareas? ¦ -e;;crontab -e ¦ # crontab -e
+Linux: orden de LVM, de lo físico a lo lógico (3 siglas) ¦ »PV;;VG;;LV ¦ LVM: PV → VG → LV
+Linux: comando que crea un volumen lógico ¦ lvcreate ¦ pvcreate→vgcreate→lvcreate→mkfs→mount
+Linux: comando que amplía un grupo de volúmenes con un disco nuevo ¦ vgextend ¦ pvcreate→vgextend→lvextend→resize2fs
+Linux: fichero con los hashes de las contraseñas ¦ /etc/shadow;;shadow ¦ `/etc/shadow`(hash
+Linux: UID de root ¦ 0 ¦ root=UID 0
+Linux: PID de init ¦ 1 ¦ init = PID 1
+Linux: comando que gestiona los servicios con systemd ¦ systemctl ¦ Systemd (targets, `systemctl`)
+Linux: comando moderno que sustituye a ifconfig ¦ ip ¦ `ip`(nuevo ifconfig)
+Linux: comando moderno que sustituye a netstat ¦ ss ¦ `ss`(nuevo netstat)
+Linux: operador que redirige stdout y stderr a la vez ¦ &> ¦ Redirecciona stdout y stderr
+Linux: expresión que manda stderr a donde apunte stdout ¦ 2>&1 ¦ stderr hacia donde apunte stdout
+Linux: opción de grep para expresiones regulares extendidas ¦ -E;;grep -E;;egrep ¦ `egrep` (≈ `grep -E`)
+Linux: comando que escribe en un fichero y en pantalla a la vez ¦ tee ¦ `tee` → redirige a un fichero y a la salida estándar a la vez
+Linux: opción de tar que comprime con gzip ¦ z;;-z ¦ `z` gzip `j` bzip2 `J` xz
+Linux: opción de mkdir que crea toda la ruta ¦ -p;;mkdir -p ¦ `-p` crea todos los subdirectorios necesarios
+Linux: ¿qué acción de iptables descarta en silencio? ¦ DROP ¦ DROP silencioso vs REJECT con ICMP
+Linux: instala un .deb local sin resolver dependencias ¦ dpkg;;dpkg -i ¦ `dpkg`/`rpm` offline (no dependencias)
+Linux: opción de wc que cuenta líneas ¦ -l;;wc -l ¦ `-l` líneas `-w` palabras
+# so B2-T4.2
+Windows: los 4 niveles en que se aplican las GPO, en orden ¦ »local;;site/sitio;;domain/dominio;;OU ¦ orden Local→Site→Domain→OU
+Windows: comando que aplica ya las directivas ¦ gpupdate /force;;gpupdate ¦ `gpupdate /force` las aplica
+Windows: comando que muestra las directivas aplicadas ¦ gpresult /r;;gpresult ¦ `gpresult /r` muestra las directivas aplicadas
+Windows: cifrado del disco completo ¦ BitLocker ¦ BitLocker (AES, TPM/PIN/USB)
+Windows: cifrado de archivos sueltos en NTFS ¦ EFS ¦ EFS (cifrado parcial)
+Windows: ¿dónde se guardan los hash de las contraseñas locales? ¦ SAM ¦ SAM (hash de contraseñas)
+Windows: consola de usuarios y equipos de Active Directory ¦ dsa.msc;;dsa ¦ **`dsa.msc`** = usuarios y equipos de AD
+Windows: ¿cuántos roles FSMO hay en total? ¦ 5;;cinco ¦ 2 de bosque (esquema, nombres de dominio) y 3 de dominio (RID, PDC, infraestructura)
+Android: formato para publicar en la tienda, que no es el APK ¦ AAB;;.aab ¦ .AAB (empaquetado multi-plataforma para publicación)
+# so B2-T4.1
+SO: ¿qué fragmentación produce la paginación? ¦ interna ¦ Paginación → tamaño fijo, fragmentación **interna**
+SO: ¿qué fragmentación produce la segmentación? ¦ externa ¦ Segmentación → tamaño variable, fragmentación **externa**
+SO: las 4 condiciones de Coffman para el interbloqueo ¦ +exclusion mutua;;retencion y espera;;no apropiacion;;espera circular ¦ exclusión mutua, retención y espera, no apropiación, espera circular
+SO: proceso terminado que sigue en la tabla de procesos ¦ zombi;;zombie ¦ **Zombi = terminado pero aún en la tabla de procesos**
+SO: ¿qué planificador pasa un proceso de Preparado a Ejecución? ¦ corto plazo;;a corto plazo;;dispatcher ¦ corto plazo/dispatcher (Preparado→Ejecución
+SO: algoritmo de planificación que reparte la CPU con un quantum ¦ Round Robin;;RR ¦ Round Robin (quantum)
+SO: algoritmo que sufre el efecto convoy ¦ FCFS;;FIFO ¦ FCFS (efecto convoy)
+SO: ¿a qué estado pasa un proceso Bloqueado cuando acaba su espera? ¦ preparado;;listo ¦ Bloqueado nunca pasa directo a Ejecución
+SO: algoritmo de reemplazo que sufre la anomalía de Belady ¦ FIFO ¦ Belady = FIFO: más marcos, más fallos
+SO: caché de la tabla de páginas (siglas) ¦ TLB ¦ TLB como caché de la tabla de páginas
+# sql B3-T3
+SQL: las 4 propiedades ACID ¦ +atomicidad;;consistencia;;aislamiento;;durabilidad ¦ ACID = Atomicidad, Consistencia, Aislamiento, Durabilidad
+SQL: ¿a qué sublenguaje pertenece TRUNCATE según su definición formal? ¦ DDL ¦ formalmente esté definida en DDL
+SQL: ¿a qué sublenguaje pertenece GRANT? ¦ DCL ¦ DCL: GRANT/REVOKE
+SQL: ¿a qué sublenguaje pertenece SAVEPOINT? ¦ TCL ¦ TCL: COMMIT/ROLLBACK, SAVEPOINT
+SQL: ¿a qué sublenguaje pertenece DENY, de Transact-SQL? ¦ DCL ¦ **DENY (T-SQL) = DCL**
+SQL: cláusula que filtra los grupos ¦ HAVING ¦ `HAVING` filtra sobre los grupos
+SQL: ¿qué cuenta también los nulos, COUNT(*) o COUNT(columna)? ¦ COUNT(*);;* ¦ COUNT(*) cuenta nulos, COUNT(columna) no
+SQL: JOIN que devuelve solo las coincidencias ¦ INNER;;INNER JOIN ¦ INNER (solo coincidencias)
+SQL: JOIN que hace el producto cartesiano ¦ CROSS;;CROSS JOIN ¦ CROSS (cartesiano)
+SQL: JOIN que empareja solo por nombre de columna ¦ NATURAL;;NATURAL JOIN ¦ NATURAL: empareja por nombre de columna automáticamente
+SQL: JOIN que mantiene todas las filas de la tabla de la izquierda ¦ LEFT;;LEFT JOIN;;LEFT OUTER JOIN ¦ LEFT/RIGHT (todas de un lado + NULL)
+SQL: ¿qué condición en el WHERE convierte un LEFT JOIN en «los de A sin B»? (B.k …) ¦ IS NULL;;B.k IS NULL ¦ Antijoin = `LEFT JOIN … WHERE B.k IS NULL`
+SQL: ¿qué une dos consultas sin quitar duplicados? ¦ UNION ALL ¦ UNION ALL no elimina duplicados
+SQL: nivel de aislamiento por defecto ¦ READ COMMITTED ¦ READ COMMITTED (por defecto)
+SQL: único nivel de aislamiento sin ninguna lectura anómala ¦ SERIALIZABLE ¦ | SERIALIZABLE | NO | NO | NO |
+SQL: ¿qué lectura anómala permite todavía REPEATABLE READ? ¦ fantasma;;lectura fantasma;;phantom ¦ | REPEATABLE READ | NO | NO | SI |
+SQL: ¿cómo se llama leer datos que otra transacción aún no ha confirmado? ¦ lectura sucia;;sucia;;dirty read ¦ Lectura sucia (no confirmado)
+SQL: cláusula de GRANT para poder delegar el permiso ¦ WITH GRANT OPTION ¦ WITH GRANT OPTION = delegación
+SQL: cláusula de una vista que bloquea cambios fuera de su filtro ¦ WITH CHECK OPTION ¦ CREATE VIEW ... WITH CHECK OPTION
+SQL: comodín de LIKE para un solo carácter ¦ _;;guion bajo ¦ `_` = un carácter
+SQL: comodín de LIKE para cualquier secuencia ¦ %;;porcentaje ¦ `%` = cualquier secuencia
+SQL: ¿BETWEEN incluye los extremos? ¦ sí;;si ¦ `BETWEEN` incluye los extremos
+SQL: función que devuelve el primer valor no nulo ¦ COALESCE ¦ COALESCE: primero no nulo
+SQL: función de ventana que no deja saltos tras un empate (1,2,2,3) ¦ DENSE_RANK;;DENSE_RANK() ¦ DENSE_RANK no (1,2,2,3)
+SQL: sentencia que fusiona una tabla sobre otra ¦ MERGE ¦ MERGE: fusiona source sobre target
+SQL: tipo de trigger que sustituye a la sentencia original ¦ INSTEAD OF ¦ INSTEAD OF anula la sentencia original
+SQL: ¿con qué se invoca un procedimiento? ¦ CALL ¦ se invocan con CALL
+Oracle: pseudocolumna que da el siguiente valor de una secuencia ¦ NEXTVAL;;s.NEXTVAL ¦ `s.NEXTVAL`
+MySQL: palabra para una columna autonumérica ¦ AUTO_INCREMENT ¦ AUTO_INCREMENT (MySQL)
+SQL Server: palabra para una columna autonumérica ¦ IDENTITY;;IDENTITY(1,1) ¦ IDENTITY(1,1) (SQL Server)
+SQL Server: palabra que limita el número de filas ¦ TOP ¦ límite FETCH FIRST/ROWNUM, TOP, LIMIT
+PL/SQL: excepción cuando SELECT … INTO no encuentra filas ¦ NO_DATA_FOUND ¦ sin filas → `NO_DATA_FOUND`
+PL/SQL: excepción cuando SELECT … INTO devuelve varias filas ¦ TOO_MANY_ROWS ¦ varias → `TOO_MANY_ROWS`
+PL/SQL: operador de asignación ¦ := ¦ `%TYPE`, `%ROWTYPE`, `:=`
+# nosql B2-T5
+Teorema CAP: las 3 propiedades ¦ +consistencia/consistency;;disponibilidad/availability;;tolerancia a particiones/particion/partition ¦ Consistency, Availability, Partition Tolerance
+Teorema CAP: ¿cuántas propiedades se garantizan como máximo? ¦ 2;;dos ¦ máximo 2 de 3
+CAP: ¿en qué grupo está MongoDB? (dos letras) ¦ CP ¦ CP=MongoDB/Redis/BigTable/BerkeleyDB/HBase
+CAP: ¿en qué grupo está Cassandra? (dos letras) ¦ AP ¦ AP=Riak/Cassandra/CouchDB/Voldemort/DynamoDB
+CAP: ¿en qué grupo está un SGBD relacional clásico? (dos letras) ¦ CA ¦ CA=RDBMS clásico
+NoSQL: ¿qué siglas se oponen a ACID? ¦ BASE ¦ BASE: Basically Available, Soft state, Eventually consistent
+NoSQL: ¿cómo se llama la partición horizontal de los datos entre nodos? ¦ sharding ¦ sharding = partición horizontal
+NoSQL: las 4 familias ¦ +documentos/documento;;clave-valor/clave;;grafos/grafo;;columnas/columna ¦ Documentos (MongoDB, JSON sin esquema), Clave-Valor (Redis
+NoSQL: ¿a qué familia pertenece Redis? ¦ clave-valor;;clave valor;;key-value ¦ Clave-Valor (Redis
+NoSQL: ¿a qué familia pertenecen Cassandra y HBase? ¦ columnas;;familia de columnas;;columnar;;columnares ¦ Familia de Columnas (Cassandra/HBase
+Neo4j: lenguaje de consulta ¦ Cypher ¦ Cypher → Neo4j
+MongoDB: método que inserta un documento ¦ insertOne;;insertOne();;db.users.insertOne ¦ db.users.insertOne(
+MongoDB: método que busca documentos ¦ find;;find() ¦ `find`: método
+MongoDB: método que modifica un documento ¦ updateOne;;updateOne() ¦ db.users.updateOne()
+MongoDB: operador de «mayor que» ¦ $gt;;gt ¦ {"age":{$gt:18}}
+MongoDB: ¿cómo se llama el conjunto de un primario y sus secundarios? ¦ replica set ¦ Primary + Secondary, replica set (CP)
+Redis: comando que guarda una cadena ¦ set ¦ | strings | `get`, `set` |
+Redis: comando que añade a una lista por la izquierda ¦ lpush ¦ | lists | `lpush`, `lrange` |
+Hadoop: nombre de su sistema de ficheros distribuido ¦ HDFS ¦ HDFS (FS distribuido)
+Hadoop: gestor de recursos del clúster ¦ YARN ¦ Hadoop = YARN/MESOS
+MapReduce: ¿qué fase agrega los resultados? ¦ reduce ¦ reduce (agrega
+Big Data: las 5 V ¦ +volumen;;variedad;;velocidad;;veracidad;;valor ¦ 5 V: Volumen, Variedad, Velocidad, Veracidad, Valor
+Transacciones distribuidas: siglas del protocolo que confirma entre varios nodos ¦ 2PC ¦ 2PC = confirmar entre varios nodos
+BDOO: lenguaje de consulta de ODMG ¦ OQL ¦ **OQL (consulta)**
+# git B3-T9
+Git: comando que crea una rama y se mueve a ella, con checkout ¦ git checkout -b;;checkout -b ¦ `checkout -b` crea y mueve
+Git: comando que pasa los cambios al staging area ¦ git add;;add ¦ Staging area (add)
+Git: ¿qué tipo de reset es el de por defecto? ¦ --mixed;;mixed ¦ Por defecto es `--mixed`
+Git: reset que deja los cambios en el staging area ¦ --soft;;soft;;git reset --soft ¦ `--soft` (vuelve a staging)
+Git: reset que borra físicamente los cambios ¦ --hard;;hard;;git reset --hard ¦ `--hard` (borra físicamente)
+Git: comando que anula un commit con otro commit nuevo ¦ git revert;;revert ¦ nuevo commit que anula, sin borrar historia
+Git: ¿qué dos comandos suma git pull? ¦ +fetch;;merge ¦ `pull` = fetch + merge
+Git: comando que guarda aparte los cambios a medias ¦ git stash;;stash ¦ `stash` (guardar aparte)
+Git: comando que aplica un commit concreto de otra rama ¦ git cherry-pick;;cherry-pick ¦ `cherry-pick` (un commit)
+Git: comando que reescribe la historia al integrar ramas ¦ git rebase;;rebase ¦ Sirve para **reescribir la historia**
+Git: comando que permite recuperar commits perdidos ¦ git reflog;;reflog ¦ `reflog` (recuperar)
+Git: opción para rehacer el último commit ¦ --amend;;git commit --amend;;amend ¦ `commit --amend`
+Git: puerto del protocolo Git ¦ 9418 ¦ Git (puerto **9418**)
+Git: los 4 tipos de objeto ¦ +blob;;tree;;commit;;tag ¦ **tree, blob, commit, tag**
+Git: fichero con lo que no se versiona ¦ .gitignore;;gitignore ¦ `.git` (index, objects, refs); `.gitignore`
+Git: comando que dice quién cambió cada línea ¦ git blame;;blame ¦ `git blame f`
+GitHub Actions: carpeta de los ficheros de la pipeline ¦ .github/workflows ¦ `.github/workflows/*.yml|.yaml`
+GitLab CI: nombre del fichero de la pipeline ¦ .gitlab-ci.yml;;gitlab-ci.yml ¦ GitLab → `.gitlab-ci.yml`
+CI/CD: ¿cuál tiene un paso manual antes de producción, la entrega continua o el despliegue continuo? ¦ entrega continua;;la entrega continua;;entrega ¦ entrega continua = listo para producción, paso manual
+Scrum: ¿quién prioriza el Product Backlog? ¦ Product Owner;;PO ¦ **Product Owner** (voz del cliente, prioriza el backlog)
+Scrum: duración máxima de la Daily, en minutos ¦ 15;;15 min ¦ Daily **≤15 min**
+RUP: las 4 fases ¦ +inicio;;elaboracion;;construccion;;transicion ¦ **Inicio, Elaboración, Construcción, Transición**
+Métrica 3: siglas de los 5 procesos de Desarrollo ¦ +EVS;;ASI;;DSI;;CSI;;IAS ¦ EVS/ASI/DSI/CSI/IAS
+Métrica 3: siglas del proceso de planificación ¦ PSI ¦ 3 procesos (**PSI**
+Métrica 3: ¿cómo se llama la sesión con la alta dirección, JAD o JRP? ¦ JRP ¦ **JRP** (alta dirección)
+Pruebas: ¿qué caja mira el interior del código? ¦ blanca;;caja blanca ¦ caja **blanca** (interior
+Pruebas: ¿cuál se hace en el entorno del usuario y sin observadores, alfa o beta? ¦ beta ¦ **beta** = entorno del usuario sin observadores
+Pruebas: herramienta de simulación de objetos (mocks) en Java ¦ Mockito ¦ + **Mockito** (unitarias)
+Pruebas: herramienta de carga de Apache ¦ JMeter ¦ JMeter/HP LoadRunner/LoadUI (carga)
+Calidad: herramienta de análisis estático de la pipeline de Jenkins ¦ SonarQube;;Sonar ¦ **SonarQube** (estático)
+# acc B3-T8
+WCAG: los 4 principios ¦ +perceptible;;operable;;comprensible;;robusto ¦ **4 principios** (perceptible, operable, comprensible, robusto)
+WCAG 2.2: ¿cuántas pautas tiene? ¦ 13 ¦ **13 pautas**
+WCAG 2.2: ¿cuántos criterios tiene según tu nota? ¦ 86 ¦ **86 criterios** (la 2.1 tenía 78)
+WCAG 2.2: ¿qué criterio de la 2.1 se eliminó? ¦ 4.1.1 ¦ eliminado 4.1.1
+WCAG: ¿a qué principio pertenece la pauta «teclado»? ¦ operable ¦ 2.1 teclado, 2.2 tiempo
+W3C: siglas de las pautas para herramientas de autor ¦ ATAG;;ATAG 2.0 ¦ **ATAG 2.0** (herramientas de autor
+W3C: siglas de las pautas para navegadores ¦ UAAG;;UAAG 2.0 ¦ **UAAG 2.0** (user agents
+RD 1112/2018: ¿qué nivel de conformidad exige? ¦ AA ¦ nivel **AA**
+RD 1112/2018: ¿qué norma técnica europea aplica? ¦ EN 301 549;;EN 301549;;301 549;;UNE-EN 301549 ¦ técnica: **EN 301 549**
+RD 1112/2018: ¿qué Directiva transpone? ¦ 2016/2102;;Directiva 2016/2102 ¦ Directiva **2016/2102**
+RD 1112/2018: días hábiles para responder a una queja ¦ 20;;20 días;;veinte ¦ respuesta en **20 días hábiles** (art. 12.3)
+RD 1112/2018: ¿cada cuánto se revisa la declaración de accesibilidad? ¦ cada año;;anual;;anualmente;;1 año;;un año ¦ revisión **anual**
+Accesibilidad: ¿cada cuántos años informa el Ministerio a la UE? ¦ 3;;cada 3 años;;3 años;;tres ¦ Ministerio → UE **cada 3 años**
+ARIA: atributo que anuncia una región que se actualiza ¦ aria-live ¦ `aria-live` (región que se actualiza)
+ARIA: atributo que dice si un desplegable está abierto ¦ aria-expanded ¦ `aria-expanded` (abierto/cerrado)
+ARIA: ¿qué valor de tabindex mete un elemento en el orden natural del teclado? ¦ 0 ¦ `tabindex` 0 / −1 (los positivos, no)
+Usabilidad según ISO 9241-11: sus 3 componentes ¦ +eficacia;;eficiencia;;satisfaccion ¦ Usabilidad = eficacia, eficiencia y satisfacción (ISO 9241-11)
+¿Quién formuló los 10 heurísticos de usabilidad? ¦ Nielsen;;Jakob Nielsen ¦ **10 heurísticos de Nielsen**
+Cookies: atributo que impide que JavaScript la lea ¦ HttpOnly ¦ **`HttpOnly` (JS no la lee)**
+Cookies: atributo que obliga a HTTPS ¦ Secure ¦ `Secure` (solo HTTPS)
+Cookies: atributo que limita el envío entre sitios ¦ SameSite ¦ **`SameSite` Strict/Lax/None
+Seguridad: ataque que se frena con un token y SameSite ¦ CSRF;;XSRF ¦ token anti-CSRF + SameSite
+Seguridad: ataque que se frena escapando la salida ¦ XSS;;cross-site scripting ¦ validar y **escapar la salida**
+OWASP Top 10 de 2021: ¿en qué puesto está Injection? ¦ A03;;3;;tercero ¦ **A03 Injection (con XSS)**
+OWASP Top 10: ¿qué fallo es el número 1? ¦ control de acceso;;Broken Access Control;;control de acceso roto ¦ nº 1 control de acceso
+Análisis de seguridad: ¿SAST o DAST analiza el código sin ejecutarlo? ¦ SAST ¦ SAST (SonarQube) / DAST (ZAP, Burp)
+# alg B2-T3
+Árboles: recorrido que visita la raíz primero ¦ preorden;;preorder ¦ **Preorden RID** (Raíz-Izq-Der)
+Árboles: recorrido que da los datos ordenados en un árbol de búsqueda ¦ inorden;;inorder ¦ **Inorden IRD** (Izq-Raíz-Der, da orden en un ABB)
+Árboles: recorrido que visita la raíz al final ¦ postorden;;postorder ¦ **Postorden IDR** (Izq-Der-Raíz)
+Árboles: ¿cómo se llama el árbol con factor de equilibrio -1, 0 o +1? ¦ AVL ¦ FE de -1/0/+1 = AVL
+Árboles: ¿cuál enlaza sus hojas entre sí, el B o el B+? ¦ B+;;árbol B+ ¦ **Árbol B+**: hojas enlazadas
+Recorridos: ¿qué estructura usa BFS? ¦ cola;;una cola;;queue ¦ BFS = cola; DFS = pila
+Recorridos: ¿qué estructura usa DFS? ¦ pila;;una pila;;stack ¦ BFS = cola; DFS = pila
+Una pila, ¿es LIFO o FIFO? ¦ LIFO ¦ Stack≈LIFO, Queue≈FIFO
+Grafos: los 2 algoritmos de recubrimiento mínimo ¦ +prim;;kruskal ¦ Recubrimiento mínimo: **Prim, Kruskal**
+Grafos: algoritmo de camino mínimo entre todos los pares ¦ Floyd-Warshall;;Floyd ¦ Floyd-Warshall (todos los pares)
+Grafos: algoritmo de flujo máximo ¦ Ford-Fulkerson ¦ **Ford-Fulkerson** (flujo máximo)
+Grafos: ¿cómo se llama el número de vértices, orden o tamaño? ¦ orden ¦ Orden=nº vértices
+Complejidad: QuickSort en el caso medio ¦ O(n log n);;n log n;;nlogn ¦ MergeSort/QuickSort(medio)/HeapSort = O(n log n)
+Complejidad: QuickSort en el peor caso ¦ O(n²);;O(n2);;O(n^2);;n2;;n^2;;n² ¦ QuickSort peor caso = O(n²)
+Complejidad: burbuja, inserción y selección ¦ O(n²);;O(n2);;O(n^2);;n2;;n^2;;n² ¦ Burbuja/Inserción/Selección = O(n²)
+Complejidad: ¿cuál es mejor, O(n) o O(log n)? ¦ O(log n);;log n;;logn ¦ O(1) < O(log n) < O(n)
+Algoritmos: técnica que elige lo mejor en cada paso, sin volver atrás ¦ voraz;;voraces;;greedy ¦ Voraz = la mejor opción local en cada paso
+Algoritmos: técnica que prueba todo y vuelve atrás ¦ backtracking;;vuelta atrás ¦ **Backtracking** (prueba todo)
+Algoritmos: técnica de subproblemas con memoización ¦ programación dinámica;;dinámica ¦ **Programación dinámica** (subproblemas + memoización)
+Ordenación: ¿cómo se llama la que no cambia el orden de claves iguales? ¦ estable ¦ **estable** (no reordena claves iguales)
+¿Qué estructura es la base de la cola de prioridad y de HeapSort? ¦ montículo;;heap ¦ base de Priority Queue, HeapSort y Dijkstra
+Formatos: PDF para archivo a largo plazo ¦ PDF/A ¦ PDF/A archivo
+Formatos: ¿qué imagen es vectorial y en XML? ¦ SVG ¦ svg (vectorial, XML)
+# rest B3-T6
+REST: código de respuesta al crear un recurso ¦ 201 ¦ **POST crear → 201 Created + `Location`**
+REST: código de respuesta de un DELETE correcto sin cuerpo ¦ 204 ¦ DELETE → 204
+REST: código de una petición asíncrona aceptada ¦ 202 ¦ asíncrono → 202
+REST: ¿qué cabecera dice dónde está el recurso creado? ¦ Location ¦ **POST crear → 201 Created + `Location`**
+REST: ¿qué verbo no es idempotente, PUT o POST? ¦ POST ¦ Idempotentes: GET, PUT, DELETE (POST no)
+HTTP: código cuando falta la autenticación ¦ 401 ¦ 401/403, 404, 405, 409 (conflicto)
+HTTP: código de conflicto ¦ 409 ¦ 409 (conflicto), 415 (media type)
+REST: principio de incluir enlaces en la respuesta (siglas) ¦ HATEOAS ¦ HATEOAS (`links`)
+Richardson: ¿en qué nivel está HATEOAS? ¦ 3;;nivel 3 ¦ 0 túnel, 1 recursos, 2 verbos, 3 HATEOAS
+SOAP: ¿qué verbo HTTP usa siempre? ¦ POST ¦ SOAP: siempre POST
+SOAP: elemento que envuelve todo el mensaje ¦ Envelope ¦ `Envelope` → `Header` (WS-Security) + `Body`
+SOAP: elemento que informa de un error ¦ Fault ¦ `Fault`: faultcode, faultstring, detail
+SOAP: ¿en qué parte va WS-Security? ¦ Header;;cabecera;;la cabecera ¦ WS-Security (OASIS): cabecera SOAP
+Siglas del lenguaje que describe un servicio SOAP ¦ WSDL ¦ WSDL (descripción)
+WSDL: nombre de portType en la versión 2.0 ¦ interface;;interfaz ¦ portType (interface en 2.0)
+Siglas del registro de servicios web ¦ UDDI ¦ UDDI (registro
+SOAP: mecanismo para enviar binarios de forma eficiente ¦ MTOM ¦ MTOM: binarios
+JAX-RS: anotación del formato de la respuesta ¦ @Produces;;Produces ¦ `@Produces` (respuesta), `@Consumes` (petición)
+JAX-RS: anotación del formato de la petición ¦ @Consumes;;Consumes ¦ `@Produces` (respuesta), `@Consumes` (petición)
+JAX-RS: anotación que lee una variable de la ruta ¦ @PathParam;;PathParam ¦ `@PathParam`, `@QueryParam`
+GraphQL: operación que modifica datos ¦ Mutation ¦ Query (consultar) y Mutation (alterar)
+gRPC: ¿sobre qué versión de HTTP va? ¦ HTTP/2;;2;;http2 ¦ binario sobre HTTP/2
+gRPC: formato en que serializa los mensajes ¦ Protobuf;;Protocol Buffers ¦ Protobuf, binario sobre HTTP/2
+JWT: sus 3 partes ¦ +header;;payload;;signature ¦ JWT (Header.Payload.Signature
+# ia B2-T6
+IA: ¿cuál es la fórmula de la precisión, con VP y FP? ¦ VP/(VP+FP);;TP/(TP+FP) ¦ Precisión = VP/(VP+FP)
+IA: ¿cuál es la fórmula de la exhaustividad (recall), con VP y FN? ¦ VP/(VP+FN);;TP/(TP+FN) ¦ exhaustividad = VP/(VP+FN)
+IA: ¿qué medida es la media armónica de precisión y exhaustividad? ¦ F1;;F1-score;;F1 score ¦ F1 = media armónica
+IA: ¿cómo se llama que el modelo memorice los datos de entrenamiento? ¦ sobreajuste;;overfitting ¦ Sobreajuste = memoriza
+IA: aprendizaje con datos etiquetados ¦ supervisado ¦ Supervisado = datos etiquetados
+IA: k-means, ¿es supervisado o no supervisado? ¦ no supervisado ¦ No supervisado = sin etiquetas (clustering, k-means, PCA)
+IA: aprendizaje de un agente con recompensas ¦ refuerzo;;por refuerzo ¦ Refuerzo = agente y recompensas
+IA: red típica para imágenes (siglas) ¦ CNN ¦ CNN imágenes
+IA: ¿qué arquitectura usan los modelos de lenguaje? ¦ Transformer;;transformers ¦ Transformer lenguaje (atención)
+IA: las 2 redes que forman una GAN ¦ +generador;;discriminador ¦ **GAN = generador + discriminador**
+IA: técnica que busca en documentos propios antes de responder ¦ RAG ¦ RAG = buscar en documentos propios antes de responder
+IA: respuesta inventada por el modelo ¦ alucinación;;alucinaciones ¦ Alucinación = respuesta inventada
+IA: los 3 requisitos de una IA fiable según la Comisión ¦ +licita;;etica;;robusta ¦ lícita, ética y robusta
+BI: ¿qué sistema analiza históricos, OLTP u OLAP? ¦ OLAP ¦ **OLTP registra, OLAP analiza.**
+BI: las 4 características del almacén de datos según Inmon ¦ +orientado a temas/tema;;integrado;;variante en el tiempo/tiempo;;no volátil/volatil ¦ orientado a temas, integrado, variante en el tiempo, no volátil
+BI: ¿quién defiende empezar por los data marts? ¦ Kimball;;Ralph Kimball ¦ Kimball bottom-up (data marts primero)
+BI: modelo con las dimensiones normalizadas ¦ copo de nieve;;snowflake ¦ copo de nieve (normalizadas)
+BI: modelo con las dimensiones desnormalizadas ¦ estrella;;en estrella;;star ¦ Estrella (dimensiones desnormalizadas)
+BI: SCD que añade una fila nueva con su historia ¦ tipo 2;;2 ¦ tipo 2 fila nueva con historia
+BI: ¿qué proceso transforma antes de cargar, ETL o ELT? ¦ ETL ¦ ETL transforma antes de cargar
+BI: almacén de datos en bruto ¦ data lake ¦ Data lake = datos en bruto
+BI: ¿cuántas agrupaciones genera CUBE con n columnas? ¦ 2^n;;2ⁿ;;2 elevado a n;;2n ¦ CUBE 2ⁿ
+BI: las 4 perspectivas del cuadro de mando integral ¦ +financiera;;clientes/cliente;;procesos internos/proceso;;aprendizaje y crecimiento/aprendizaje ¦ financiera, clientes, procesos internos, aprendizaje y crecimiento
+Minería de datos: siglas de la metodología de 6 fases ¦ CRISP-DM;;CRISP ¦ CRISP-DM 6 fases

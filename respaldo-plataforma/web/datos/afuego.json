@@ -1,0 +1,4439 @@
+[
+{
+"id": "java-645f7d49",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué herramienta del JDK compila el código fuente a bytecode?",
+"a": [
+"javac"
+],
+"c": "javac (compilador a bytecode)",
+"pr": 1
+},
+{
+"id": "java-6eeb3b15",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué herramienta del JDK es la consola interactiva (REPL) desde Java 9?",
+"a": [
+"jshell"
+],
+"c": "jshell (REPL, Java 9)",
+"pr": 0
+},
+{
+"id": "java-1e8dbfa8",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué herramienta desensambla un fichero .class?",
+"a": [
+"javap"
+],
+"c": "javap (desensamblador)",
+"pr": 0
+},
+{
+"id": "java-eb9f84f6",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué herramienta genera clases a partir de un XSD?",
+"a": [
+"xjc"
+],
+"c": "xjc (clases desde XSD)",
+"pr": 1
+},
+{
+"id": "java-3156215c",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué herramienta crea el cliente SOAP?",
+"a": [
+"wsimport"
+],
+"c": "wsimport (cliente SOAP)",
+"pr": 1
+},
+{
+"id": "java-656c4337",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: palabra clave para que una clase herede de otra clase",
+"a": [
+"extends"
+],
+"c": "Clase→clase y interface→interface: extends",
+"pr": 1
+},
+{
+"id": "java-7b5d8410",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: palabra clave para que una clase use una interfaz",
+"a": [
+"implements"
+],
+"c": "clase→interface: implements",
+"pr": 1
+},
+{
+"id": "java-f311d736",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué método compara el contenido de dos objetos, en vez de sus referencias?",
+"a": [
+"equals",
+"equals()"
+],
+"c": "== compara referencias; equals compara contenido",
+"pr": 1
+},
+{
+"id": "java-3fdbe88e",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: modificador para que un atributo no se serialice",
+"a": [
+"transient"
+],
+"c": "transient (no serializar)",
+"pr": 0
+},
+{
+"id": "java-a1a22422",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: modificador para que una variable se lea siempre de la memoria principal",
+"a": [
+"volatile"
+],
+"c": "volatile (lee de memoria principal)",
+"pr": 0
+},
+{
+"id": "java-6e389572",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: modificador para que solo un hilo a la vez entre en un método",
+"a": [
+"synchronized"
+],
+"c": "synchronized (un hilo a la vez)",
+"pr": 0
+},
+{
+"id": "java-8cdffca0",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué visibilidad da acceso al mismo paquete y a las subclases de otro paquete?",
+"a": [
+"protected"
+],
+"c": "protected = mismo paquete + subclases de otro paquete",
+"pr": 2
+},
+{
+"id": "java-65d8a39a",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué interfaz de las colecciones NO hereda de Collection?",
+"a": [
+"Map"
+],
+"c": "Map NO hereda de Collection ni Iterable",
+"pr": 0
+},
+{
+"id": "java-cd94f7c6",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿de qué clase heredan las excepciones unchecked?",
+"a": [
+"RuntimeException"
+],
+"c": "Unchecked (hereda de RuntimeException)",
+"pr": 1
+},
+{
+"id": "java-4f84c18e",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿cuál es la superclase de Error y de Exception?",
+"a": [
+"Throwable"
+],
+"c": "Throwable = superclase de Error y Exception",
+"pr": 1
+},
+{
+"id": "java-c912c5ce",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué método se llama para arrancar un hilo?",
+"a": [
+"start()",
+"start"
+],
+"c": "se llama a start(), no a run()",
+"pr": 5
+},
+{
+"id": "java-d0edb763",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué interfaz se implementa para crear un hilo sin heredar de Thread?",
+"a": [
+"Runnable"
+],
+"c": "extends Thread o implements Runnable",
+"pr": 0
+},
+{
+"id": "java-e6c8864a",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: en los hilos, ¿qué zona de memoria es propia de cada hilo?",
+"a": [
+"stack",
+"la pila",
+"pila"
+],
+"c": "Stack propio por hilo; heap compartido",
+"pr": 3
+},
+{
+"id": "java-e839b193",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: di los niveles de log de menor a mayor gravedad, de TRACE a FATAL (6)",
+"a": [
+"trace",
+"debug",
+"info",
+"warn",
+"error",
+"fatal"
+],
+"c": "ALL < TRACE < DEBUG < INFO < WARN < ERROR < FATAL < OFF",
+"l": 2,
+"pr": 3
+},
+{
+"id": "java-dd12ba4c",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿qué librería es la fachada de logging sobre Log4J o LogBack?",
+"a": [
+"SLF4J"
+],
+"c": "SLF4J = fachada",
+"pr": 0
+},
+{
+"id": "java-8db11b45",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Maven: ¿cuáles son las 3 coordenadas de una dependencia?",
+"a": [
+"groupId",
+"artifactId",
+"version"
+],
+"c": "coordenadas groupId/artifactId/version",
+"l": 1,
+"pr": 2
+},
+{
+"id": "java-1ac21155",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Maven: ¿en qué fase se copia el artefacto al repositorio local .m2?",
+"a": [
+"install"
+],
+"c": "install (.m2) → deploy",
+"pr": 3
+},
+{
+"id": "java-4fa2fa6b",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Maven: scope de una dependencia que ya pone el servidor",
+"a": [
+"provided"
+],
+"c": "provided (lo pone el servidor)",
+"pr": 0
+},
+{
+"id": "java-740aa364",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Maven: ¿qué scope es el de por defecto?",
+"a": [
+"compile"
+],
+"c": "compile (defecto)",
+"pr": 0
+},
+{
+"id": "java-8375fea3",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: operador que desplaza a la derecha metiendo ceros",
+"a": [
+">>>"
+],
+"c": ">> conserva signo, >>> entra cero",
+"pr": 2
+},
+{
+"id": "java-85dbfe7c",
+"g": "java",
+"t": "B3-T5.1",
+"q": "JUnit 5: anotación que ejecuta un método antes de cada prueba",
+"a": [
+"@BeforeEach",
+"BeforeEach"
+],
+"c": "@Test, @BeforeEach, @BeforeAll (static)",
+"pr": 0
+},
+{
+"id": "java-77c5d055",
+"g": "java",
+"t": "B3-T5.1",
+"q": "JUnit 5: ¿qué aserción comprueba que se lanza una excepción?",
+"a": [
+"assertThrows",
+"assertThrows()"
+],
+"c": "assertThrows(Ex.class, () -> …)",
+"pr": 1
+},
+{
+"id": "java-69a07b2b",
+"g": "java",
+"t": "B3-T5.1",
+"q": "java.time: clase con fecha y hora, sin zona",
+"a": [
+"LocalDateTime"
+],
+"c": "LocalDateTime (fecha y hora)",
+"pr": 2
+},
+{
+"id": "java-46d152e3",
+"g": "java",
+"t": "B3-T5.1",
+"q": "JDBC: método que ejecuta un SELECT y devuelve un ResultSet",
+"a": [
+"executeQuery",
+"executeQuery()"
+],
+"c": "executeQuery (ResultSet",
+"pr": 1
+},
+{
+"id": "java-762e20e3",
+"g": "java",
+"t": "B3-T5.1",
+"q": "JDBC: método que ejecuta un INSERT o UPDATE y devuelve un entero",
+"a": [
+"executeUpdate",
+"executeUpdate()"
+],
+"c": "executeUpdate (int)",
+"pr": 0
+},
+{
+"id": "java-72c9aa33",
+"g": "java",
+"t": "B3-T5.1",
+"q": "JDBC: ¿qué clase evita la inyección SQL?",
+"a": [
+"PreparedStatement"
+],
+"c": "PreparedStatement evita SQLi",
+"pr": 0
+},
+{
+"id": "java-fbcb5532",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Streams: ¿qué interfaz funcional recibe filter?",
+"a": [
+"Predicate"
+],
+"c": "Predicate (filter)",
+"pr": 0
+},
+{
+"id": "java-ecaab0e6",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Streams: ¿qué interfaz funcional recibe map?",
+"a": [
+"Function"
+],
+"c": "Function (map)",
+"pr": 4
+},
+{
+"id": "java-a885ca58",
+"g": "java",
+"t": "B3-T5.1",
+"q": "Java: ¿en qué versión se estabilizaron los record?",
+"a": [
+"16",
+"java 16"
+],
+"c": "record (16)",
+"pr": 0
+},
+{
+"id": "java-8998cbb8",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: ¿qué API busca objetos por nombre en el árbol del servidor?",
+"a": [
+"JNDI"
+],
+"c": "JNDI (árbol de objetos",
+"pr": 0
+},
+{
+"id": "java-daf6e88a",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: ¿qué API gestiona las transacciones distribuidas?",
+"a": [
+"JTA"
+],
+"c": "JTA (two-phase commit",
+"pr": 1
+},
+{
+"id": "java-0460685d",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: API para servicios REST",
+"a": [
+"JAX-RS"
+],
+"c": "JAX-RS (REST)",
+"pr": 2
+},
+{
+"id": "java-b01a9089",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: API para servicios SOAP",
+"a": [
+"JAX-WS"
+],
+"c": "JAX-WS (SOAP)",
+"pr": 0
+},
+{
+"id": "java-86edb1aa",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JMS: ¿qué destino es 1:1, con un solo consumidor?",
+"a": [
+"Queue",
+"cola"
+],
+"c": "Queue 1:1 (un solo consumidor)",
+"pr": 3
+},
+{
+"id": "java-c51e6190",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JMS: ¿qué destino es 1:N, de multidifusión?",
+"a": [
+"Topic",
+"tema"
+],
+"c": "Topic 1:N (multidifusión)",
+"pr": 1
+},
+{
+"id": "java-b8d3854a",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Servlet: los 3 métodos del ciclo de vida, en orden",
+"a": [
+"init",
+"service",
+"destroy"
+],
+"c": "init() una vez → service() por petición",
+"l": 2,
+"pr": 3
+},
+{
+"id": "java-53bbf501",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Servlet: anotación que sustituye al mapeo en web.xml",
+"a": [
+"@WebServlet",
+"WebServlet"
+],
+"c": "@WebServlet(\"url\") (no @WebServer)",
+"pr": 0
+},
+{
+"id": "java-794378ab",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Servlet: ¿de qué clase se hereda normalmente?",
+"a": [
+"HttpServlet"
+],
+"c": "Se hereda HttpServlet, no se implementa Servlet",
+"pr": 0
+},
+{
+"id": "java-3db7c063",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Servlet: método que lee un parámetro de la URL",
+"a": [
+"getParameter",
+"getParameter()",
+"request.getParameter"
+],
+"c": "getParameter() → URL",
+"pr": 0
+},
+{
+"id": "java-7ee20d9c",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: ¿cómo se llama la cookie de sesión del servidor de aplicaciones?",
+"a": [
+"JSESSIONID"
+],
+"c": "JSESSIONID = cookie de sesión asignada por el app server",
+"pr": 0
+},
+{
+"id": "java-e8bca511",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: ¿qué patrón siguen los Filters?",
+"a": [
+"Chain of Responsibility",
+"cadena de responsabilidad"
+],
+"c": "Filters = Chain of Responsibility",
+"pr": 1
+},
+{
+"id": "java-5c057838",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: ¿qué patrón sigue el Servlet como punto de entrada?",
+"a": [
+"Front Controller"
+],
+"c": "patrón Front Controller",
+"pr": 0
+},
+{
+"id": "java-5c1631ac",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: extensión del paquete que contiene la aplicación web",
+"a": [
+".war",
+"war"
+],
+"c": "con .war (web) y .jar (EJB)",
+"pr": 0
+},
+{
+"id": "java-e628576b",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JEE: extensión del paquete de la aplicación completa, con war y jar dentro",
+"a": [
+".ear",
+"ear"
+],
+"c": ".ear (aplicación)",
+"pr": 0
+},
+{
+"id": "java-0cf14ca5",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: método del EntityManager que guarda un objeto nuevo",
+"a": [
+"persist",
+"persist()"
+],
+"c": "EM: persist, contains, find, flush, merge, remove",
+"pr": 0
+},
+{
+"id": "java-f2134a23",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: método del EntityManager que borra una entidad",
+"a": [
+"remove",
+"remove()"
+],
+"c": "EM: persist, contains, find, flush, merge, remove",
+"pr": 1
+},
+{
+"id": "java-ec0645b9",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: anotación que marca la clave primaria",
+"a": [
+"@Id",
+"Id"
+],
+"c": "@Entity, @Id, @Table, @Column",
+"pr": 2
+},
+{
+"id": "java-78014629",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: lenguaje de consulta que usa clases en vez de tablas",
+"a": [
+"JPQL"
+],
+"c": "JPQL usa clases en vez de tablas",
+"pr": 0
+},
+{
+"id": "java-9293f98d",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: ¿en qué fichero se configura el DataSource?",
+"a": [
+"persistence.xml"
+],
+"c": "DataSource en persistence.xml",
+"pr": 0
+},
+{
+"id": "java-2d7aaf6d",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JPA: estrategia que carga solo lo pedido, al usarlo",
+"a": [
+"LAZY",
+"perezosa"
+],
+"c": "LAZY (solo lo pedido",
+"pr": 0
+},
+{
+"id": "java-f19de6d5",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Spring: anotación que equivale a Controller + ResponseBody",
+"a": [
+"@RestController",
+"RestController"
+],
+"c": "@RestController (= Controller + ResponseBody, JSON)",
+"pr": 1
+},
+{
+"id": "java-ddaee157",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Spring: anotación para leer una variable de la ruta, como /citas/{id}",
+"a": [
+"@PathVariable",
+"PathVariable"
+],
+"c": "@PathVariable, @RequestParam, @RequestBody",
+"pr": 0
+},
+{
+"id": "java-ccae2750",
+"g": "java",
+"t": "B3-T5.2",
+"q": "Spring Boot: ¿qué versión mínima de Java exige la 3.x?",
+"a": [
+"17",
+"java 17"
+],
+"c": "la 3.x exige Java 17",
+"pr": 0
+},
+{
+"id": "java-43ec78fa",
+"g": "java",
+"t": "B3-T5.2",
+"q": "JWT: ¿va firmado o cifrado por defecto?",
+"a": [
+"firmado"
+],
+"c": "JWT firmado (JWS: HS256 secreto / RS256 clave pública), no cifrado",
+"pr": 0
+},
+{
+"id": "java-712c96dc",
+"g": "java",
+"t": "B3-T5.2",
+"q": "¿Qué protocolo añade autenticación sobre OAuth 2.0?",
+"a": [
+"OIDC",
+"OpenID Connect"
+],
+"c": "OIDC = autenticación sobre OAuth",
+"pr": 0
+},
+{
+"id": "java-937c547e",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: ¿cómo se llama el lenguaje intermedio, equivalente al bytecode?",
+"a": [
+"CIL",
+"MSIL",
+"IL"
+],
+"c": "CIL (antes MSIL, ≈ bytecode)",
+"pr": 4
+},
+{
+"id": "java-7d084d95",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: ¿cómo se llama el entorno de ejecución, equivalente al JRE?",
+"a": [
+"CLR"
+],
+"c": "CLR (≈ JRE",
+"pr": 4
+},
+{
+"id": "java-8bfca446",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: gestor de paquetes",
+"a": [
+"NuGet"
+],
+"c": "NuGet ≈ dependencias (nuget.org)",
+"pr": 5
+},
+{
+"id": "java-10040d04",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: ¿qué tecnología permite la misma consulta sobre memoria, BD o XML?",
+"a": [
+"LINQ"
+],
+"c": "LINQ (desde 3.5): misma consulta sobre memoria, BD o XML",
+"pr": 0
+},
+{
+"id": "java-cd9b1cf2",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: servidor web multiplataforma que se usa en Linux",
+"a": [
+"Kestrel"
+],
+"c": "Linux → Kestrel",
+"pr": 2
+},
+{
+"id": "java-fe8e0c49",
+"g": "java",
+"t": "B3-T5.3",
+"q": ".NET: equivalente a JPA",
+"a": [
+"Entity Framework",
+"EF"
+],
+"c": "Entity Framework (JPA, ORM, desde 3.5)",
+"pr": 4
+},
+{
+"id": "java-f7020125",
+"g": "java",
+"t": "B3-T5.3",
+"q": "C#: modificador que impide heredar de una clase",
+"a": [
+"sealed"
+],
+"c": "sealed/NotOverridable",
+"pr": 1
+},
+{
+"id": "java-9c273ce7",
+"g": "java",
+"t": "B3-T5.3",
+"q": "C#: modificador que permite sobrescribir un método",
+"a": [
+"virtual"
+],
+"c": "virtual/Overridable (se puede sobrescribir)",
+"pr": 5
+},
+{
+"id": "java-15fd18cf",
+"g": "java",
+"t": "B3-T5.3",
+"q": "C#: interfaz que hay que implementar para usar using",
+"a": [
+"IDisposable"
+],
+"c": "Using + IDisposable libera recursos",
+"pr": 0
+},
+{
+"id": "java-6f2283d9",
+"g": "java",
+"t": "B3-T5.3",
+"q": "C#: tipo de retorno de un método asíncrono que no devuelve valor",
+"a": [
+"Task",
+"async Task"
+],
+"c": "async Task (sin valor)",
+"pr": 2
+},
+{
+"id": "java-a1ca0230",
+"g": "java",
+"t": "B3-T5.3",
+"q": "ADO.NET: ¿qué objeto lee fila a fila, como un ResultSet?",
+"a": [
+"DataReader",
+"SqlDataReader"
+],
+"c": "DataReader (≈ ResultSet)",
+"pr": 0
+},
+{
+"id": "java-f2c2bddc",
+"g": "java",
+"t": "B3-T5.3",
+"q": "EF Core: método que guarda los cambios en la base de datos",
+"a": [
+"SaveChanges",
+"SaveChanges()",
+"SaveChangesAsync"
+],
+"c": "DbContext, DbSet, SaveChanges",
+"pr": 0
+},
+{
+"id": "web-712cd261",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML: valor de target que abre el enlace en una ventana nueva",
+"a": [
+"_blank",
+"blank"
+],
+"c": "_blank (nueva), _self (por defecto)",
+"pr": 0
+},
+{
+"id": "web-af434544",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML: ¿qué valor de target es el de por defecto?",
+"a": [
+"_self",
+"self"
+],
+"c": "_blank (nueva), _self (por defecto)",
+"pr": 0
+},
+{
+"id": "web-9d5e8d89",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: ¿qué etiqueta semántica solo puede estar visible una vez?",
+"a": [
+"main",
+"<main>"
+],
+"c": "main (solo uno visible)",
+"pr": 5
+},
+{
+"id": "web-8f86fa96",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: etiqueta para un contenido independiente, como una noticia",
+"a": [
+"article",
+"<article>"
+],
+"c": "article (independiente)",
+"pr": 1
+},
+{
+"id": "web-405eacfa",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: prefijo de los atributos propios que se leen con dataset",
+"a": [
+"data-",
+"data-*"
+],
+"c": "data-* + Dataset API",
+"pr": 0
+},
+{
+"id": "web-a977289c",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: atributo que valida un campo con una expresión regular",
+"a": [
+"pattern"
+],
+"c": "pattern (regex)",
+"pr": 1
+},
+{
+"id": "web-bf49a0e1",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: atributo que hace obligatorio un campo",
+"a": [
+"required"
+],
+"c": "placeholder, required",
+"pr": 2
+},
+{
+"id": "web-7f41263d",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML: etiqueta que da importancia semántica (no solo negrita)",
+"a": [
+"strong",
+"<strong>"
+],
+"c": "<strong>/<em> = importancia/énfasis semántico",
+"pr": 1
+},
+{
+"id": "web-ac09a104",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML: atributo que aísla el contenido de un iframe",
+"a": [
+"sandbox"
+],
+"c": "<iframe sandbox> aísla",
+"pr": 0
+},
+{
+"id": "web-89195d58",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML: ¿cómo se llaman las etiquetas sin cierre, como br o img?",
+"a": [
+"void elements",
+"void",
+"elementos vacíos",
+"vacías"
+],
+"c": "Void elements (sin \"/\" de cierre)",
+"pr": 3
+},
+{
+"id": "web-68466282",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: ¿qué almacenamiento se borra al cerrar la pestaña?",
+"a": [
+"sessionStorage",
+"session storage",
+"session"
+],
+"c": "Web Storage (Session se borra al cerrar",
+"pr": 3
+},
+{
+"id": "web-7d393d0e",
+"g": "web",
+"t": "B3-T7.1",
+"q": "HTML5: API que ejecuta scripts en segundo plano",
+"a": [
+"Web Workers",
+"Web Worker",
+"workers"
+],
+"c": "Web Workers (segundo plano)",
+"pr": 0
+},
+{
+"id": "web-f2a5becf",
+"g": "web",
+"t": "B3-T7.1",
+"q": "¿Qué tecnología abre un canal bidireccional entre navegador y servidor?",
+"a": [
+"WebSocket",
+"WebSockets"
+],
+"c": "WebSocket (bidireccional)",
+"pr": 1
+},
+{
+"id": "web-7edcc2af",
+"g": "web",
+"t": "B3-T7.1",
+"q": "¿Qué tecnología envía datos solo del servidor al cliente?",
+"a": [
+"SSE",
+"Server-Sent Events"
+],
+"c": "SSE (servidor -> cliente)",
+"pr": 0
+},
+{
+"id": "web-34b4031d",
+"g": "web",
+"t": "B3-T7.1",
+"q": "¿Qué organización mantiene hoy HTML?",
+"a": [
+"WHATWG"
+],
+"c": "WHATWG mantiene HTML",
+"pr": 2
+},
+{
+"id": "web-efca966b",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: las 4 capas del modelo de caja",
+"a": [
+"margin",
+"border",
+"padding",
+"content"
+],
+"c": "Margin > Border > Padding > Content",
+"l": 1,
+"pr": 1
+},
+{
+"id": "web-34766d24",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: selector de los hijos directos a de un elemento ul",
+"a": [
+"ul > a",
+"ul>a"
+],
+"c": "a > b (hijo directo)",
+"pr": 0
+},
+{
+"id": "web-2c42b5a8",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: combinador del hermano inmediato",
+"a": [
+"+",
+"a + b",
+"mas"
+],
+"c": "a + b (hermano inmediato)",
+"pr": 0
+},
+{
+"id": "web-18c2e1a2",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: combinador de los hermanos posteriores",
+"a": [
+"~",
+"a ~ b",
+"virgulilla"
+],
+"c": "a ~ b (hermano posterior)",
+"pr": 0
+},
+{
+"id": "web-32a32826",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: ¿qué es más específico, un ID o una clase?",
+"a": [
+"ID",
+"el ID",
+"un ID"
+],
+"c": "inline > IDs > clases/pseudoclases/atributos > elementos/pseudoelementos",
+"pr": 0
+},
+{
+"id": "web-2d9d2473",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: valor de position por defecto",
+"a": [
+"static"
+],
+"c": "static (por defecto)",
+"pr": 3
+},
+{
+"id": "web-3c8b9ee8",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: valor de position que se coloca respecto a la ventana",
+"a": [
+"fixed"
+],
+"c": "fixed (respecto al documento/ventana)",
+"pr": 0
+},
+{
+"id": "web-84ff8802",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: valor de position que se pega arriba al hacer scroll",
+"a": [
+"sticky"
+],
+"c": "sticky (se pega arriba sin desaparecer)",
+"pr": 1
+},
+{
+"id": "web-79e79a8a",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: propiedad y valor que ocultan un elemento pero dejan el hueco",
+"a": [
+"visibility: hidden",
+"visibility hidden"
+],
+"c": "visibility: hidden sí deja hueco",
+"pr": 0
+},
+{
+"id": "web-02357af8",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: propiedad y valor que ocultan un elemento sin dejar hueco",
+"a": [
+"display: none",
+"display none"
+],
+"c": "display (none no deja hueco",
+"pr": 0
+},
+{
+"id": "web-9d9c70c6",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: función para usar una variable",
+"a": [
+"var()",
+"var"
+],
+"c": "--nombre: valor; y var(--nombre)",
+"pr": 4
+},
+{
+"id": "web-8f648fe8",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: unidad relativa a la fuente del elemento raíz",
+"a": [
+"rem"
+],
+"c": "rem = fuente del root",
+"pr": 0
+},
+{
+"id": "web-dab73d1f",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: unidad relativa a la fuente del padre",
+"a": [
+"em"
+],
+"c": "em = fuente del padre",
+"pr": 2
+},
+{
+"id": "web-9b878376",
+"g": "web",
+"t": "B3-T7.2",
+"q": "CSS: ¿con cuántos dos puntos se escribe un pseudoelemento?",
+"a": [
+"dos",
+"2",
+"::"
+],
+"c": "pseudo-elemento = parte del elemento, ::",
+"pr": 11
+},
+{
+"id": "web-f2858753",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: ¿cómo se llama un XML bien formado que además cumple su DTD o XSD?",
+"a": [
+"válido"
+],
+"c": "Válido = bien formado + cumple DTD/XSD",
+"pr": 10
+},
+{
+"id": "web-91658925",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: único atributo obligatorio de la declaración",
+"a": [
+"version"
+],
+"c": "version obligatoria; encoding y standalone no",
+"pr": 6
+},
+{
+"id": "web-ce817657",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: ¿qué gramática no tiene tipos de datos, DTD o XSD?",
+"a": [
+"DTD"
+],
+"c": "DTD: el primero, menos flexible, sin tipos de datos",
+"pr": 2
+},
+{
+"id": "web-bb3c386c",
+"g": "web",
+"t": "B3-T7.3",
+"q": "DTD: símbolo de «uno o más»",
+"a": [
+"+",
+"mas"
+],
+"c": "+ 1..N",
+"pr": 0
+},
+{
+"id": "web-bc458012",
+"g": "web",
+"t": "B3-T7.3",
+"q": "DTD: símbolo de «cero o uno»",
+"a": [
+"?",
+"interrogacion"
+],
+"c": "? 0..1",
+"pr": 0
+},
+{
+"id": "web-e50a7a81",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XSD: ¿qué elemento obliga a un orden?",
+"a": [
+"sequence",
+"xs:sequence"
+],
+"c": "sequence (orden)",
+"pr": 2
+},
+{
+"id": "web-1e7beed4",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: ¿qué API carga el árbol entero en memoria?",
+"a": [
+"DOM"
+],
+"c": "árbol en memoria, mucha memoria",
+"pr": 1
+},
+{
+"id": "web-45e90993",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: ¿qué API va por eventos y es la más rápida?",
+"a": [
+"SAX"
+],
+"c": "eventos, forward-only, el más rápido",
+"pr": 0
+},
+{
+"id": "web-a23bc938",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XML: sección para texto que no se interpreta",
+"a": [
+"CDATA",
+"<![CDATA[]]>"
+],
+"c": "<![CDATA[ ]]> = texto literal",
+"pr": 0
+},
+{
+"id": "web-98a050b4",
+"g": "web",
+"t": "B3-T7.3",
+"q": "XPath: expresión que selecciona todos los p del documento",
+"a": [
+"//p"
+],
+"c": "//p, //*[@id='foo']",
+"pr": 2
+},
+{
+"id": "web-efd0488a",
+"g": "web",
+"t": "B3-T7.3",
+"q": "JSON: ¿admite comentarios?",
+"a": [
+"no"
+],
+"c": "sin fechas ni comentarios",
+"pr": 2
+},
+{
+"id": "web-4fe087b9",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: ¿qué número tiene el estándar ECMA de JavaScript?",
+"a": [
+"262",
+"ECMA 262",
+"ECMA-262"
+],
+"c": "ECMA 262 = JS",
+"pr": 0
+},
+{
+"id": "web-a850b9fe",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: los 3 estados de una promesa",
+"a": [
+"pending",
+"fulfilled",
+"rejected"
+],
+"c": "Promesas: pending, fulfilled, rejected",
+"l": 1,
+"pr": 0
+},
+{
+"id": "web-2d3eb85f",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: palabra que espera el resultado de una promesa",
+"a": [
+"await"
+],
+"c": "await (espera resultado, sin then)",
+"pr": 2
+},
+{
+"id": "web-d074ffb9",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: operador que compara valor y tipo",
+"a": [
+"==="
+],
+"c": "=== (valor y tipo)",
+"pr": 2
+},
+{
+"id": "web-c40dbcb6",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: operador que devuelve el segundo valor solo si el primero es null o undefined",
+"a": [
+"??"
+],
+"c": "?? (nullish)",
+"pr": 2
+},
+{
+"id": "web-a9125c31",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método que cancela el comportamiento por defecto de un evento",
+"a": [
+"preventDefault()",
+"preventDefault"
+],
+"c": "preventDefault() cancela el comportamiento por defecto",
+"pr": 0
+},
+{
+"id": "web-dcd22b6e",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método que detiene el burbujeo de un evento",
+"a": [
+"stopPropagation()",
+"stopPropagation"
+],
+"c": "stopPropagation() para el burbujeo",
+"pr": 0
+},
+{
+"id": "web-a513dd33",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: las 3 fases de un evento, en orden",
+"a": [
+"captura",
+"target",
+"burbujeo"
+],
+"c": "1 captura (baja) → 2 target → 3 burbujeo (sube)",
+"l": 2,
+"pr": 1
+},
+{
+"id": "web-58ff9617",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método que pasa un objeto a cadena JSON",
+"a": [
+"JSON.stringify",
+"JSON.stringify()",
+"stringify"
+],
+"c": "JSON.stringify (objeto → cadena)",
+"pr": 1
+},
+{
+"id": "web-8ad79cf8",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método que pasa una cadena JSON a objeto",
+"a": [
+"JSON.parse",
+"JSON.parse()",
+"parse"
+],
+"c": "JSON.parse (cadena → objeto)",
+"pr": 2
+},
+{
+"id": "web-0be275ac",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método de array que añade, borra o reemplaza elementos",
+"a": [
+"splice",
+"splice()"
+],
+"c": "splice (añade/borra/reemplaza)",
+"pr": 0
+},
+{
+"id": "web-6b0b971f",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: método de array que reduce todo a un solo valor",
+"a": [
+"reduce",
+"reduce()"
+],
+"c": "reduce (un valor)",
+"pr": 1
+},
+{
+"id": "web-6569ab2b",
+"g": "web",
+"t": "B3-T7.4",
+"q": "JavaScript: ¿qué ámbito tiene una variable declarada con let?",
+"a": [
+"bloque",
+"de bloque",
+"el bloque"
+],
+"c": "let (bloque)",
+"pr": 6
+},
+{
+"id": "web-9c989a90",
+"g": "web",
+"t": "B3-T7.4",
+"q": "AJAX: ¿qué valor de readyState significa «completado»?",
+"a": [
+"4"
+],
+"c": "4 = completado",
+"pr": 2
+},
+{
+"id": "web-aa86511d",
+"g": "web",
+"t": "B3-T7.4",
+"q": "¿Cómo se llama generar el HTML en el servidor en cada petición? (siglas)",
+"a": [
+"SSR",
+"Server-Side Rendering"
+],
+"c": "SSR (HTML generado en el servidor en cada petición",
+"pr": 0
+},
+{
+"id": "web-6fff6f68",
+"g": "web",
+"t": "B3-T7.4",
+"q": "TypeScript: comando que lo transpila a JavaScript",
+"a": [
+"tsc"
+],
+"c": "tsc lo transpila a JS",
+"pr": 0
+},
+{
+"id": "web-fc6e31d6",
+"g": "web",
+"t": "B3-T7.5",
+"q": "PHP: gestor de paquetes",
+"a": [
+"Composer"
+],
+"c": "PHP Composer",
+"pr": 1
+},
+{
+"id": "web-36349021",
+"g": "web",
+"t": "B3-T7.5",
+"q": "PHP: operador para concatenar cadenas",
+"a": [
+".",
+"punto",
+"el punto"
+],
+"c": ". concatenación",
+"pr": 7
+},
+{
+"id": "web-6d708384",
+"g": "web",
+"t": "B3-T7.5",
+"q": "PHP: ORM de Laravel",
+"a": [
+"Eloquent"
+],
+"c": "Laravel → Eloquent",
+"pr": 1
+},
+{
+"id": "web-102ca898",
+"g": "web",
+"t": "B3-T7.5",
+"q": "PHP: ORM de Symfony",
+"a": [
+"Doctrine"
+],
+"c": "Symfony → Doctrine",
+"pr": 0
+},
+{
+"id": "web-bd7118f7",
+"g": "web",
+"t": "B3-T7.5",
+"q": "MEAN: ¿qué 4 tecnologías lo forman?",
+"a": [
+"mongodb",
+"express",
+"angular",
+"node"
+],
+"c": "MEAN = MongoDB + Express + Angular (Google) + Node",
+"l": 1,
+"pr": 2
+},
+{
+"id": "web-9689fa18",
+"g": "web",
+"t": "B3-T7.5",
+"q": "Python: ¿qué estructura es inmutable, la lista o la tupla?",
+"a": [
+"tupla",
+"la tupla",
+"tuple"
+],
+"c": "tuple (inmutable)",
+"pr": 1
+},
+{
+"id": "web-a78a9aec",
+"g": "web",
+"t": "B3-T7.5",
+"q": "Python: nombre del método constructor",
+"a": [
+"__init__",
+"init"
+],
+"c": "__init__(self)",
+"pr": 3
+},
+{
+"id": "so-4656ee6c",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿cuál es el permiso base de un fichero nuevo antes de aplicar umask?",
+"a": [
+"666"
+],
+"c": "fichero 666, dir 777",
+"pr": 2
+},
+{
+"id": "so-566ad6d7",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿cuál es el permiso base de un directorio nuevo antes de aplicar umask?",
+"a": [
+"777"
+],
+"c": "fichero 666, dir 777",
+"pr": 2
+},
+{
+"id": "so-e4511cf9",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: rwxr-xr-x en octal",
+"a": [
+"755"
+],
+"c": "chmod 755 fichero (activar permisos rwx r_x r_x)",
+"pr": 2
+},
+{
+"id": "so-7a89d4cc",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿cuánto vale SetUID en el dígito especial de chmod?",
+"a": [
+"4",
+"4000"
+],
+"c": "SetUID (4) + SetGID (2) + Sticky (1)",
+"pr": 2
+},
+{
+"id": "so-c08a4764",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿cuánto vale el sticky bit en el dígito especial de chmod?",
+"a": [
+"1",
+"1000"
+],
+"c": "SetUID (4) + SetGID (2) + Sticky (1)",
+"pr": 2
+},
+{
+"id": "so-2835fc99",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que añade una ACL",
+"a": [
+"setfacl",
+"setfacl -m"
+],
+"c": "ACLs con setfacl/getfacl",
+"pr": 0
+},
+{
+"id": "so-0fbdb3d4",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando para crear un enlace simbólico",
+"a": [
+"ln -s"
+],
+"c": "simbólico (ln -s",
+"pr": 0
+},
+{
+"id": "so-8a2cdd6e",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿qué enlace no puede cruzar particiones?",
+"a": [
+"duro",
+"el duro",
+"enlace duro",
+"hard",
+"hard link"
+],
+"c": "mismo i-nodo, no cruza particiones",
+"pr": 2
+},
+{
+"id": "so-7989cc04",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: número de la señal SIGKILL",
+"a": [
+"9"
+],
+"c": "SIGKILL(9)",
+"pr": 2
+},
+{
+"id": "so-1ce4d991",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: número de la señal SIGTERM, la de por defecto de kill",
+"a": [
+"15"
+],
+"c": "SIGTERM(15)",
+"pr": 2
+},
+{
+"id": "so-990d317a",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: número de la señal SIGHUP",
+"a": [
+"1"
+],
+"c": "SIGHUP(1)",
+"pr": 2
+},
+{
+"id": "so-55acf0cb",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿qué valor de nice da la máxima prioridad?",
+"a": [
+"-20",
+"menos 20"
+],
+"c": "nice -20(max, root)..19(min)",
+"pr": 1
+},
+{
+"id": "so-3d456e53",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que deja un proceso vivo al cerrar la sesión",
+"a": [
+"nohup"
+],
+"c": "nohup evita SIGHUP",
+"pr": 0
+},
+{
+"id": "so-eae6e4c3",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: los 5 campos de tiempo de crontab, en orden",
+"a": [
+"minuto",
+"hora",
+"día del mes/dia",
+"mes",
+"día de la semana/semana"
+],
+"c": "minuto hora dia-mes mes dia-semana usuario comando",
+"l": 2,
+"pr": 1
+},
+{
+"id": "so-215e301a",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: línea de tiempo de crontab para cada 15 minutos (solo el primer campo)",
+"a": [
+"*/15"
+],
+"c": "*/15 cada 15 minutos",
+"pr": 2
+},
+{
+"id": "so-e162cecd",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿qué opción de crontab edita las tareas?",
+"a": [
+"-e",
+"crontab -e"
+],
+"c": "# crontab -e",
+"pr": 0
+},
+{
+"id": "so-894e8fc2",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: orden de LVM, de lo físico a lo lógico (3 siglas)",
+"a": [
+"PV",
+"VG",
+"LV"
+],
+"c": "LVM: PV → VG → LV",
+"l": 2,
+"pr": 2
+},
+{
+"id": "so-e774cf0d",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que crea un volumen lógico",
+"a": [
+"lvcreate"
+],
+"c": "pvcreate→vgcreate→lvcreate→mkfs→mount",
+"pr": 0
+},
+{
+"id": "so-d8bb65eb",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que amplía un grupo de volúmenes con un disco nuevo",
+"a": [
+"vgextend"
+],
+"c": "pvcreate→vgextend→lvextend→resize2fs",
+"pr": 0
+},
+{
+"id": "so-b5c7bdab",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: fichero con los hashes de las contraseñas",
+"a": [
+"/etc/shadow",
+"shadow"
+],
+"c": "/etc/shadow(hash",
+"pr": 2
+},
+{
+"id": "so-3a3d1d98",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: UID de root",
+"a": [
+"0"
+],
+"c": "root=UID 0",
+"pr": 2
+},
+{
+"id": "so-a112075d",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: PID de init",
+"a": [
+"1"
+],
+"c": "init = PID 1",
+"pr": 2
+},
+{
+"id": "so-2947b858",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que gestiona los servicios con systemd",
+"a": [
+"systemctl"
+],
+"c": "Systemd (targets, systemctl)",
+"pr": 6
+},
+{
+"id": "so-fed90ca2",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando moderno que sustituye a ifconfig",
+"a": [
+"ip"
+],
+"c": "ip(nuevo ifconfig)",
+"pr": 2
+},
+{
+"id": "so-7e995702",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando moderno que sustituye a netstat",
+"a": [
+"ss"
+],
+"c": "ss(nuevo netstat)",
+"pr": 2
+},
+{
+"id": "so-3eafbea1",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: operador que redirige stdout y stderr a la vez",
+"a": [
+"&>"
+],
+"c": "Redirecciona stdout y stderr",
+"pr": 2
+},
+{
+"id": "so-63b94ef3",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: expresión que manda stderr a donde apunte stdout",
+"a": [
+"2>&1"
+],
+"c": "stderr hacia donde apunte stdout",
+"pr": 2
+},
+{
+"id": "so-0feb36cc",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: opción de grep para expresiones regulares extendidas",
+"a": [
+"-E",
+"grep -E",
+"egrep"
+],
+"c": "egrep (≈ grep -E)",
+"pr": 0
+},
+{
+"id": "so-13429788",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: comando que escribe en un fichero y en pantalla a la vez",
+"a": [
+"tee"
+],
+"c": "tee → redirige a un fichero y a la salida estándar a la vez",
+"pr": 0
+},
+{
+"id": "so-29860689",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: opción de tar que comprime con gzip",
+"a": [
+"z",
+"-z"
+],
+"c": "z gzip j bzip2 J xz",
+"pr": 2
+},
+{
+"id": "so-50818146",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: opción de mkdir que crea toda la ruta",
+"a": [
+"-p",
+"mkdir -p"
+],
+"c": "-p crea todos los subdirectorios necesarios",
+"pr": 0
+},
+{
+"id": "so-ca6133e0",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: ¿qué acción de iptables descarta en silencio?",
+"a": [
+"DROP"
+],
+"c": "DROP silencioso vs REJECT con ICMP",
+"pr": 5
+},
+{
+"id": "so-58397320",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: instala un .deb local sin resolver dependencias",
+"a": [
+"dpkg",
+"dpkg -i"
+],
+"c": "dpkg/rpm offline (no dependencias)",
+"pr": 3
+},
+{
+"id": "so-2b838ae5",
+"g": "so",
+"t": "B2-T4.3",
+"q": "Linux: opción de wc que cuenta líneas",
+"a": [
+"-l",
+"wc -l"
+],
+"c": "-l líneas -w palabras",
+"pr": 0
+},
+{
+"id": "so-8dbd12cf",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: los 4 niveles en que se aplican las GPO, en orden",
+"a": [
+"local",
+"site/sitio",
+"domain/dominio",
+"OU"
+],
+"c": "orden Local→Site→Domain→OU",
+"l": 2,
+"pr": 7
+},
+{
+"id": "so-97536686",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: comando que aplica ya las directivas",
+"a": [
+"gpupdate /force",
+"gpupdate"
+],
+"c": "gpupdate /force las aplica",
+"pr": 0
+},
+{
+"id": "so-035430dd",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: comando que muestra las directivas aplicadas",
+"a": [
+"gpresult /r",
+"gpresult"
+],
+"c": "gpresult /r muestra las directivas aplicadas",
+"pr": 1
+},
+{
+"id": "so-cdcca706",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: cifrado del disco completo",
+"a": [
+"BitLocker"
+],
+"c": "BitLocker (AES, TPM/PIN/USB)",
+"pr": 3
+},
+{
+"id": "so-ea651d12",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: cifrado de archivos sueltos en NTFS",
+"a": [
+"EFS"
+],
+"c": "EFS (cifrado parcial)",
+"pr": 0
+},
+{
+"id": "so-d2bfbe1a",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: ¿dónde se guardan los hash de las contraseñas locales?",
+"a": [
+"SAM"
+],
+"c": "SAM (hash de contraseñas)",
+"pr": 0
+},
+{
+"id": "so-1bf0a08b",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: consola de usuarios y equipos de Active Directory",
+"a": [
+"dsa.msc",
+"dsa"
+],
+"c": "dsa.msc = usuarios y equipos de AD",
+"pr": 4
+},
+{
+"id": "so-d4f3a950",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Windows: ¿cuántos roles FSMO hay en total?",
+"a": [
+"5",
+"cinco"
+],
+"c": "2 de bosque (esquema, nombres de dominio) y 3 de dominio (RID, PDC, infraestructura)",
+"pr": 7
+},
+{
+"id": "so-ef1cff01",
+"g": "so",
+"t": "B2-T4.2",
+"q": "Android: formato para publicar en la tienda, que no es el APK",
+"a": [
+"AAB",
+".aab"
+],
+"c": ".AAB (empaquetado multi-plataforma para publicación)",
+"pr": 0
+},
+{
+"id": "so-fe5cf48b",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: ¿qué fragmentación produce la paginación?",
+"a": [
+"interna"
+],
+"c": "Paginación → tamaño fijo, fragmentación interna",
+"pr": 5
+},
+{
+"id": "so-4fa77240",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: ¿qué fragmentación produce la segmentación?",
+"a": [
+"externa"
+],
+"c": "Segmentación → tamaño variable, fragmentación externa",
+"pr": 4
+},
+{
+"id": "so-8f12a9bd",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: las 4 condiciones de Coffman para el interbloqueo",
+"a": [
+"exclusion mutua",
+"retencion y espera",
+"no apropiacion",
+"espera circular"
+],
+"c": "exclusión mutua, retención y espera, no apropiación, espera circular",
+"l": 1,
+"pr": 0
+},
+{
+"id": "so-611e4445",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: proceso terminado que sigue en la tabla de procesos",
+"a": [
+"zombi",
+"zombie"
+],
+"c": "Zombi = terminado pero aún en la tabla de procesos",
+"pr": 1
+},
+{
+"id": "so-83a11f30",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: ¿qué planificador pasa un proceso de Preparado a Ejecución?",
+"a": [
+"corto plazo",
+"a corto plazo",
+"dispatcher"
+],
+"c": "corto plazo/dispatcher (Preparado→Ejecución",
+"pr": 0
+},
+{
+"id": "so-f4162f52",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: algoritmo de planificación que reparte la CPU con un quantum",
+"a": [
+"Round Robin",
+"RR"
+],
+"c": "Round Robin (quantum)",
+"pr": 2
+},
+{
+"id": "so-85f8db07",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: algoritmo que sufre el efecto convoy",
+"a": [
+"FCFS",
+"FIFO"
+],
+"c": "FCFS (efecto convoy)",
+"pr": 2
+},
+{
+"id": "so-02bcea48",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: ¿a qué estado pasa un proceso Bloqueado cuando acaba su espera?",
+"a": [
+"preparado",
+"listo"
+],
+"c": "Bloqueado nunca pasa directo a Ejecución",
+"pr": 1
+},
+{
+"id": "so-8f834bfc",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: algoritmo de reemplazo que sufre la anomalía de Belady",
+"a": [
+"FIFO"
+],
+"c": "Belady = FIFO: más marcos, más fallos",
+"pr": 2
+},
+{
+"id": "so-d739cf48",
+"g": "so",
+"t": "B2-T4.1",
+"q": "SO: caché de la tabla de páginas (siglas)",
+"a": [
+"TLB"
+],
+"c": "TLB como caché de la tabla de páginas",
+"pr": 0
+},
+{
+"id": "sql-0887fcb5",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: las 4 propiedades ACID",
+"a": [
+"atomicidad",
+"consistencia",
+"aislamiento",
+"durabilidad"
+],
+"c": "ACID = Atomicidad, Consistencia, Aislamiento, Durabilidad",
+"l": 1,
+"pr": 3
+},
+{
+"id": "sql-46fa5f2b",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿a qué sublenguaje pertenece TRUNCATE según su definición formal?",
+"a": [
+"DDL"
+],
+"c": "formalmente esté definida en DDL",
+"pr": 2
+},
+{
+"id": "sql-33d57364",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿a qué sublenguaje pertenece GRANT?",
+"a": [
+"DCL"
+],
+"c": "DCL: GRANT/REVOKE",
+"pr": 4
+},
+{
+"id": "sql-06c15867",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿a qué sublenguaje pertenece SAVEPOINT?",
+"a": [
+"TCL"
+],
+"c": "TCL: COMMIT/ROLLBACK, SAVEPOINT",
+"pr": 1
+},
+{
+"id": "sql-a77947b9",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿a qué sublenguaje pertenece DENY, de Transact-SQL?",
+"a": [
+"DCL"
+],
+"c": "DENY (T-SQL) = DCL",
+"pr": 4
+},
+{
+"id": "sql-5b5b2532",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: cláusula que filtra los grupos",
+"a": [
+"HAVING"
+],
+"c": "HAVING filtra sobre los grupos",
+"pr": 4
+},
+{
+"id": "sql-c82eb093",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿qué cuenta también los nulos, COUNT(*) o COUNT(columna)?",
+"a": [
+"COUNT(*)",
+"*"
+],
+"c": "COUNT(*) cuenta nulos, COUNT(columna) no",
+"pr": 7
+},
+{
+"id": "sql-b6849c01",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: JOIN que devuelve solo las coincidencias",
+"a": [
+"INNER",
+"INNER JOIN"
+],
+"c": "INNER (solo coincidencias)",
+"pr": 3
+},
+{
+"id": "sql-fc71245b",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: JOIN que hace el producto cartesiano",
+"a": [
+"CROSS",
+"CROSS JOIN"
+],
+"c": "CROSS (cartesiano)",
+"pr": 1
+},
+{
+"id": "sql-2499b542",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: JOIN que empareja solo por nombre de columna",
+"a": [
+"NATURAL",
+"NATURAL JOIN"
+],
+"c": "NATURAL: empareja por nombre de columna automáticamente",
+"pr": 2
+},
+{
+"id": "sql-4b2203a1",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: JOIN que mantiene todas las filas de la tabla de la izquierda",
+"a": [
+"LEFT",
+"LEFT JOIN",
+"LEFT OUTER JOIN"
+],
+"c": "LEFT/RIGHT (todas de un lado + NULL)",
+"pr": 1
+},
+{
+"id": "sql-3b715877",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿qué condición en el WHERE convierte un LEFT JOIN en «los de A sin B»? (B.k …)",
+"a": [
+"IS NULL",
+"B.k IS NULL"
+],
+"c": "Antijoin = LEFT JOIN … WHERE B.k IS NULL",
+"pr": 1
+},
+{
+"id": "sql-dd0a1b0e",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿qué une dos consultas sin quitar duplicados?",
+"a": [
+"UNION ALL"
+],
+"c": "UNION ALL no elimina duplicados",
+"pr": 0
+},
+{
+"id": "sql-cc5564cb",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: nivel de aislamiento por defecto",
+"a": [
+"READ COMMITTED"
+],
+"c": "READ COMMITTED (por defecto)",
+"pr": 1
+},
+{
+"id": "sql-1c2e6595",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: único nivel de aislamiento sin ninguna lectura anómala",
+"a": [
+"SERIALIZABLE"
+],
+"c": "| SERIALIZABLE | NO | NO | NO |",
+"pr": 2
+},
+{
+"id": "sql-6bd183dd",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿qué lectura anómala permite todavía REPEATABLE READ?",
+"a": [
+"fantasma",
+"lectura fantasma",
+"phantom"
+],
+"c": "| REPEATABLE READ | NO | NO | SI |",
+"pr": 3
+},
+{
+"id": "sql-fb8e3662",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿cómo se llama leer datos que otra transacción aún no ha confirmado?",
+"a": [
+"lectura sucia",
+"sucia",
+"dirty read"
+],
+"c": "Lectura sucia (no confirmado)",
+"pr": 1
+},
+{
+"id": "sql-a16c71aa",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: cláusula de GRANT para poder delegar el permiso",
+"a": [
+"WITH GRANT OPTION"
+],
+"c": "WITH GRANT OPTION = delegación",
+"pr": 0
+},
+{
+"id": "sql-e6f9ba0f",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: cláusula de una vista que bloquea cambios fuera de su filtro",
+"a": [
+"WITH CHECK OPTION"
+],
+"c": "CREATE VIEW ... WITH CHECK OPTION",
+"pr": 0
+},
+{
+"id": "sql-15ffbb5d",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: comodín de LIKE para un solo carácter",
+"a": [
+"_",
+"guion bajo"
+],
+"c": "_ = un carácter",
+"pr": 0
+},
+{
+"id": "sql-fd5e2350",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: comodín de LIKE para cualquier secuencia",
+"a": [
+"%",
+"porcentaje"
+],
+"c": "% = cualquier secuencia",
+"pr": 0
+},
+{
+"id": "sql-ad471d08",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿BETWEEN incluye los extremos?",
+"a": [
+"sí",
+"si"
+],
+"c": "BETWEEN incluye los extremos",
+"pr": 2
+},
+{
+"id": "sql-0eb91a95",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: función que devuelve el primer valor no nulo",
+"a": [
+"COALESCE"
+],
+"c": "COALESCE: primero no nulo",
+"pr": 0
+},
+{
+"id": "sql-85271b3f",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: función de ventana que no deja saltos tras un empate (1,2,2,3)",
+"a": [
+"DENSE_RANK",
+"DENSE_RANK()"
+],
+"c": "DENSE_RANK no (1,2,2,3)",
+"pr": 0
+},
+{
+"id": "sql-33310a6f",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: sentencia que fusiona una tabla sobre otra",
+"a": [
+"MERGE"
+],
+"c": "MERGE: fusiona source sobre target",
+"pr": 1
+},
+{
+"id": "sql-348edb5d",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: tipo de trigger que sustituye a la sentencia original",
+"a": [
+"INSTEAD OF"
+],
+"c": "INSTEAD OF anula la sentencia original",
+"pr": 0
+},
+{
+"id": "sql-a1e4774c",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL: ¿con qué se invoca un procedimiento?",
+"a": [
+"CALL"
+],
+"c": "se invocan con CALL",
+"pr": 0
+},
+{
+"id": "sql-6a2bd58f",
+"g": "sql",
+"t": "B3-T3",
+"q": "Oracle: pseudocolumna que da el siguiente valor de una secuencia",
+"a": [
+"NEXTVAL",
+"s.NEXTVAL"
+],
+"c": "s.NEXTVAL",
+"pr": 0
+},
+{
+"id": "sql-7ea8e26f",
+"g": "sql",
+"t": "B3-T3",
+"q": "MySQL: palabra para una columna autonumérica",
+"a": [
+"AUTO_INCREMENT"
+],
+"c": "AUTO_INCREMENT (MySQL)",
+"pr": 2
+},
+{
+"id": "sql-de01ca66",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL Server: palabra para una columna autonumérica",
+"a": [
+"IDENTITY",
+"IDENTITY(1,1)"
+],
+"c": "IDENTITY(1,1) (SQL Server)",
+"pr": 0
+},
+{
+"id": "sql-9c6874f1",
+"g": "sql",
+"t": "B3-T3",
+"q": "SQL Server: palabra que limita el número de filas",
+"a": [
+"TOP"
+],
+"c": "límite FETCH FIRST/ROWNUM, TOP, LIMIT",
+"pr": 3
+},
+{
+"id": "sql-c7d395c9",
+"g": "sql",
+"t": "B3-T3",
+"q": "PL/SQL: excepción cuando SELECT … INTO no encuentra filas",
+"a": [
+"NO_DATA_FOUND"
+],
+"c": "sin filas → NO_DATA_FOUND",
+"pr": 0
+},
+{
+"id": "sql-6b518b30",
+"g": "sql",
+"t": "B3-T3",
+"q": "PL/SQL: excepción cuando SELECT … INTO devuelve varias filas",
+"a": [
+"TOO_MANY_ROWS"
+],
+"c": "varias → TOO_MANY_ROWS",
+"pr": 0
+},
+{
+"id": "sql-62d80b0c",
+"g": "sql",
+"t": "B3-T3",
+"q": "PL/SQL: operador de asignación",
+"a": [
+":="
+],
+"c": "%TYPE, %ROWTYPE, :=",
+"pr": 2
+},
+{
+"id": "nosql-3b6c5791",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Teorema CAP: las 3 propiedades",
+"a": [
+"consistencia/consistency",
+"disponibilidad/availability",
+"tolerancia a particiones/particion/partition"
+],
+"c": "Consistency, Availability, Partition Tolerance",
+"l": 1,
+"pr": 1
+},
+{
+"id": "nosql-d7027de1",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Teorema CAP: ¿cuántas propiedades se garantizan como máximo?",
+"a": [
+"2",
+"dos"
+],
+"c": "máximo 2 de 3",
+"pr": 11
+},
+{
+"id": "nosql-3752f8be",
+"g": "nosql",
+"t": "B2-T5",
+"q": "CAP: ¿en qué grupo está MongoDB? (dos letras)",
+"a": [
+"CP"
+],
+"c": "CP=MongoDB/Redis/BigTable/BerkeleyDB/HBase",
+"pr": 2
+},
+{
+"id": "nosql-b27d85c8",
+"g": "nosql",
+"t": "B2-T5",
+"q": "CAP: ¿en qué grupo está Cassandra? (dos letras)",
+"a": [
+"AP"
+],
+"c": "AP=Riak/Cassandra/CouchDB/Voldemort/DynamoDB",
+"pr": 2
+},
+{
+"id": "nosql-00a53e63",
+"g": "nosql",
+"t": "B2-T5",
+"q": "CAP: ¿en qué grupo está un SGBD relacional clásico? (dos letras)",
+"a": [
+"CA"
+],
+"c": "CA=RDBMS clásico",
+"pr": 2
+},
+{
+"id": "nosql-21818d64",
+"g": "nosql",
+"t": "B2-T5",
+"q": "NoSQL: ¿qué siglas se oponen a ACID?",
+"a": [
+"BASE"
+],
+"c": "BASE: Basically Available, Soft state, Eventually consistent",
+"pr": 12
+},
+{
+"id": "nosql-e4eb2a36",
+"g": "nosql",
+"t": "B2-T5",
+"q": "NoSQL: ¿cómo se llama la partición horizontal de los datos entre nodos?",
+"a": [
+"sharding"
+],
+"c": "sharding = partición horizontal",
+"pr": 0
+},
+{
+"id": "nosql-d677d8a5",
+"g": "nosql",
+"t": "B2-T5",
+"q": "NoSQL: las 4 familias",
+"a": [
+"documentos/documento",
+"clave-valor/clave",
+"grafos/grafo",
+"columnas/columna"
+],
+"c": "Documentos (MongoDB, JSON sin esquema), Clave-Valor (Redis",
+"l": 1,
+"pr": 6
+},
+{
+"id": "nosql-c21f43bd",
+"g": "nosql",
+"t": "B2-T5",
+"q": "NoSQL: ¿a qué familia pertenece Redis?",
+"a": [
+"clave-valor",
+"clave valor",
+"key-value"
+],
+"c": "Clave-Valor (Redis",
+"pr": 2
+},
+{
+"id": "nosql-ca234b62",
+"g": "nosql",
+"t": "B2-T5",
+"q": "NoSQL: ¿a qué familia pertenecen Cassandra y HBase?",
+"a": [
+"columnas",
+"familia de columnas",
+"columnar",
+"columnares"
+],
+"c": "Familia de Columnas (Cassandra/HBase",
+"pr": 6
+},
+{
+"id": "nosql-829ab8e8",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Neo4j: lenguaje de consulta",
+"a": [
+"Cypher"
+],
+"c": "Cypher → Neo4j",
+"pr": 1
+},
+{
+"id": "nosql-b8c73586",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MongoDB: método que inserta un documento",
+"a": [
+"insertOne",
+"insertOne()",
+"db.users.insertOne"
+],
+"c": "db.users.insertOne(",
+"pr": 0
+},
+{
+"id": "nosql-e8d74de3",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MongoDB: método que busca documentos",
+"a": [
+"find",
+"find()"
+],
+"c": "find: método",
+"pr": 1
+},
+{
+"id": "nosql-83005561",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MongoDB: método que modifica un documento",
+"a": [
+"updateOne",
+"updateOne()"
+],
+"c": "db.users.updateOne()",
+"pr": 0
+},
+{
+"id": "nosql-4c31b0bc",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MongoDB: operador de «mayor que»",
+"a": [
+"$gt",
+"gt"
+],
+"c": "{\"age\":{$gt:18}}",
+"pr": 2
+},
+{
+"id": "nosql-702800b5",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MongoDB: ¿cómo se llama el conjunto de un primario y sus secundarios?",
+"a": [
+"replica set"
+],
+"c": "Primary + Secondary, replica set (CP)",
+"pr": 0
+},
+{
+"id": "nosql-6b435b1a",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Redis: comando que guarda una cadena",
+"a": [
+"set"
+],
+"c": "| strings | get, set |",
+"pr": 7
+},
+{
+"id": "nosql-66f9cebe",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Redis: comando que añade a una lista por la izquierda",
+"a": [
+"lpush"
+],
+"c": "| lists | lpush, lrange |",
+"pr": 0
+},
+{
+"id": "nosql-d7c3b505",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Hadoop: nombre de su sistema de ficheros distribuido",
+"a": [
+"HDFS"
+],
+"c": "HDFS (FS distribuido)",
+"pr": 0
+},
+{
+"id": "nosql-27d75fcf",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Hadoop: gestor de recursos del clúster",
+"a": [
+"YARN"
+],
+"c": "Hadoop = YARN/MESOS",
+"pr": 0
+},
+{
+"id": "nosql-dbada66d",
+"g": "nosql",
+"t": "B2-T5",
+"q": "MapReduce: ¿qué fase agrega los resultados?",
+"a": [
+"reduce"
+],
+"c": "reduce (agrega",
+"pr": 1
+},
+{
+"id": "nosql-0b491d54",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Big Data: las 5 V",
+"a": [
+"volumen",
+"variedad",
+"velocidad",
+"veracidad",
+"valor"
+],
+"c": "5 V: Volumen, Variedad, Velocidad, Veracidad, Valor",
+"l": 1,
+"pr": 5
+},
+{
+"id": "nosql-5cb03b79",
+"g": "nosql",
+"t": "B2-T5",
+"q": "Transacciones distribuidas: siglas del protocolo que confirma entre varios nodos",
+"a": [
+"2PC"
+],
+"c": "2PC = confirmar entre varios nodos",
+"pr": 2
+},
+{
+"id": "nosql-e2168abc",
+"g": "nosql",
+"t": "B2-T5",
+"q": "BDOO: lenguaje de consulta de ODMG",
+"a": [
+"OQL"
+],
+"c": "OQL (consulta)",
+"pr": 1
+},
+{
+"id": "git-9a908016",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que crea una rama y se mueve a ella, con checkout",
+"a": [
+"git checkout -b",
+"checkout -b"
+],
+"c": "checkout -b crea y mueve",
+"pr": 0
+},
+{
+"id": "git-539b94cb",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que pasa los cambios al staging area",
+"a": [
+"git add",
+"add"
+],
+"c": "Staging area (add)",
+"pr": 7
+},
+{
+"id": "git-b3babff3",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: ¿qué tipo de reset es el de por defecto?",
+"a": [
+"--mixed",
+"mixed"
+],
+"c": "Por defecto es --mixed",
+"pr": 0
+},
+{
+"id": "git-3f87e081",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: reset que deja los cambios en el staging area",
+"a": [
+"--soft",
+"soft",
+"git reset --soft"
+],
+"c": "--soft (vuelve a staging)",
+"pr": 1
+},
+{
+"id": "git-07b5b093",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: reset que borra físicamente los cambios",
+"a": [
+"--hard",
+"hard",
+"git reset --hard"
+],
+"c": "--hard (borra físicamente)",
+"pr": 0
+},
+{
+"id": "git-b375a473",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que anula un commit con otro commit nuevo",
+"a": [
+"git revert",
+"revert"
+],
+"c": "nuevo commit que anula, sin borrar historia",
+"pr": 0
+},
+{
+"id": "git-6247d982",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: ¿qué dos comandos suma git pull?",
+"a": [
+"fetch",
+"merge"
+],
+"c": "pull = fetch + merge",
+"l": 1,
+"pr": 2
+},
+{
+"id": "git-a310d79a",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que guarda aparte los cambios a medias",
+"a": [
+"git stash",
+"stash"
+],
+"c": "stash (guardar aparte)",
+"pr": 1
+},
+{
+"id": "git-94479576",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que aplica un commit concreto de otra rama",
+"a": [
+"git cherry-pick",
+"cherry-pick"
+],
+"c": "cherry-pick (un commit)",
+"pr": 1
+},
+{
+"id": "git-7924db8f",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que reescribe la historia al integrar ramas",
+"a": [
+"git rebase",
+"rebase"
+],
+"c": "Sirve para reescribir la historia",
+"pr": 1
+},
+{
+"id": "git-3622d78d",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que permite recuperar commits perdidos",
+"a": [
+"git reflog",
+"reflog"
+],
+"c": "reflog (recuperar)",
+"pr": 0
+},
+{
+"id": "git-f49a9a5e",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: opción para rehacer el último commit",
+"a": [
+"--amend",
+"git commit --amend",
+"amend"
+],
+"c": "commit --amend",
+"pr": 0
+},
+{
+"id": "git-15241691",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: puerto del protocolo Git",
+"a": [
+"9418"
+],
+"c": "Git (puerto 9418)",
+"pr": 2
+},
+{
+"id": "git-d1db9ad9",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: los 4 tipos de objeto",
+"a": [
+"blob",
+"tree",
+"commit",
+"tag"
+],
+"c": "tree, blob, commit, tag",
+"l": 1,
+"pr": 2
+},
+{
+"id": "git-cc8b5a50",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: fichero con lo que no se versiona",
+"a": [
+".gitignore",
+"gitignore"
+],
+"c": ".git (index, objects, refs); .gitignore",
+"pr": 0
+},
+{
+"id": "git-638eab84",
+"g": "git",
+"t": "B3-T9",
+"q": "Git: comando que dice quién cambió cada línea",
+"a": [
+"git blame",
+"blame"
+],
+"c": "git blame f",
+"pr": 0
+},
+{
+"id": "git-a55e5fe8",
+"g": "git",
+"t": "B3-T9",
+"q": "GitHub Actions: carpeta de los ficheros de la pipeline",
+"a": [
+".github/workflows"
+],
+"c": ".github/workflows/*.yml|.yaml",
+"pr": 1
+},
+{
+"id": "git-5971fab7",
+"g": "git",
+"t": "B3-T9",
+"q": "GitLab CI: nombre del fichero de la pipeline",
+"a": [
+".gitlab-ci.yml",
+"gitlab-ci.yml"
+],
+"c": "GitLab → .gitlab-ci.yml",
+"pr": 0
+},
+{
+"id": "git-7c003a0e",
+"g": "git",
+"t": "B3-T9",
+"q": "CI/CD: ¿cuál tiene un paso manual antes de producción, la entrega continua o el despliegue continuo?",
+"a": [
+"entrega continua",
+"la entrega continua",
+"entrega"
+],
+"c": "entrega continua = listo para producción, paso manual",
+"pr": 2
+},
+{
+"id": "git-2556b7e4",
+"g": "git",
+"t": "B3-T9",
+"q": "Scrum: ¿quién prioriza el Product Backlog?",
+"a": [
+"Product Owner",
+"PO"
+],
+"c": "Product Owner (voz del cliente, prioriza el backlog)",
+"pr": 0
+},
+{
+"id": "git-3263f2af",
+"g": "git",
+"t": "B3-T9",
+"q": "Scrum: duración máxima de la Daily, en minutos",
+"a": [
+"15",
+"15 min"
+],
+"c": "Daily ≤15 min",
+"pr": 0
+},
+{
+"id": "git-ca6b3a04",
+"g": "git",
+"t": "B3-T9",
+"q": "RUP: las 4 fases",
+"a": [
+"inicio",
+"elaboracion",
+"construccion",
+"transicion"
+],
+"c": "Inicio, Elaboración, Construcción, Transición",
+"l": 1,
+"pr": 1
+},
+{
+"id": "git-e6d4c660",
+"g": "git",
+"t": "B3-T9",
+"q": "Métrica 3: siglas de los 5 procesos de Desarrollo",
+"a": [
+"EVS",
+"ASI",
+"DSI",
+"CSI",
+"IAS"
+],
+"c": "EVS/ASI/DSI/CSI/IAS",
+"l": 1,
+"pr": 0
+},
+{
+"id": "git-dfe614b8",
+"g": "git",
+"t": "B3-T9",
+"q": "Métrica 3: siglas del proceso de planificación",
+"a": [
+"PSI"
+],
+"c": "3 procesos (PSI",
+"pr": 1
+},
+{
+"id": "git-9d581aa9",
+"g": "git",
+"t": "B3-T9",
+"q": "Métrica 3: ¿cómo se llama la sesión con la alta dirección, JAD o JRP?",
+"a": [
+"JRP"
+],
+"c": "JRP (alta dirección)",
+"pr": 0
+},
+{
+"id": "git-f34b0a1a",
+"g": "git",
+"t": "B3-T9",
+"q": "Pruebas: ¿qué caja mira el interior del código?",
+"a": [
+"blanca",
+"caja blanca"
+],
+"c": "caja blanca (interior",
+"pr": 1
+},
+{
+"id": "git-003859cb",
+"g": "git",
+"t": "B3-T9",
+"q": "Pruebas: ¿cuál se hace en el entorno del usuario y sin observadores, alfa o beta?",
+"a": [
+"beta"
+],
+"c": "beta = entorno del usuario sin observadores",
+"pr": 0
+},
+{
+"id": "git-99c9a12d",
+"g": "git",
+"t": "B3-T9",
+"q": "Pruebas: herramienta de simulación de objetos (mocks) en Java",
+"a": [
+"Mockito"
+],
+"c": "+ Mockito (unitarias)",
+"pr": 1
+},
+{
+"id": "git-58c9f9bc",
+"g": "git",
+"t": "B3-T9",
+"q": "Pruebas: herramienta de carga de Apache",
+"a": [
+"JMeter"
+],
+"c": "JMeter/HP LoadRunner/LoadUI (carga)",
+"pr": 2
+},
+{
+"id": "git-e796a6ca",
+"g": "git",
+"t": "B3-T9",
+"q": "Calidad: herramienta de análisis estático de la pipeline de Jenkins",
+"a": [
+"SonarQube",
+"Sonar"
+],
+"c": "SonarQube (estático)",
+"pr": 6
+},
+{
+"id": "acc-08459d53",
+"g": "acc",
+"t": "B3-T8",
+"q": "WCAG: los 4 principios",
+"a": [
+"perceptible",
+"operable",
+"comprensible",
+"robusto"
+],
+"c": "4 principios (perceptible, operable, comprensible, robusto)",
+"l": 1,
+"pr": 1
+},
+{
+"id": "acc-245a0881",
+"g": "acc",
+"t": "B3-T8",
+"q": "WCAG 2.2: ¿cuántas pautas tiene?",
+"a": [
+"13"
+],
+"c": "13 pautas",
+"pr": 2
+},
+{
+"id": "acc-e19c89f4",
+"g": "acc",
+"t": "B3-T8",
+"q": "WCAG 2.2: ¿cuántos criterios tiene según tu nota?",
+"a": [
+"86"
+],
+"c": "86 criterios (la 2.1 tenía 78)",
+"pr": 2
+},
+{
+"id": "acc-273d8ec3",
+"g": "acc",
+"t": "B3-T8",
+"q": "WCAG 2.2: ¿qué criterio de la 2.1 se eliminó?",
+"a": [
+"4.1.1"
+],
+"c": "eliminado 4.1.1",
+"pr": 2
+},
+{
+"id": "acc-3e1e443a",
+"g": "acc",
+"t": "B3-T8",
+"q": "WCAG: ¿a qué principio pertenece la pauta «teclado»?",
+"a": [
+"operable"
+],
+"c": "2.1 teclado, 2.2 tiempo",
+"pr": 1
+},
+{
+"id": "acc-6c5c513b",
+"g": "acc",
+"t": "B3-T8",
+"q": "W3C: siglas de las pautas para herramientas de autor",
+"a": [
+"ATAG",
+"ATAG 2.0"
+],
+"c": "ATAG 2.0 (herramientas de autor",
+"pr": 1
+},
+{
+"id": "acc-cebc8038",
+"g": "acc",
+"t": "B3-T8",
+"q": "W3C: siglas de las pautas para navegadores",
+"a": [
+"UAAG",
+"UAAG 2.0"
+],
+"c": "UAAG 2.0 (user agents",
+"pr": 0
+},
+{
+"id": "acc-3c5fb874",
+"g": "acc",
+"t": "B3-T8",
+"q": "RD 1112/2018: ¿qué nivel de conformidad exige?",
+"a": [
+"AA"
+],
+"c": "nivel AA",
+"pr": 2
+},
+{
+"id": "acc-8f8a6b00",
+"g": "acc",
+"t": "B3-T8",
+"q": "RD 1112/2018: ¿qué norma técnica europea aplica?",
+"a": [
+"EN 301 549",
+"EN 301549",
+"301 549",
+"UNE-EN 301549"
+],
+"c": "técnica: EN 301 549",
+"pr": 2
+},
+{
+"id": "acc-c90e2e93",
+"g": "acc",
+"t": "B3-T8",
+"q": "RD 1112/2018: ¿qué Directiva transpone?",
+"a": [
+"2016/2102",
+"Directiva 2016/2102"
+],
+"c": "Directiva 2016/2102",
+"pr": 0
+},
+{
+"id": "acc-61f26d49",
+"g": "acc",
+"t": "B3-T8",
+"q": "RD 1112/2018: días hábiles para responder a una queja",
+"a": [
+"20",
+"20 días",
+"veinte"
+],
+"c": "respuesta en 20 días hábiles (art. 12.3)",
+"pr": 4
+},
+{
+"id": "acc-9a98d2b3",
+"g": "acc",
+"t": "B3-T8",
+"q": "RD 1112/2018: ¿cada cuánto se revisa la declaración de accesibilidad?",
+"a": [
+"cada año",
+"anual",
+"anualmente",
+"1 año",
+"un año"
+],
+"c": "revisión anual",
+"pr": 2
+},
+{
+"id": "acc-7f11ceaf",
+"g": "acc",
+"t": "B3-T8",
+"q": "Accesibilidad: ¿cada cuántos años informa el Ministerio a la UE?",
+"a": [
+"3",
+"cada 3 años",
+"3 años",
+"tres"
+],
+"c": "Ministerio → UE cada 3 años",
+"pr": 10
+},
+{
+"id": "acc-00f391b6",
+"g": "acc",
+"t": "B3-T8",
+"q": "ARIA: atributo que anuncia una región que se actualiza",
+"a": [
+"aria-live"
+],
+"c": "aria-live (región que se actualiza)",
+"pr": 2
+},
+{
+"id": "acc-f5765881",
+"g": "acc",
+"t": "B3-T8",
+"q": "ARIA: atributo que dice si un desplegable está abierto",
+"a": [
+"aria-expanded"
+],
+"c": "aria-expanded (abierto/cerrado)",
+"pr": 1
+},
+{
+"id": "acc-d9a8b704",
+"g": "acc",
+"t": "B3-T8",
+"q": "ARIA: ¿qué valor de tabindex mete un elemento en el orden natural del teclado?",
+"a": [
+"0"
+],
+"c": "tabindex 0 / −1 (los positivos, no)",
+"pr": 2
+},
+{
+"id": "acc-3a7d7afe",
+"g": "acc",
+"t": "B3-T8",
+"q": "Usabilidad según ISO 9241-11: sus 3 componentes",
+"a": [
+"eficacia",
+"eficiencia",
+"satisfaccion"
+],
+"c": "Usabilidad = eficacia, eficiencia y satisfacción (ISO 9241-11)",
+"l": 1,
+"pr": 2
+},
+{
+"id": "acc-f6f63a17",
+"g": "acc",
+"t": "B3-T8",
+"q": "¿Quién formuló los 10 heurísticos de usabilidad?",
+"a": [
+"Nielsen",
+"Jakob Nielsen"
+],
+"c": "10 heurísticos de Nielsen",
+"pr": 2
+},
+{
+"id": "acc-8cc6452a",
+"g": "acc",
+"t": "B3-T8",
+"q": "Cookies: atributo que impide que JavaScript la lea",
+"a": [
+"HttpOnly"
+],
+"c": "HttpOnly (JS no la lee)",
+"pr": 3
+},
+{
+"id": "acc-311b1584",
+"g": "acc",
+"t": "B3-T8",
+"q": "Cookies: atributo que obliga a HTTPS",
+"a": [
+"Secure"
+],
+"c": "Secure (solo HTTPS)",
+"pr": 5
+},
+{
+"id": "acc-cd0effb0",
+"g": "acc",
+"t": "B3-T8",
+"q": "Cookies: atributo que limita el envío entre sitios",
+"a": [
+"SameSite"
+],
+"c": "SameSite Strict/Lax/None",
+"pr": 2
+},
+{
+"id": "acc-8b0d3000",
+"g": "acc",
+"t": "B3-T8",
+"q": "Seguridad: ataque que se frena con un token y SameSite",
+"a": [
+"CSRF",
+"XSRF"
+],
+"c": "token anti-CSRF + SameSite",
+"pr": 1
+},
+{
+"id": "acc-7424123c",
+"g": "acc",
+"t": "B3-T8",
+"q": "Seguridad: ataque que se frena escapando la salida",
+"a": [
+"XSS",
+"cross-site scripting"
+],
+"c": "validar y escapar la salida",
+"pr": 5
+},
+{
+"id": "acc-f61bb342",
+"g": "acc",
+"t": "B3-T8",
+"q": "OWASP Top 10 de 2021: ¿en qué puesto está Injection?",
+"a": [
+"A03",
+"3",
+"tercero"
+],
+"c": "A03 Injection (con XSS)",
+"pr": 1
+},
+{
+"id": "acc-6c0aa37f",
+"g": "acc",
+"t": "B3-T8",
+"q": "OWASP Top 10: ¿qué fallo es el número 1?",
+"a": [
+"control de acceso",
+"Broken Access Control",
+"control de acceso roto"
+],
+"c": "nº 1 control de acceso",
+"pr": 4
+},
+{
+"id": "acc-001fdbf9",
+"g": "acc",
+"t": "B3-T8",
+"q": "Análisis de seguridad: ¿SAST o DAST analiza el código sin ejecutarlo?",
+"a": [
+"SAST"
+],
+"c": "SAST (SonarQube) / DAST (ZAP, Burp)",
+"pr": 2
+},
+{
+"id": "alg-821f2a2c",
+"g": "alg",
+"t": "B2-T3",
+"q": "Árboles: recorrido que visita la raíz primero",
+"a": [
+"preorden",
+"preorder"
+],
+"c": "Preorden RID (Raíz-Izq-Der)",
+"pr": 4
+},
+{
+"id": "alg-ff419dde",
+"g": "alg",
+"t": "B2-T3",
+"q": "Árboles: recorrido que da los datos ordenados en un árbol de búsqueda",
+"a": [
+"inorden",
+"inorder"
+],
+"c": "Inorden IRD (Izq-Raíz-Der, da orden en un ABB)",
+"pr": 3
+},
+{
+"id": "alg-15453dd3",
+"g": "alg",
+"t": "B2-T3",
+"q": "Árboles: recorrido que visita la raíz al final",
+"a": [
+"postorden",
+"postorder"
+],
+"c": "Postorden IDR (Izq-Der-Raíz)",
+"pr": 2
+},
+{
+"id": "alg-ef658e4d",
+"g": "alg",
+"t": "B2-T3",
+"q": "Árboles: ¿cómo se llama el árbol con factor de equilibrio -1, 0 o +1?",
+"a": [
+"AVL"
+],
+"c": "FE de -1/0/+1 = AVL",
+"pr": 0
+},
+{
+"id": "alg-e1081c46",
+"g": "alg",
+"t": "B2-T3",
+"q": "Árboles: ¿cuál enlaza sus hojas entre sí, el B o el B+?",
+"a": [
+"B+",
+"árbol B+"
+],
+"c": "Árbol B+: hojas enlazadas",
+"pr": 0
+},
+{
+"id": "alg-2df579d7",
+"g": "alg",
+"t": "B2-T3",
+"q": "Recorridos: ¿qué estructura usa BFS?",
+"a": [
+"cola",
+"una cola",
+"queue"
+],
+"c": "BFS = cola; DFS = pila",
+"pr": 3
+},
+{
+"id": "alg-3f0d5d68",
+"g": "alg",
+"t": "B2-T3",
+"q": "Recorridos: ¿qué estructura usa DFS?",
+"a": [
+"pila",
+"una pila",
+"stack"
+],
+"c": "BFS = cola; DFS = pila",
+"pr": 3
+},
+{
+"id": "alg-eca4133c",
+"g": "alg",
+"t": "B2-T3",
+"q": "Una pila, ¿es LIFO o FIFO?",
+"a": [
+"LIFO"
+],
+"c": "Stack≈LIFO, Queue≈FIFO",
+"pr": 2
+},
+{
+"id": "alg-8975d3a2",
+"g": "alg",
+"t": "B2-T3",
+"q": "Grafos: los 2 algoritmos de recubrimiento mínimo",
+"a": [
+"prim",
+"kruskal"
+],
+"c": "Recubrimiento mínimo: Prim, Kruskal",
+"l": 1,
+"pr": 1
+},
+{
+"id": "alg-9fc6d166",
+"g": "alg",
+"t": "B2-T3",
+"q": "Grafos: algoritmo de camino mínimo entre todos los pares",
+"a": [
+"Floyd-Warshall",
+"Floyd"
+],
+"c": "Floyd-Warshall (todos los pares)",
+"pr": 1
+},
+{
+"id": "alg-529418a9",
+"g": "alg",
+"t": "B2-T3",
+"q": "Grafos: algoritmo de flujo máximo",
+"a": [
+"Ford-Fulkerson"
+],
+"c": "Ford-Fulkerson (flujo máximo)",
+"pr": 0
+},
+{
+"id": "alg-c6d694fa",
+"g": "alg",
+"t": "B2-T3",
+"q": "Grafos: ¿cómo se llama el número de vértices, orden o tamaño?",
+"a": [
+"orden"
+],
+"c": "Orden=nº vértices",
+"pr": 10
+},
+{
+"id": "alg-3b422cf8",
+"g": "alg",
+"t": "B2-T3",
+"q": "Complejidad: QuickSort en el caso medio",
+"a": [
+"O(n log n)",
+"n log n",
+"nlogn"
+],
+"c": "MergeSort/QuickSort(medio)/HeapSort = O(n log n)",
+"pr": 0
+},
+{
+"id": "alg-8361d5c2",
+"g": "alg",
+"t": "B2-T3",
+"q": "Complejidad: QuickSort en el peor caso",
+"a": [
+"O(n²)",
+"O(n2)",
+"O(n^2)",
+"n2",
+"n^2",
+"n²"
+],
+"c": "QuickSort peor caso = O(n²)",
+"pr": 2
+},
+{
+"id": "alg-50abe90a",
+"g": "alg",
+"t": "B2-T3",
+"q": "Complejidad: burbuja, inserción y selección",
+"a": [
+"O(n²)",
+"O(n2)",
+"O(n^2)",
+"n2",
+"n^2",
+"n²"
+],
+"c": "Burbuja/Inserción/Selección = O(n²)",
+"pr": 2
+},
+{
+"id": "alg-87189801",
+"g": "alg",
+"t": "B2-T3",
+"q": "Complejidad: ¿cuál es mejor, O(n) o O(log n)?",
+"a": [
+"O(log n)",
+"log n",
+"logn"
+],
+"c": "O(1) < O(log n) < O(n)",
+"pr": 0
+},
+{
+"id": "alg-b29a7acf",
+"g": "alg",
+"t": "B2-T3",
+"q": "Algoritmos: técnica que elige lo mejor en cada paso, sin volver atrás",
+"a": [
+"voraz",
+"voraces",
+"greedy"
+],
+"c": "Voraz = la mejor opción local en cada paso",
+"pr": 2
+},
+{
+"id": "alg-5aeb8d72",
+"g": "alg",
+"t": "B2-T3",
+"q": "Algoritmos: técnica que prueba todo y vuelve atrás",
+"a": [
+"backtracking",
+"vuelta atrás"
+],
+"c": "Backtracking (prueba todo)",
+"pr": 1
+},
+{
+"id": "alg-9fa074d5",
+"g": "alg",
+"t": "B2-T3",
+"q": "Algoritmos: técnica de subproblemas con memoización",
+"a": [
+"programación dinámica",
+"dinámica"
+],
+"c": "Programación dinámica (subproblemas + memoización)",
+"pr": 6
+},
+{
+"id": "alg-d7529f6f",
+"g": "alg",
+"t": "B2-T3",
+"q": "Ordenación: ¿cómo se llama la que no cambia el orden de claves iguales?",
+"a": [
+"estable"
+],
+"c": "estable (no reordena claves iguales)",
+"pr": 4
+},
+{
+"id": "alg-29f531d9",
+"g": "alg",
+"t": "B2-T3",
+"q": "¿Qué estructura es la base de la cola de prioridad y de HeapSort?",
+"a": [
+"montículo",
+"heap"
+],
+"c": "base de Priority Queue, HeapSort y Dijkstra",
+"pr": 0
+},
+{
+"id": "alg-b069565f",
+"g": "alg",
+"t": "B2-T3",
+"q": "Formatos: PDF para archivo a largo plazo",
+"a": [
+"PDF/A"
+],
+"c": "PDF/A archivo",
+"pr": 2
+},
+{
+"id": "alg-f86c3eb4",
+"g": "alg",
+"t": "B2-T3",
+"q": "Formatos: ¿qué imagen es vectorial y en XML?",
+"a": [
+"SVG"
+],
+"c": "svg (vectorial, XML)",
+"pr": 0
+},
+{
+"id": "rest-51d0ce78",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: código de respuesta al crear un recurso",
+"a": [
+"201"
+],
+"c": "POST crear → 201 Created + Location",
+"pr": 2
+},
+{
+"id": "rest-9c7dee7c",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: código de respuesta de un DELETE correcto sin cuerpo",
+"a": [
+"204"
+],
+"c": "DELETE → 204",
+"pr": 2
+},
+{
+"id": "rest-7e6b373c",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: código de una petición asíncrona aceptada",
+"a": [
+"202"
+],
+"c": "asíncrono → 202",
+"pr": 2
+},
+{
+"id": "rest-3818623f",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: ¿qué cabecera dice dónde está el recurso creado?",
+"a": [
+"Location"
+],
+"c": "POST crear → 201 Created + Location",
+"pr": 0
+},
+{
+"id": "rest-ee2ecfff",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: ¿qué verbo no es idempotente, PUT o POST?",
+"a": [
+"POST"
+],
+"c": "Idempotentes: GET, PUT, DELETE (POST no)",
+"pr": 4
+},
+{
+"id": "rest-aad99b6d",
+"g": "rest",
+"t": "B3-T6",
+"q": "HTTP: código cuando falta la autenticación",
+"a": [
+"401"
+],
+"c": "401/403, 404, 405, 409 (conflicto)",
+"pr": 2
+},
+{
+"id": "rest-f83ca42c",
+"g": "rest",
+"t": "B3-T6",
+"q": "HTTP: código de conflicto",
+"a": [
+"409"
+],
+"c": "409 (conflicto), 415 (media type)",
+"pr": 2
+},
+{
+"id": "rest-cd9af5d8",
+"g": "rest",
+"t": "B3-T6",
+"q": "REST: principio de incluir enlaces en la respuesta (siglas)",
+"a": [
+"HATEOAS"
+],
+"c": "HATEOAS (links)",
+"pr": 0
+},
+{
+"id": "rest-a49fbde7",
+"g": "rest",
+"t": "B3-T6",
+"q": "Richardson: ¿en qué nivel está HATEOAS?",
+"a": [
+"3",
+"nivel 3"
+],
+"c": "0 túnel, 1 recursos, 2 verbos, 3 HATEOAS",
+"pr": 3
+},
+{
+"id": "rest-4efdbb49",
+"g": "rest",
+"t": "B3-T6",
+"q": "SOAP: ¿qué verbo HTTP usa siempre?",
+"a": [
+"POST"
+],
+"c": "SOAP: siempre POST",
+"pr": 4
+},
+{
+"id": "rest-b1117320",
+"g": "rest",
+"t": "B3-T6",
+"q": "SOAP: elemento que envuelve todo el mensaje",
+"a": [
+"Envelope"
+],
+"c": "Envelope → Header (WS-Security) + Body",
+"pr": 3
+},
+{
+"id": "rest-cb27d362",
+"g": "rest",
+"t": "B3-T6",
+"q": "SOAP: elemento que informa de un error",
+"a": [
+"Fault"
+],
+"c": "Fault: faultcode, faultstring, detail",
+"pr": 1
+},
+{
+"id": "rest-06e99397",
+"g": "rest",
+"t": "B3-T6",
+"q": "SOAP: ¿en qué parte va WS-Security?",
+"a": [
+"Header",
+"cabecera",
+"la cabecera"
+],
+"c": "WS-Security (OASIS): cabecera SOAP",
+"pr": 5
+},
+{
+"id": "rest-024be055",
+"g": "rest",
+"t": "B3-T6",
+"q": "Siglas del lenguaje que describe un servicio SOAP",
+"a": [
+"WSDL"
+],
+"c": "WSDL (descripción)",
+"pr": 8
+},
+{
+"id": "rest-31b2006a",
+"g": "rest",
+"t": "B3-T6",
+"q": "WSDL: nombre de portType en la versión 2.0",
+"a": [
+"interface",
+"interfaz"
+],
+"c": "portType (interface en 2.0)",
+"pr": 10
+},
+{
+"id": "rest-4382c304",
+"g": "rest",
+"t": "B3-T6",
+"q": "Siglas del registro de servicios web",
+"a": [
+"UDDI"
+],
+"c": "UDDI (registro",
+"pr": 3
+},
+{
+"id": "rest-0c94e249",
+"g": "rest",
+"t": "B3-T6",
+"q": "SOAP: mecanismo para enviar binarios de forma eficiente",
+"a": [
+"MTOM"
+],
+"c": "MTOM: binarios",
+"pr": 0
+},
+{
+"id": "rest-905a8dbe",
+"g": "rest",
+"t": "B3-T6",
+"q": "JAX-RS: anotación del formato de la respuesta",
+"a": [
+"@Produces",
+"Produces"
+],
+"c": "@Produces (respuesta), @Consumes (petición)",
+"pr": 0
+},
+{
+"id": "rest-f5b18a7f",
+"g": "rest",
+"t": "B3-T6",
+"q": "JAX-RS: anotación del formato de la petición",
+"a": [
+"@Consumes",
+"Consumes"
+],
+"c": "@Produces (respuesta), @Consumes (petición)",
+"pr": 0
+},
+{
+"id": "rest-7ad8570c",
+"g": "rest",
+"t": "B3-T6",
+"q": "JAX-RS: anotación que lee una variable de la ruta",
+"a": [
+"@PathParam",
+"PathParam"
+],
+"c": "@PathParam, @QueryParam",
+"pr": 0
+},
+{
+"id": "rest-fcf86190",
+"g": "rest",
+"t": "B3-T6",
+"q": "GraphQL: operación que modifica datos",
+"a": [
+"Mutation"
+],
+"c": "Query (consultar) y Mutation (alterar)",
+"pr": 0
+},
+{
+"id": "rest-46c1aac2",
+"g": "rest",
+"t": "B3-T6",
+"q": "gRPC: ¿sobre qué versión de HTTP va?",
+"a": [
+"HTTP/2",
+"2",
+"http2"
+],
+"c": "binario sobre HTTP/2",
+"pr": 3
+},
+{
+"id": "rest-edd6d0ca",
+"g": "rest",
+"t": "B3-T6",
+"q": "gRPC: formato en que serializa los mensajes",
+"a": [
+"Protobuf",
+"Protocol Buffers"
+],
+"c": "Protobuf, binario sobre HTTP/2",
+"pr": 0
+},
+{
+"id": "rest-7486a527",
+"g": "rest",
+"t": "B3-T6",
+"q": "JWT: sus 3 partes",
+"a": [
+"header",
+"payload",
+"signature"
+],
+"c": "JWT (Header.Payload.Signature",
+"l": 1,
+"pr": 3
+},
+{
+"id": "ia-500934aa",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: ¿cuál es la fórmula de la precisión, con VP y FP?",
+"a": [
+"VP/(VP+FP)",
+"TP/(TP+FP)"
+],
+"c": "Precisión = VP/(VP+FP)",
+"pr": 0
+},
+{
+"id": "ia-b6ad1b15",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: ¿cuál es la fórmula de la exhaustividad (recall), con VP y FN?",
+"a": [
+"VP/(VP+FN)",
+"TP/(TP+FN)"
+],
+"c": "exhaustividad = VP/(VP+FN)",
+"pr": 0
+},
+{
+"id": "ia-a13b0545",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: ¿qué medida es la media armónica de precisión y exhaustividad?",
+"a": [
+"F1",
+"F1-score",
+"F1 score"
+],
+"c": "F1 = media armónica",
+"pr": 0
+},
+{
+"id": "ia-4eb7dfc2",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: ¿cómo se llama que el modelo memorice los datos de entrenamiento?",
+"a": [
+"sobreajuste",
+"overfitting"
+],
+"c": "Sobreajuste = memoriza",
+"pr": 0
+},
+{
+"id": "ia-805ac23c",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: aprendizaje con datos etiquetados",
+"a": [
+"supervisado"
+],
+"c": "Supervisado = datos etiquetados",
+"pr": 0
+},
+{
+"id": "ia-74d045c1",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: k-means, ¿es supervisado o no supervisado?",
+"a": [
+"no supervisado"
+],
+"c": "No supervisado = sin etiquetas (clustering, k-means, PCA)",
+"pr": 0
+},
+{
+"id": "ia-da6154a1",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: aprendizaje de un agente con recompensas",
+"a": [
+"refuerzo",
+"por refuerzo"
+],
+"c": "Refuerzo = agente y recompensas",
+"pr": 0
+},
+{
+"id": "ia-f3a3f4aa",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: red típica para imágenes (siglas)",
+"a": [
+"CNN"
+],
+"c": "CNN imágenes",
+"pr": 0
+},
+{
+"id": "ia-7eb5e78e",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: ¿qué arquitectura usan los modelos de lenguaje?",
+"a": [
+"Transformer",
+"transformers"
+],
+"c": "Transformer lenguaje (atención)",
+"pr": 0
+},
+{
+"id": "ia-c43f49ad",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: las 2 redes que forman una GAN",
+"a": [
+"generador",
+"discriminador"
+],
+"c": "GAN = generador + discriminador",
+"l": 1,
+"pr": 1
+},
+{
+"id": "ia-44f44ca0",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: técnica que busca en documentos propios antes de responder",
+"a": [
+"RAG"
+],
+"c": "RAG = buscar en documentos propios antes de responder",
+"pr": 0
+},
+{
+"id": "ia-57425195",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: respuesta inventada por el modelo",
+"a": [
+"alucinación",
+"alucinaciones"
+],
+"c": "Alucinación = respuesta inventada",
+"pr": 0
+},
+{
+"id": "ia-518fa85d",
+"g": "ia",
+"t": "B2-T6",
+"q": "IA: los 3 requisitos de una IA fiable según la Comisión",
+"a": [
+"licita",
+"etica",
+"robusta"
+],
+"c": "lícita, ética y robusta",
+"l": 1,
+"pr": 1
+},
+{
+"id": "ia-51ddcabc",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: ¿qué sistema analiza históricos, OLTP u OLAP?",
+"a": [
+"OLAP"
+],
+"c": "OLTP registra, OLAP analiza.",
+"pr": 0
+},
+{
+"id": "ia-18a8d8e6",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: las 4 características del almacén de datos según Inmon",
+"a": [
+"orientado a temas/tema",
+"integrado",
+"variante en el tiempo/tiempo",
+"no volátil/volatil"
+],
+"c": "orientado a temas, integrado, variante en el tiempo, no volátil",
+"l": 1,
+"pr": 3
+},
+{
+"id": "ia-ce5785cd",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: ¿quién defiende empezar por los data marts?",
+"a": [
+"Kimball",
+"Ralph Kimball"
+],
+"c": "Kimball bottom-up (data marts primero)",
+"pr": 1
+},
+{
+"id": "ia-407d51b6",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: modelo con las dimensiones normalizadas",
+"a": [
+"copo de nieve",
+"snowflake"
+],
+"c": "copo de nieve (normalizadas)",
+"pr": 0
+},
+{
+"id": "ia-81c84427",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: modelo con las dimensiones desnormalizadas",
+"a": [
+"estrella",
+"en estrella",
+"star"
+],
+"c": "Estrella (dimensiones desnormalizadas)",
+"pr": 2
+},
+{
+"id": "ia-b2371e81",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: SCD que añade una fila nueva con su historia",
+"a": [
+"tipo 2",
+"2"
+],
+"c": "tipo 2 fila nueva con historia",
+"pr": 2
+},
+{
+"id": "ia-2485ccbb",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: ¿qué proceso transforma antes de cargar, ETL o ELT?",
+"a": [
+"ETL"
+],
+"c": "ETL transforma antes de cargar",
+"pr": 2
+},
+{
+"id": "ia-1f67edaa",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: almacén de datos en bruto",
+"a": [
+"data lake"
+],
+"c": "Data lake = datos en bruto",
+"pr": 0
+},
+{
+"id": "ia-68a280d5",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: ¿cuántas agrupaciones genera CUBE con n columnas?",
+"a": [
+"2^n",
+"2ⁿ",
+"2 elevado a n",
+"2n"
+],
+"c": "CUBE 2ⁿ",
+"pr": 0
+},
+{
+"id": "ia-3f5fe171",
+"g": "ia",
+"t": "B2-T6",
+"q": "BI: las 4 perspectivas del cuadro de mando integral",
+"a": [
+"financiera",
+"clientes/cliente",
+"procesos internos/proceso",
+"aprendizaje y crecimiento/aprendizaje"
+],
+"c": "financiera, clientes, procesos internos, aprendizaje y crecimiento",
+"l": 1,
+"pr": 4
+},
+{
+"id": "ia-201b85da",
+"g": "ia",
+"t": "B2-T6",
+"q": "Minería de datos: siglas de la metodología de 6 fases",
+"a": [
+"CRISP-DM",
+"CRISP"
+],
+"c": "CRISP-DM 6 fases",
+"pr": 0
+}
+]

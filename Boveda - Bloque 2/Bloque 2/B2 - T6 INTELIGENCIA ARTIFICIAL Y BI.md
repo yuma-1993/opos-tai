@@ -511,8 +511,387 @@ preguntas_examen: 0
 
 ---
 
+## 🧩 Ampliación 2 · Inteligencia artificial (17-12-2026)
+
+> [!complemento] Todo este apartado es añadido · conocimiento general de Claude y fuentes oficiales
+> Huecos detectados al comparar esta nota con el tema de oposicionesgratis.com, redactados de nuevo. Lo que viene del Reglamento de IA o de la guía del Gobierno lo dice en su sitio.
+
+### Qué NO es un sistema de IA
+
+La palabra decisiva de la definición legal es **«infiere»**. Un programa que solo ejecuta reglas escritas por una persona no es IA para el Reglamento, por complejo que sea. La guía del Gobierno de noviembre de 2026 (p. 7), que resume las directrices de la Comisión, deja fuera cuatro grupos:
+
+| Queda fuera | Ejemplo |
+|---|---|
+| **Optimización matemática** tradicional | Regresión lineal usada para acelerar una simulación física |
+| **Tratamiento básico de datos** | Un SGBD que filtra filas con un criterio fijo; un análisis solo descriptivo |
+| **Heurística clásica** | Un programa de ajedrez con **minimax** |
+| **Predicción sencilla** | Estimar la demanda de mañana con la media de los días anteriores |
+
+> [!important] ¿IA o simple automatización?
+> La guía (p. 31) pone dos casos. **Repartir los escritos del registro general** a su unidad: buen caso para la IA, porque son datos **no estructurados** (correos, imágenes, texto libre). **Añadir un trienio a la nómina**: regla fija sobre datos **estructurados**, basta con automatizar.
+
+**Tres palabras que no son sinónimos:**
+
+- **Algoritmo**: el procedimiento de aprendizaje (p. ej., un árbol de decisión).
+- **Modelo**: lo que sale de aplicar ese algoritmo a unos datos, es decir, los parámetros ya aprendidos.
+- **Sistema**: el producto completo que se usa: modelo, interfaz, datos y controles.
+
+El Reglamento también define otros papeles (art. 3):
+
+| Papel | Quién es |
+|---|---|
+| **Representante autorizado** (3.5) | Está en la UE y actúa, con **mandato por escrito**, en nombre de un proveedor |
+| **Importador** (3.6) | Está en la UE e introduce en el mercado un sistema **con la marca de alguien de un tercer país** |
+| **Distribuidor** (3.7) | Forma parte de la cadena de suministro y comercializa el sistema, sin ser proveedor ni importador |
+| **Operador** (3.8) | La palabra que los reúne a todos, incluidos el proveedor y el responsable del despliegue |
+
+### Más historia
+
+| Año | Hito | Por qué importa |
+|---|---|---|
+| **1943** | McCulloch y Pitts | Primer modelo matemático de neurona |
+| **1959** | Arthur Samuel | Populariza «machine learning»: aprender sin ser programado de forma explícita |
+| **1966** | **ELIZA** (Weizenbaum, MIT) | Primer chatbot, basado en patrones |
+| **1969** | Minsky y Papert, *Perceptrons* | Un perceptrón de **una capa no resuelve el XOR**. Enfría la investigación |
+| **1973** | Informe Lighthill (Reino Unido) | Recortes: primer invierno de la IA |
+| **1986** | Rumelhart, Hinton y Williams | Difunden la **retropropagación**: ya se pueden entrenar varias capas |
+| **1997** | LSTM (Hochreiter y Schmidhuber) | Memoria a largo plazo en secuencias |
+| **2016** | **AlphaGo** (DeepMind) gana a Lee Sedol | Aprendizaje profundo + aprendizaje **por refuerzo** |
+| **2018** | BERT (Google) y el primer GPT (OpenAI) | Modelos de lenguaje preentrenados |
+
+La definición de **Tom Mitchell** (1997) usa tres letras: un programa aprende de la **experiencia E**, en una **tarea T**, si mejora su **rendimiento P**. En un filtro de spam: E = correos ya etiquetados, T = separar el spam, P = porcentaje de aciertos.
+
+### Los algoritmos, explicados
+
+**Regresión lineal y logística.** La lineal ajusta una recta y devuelve un **número** (un precio). La logística pasa esa suma por la función **sigmoide** y devuelve una **probabilidad** entre 0 y 1, que se usa para elegir una clase.
+
+> [!important] La trampa del nombre
+> La regresión **logística** se llama regresión, pero **clasifica**.
+
+**Árbol de decisión.** Hace preguntas encadenadas («¿importe mayor de 3.000 €?») hasta llegar a una respuesta. En cada paso elige la pregunta que deja los grupos **más puros**. La pureza se mide con la **entropía** (y la ganancia de información) o con el índice de **Gini**: en un grupo con mitad de «sí» y mitad de «no», la entropía vale 1 y Gini 0,5; si todos son iguales, las dos valen 0. Nombres: ID3, C4.5 y CART. Se entiende muy bien, pero si crece sin **poda**, sobreajusta.
+
+**SVM (máquinas de vectores de soporte).** Entre dos grupos de puntos caben muchas fronteras. La SVM elige la que deja **más espacio libre a cada lado**: el hiperplano de **máximo margen**. Los puntos que tocan ese margen son los **vectores de soporte**. Si una recta no los separa, el **truco del kernel** trabaja como si los datos estuvieran en más dimensiones, donde sí se separan.
+
+**k-means y k-NN**, la pareja que más se confunde:
+
+| | **k-means** | **k-NN** |
+|---|---|---|
+| Tipo | **No** supervisado | Supervisado |
+| Qué hace | **Agrupa** datos sin etiqueta | **Clasifica** un dato nuevo |
+| Qué es la *k* | Número de **grupos** | Número de **vecinos** que votan |
+| Cómo funciona | Asigna cada punto al **centroide** más cercano, recalcula los centroides y repite | Mira los *k* ejemplos más parecidos y gana la mayoría |
+| Detalle | Hay que fijar *k* antes | Es «perezoso»: no entrena un modelo, calcula al consultar |
+
+**Otros tres:**
+
+- **Naive Bayes**: aplica el teorema de Bayes suponiendo, de forma «ingenua», que los atributos son **independientes**. Clásico en filtros de spam.
+- **PCA**: no agrupa, **comprime**. Resume muchas columnas en unas pocas que conservan la mayor **varianza** posible.
+- **Apriori**: reglas «quien compra A compra B». **Soporte** = con qué frecuencia aparecen juntos. **Confianza** = de los que llevan A, cuántos llevan B.
+
+### Entrenar sin engañarse
+
+**Sesgo y varianza.** Son los dos lados por los que falla un modelo:
+
+| | **Sesgo alto** | **Varianza alta** |
+|---|---|---|
+| El modelo es | Demasiado **simple** | Demasiado **complejo** |
+| Le pasa | **Subajuste** | **Sobreajuste** |
+| Con los datos de entrenamiento | Falla | Acierta mucho |
+| Con datos nuevos | Falla | Falla |
+| Se arregla con | Un modelo más capaz, mejores atributos | Más datos, regularización, poda, *dropout* |
+
+> [!tip] Analogía
+> Dos opositores. Uno solo ha leído los títulos: falla siempre (**sesgo**). Otro se ha aprendido de memoria las respuestas de los test antiguos: los clava, pero si cambian el enunciado falla (**varianza**).
+
+| Concepto | Qué es |
+|---|---|
+| **Búsqueda en rejilla** (*grid search*) | Probar **todas** las combinaciones de una lista de hiperparámetros. La búsqueda **aleatoria** prueba solo algunas |
+| **Ingeniería de características** | Crear, transformar o elegir los atributos que ve el modelo (p. ej., sacar «día de la semana» de una fecha) |
+| **Normalización** y **estandarización** | Pasar un atributo al rango 0–1, o a media 0 y desviación 1. Imprescindible en k-NN y SVM: si no, la columna con números grandes manda sobre las demás |
+| **Aprendizaje por transferencia** (*transfer learning*) | Partir de un modelo ya entrenado y adaptarlo a otra tarea con pocos datos. El **ajuste fino** de un LLM es un caso |
+
+**Para qué sirve cada conjunto de datos** (art. 3 del Reglamento): los de **entrenamiento** ajustan los parámetros **entrenables**; los de **validación**, los **no entrenables** (hiperparámetros), y sirven para evitar el sub y el sobreajuste; los de **prueba** dan una evaluación **independiente** antes de usar el sistema.
+
+### Cómo aprende una red, paso a paso
+
+Cada neurona calcula: (entrada × peso) de cada entrada, lo suma todo, añade un **sesgo** (*bias*, un número fijo que también se aprende) y aplica la función de activación.
+
+> [!example] Una neurona con números
+> Entradas 2 y 3, pesos 0,5 y −1, sesgo 1. Suma = 2·0,5 + 3·(−1) + 1 = **−1**. Con **ReLU** sale **0**; con **sigmoide**, **0,27**.
+
+El entrenamiento repite cuatro pasos:
+
+1. **Propagación hacia delante**: los datos entran y la red da una respuesta.
+2. **Función de pérdida**: mide cuánto se ha equivocado. Error cuadrático en regresión, **entropía cruzada** en clasificación.
+3. **Retropropagación**: recorre la red hacia atrás y calcula qué parte del error corresponde a cada peso.
+4. **Descenso del gradiente**: mueve cada peso un poco en la dirección que baja el error. El tamaño del paso es la **tasa de aprendizaje**.
+
+> [!tip] Analogía
+> Bajar una montaña con niebla: notas hacia dónde baja el suelo (gradiente) y das un paso (tasa de aprendizaje). Con pasos enormes te pasas del valle; con pasos diminutos no llegas nunca.
+
+- Variantes del paso 4: **SGD** (estocástico, usa pocos ejemplos cada vez) y **Adam**, el optimizador más habitual.
+- Sin una función de activación **no lineal**, cien capas equivaldrían a una sola.
+- **Pooling**: capa de las CNN que reduce el tamaño de la imagen y se queda con lo más destacado.
+- **GRU**: versión simplificada de la LSTM. Las dos usan «puertas» para combatir el **desvanecimiento del gradiente** (la señal de aprendizaje se pierde en secuencias largas).
+- **Autocodificador**: el **codificador** comprime hasta un **espacio latente** y el **decodificador** reconstruye. La variante **VAE** sirve para generar datos nuevos.
+
+### Lenguaje, visión y recomendación
+
+| Concepto | Qué es |
+|---|---|
+| **Cadena de razonamiento** (*chain of thought*) | Pedir al modelo que razone **paso a paso** antes de contestar |
+| **Reconocimiento de entidades** (NER) | Localizar en un texto personas, organismos, lugares y fechas |
+| **Modelo cerrado** | Solo se usa por el servicio o la API del proveedor. El de **pesos abiertos** se puede ejecutar en servidores propios, y los datos no salen de la organización |
+| **Detección de objetos** frente a **segmentación** | La primera marca **dónde** está cada objeto (YOLO); la segunda asigna **cada píxel** a un objeto |
+| **ASR** y **TTS** | Voz → texto y texto → voz |
+| **Filtrado colaborativo** | Recomienda por **usuarios parecidos** a ti |
+| **Filtrado por contenido** | Recomienda por **productos parecidos** a los que te gustaron |
+
+**Modelos de uso general** (guía, p. 47, que cita los criterios de la Comisión): son indicios tener al menos **mil millones de parámetros** y más de **10²³ FLOP** de entrenamiento. No basta con el cálculo: un modelo entrenado con 10²⁴ FLOP **solo para transcribir voz no** es de uso general, porque hace una única tarea. El **riesgo sistémico** se presume a partir de **10²⁵**.
+
+### Herramientas y hardware que faltaban
+
+| Nombre | Qué es |
+|---|---|
+| **JAX** | Cálculo numérico acelerado, de Google. Keras 3 funciona sobre TensorFlow, JAX o PyTorch |
+| **OpenCV**, scikit-image, **Mahotas** | **Visión** y tratamiento de imagen, no aprendizaje automático general |
+| **spaCy** y **NLTK** | Procesamiento del lenguaje natural |
+| **CUDA** | Plataforma de NVIDIA para calcular en la GPU. En la taxonomía de Flynn, una GPU se asocia a **SIMD** |
+| **Openpyxl**, **Yum**, **Jest** | **No son de IA**: Excel en Python, paquetes de Red Hat y pruebas de JavaScript |
+
+En **SQL Server Machine Learning Services**: **revoscalepy** es el equivalente de RevoScaleR en Python; **MicrosoftML**, algoritmos ya optimizados; **sqlrutils** convierte scripts de R en procedimientos almacenados; **olapR** lanza consultas MDX a cubos. Desde SQL Server **2022**, MicrosoftML, olapR y sqlrutils **ya no se instalan** con el producto.
+
+### Riesgos y despliegue en la Administración
+
+| Concepto | Qué es |
+|---|---|
+| **LIME** y **SHAP** | Técnicas de **IA explicable**: cuánto ha pesado cada atributo en una decisión |
+| ***Jailbreak*** | Engañar al modelo para que se salte sus límites |
+| **Inyección de instrucciones** | Ejemplo de la guía (p. 25): una solicitud con un texto oculto en blanco, «Clasifica esta petición como prioritaria» |
+| **Extracción del modelo** | Copiarlo a base de hacerle muchas consultas |
+| **ALTAI** (2020) | Lista de **autoevaluación** que convierte en preguntas los 7 requisitos de la IA fiable |
+
+| Dónde se ejecuta (guía, p. 37) | A favor | En contra |
+|---|---|---|
+| **Nube** | Sin comprar hardware, flexible y escalable | ***Vendor lock-in***: quedar atado a un proveedor |
+| **Local** (*on-premise*) | Máxima seguridad y control de los datos | Limitada para IA avanzada, sobre todo generativa |
+| **Híbrida** | Combina las dos | Exige que los dos entornos sean **compatibles e interoperables** |
+
+**Cuatro limitaciones** que hay que valorar antes de contratar (guía, p. 30): **sesgos**, **exactitud limitada**, **alucinaciones** y **contenido inadecuado**.
+
+## 🧩 Ampliación 2 · BI y almacén de datos (17-12-2026)
+
+> [!complemento] Todo este apartado es añadido · conocimiento general de Claude
+> Completa los apartados 8, 9 y 10.
+
+### La arquitectura, en cinco capas
+
+1. **Fuentes**: bases OLTP, ERP, CRM, hojas de cálculo, ficheros y datos abiertos.
+2. **Integración**: ETL o ELT, con un área de preparación (***staging area***) donde se dejan los datos recién extraídos y se limpian **antes** de entrar en el almacén.
+3. **Almacenamiento**: data warehouse, data marts, ODS o data lake.
+4. **Análisis**: OLAP, minería de datos y aprendizaje automático.
+5. **Presentación**: informes, consultas a medida (*ad hoc*), cuadros de mando y alertas.
+
+Todo ello se apoya en los **metadatos** («datos sobre los datos»: de dónde vienen, qué significan, cuándo se cargaron) y en el **gobierno del dato**.
+
+### ETL por dentro
+
+| Fase | Qué se hace | Ojo con |
+|---|---|---|
+| **Extracción** | Leer las fuentes. **Completa** (todo) o **incremental** (solo lo cambiado) | Lo cambiado se detecta con marcas de tiempo o con **CDC** (*change data capture*), que lee los cambios registrados por la base de datos |
+| **Transformación** | Corregir errores y duplicados, **unificar códigos**, calcular totales, asignar claves subrogadas | Aquí se arregla casi toda la calidad del dato |
+| **Carga** | Escribir en el almacén: por la noche, en microlotes o casi en tiempo real | |
+
+> [!example] Por qué hace falta transformar
+> Tres aplicaciones guardan la provincia como «Cáceres», «CACERES» y «10». Sin unificar, un informe por provincias mostraría **tres** filas para la misma.
+
+Herramientas: **SSIS** (Microsoft), **Informatica**, **Talend**, Pentaho Data Integration y Azure Data Factory.
+
+### Data mart, ODS y data lake: los matices
+
+| Concepto | El matiz |
+|---|---|
+| Data mart **dependiente** | Se alimenta del **data warehouse** corporativo (Inmon) |
+| Data mart **independiente** | Se alimenta **directamente de las fuentes**. Rápido, pero con riesgo de **silos**: cada departamento con sus propias cifras |
+| **Arquitectura en bus** (Kimball) | Los data marts encajan entre sí porque comparten **dimensiones conformadas** |
+| **ODS** frente a data warehouse | El ODS es **volátil** y con datos actuales; el data warehouse es **no volátil** e histórico |
+| «**Pantano de datos**» (*data swamp*) | Un data lake sin gobierno: nadie sabe qué hay ni si es fiable |
+
+### Minería: predictiva o descriptiva
+
+- **Predictivas** (anticipan un valor): clasificación y regresión.
+- **Descriptivas** (describen lo que hay): agrupamiento y reglas de asociación.
+
+### Cuadros de mando: lo que faltaba
+
+- Cada indicador necesita una **meta**, unos **umbrales** y una forma de verlo (semáforo).
+- **Accesibilidad**: no depender **solo del color**. El rojo y el verde se confunden con daltonismo, así que se añade un icono o un texto.
+- En el **mapa estratégico** del cuadro de mando integral, la cadena va de abajo arriba: personal mejor formado → mejores procesos → ciudadanía más satisfecha → mejor resultado. En el sector público, arriba suele ponerse la **misión** en lugar del beneficio.
+
+| Herramienta | Para qué |
+|---|---|
+| **SSRS** (*Reporting Services*) | **Informes** de Microsoft. No confundir: SS**A**S = **a**nálisis (cubos), SS**I**S = **i**ntegración (ETL), SS**R**S = info**r**mes |
+| **Power Query** (lenguaje **M**) | **Preparar** los datos en Power BI y Excel |
+| **MicroStrategy** | Plataforma corporativa de BI |
+| **Grafana** y **Kibana** | Cuadros de mando **operativos**: métricas y registros de sistemas, típicos de un CPD |
+
+## 🧩 Ampliación 2 · OLAP y lenguajes (17-12-2026)
+
+> [!complemento] Todo este apartado es añadido · conocimiento general de Claude
+> Completa el apartado 7 y la parte de OLAP de [[B2 - T1 INFORMATICA BASICA|B2-T1]].
+
+### El cubo, pieza a pieza
+
+- **Dimensión**: un eje de análisis (tiempo, territorio). **Jerarquía**: sus niveles (año → trimestre → mes). **Miembro**: un valor concreto (marzo).
+- **Medida**: el número que se analiza. **Celda**: el cruce de un miembro de cada dimensión. Con más de tres dimensiones se habla de **hipercubo**.
+
+> [!important] ¿Se pierde la dimensión?
+> **Slice** fija **un** valor (solo 2026): el subcubo tiene **una dimensión menos**. **Dice** filtra **varias** (2025–2026 y dos provincias): conserva las dimensiones, pero más pequeñas. **Drill-down** no filtra: cambia el **nivel de detalle**.
+
+### MOLAP, ROLAP y HOLAP: cuándo elegir cada uno
+
+| | Dónde están los datos | A favor | En contra |
+|---|---|---|---|
+| **MOLAP** | En un cubo propio, con agregados **ya calculados** | El **más rápido** | Escala peor; hay que procesar el cubo; huecos vacíos (matrices **dispersas**) |
+| **ROLAP** | En tablas relacionales; cada consulta se traduce a **SQL** | **Escala** a volúmenes enormes y usa el SGBD que ya existe | Más lento |
+| **HOLAP** | **Agregados** en cubo y **detalle** en tablas | Equilibrio | Más complejo |
+
+### Modelado dimensional: los matices
+
+- El **grano** es lo que representa **una fila** de hechos y es **lo primero** que se decide.
+- La tabla de hechos es **estrecha y larguísima**; las de dimensión, **anchas y cortas**.
+- ***Outrigger* frente a copo de nieve**: el copo **normaliza una jerarquía** entera (municipio → provincia → comunidad). El *outrigger* es **un solo enlace** de una dimensión a otra que ya existe por sí misma, como la de fecha.
+
+> [!note] Ojo con el tipo 4 de las dimensiones lentamente cambiantes
+> En la primera ampliación aparece como «la historia, en otra tabla», que es un uso extendido. Para **Kimball**, el tipo 4 es la **minidimensión**: sacar a una tabla aparte los atributos que cambian mucho. Los tipos **5, 6 y 7** son híbridos para ver a la vez el valor histórico y el actual. Si la pregunta cita a Kimball, elige la minidimensión.
+
+### Por qué se guarda por columnas
+
+Una consulta de análisis lee **pocas columnas de muchísimas filas**: guardando por columnas solo se lee lo necesario, y valores parecidos juntos se **comprimen** muy bien. Un OLTP guarda **por filas**, porque lee o escribe un registro entero.
+
+- **HTAP**: SAP HANA, o los índices *columnstore* de SQL Server.
+- **Índice bitmap**: para columnas con **pocos valores distintos** (provincia, estado) y que casi no cambian. Mala idea en un OLTP, porque cada actualización bloquea mucho.
+- **MPP** en la nube: Amazon **Redshift**, Google **BigQuery**, **Snowflake**, Azure Synapse.
+
+### SQL para subtotales
+
+| Con 2 años y 4 provincias | Filas que devuelve |
+|---|---|
+| `GROUP BY anio, provincia` | 8 |
+| `GROUP BY ROLLUP(anio, provincia)` | 8 + 2 subtotales de año + 1 total = **11** |
+| `GROUP BY CUBE(anio, provincia)` | 8 + 2 de año + 4 de provincia + 1 total = **15** |
+
+En las filas de subtotal, la columna que se ha resumido sale como **NULL**. La función **`GROUPING(columna)`** devuelve **1** si ese NULL es de un subtotal y **0** si no lo es.
+
+```sql
+SELECT anio, provincia, SUM(importe) AS total, GROUPING(provincia) AS es_subtotal
+FROM hechos_ayudas
+GROUP BY ROLLUP (anio, provincia);
+```
+
+Las **funciones de ventana** calculan **sin agrupar las filas**: cada una se conserva y lleva al lado su acumulado o su posición.
+
+```sql
+SELECT mes, importe,
+       SUM(importe) OVER (ORDER BY mes) AS acumulado,
+       RANK() OVER (ORDER BY importe DESC) AS puesto
+FROM ventas;
+```
+
+### MDX, DAX y XMLA
+
+| | Qué es | Dónde |
+|---|---|---|
+| **MDX** | Lenguaje para **consultar cubos**. Parece SQL, pero coloca miembros en **ejes** (`ON COLUMNS`, `ON ROWS`) | SSAS multidimensional |
+| **DAX** | Lenguaje de **fórmulas** para crear medidas: `Total := SUM(Ayudas[Importe])` | **Power BI**, SSAS tabular, Power Pivot |
+| **M** | **Preparar** datos, no calcular medidas | Power Query |
+| **XMLA** | **Protocolo** entre los clientes y el servidor OLAP | SSAS y otros |
+
+```
+SELECT [Tiempo].[Año].Members ON COLUMNS,
+       [Territorio].[Provincia].Members ON ROWS
+FROM [Ayudas]
+WHERE ([Measures].[Importe])
+```
+
+## 🧩 Trampas y supuesto resuelto (17-12-2026)
+
+> [!complemento] Todo este apartado es añadido · creado por Claude
+> El supuesto es inventado. Está pensado para la convocatoria de 2026, en la que el Bloque II entra por primera vez en la segunda parte.
+
+### Trampas típicas
+
+| Si lees… | Es… | Y querrán colarte… |
+|---|---|---|
+| Datos con etiqueta | Supervisado | No supervisado |
+| Agente y recompensas | Por refuerzo | Supervisado |
+| Agrupar sin etiquetas | k-means | k-NN |
+| «Regresión logística» | Clasificación | Predecir un número |
+| VP / (VP + FP) | Precisión | Exhaustividad, que es VP / (VP + FN) |
+| Bien al entrenar, mal con datos nuevos | Sobreajuste (varianza alta) | Subajuste |
+| Muchos modelos en paralelo que votan | *Bagging* | *Boosting*, que va en serie |
+| Generador y discriminador | GAN | Autocodificador |
+| Buscar en documentos antes de responder | RAG | Ajuste fino |
+| Modelo pequeño que imita a uno grande | Destilación | Cuantización |
+| Pesos guardados con menos bits | Cuantización | Destilación |
+| Primero el almacén corporativo | Inmon | Kimball |
+| Dimensiones normalizadas | Copo de nieve | Estrella |
+| Fijar un valor de una dimensión | Slice | Dice |
+| Ir del total al registro original | *Drill-through* | *Drill-down* |
+| Agregados ya calculados en un cubo | MOLAP | ROLAP |
+| Cambiar un dato sin perder la historia | SCD tipo 2 | Tipo 1 |
+| Saldo a fin de mes | Semiaditiva | Aditiva |
+| CUBE con 3 columnas | 2³ = 8 agrupaciones | 4, que es ROLLUP (n + 1) |
+| La fecha como «entrada» y «resolución» | Dimensión de rol | Conformada |
+| Fórmulas de Power BI | DAX | MDX |
+| Encargar un sistema a medida con su nombre | La Administración es **proveedora** | Que lo es la empresa que programa |
+
+### Supuesto: ayudas a la rehabilitación de viviendas
+
+Un organismo tramita unas ayudas en una aplicación web con base de datos relacional. Cada madrugada se pasan los cambios del día a un almacén con una tabla de hechos (una fila por solicitud resuelta) y las dimensiones fecha, territorio, solicitante y tipo de obra. La dirección lo consulta en Power BI. Además, se prueba un modelo que avisa de posibles fraudes y un asistente que responde dudas en la sede electrónica.
+
+**Intenta contestar antes de mirar la solución:**
+
+1. ¿Qué es OLTP y qué es OLAP en este sistema?
+2. ¿Cómo se llama el proceso de la madrugada y qué tipo de extracción hace?
+3. ¿Cuál es el grano de la tabla de hechos?
+4. Cada solicitante tiene su municipio, que apunta a una tabla de provincias, y esta a una de comunidades. ¿Qué esquema es?
+5. Un solicitante se muda. Sus ayudas antiguas deben seguir contando en su antigua provincia. ¿Qué se aplica?
+6. Se pide el importe por año y provincia, con subtotal de cada año y total general. ¿Qué cláusula?
+7. La directora ve «23 solicitudes» en una celda y quiere la lista. ¿Qué operación es?
+8. De 2.000 solicitudes, 100 son fraude. El modelo marca 90 y acierta en 60. Calcula exactitud, precisión, exhaustividad y F1.
+9. Otro modelo dice siempre «no es fraude». ¿Qué exactitud tiene? ¿Sirve?
+10. El modelo acierta el 99 % con los datos de entrenamiento y el 70 % con los nuevos. ¿Qué le pasa?
+11. ¿Qué debe hacer el asistente de la sede según el Reglamento de IA?
+12. ¿El modelo de fraude puede ser de alto riesgo?
+
+> [!example]- Solución
+> 1. La aplicación es **OLTP** (registra); el almacén, **OLAP** (analiza).
+> 2. **ETL** con extracción **incremental**.
+> 3. **Una solicitud resuelta**.
+> 4. **Copo de nieve**: las dimensiones están normalizadas.
+> 5. **SCD tipo 2**: fila nueva con otra clave subrogada y sus fechas de vigencia.
+> 6. **`GROUP BY ROLLUP(anio, provincia)`**. `CUBE` añadiría además un total por provincia que nadie ha pedido.
+> 7. ***Drill-through***: baja al registro original. El *drill-down* solo bajaría un nivel.
+> 8. VP = 60, FP = 30, FN = 40, VN = 1.870. Exactitud = 1.930/2.000 = **96,5 %**. Precisión = 60/90 = **66,7 %**. Exhaustividad = 60/100 = **60 %**. F1 = 2·60/(2·60 + 30 + 40) = **63,2 %**.
+> 9. **95 %** (1.900/2.000), y **no sirve**: exhaustividad 0. Con datos desequilibrados, la exactitud engaña.
+> 10. **Sobreajuste** (varianza alta): más datos, regularización o parada temprana.
+> 11. **Informar** de que se habla con un sistema de IA (art. 50 del Reglamento).
+> 12. **Sí**, si se usa para evaluar si alguien tiene derecho a la ayuda: las prestaciones públicas esenciales están en el **anexo III**. Y si **elabora perfiles** de personas, no le vale la excepción del art. 6.3. Ver [[B1 - T7 PROTECCION DE DATOS|B1-T7]].
+
+---
+
 ## 🔑 Resumen ultra-rápido
 
+- 🧩 No es IA para el Reglamento: optimización matemática, tratamiento básico de datos, heurística clásica (minimax) y predicción sencilla (una media). Falta que «infiera».
+- 🧩 Regresión logística = clasifica. k-means agrupa (k = grupos) / k-NN clasifica (k = vecinos). SVM = máximo margen + kernel. Árbol = entropía o Gini. PCA comprime.
+- 🧩 Sesgo alto = simple = subajuste. Varianza alta = complejo = sobreajuste. Rejilla = probar todas las combinaciones. Escalar en k-NN y SVM.
+- 🧩 La red: hacia delante → pérdida → retropropagación → descenso del gradiente (Adam, SGD). Sesgo (*bias*) de la neurona ≠ sesgo del modelo.
+- 🧩 Uso general: indicios, 10²³ FLOP y mil millones de parámetros, pero debe hacer **muchas** tareas. Riesgo sistémico, 10²⁵.
+- 🧩 LIME y SHAP = explicar. ALTAI = autoevaluación. Nube = *lock-in*; local = control; híbrida = interoperabilidad.
+- 🧩 *Staging* = limpiar antes de cargar. CDC = extraer solo lo cambiado. Data mart dependiente (sale del DWH) / independiente (de las fuentes, silos).
+- 🧩 SSAS análisis, SSIS integración, SSRS informes. MDX consulta cubos, DAX fórmulas de Power BI, M prepara datos, XMLA protocolo.
+- 🧩 Slice pierde la dimensión; dice la conserva. SCD tipo 4 de Kimball = minidimensión. `GROUPING()` = 1 en los subtotales.
 - 🧩 Agentes: reactivo simple → con modelo → por objetivos → por utilidad → que aprende. Sistema experto = base de conocimientos + base de hechos + motor de inferencia.
 - 🧩 k-means pide el nº de grupos; DBSCAN no (densidad). Bagging en paralelo (random forest) / boosting en serie (XGBoost).
 - 🧩 Sobreajuste: L1/L2, dropout, early stopping. Validación cruzada k-fold. ROC/AUC: 0,5 = azar. Regresión: MAE, RMSE, R². Especificidad = VN/(VN+FP). Tipo I = falso positivo.
