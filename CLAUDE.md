@@ -373,6 +373,8 @@ Cada error queda en el campo `errores` del documento de `afondo`. Los siguientes
 
 **Variedad y dificultad (web v72):** el nivel sigue a la racha: racha 0 → nivel 1 (fácil), 1 → nivel 2 (medio), 2 o más → nivel 3 (difícil), y fallar vuelve al nivel 1. El código elige un escenario (`ESCENARIOS`, sin repetir los últimos 12) y 2 enfoques (`ENFOQUES`, distintos de los de los 3 últimos), y Claude recibe el resumen de los supuestos anteriores. Si el nuevo se parece demasiado a uno de los 8 últimos (más de 0,5 de palabras en común), se rehace. El historial guarda `nivel`, `esc`, `enf` y `res`.
 
+**Opciones (web v98, 18-12-2026):** en el caso con preguntas, las opciones se barajan al generarlo y admiten hasta 600 caracteres. Antes se cortaban en 160, y la correcta solía salir la primera, porque se dejaba el orden en que Claude las escribía.
+
 Los datos están en la colección `afondo` (y `afondo_prep` para el preparador).
 
 ### Pestaña /opos · Hoy (plataforma web)
