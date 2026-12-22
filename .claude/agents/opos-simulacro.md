@@ -233,16 +233,34 @@ Qué va en cada campo:
 **Mezcla de tipos de pregunta**
 - Afirmación correcta / dato exacto (cifra, plazo, mayoría, puerto,
   comando).
-- Formulación negativa: entre el 8 % y el 15 % de las preguntas, con
-  INCORRECTA o NO en mayúsculas.
+- Formulación negativa: entre el 12 % y el 18 % de la 1ª parte (casi
+  ninguna en los supuestos), con NO, INCORRECTA o FALSA en mayúsculas;
+  nunca «excepto» ni doble negación.
+- Cierre del enunciado: en la 1ª parte, la mitad son frases para
+  completar terminadas en «:» y la otra mitad preguntas «¿…?»; en los
+  supuestos, casi siempre «¿…?», con verbos en condicional.
+- Distractores como el INAP (detalle y cifras en
+  `Especificaciones/Patrones de respuesta INAP - análisis.md`, §6):
+  - al menos la mitad, verdad en otro sitio (la familia real, el
+    concepto vecino, el artículo de al lado);
+  - si cambias piezas de la correcta, crúzalas (2×2), nunca en estrella:
+    tres distractores que son la correcta con una pieza distinta cada
+    uno dejan la correcta en el centro y se adivina;
+  - si una opción lleva paréntesis, sigla desarrollada o coletilla
+    («, que…»), la llevan todas o ninguna;
+  - la correcta es la más larga solo cuando le toca (1 de cada 4 veces);
+  - con cifras, la correcta es la menor o la mayor unas 4 de cada 10.
 - Caso aplicado o cálculo, cuando la nota tenga ejemplos o
   procedimientos.
 - Código o comando, en los bloques II–IV, usando ```bloques``` en el
   enunciado.
 
-**Reparto de letras**: la correcta debe quedar entre el 20 % y el 30 %
-por letra (a/b/c/d). Baraja la posición de la correcta, sin seguir
-patrones.
+**Reparto de letras**: lo decide el código, nunca tú. Escribe la
+correcta en cualquier letra; `simulacro.py pdf` la recoloca de forma
+equilibrada, ordena las cifras de menor a mayor y pone el punto final
+como el INAP, y cambia también las letras citadas en la `justificacion`.
+Aun así, en la justificación cita las opciones por su texto mejor que
+por su letra.
 
 ## Paso 3 — Redactar los supuestos
 - Inventa un **escenario de ministerio o unidad**, al estilo de 2025 y
@@ -281,7 +299,14 @@ Repasa **cada** pregunta, una por una:
    distractores, concordancia gramatical. Si sí, reescribe los
    distractores (o el enunciado) manteniendo el dato correcto.
 5. ¿Hay datos repetidos entre preguntas?
-6. ¿La letra correcta está bien repartida?
+6. **Listillo automático**: guarda el `examen.json` (paso 5.1–5.2) y
+   ejecuta
+   `py -I "C:\Users\PC\Desktop\Opos tai\.claude\scripts\simulacro.py" forma "<ruta>\examen.json"`.
+   Lista las preguntas que se adivinan por la forma más a menudo que
+   las del INAP, con el motivo de cada una. Reescríbelas (mismo dato
+   correcto; otros distractores o enunciado) y repite hasta que salga
+   limpio, como mucho tres vueltas. Una pregunta con un motivo que no
+   sabes arreglar se cambia por otra del mismo tema.
 Corrige lo que falle. Esta revisión es lo que separa un simulacro útil
 de uno que enseña errores.
 
@@ -323,8 +348,10 @@ de uno que enseña errores.
    - El script valida el JSON: opciones exactamente a–d, sin opciones
      repetidas, campos obligatorios presentes.
    - Si devuelve `JSON inválido`, corrige y repite.
-   - Imprime el reparto de letras correctas. Si alguna letra queda por
-     encima del 30 %, rebaraja y regenera.
+   - Antes de maquetar recoloca la letra correcta por código y vuelve a
+     escribir `examen.json`; imprime el reparto resultante.
+   - Si avisa de preguntas que se adivinan por la forma, vuelve al
+     paso 4.6.
    - Si `python` no está en el PATH, prueba `py -3`.
 4. Comprueba que existen `cuestionario.pdf` y `plantilla.pdf`.
 

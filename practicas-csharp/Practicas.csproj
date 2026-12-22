@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Prácticas de C# para quien sabe Java (pestaña web «🔷 C# y .NET»).
+       dotnet test                      → las pruebas contra tus ejercicios (Ejercicios/)
+       (para una sola kata, mira el README)
+       dotnet test -p:Soluciones=true   → las pruebas contra las soluciones (Soluciones/), todas en verde -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>Practicas</RootNamespace>
+    <!-- CS0067: el evento de la kata E10 aún no se usa; CS1998: métodos async sin await mientras no los escribes -->
+    <NoWarn>$(NoWarn);CS0067;CS1998;CS9113</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(Soluciones)' == 'true'">
+    <Compile Remove="Ejercicios/**" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Soluciones)' != 'true'">
+    <Compile Remove="Soluciones/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- ASP.NET Core (kata E13), inyección de dependencias e ILogger (kata E15) -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+    <PackageReference Include="NUnit.Analyzers" Version="3.9.0" />
+    <!-- ADO.NET con SQLite en memoria (kata E11) y Entity Framework Core (kata E12) -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="NUnit.Framework" />
+  </ItemGroup>
+
+</Project>

@@ -1,7 +1,13 @@
 """Generador y corrector de simulacros TAI (acceso libre) para el agente opos-simulacro.
 
 Subcomandos:
-  pdf      <examen.json>                      -> cuestionario.pdf + plantilla.pdf junto al JSON
+  forma    <examen.json>                      -> lista las preguntas que se adivinan por la forma (listillo
+                                                 automático, el mismo de la web); sale con código 1 si hay que reescribir
+  colocar  <preguntas.json>                  -> para opos-examen: una lista [{enunciado, opciones{a..d}, correcta, justificacion}]
+                                                 o un examen; recoloca la letra y el punto final por código, reescribe
+                                                 el archivo y lista las que se adivinan por la forma (código 1 si hay)
+  pdf      <examen.json>                      -> recoloca por código la letra correcta y el punto final (y reescribe
+                                                 examen.json), y genera cuestionario.pdf + plantilla.pdf junto al JSON
   corregir <examen.json> "<respuestas>" [--supuesto I|II] [--anular 12,S5] [--corte2 0.5]
                                              -> imprime la corrección en Markdown y guarda correccion.json
 
@@ -244,6 +250,217 @@ def html_a_pdf(html_path, pdf_path):
         sys.exit(f"Edge no generó {pdf_path}")
 
 
+# ---------- forma: listillo automático por código (web v100, 21-12-2026) ----------
+# Las mismas pistas que la web (window.pistasForma), calibradas con las 1.258 preguntas reales del INAP:
+# examenes/_banco/patrones/scripts/listillo.py. Análisis: Especificaciones/Patrones de respuesta INAP - análisis.md.
+import random
+from collections import Counter
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(RAIZ, "examenes", "_banco", "patrones", "scripts"))
+try:
+    import listillo as LS
+except Exception:  # sin el banco de patrones no hay comprobación de forma
+    LS = None
+
+# en qué parte de las preguntas reales señala cada pista blanda a la correcta (cupos.py)
+RATE = {"central": .033, "par_gemelo": .051, "cifra_intermedia": .029, "unica_parentesis": .013, "unica_coletilla": .005,
+        "mas_comas": .017, "sin_absolutos": .016, "mas_larga": .071, "muy_larga": .015}
+TXT = {
+    "central": "la correcta es la opción «central» (los distractores son la correcta con una pieza cambiada): cruza los rasgos 2×2 o usa cosas verdaderas en otro contexto",
+    "par_gemelo": "dos opciones casi idénticas y la correcta es una de ellas: separa el par o forma dos pares",
+    "unica_parentesis": "solo la correcta lleva paréntesis o aclaración",
+    "unica_coletilla": "solo la correcta lleva coletilla explicativa («, que…», «, ya que…»)",
+    "cifra_intermedia": "cifras con la correcta en medio: elige distractores para que sea la menor o la mayor",
+    "mas_comas": "la correcta tiene bastantes más comas o matices",
+    "sin_absolutos": "los distractores llevan absolutos y la correcta no",
+    "mas_larga": "la correcta es bastante más larga que las demás",
+    "muy_larga": "la correcta es casi el doble de larga que las demás",
+}
+STOP_JS = set("cual cuales siguiente siguientes indique senale respuesta correcta incorrecta relacion segun sobre entre desde hasta donde cuando como para dentro contexto opcion opciones mediante puede pueden tiene tienen esta estas este estos otras otros todos todas cada caso forma tipo".split())
+RE_META_OP = re.compile(r"\b(todas|ninguna)\s+(de\s+)?las\s+(respuestas\s+|opciones\s+)?anteriores\b|\b[a-d]\)?\s*y\s*[a-d]\)?\s+son\s+(correctas|ciertas|verdaderas)\b|\bambas\s+[a-d]\s+y\s+[a-d]\b", re.I)
+RE_NOTA = re.compile(r"\bseg[uú]n (la|tu|su) nota\b|\ben (este|el) apartado\b|\bun opositor\b", re.I)
+RE_COD = re.compile(r"`|\n|[{}=<>\[\]$]|\w\(|::|->|^\s*[a-z][\w.-]*\s+-{1,2}[a-zA-Z]|^https?:|^[/~]|\w\.[a-z]{2,4}$|^\s*[-+]?\d[\d.,:/]*\s*[a-zA-Z%º]{0,6}\.?$|\b(SELECT|INSERT|UPDATE|DELETE|CREATE|ALTER|DROP|GRANT)\b.*\b(FROM|INTO|SET|TABLE|ON|WHERE)\b")
+RE_ABREV = re.compile(r"\b(etc|art|arts|n[uú]m|p[aá]g|apdo|ss|sig|vs|cfr)\.$", re.I)
+
+
+def _toks(t):
+    return {w for w in re.split(r"[^a-z0-9]+", LS.nq(t)) if len(w) >= 4 and w not in STOP_JS}
+
+
+def duras(en, ops, c):
+    """Pistas que el INAP no tiene: se reescriben siempre."""
+    mot = []
+    te = _toks(en)
+    ov = [len(_toks(o) & te) for o in ops]
+    if ov[c] >= 2 and all(v == 0 for i, v in enumerate(ov) if i != c):
+        mot.append("solo la correcta repite palabras del enunciado")
+    if any(RE_META_OP.search(o) for o in ops):
+        mot.append("usa «todas/ninguna de las anteriores» o «A y C son correctas»")
+    if RE_NOTA.search(en):
+        mot.append("el enunciado nombra la nota o el apartado")
+    if len({str(o).strip().lower().rstrip(". ") for o in ops}) < 4:
+        mot.append("hay dos opciones iguales")
+    return mot
+
+
+def pistas_correcta(en, ops, c):
+    _, m = LS.pistas(en, ops)
+    p = {t for t in m[c] if t != "meta"}
+    L = [len(o) for o in ops]
+    mx = max(L[i] for i in range(4) if i != c)
+    if L[c] > 1.8 * mx and L[c] - mx > 25:
+        p.add("muy_larga")
+    return p
+
+
+def punto_final(ops):
+    """Como el INAP: frases con punto, términos sueltos a veces, código y cifras como vengan; nunca mezclado."""
+    o = [str(x).strip() for x in ops]
+    con = lambda x: x if re.search(r"[.?!…:;]$", x) else x + "."
+    sin = lambda x: x if RE_ABREV.search(x) else re.sub(r"\.$", "", x)
+    np_ = sum(x.endswith(".") for x in o)
+    if any(RE_COD.search(re.sub(r"\.$", "", x)) for x in o):
+        return o if np_ in (0, 4) else [sin(x) for x in o]
+    if all(len([w for w in re.split(r"[^a-z0-9]+", LS.nq(x)) if w]) >= 4 for x in o):
+        return [con(x) for x in o]
+    if np_ == 4:
+        return o
+    if np_ == 0:
+        return [con(x) for x in o] if random.random() < .65 else o
+    return [con(x) for x in o]
+
+
+def _orden_cifras(ops):
+    if not LS.es_num(ops):
+        return None
+    v = [LS.num_val(o) for o in ops]
+    if any(x is None for x in v) or len(set(v)) < 4:
+        return None
+    return sorted(range(4), key=lambda i: v[i])
+
+
+def _letras_eq(n):
+    r = random.sample(range(4), 4)
+    k = n - n % 4
+    L = [i % 4 for i in range(k)] + r[:n - k]
+    random.shuffle(L)
+    return L
+
+
+RE_LET = re.compile(r"(?<![\w])([a-dA-D])\)|\(([a-dA-D])\)|\b((?:la|las|opci[oó]n(?:es)?|respuesta|letra)\s+)([a-dA-D])\b", re.I)
+
+
+def _remapea(txt, mapa):
+    """Cambia las letras citadas en la justificación («la b», «c)», «(d)») al nuevo orden."""
+    def f(m):
+        if m.group(1):
+            x = m.group(1); n = mapa[x.lower()]; return (n.upper() if x.isupper() else n) + ")"
+        if m.group(2):
+            x = m.group(2); n = mapa[x.lower()]; return "(" + (n.upper() if x.isupper() else n) + ")"
+        x = m.group(4); n = mapa[x.lower()]; return m.group(3) + (n.upper() if x.isupper() else n)
+    return RE_LET.sub(f, txt or "")
+
+
+def _grupos(ex):
+    """Cada grupo reparte sus letras por separado: la 1ª parte (con sus reservas) y cada supuesto."""
+    yield "P", ex["parte1"]["preguntas"] + ex["parte1"].get("reserva", [])
+    for s in ex.get("supuestos", []):
+        yield f"S{s['id']}-", s["preguntas"] + s.get("reserva", [])
+
+
+def _etiquetadas(ex):
+    p1 = ex["parte1"]
+    for i, q in enumerate(p1["preguntas"], 1): yield f"P{i}", q
+    for i, q in enumerate(p1.get("reserva", []), 1): yield f"R{i}", q
+    for s in ex.get("supuestos", []):
+        for i, q in enumerate(s["preguntas"], 1): yield f"S{s['id']}-{i}", q
+        for i, q in enumerate(s.get("reserva", []), 1): yield f"SR{s['id']}-{i}", q
+
+
+def colocar(ex):
+    """La letra de la correcta la decide el código (equilibrada, sin i%4), con las cifras en orden creciente y el punto final del INAP."""
+    for _, qs in _grupos(ex):
+        dest = _letras_eq(len(qs))
+        for q, t in zip(qs, dest):
+            ops = [q["opciones"][k] for k in "abcd"]
+            c = "abcd".index(q["correcta"])
+            if LS:
+                ops = punto_final(ops)
+                orden = _orden_cifras(ops)
+            else:
+                orden = None
+            if orden is None:
+                otras = [i for i in range(4) if i != c]
+                random.shuffle(otras)
+                orden = [None] * 4
+                orden[t] = c
+                it = iter(otras)
+                orden = [x if x is not None else next(it) for x in orden]
+            mapa = {"abcd"[viejo]: "abcd"[nuevo] for nuevo, viejo in enumerate(orden)}
+            q["opciones"] = {"abcd"[j]: ops[orden[j]] for j in range(4)}
+            q["correcta"] = mapa[q["correcta"]]
+            if "justificacion" in q:
+                q["justificacion"] = _remapea(q["justificacion"], mapa)
+
+
+def informe_forma(ex):
+    """Preguntas que hay que reescribir: las de pista dura y, de cada pista blanda, las que pasan del cupo del INAP."""
+    if not LS:
+        return []
+    Q = list(_etiquetadas(ex))
+    info = []
+    for et, q in Q:
+        ops = [q["opciones"][k] for k in "abcd"]; c = "abcd".index(q["correcta"])
+        info.append((et, duras(q["enunciado"], ops, c), pistas_correcta(q["enunciado"], ops, c)))
+    mot = {et: list(d) for et, d, _ in info}
+    for t, r in RATE.items():
+        idx = [k for k, (_, _, p) in enumerate(info) if t in p]
+        sobra = len(idx) - round(len(Q) * r)
+        if sobra > 0:
+            idx.sort(key=lambda k: -len(info[k][2]))
+            for k in idx[:sobra]:
+                mot[info[k][0]].append(TXT[t])
+    return [(et, m) for et, m in mot.items() if m]
+
+
+def cmd_forma(json_path):
+    ex = json.load(open(json_path, encoding="utf-8"))
+    if not LS:
+        sys.exit("No encuentro examenes/_banco/patrones/scripts/listillo.py: no puedo comprobar la forma.")
+    malas = informe_forma(ex)
+    n = sum(1 for _ in _etiquetadas(ex))
+    print(f"Forma: {len(malas)} de {n} preguntas se adivinan más de lo que se adivinan las del INAP.")
+    for et, m in malas:
+        print(f"- {et}: " + "; ".join(m))
+    if malas:
+        print("Reescribe esas preguntas (mismo dato correcto, otros distractores o enunciado) y vuelve a ejecutar «forma».")
+        sys.exit(1)
+
+
+def cmd_colocar(json_path):
+    datos = json.load(open(json_path, encoding="utf-8"))
+    ex = {"parte1": {"preguntas": datos}} if isinstance(datos, list) else datos
+    for _, q in _etiquetadas(ex):
+        if isinstance(q.get("opciones"), list):
+            q["opciones"] = dict(zip("abcd", q["opciones"]))
+        if isinstance(q.get("correcta"), int):
+            q["correcta"] = "abcd"[q["correcta"]]
+    colocar(ex)
+    json.dump(ex["parte1"]["preguntas"] if isinstance(datos, list) else ex, open(json_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    todas = [q["correcta"] for _, q in _etiquetadas(ex)]
+    print("Letras colocadas por código:", dict(sorted(Counter(todas).items())))
+    cmd_forma(json_path) if not isinstance(datos, list) else _forma_lista(ex)
+
+
+def _forma_lista(ex):
+    malas = informe_forma(ex)
+    print(f"Forma: {len(malas)} de {len(ex['parte1']['preguntas'])} preguntas se adivinan más que las del INAP.")
+    for et, m in malas:
+        print(f"- pregunta {et[1:]}: " + "; ".join(m))
+    if malas:
+        sys.exit(1)
+
+
 def validar(ex):
     errores = []
     def chk(qs, et):
@@ -274,16 +491,20 @@ def cmd_pdf(json_path):
     if err:
         sys.exit("JSON inválido:\n" + "\n".join(err))
     d = os.path.dirname(os.path.abspath(json_path))
+    colocar(ex)
+    json.dump(ex, open(json_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    malas = informe_forma(ex)
     for nombre, fn in (("cuestionario", cuestionario_html), ("plantilla", plantilla_html)):
         hp = os.path.join(d, f"_{nombre}.html")
         open(hp, "w", encoding="utf-8").write(fn(ex))
         html_a_pdf(hp, os.path.join(d, f"{nombre}.pdf"))
         os.remove(hp)
     # reparto de letras correctas, para vigilar sesgos
-    from collections import Counter
     todas = [q["correcta"] for q in ex["parte1"]["preguntas"]] + [q["correcta"] for s in ex.get("supuestos", []) for q in s["preguntas"]]
     print("OK", os.path.join(d, "cuestionario.pdf"), os.path.join(d, "plantilla.pdf"))
-    print("Reparto de respuestas correctas:", dict(sorted(Counter(todas).items())))
+    print("Reparto de respuestas correctas (lo decide el código):", dict(sorted(Counter(todas).items())))
+    if malas:
+        print(f"AVISO: {len(malas)} preguntas se adivinan por la forma más que las del INAP; ejecuta «forma» para verlas.")
 
 
 def parse_respuestas(txt):
@@ -404,6 +625,10 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     if sys.argv[1] == "pdf":
         cmd_pdf(sys.argv[2])
+    elif sys.argv[1] == "forma":
+        cmd_forma(sys.argv[2])
+    elif sys.argv[1] == "colocar":
+        cmd_colocar(sys.argv[2])
     elif sys.argv[1] == "corregir":
         args = sys.argv[3:]
         txt, sup, anu, c2 = "", None, "", 0.5

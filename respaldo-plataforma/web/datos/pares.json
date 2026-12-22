@@ -1,0 +1,4448 @@
+{
+"grupos": {
+"html": "HTML",
+"css": "CSS",
+"java": "Java",
+"jee": "Java EE y Spring",
+"net": ".NET y C#",
+"jc": "Java ↔ C#"
+},
+"cae": {
+"B3-T5.1": {
+"n": 16,
+"sup": 8
+},
+"B3-T5.2": {
+"n": 15,
+"sup": 6
+},
+"B3-T5.3": {
+"n": 24,
+"sup": 8
+},
+"B3-T7.1": {
+"n": 15,
+"sup": 6
+},
+"B3-T7.2": {
+"n": 8,
+"sup": 5
+}
+},
+"pares": [
+{
+"id": "html-maxlength",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "maxlength · size · max · length",
+"ex": "2024 LI supuesto 1",
+"rows": [
+{
+"e": "`maxlength`",
+"d": "Número máximo de **caracteres** que se pueden escribir (en `<input>` y `<textarea>`)",
+"c": "minlength maxlength | min/max length"
+},
+{
+"e": "`size`",
+"d": "Ancho **visible** del campo, en caracteres: no limita lo que se escribe",
+"c": "size | size of element (in characters)"
+},
+{
+"e": "`max`",
+"d": "Valor máximo de un **número** (o fecha), no de un texto",
+"c": "min max | min/max value number"
+},
+{
+"e": "`length`",
+"d": "No existe como atributo HTML",
+"c": "y length no existe"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un `<textarea name=\"observaciones\">` no debe pasar de 500 caracteres. ¿Qué atributo lo consigue?",
+"ok": "`maxlength=\"500\"`",
+"dis": [
+"`max=\"500\"`",
+"`size=\"500\"`",
+"`rows=\"500\"`"
+],
+"pq": "`maxlength` limita los caracteres que se escriben; `max` es para números, `size` es el ancho visible y `rows`, las líneas que se ven.",
+"id": "html-maxlength-4b43657c"
+},
+{
+"k": "hueco",
+"en": "Un campo numérico de edad entre 18 y 65: `<input type=\"number\" name=\"edad\" ___=\"18\" max=\"65\">`",
+"a": [
+"min"
+],
+"pq": "En los números, el rango va con `min` y `max`; `minlength`/`maxlength` son para texto.",
+"id": "html-maxlength-6faf817f"
+},
+{
+"k": "escribe",
+"en": "Escribe un campo para el DNI: de texto, obligatorio y con 9 caracteres como máximo.",
+"chk": [
+[
+"es un <input>",
+"<input\\b"
+],
+[
+"de tipo texto",
+"type\\s*=\\s*[\"']?text"
+],
+[
+"obligatorio",
+"\\brequired\\b"
+],
+[
+"9 caracteres como máximo",
+"maxlength\\s*=\\s*[\"']?9\\b"
+]
+],
+"sol": "<input type=\"text\" name=\"dni\" maxlength=\"9\" required>",
+"pq": "`required` hace el campo obligatorio y `maxlength` corta en 9 caracteres.",
+"id": "html-maxlength-53266e3d"
+}
+],
+"cz": [
+"Para que en un campo de texto no se puedan escribir más de 100 caracteres se usa el atributo {{c1::maxlength}}; {{c2::size}} solo da el ancho visible."
+]
+},
+{
+"id": "html-required",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "required · disabled · readonly",
+"ex": "2019 LI supuesto 3",
+"rows": [
+{
+"e": "`required`",
+"d": "El campo es **obligatorio** (por defecto, opcional)",
+"c": "required | required field (default: optional)"
+},
+{
+"e": "`disabled`",
+"d": "No se puede editar y **no se envía** con el formulario",
+"c": "disabled | avoid edit field (not send)"
+},
+{
+"e": "`readonly`",
+"d": "No se puede editar, pero **sí se envía**",
+"c": "readonly | avoid edit field (send)"
+},
+{
+"e": "`mandatory`, `enforced`, `compulsory`",
+"d": "No existen en HTML: son los distractores del INAP",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En `<input type=\"email\" name=\"correo\">`, ¿qué atributo hace que el navegador no deje enviar el formulario si el campo está vacío?",
+"ok": "`required`",
+"dis": [
+"`readonly`",
+"`placeholder`",
+"`autofocus`"
+],
+"pq": "`required` = obligatorio. `readonly` impide editar, `placeholder` es la pista visual y `autofocus` pone el foco al cargar.",
+"id": "html-required-ca161c0c"
+},
+{
+"k": "elige",
+"en": "Un campo con el DNI del interesado, que no se puede cambiar pero tiene que llegar al servidor al enviar el formulario, lleva:",
+"ok": "`readonly`",
+"dis": [
+"`disabled`",
+"`hidden`",
+"`required`"
+],
+"pq": "`readonly` impide editar pero envía el valor; `disabled` impide editar y además **no** lo envía.",
+"id": "html-required-3cc28e4a"
+}
+],
+"cz": [
+"Un campo {{c1::readonly}} no se puede editar pero se envía; uno {{c2::disabled}} no se puede editar y no se envía."
+]
+},
+{
+"id": "html-section",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "section · article · aside · main",
+"ex": "",
+"rows": [
+{
+"e": "`<section>`",
+"d": "Agrupación **temática** de la información",
+"c": "<section> es una agrupación temática"
+},
+{
+"e": "`<article>`",
+"d": "Contenido **independiente**: puede verse, reutilizarse y distribuirse por sí solo",
+"c": "la diferencia: <article> es independiente"
+},
+{
+"e": "`<aside>`",
+"d": "Información **tangencial**, adicional a la sección o el artículo",
+"c": "información tangencial, adicional, relacionada con la sección o artículo"
+},
+{
+"e": "`<main>`",
+"d": "Tema principal: puede haber más de uno, pero **solo uno visible**",
+"c": "puede haber más de uno, pero solo uno visible y el resto hidden"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Una noticia del portal que tiene sentido por sí sola y se puede distribuir por RSS va en:",
+"ok": "`<article>`",
+"dis": [
+"`<section>`",
+"`<aside>`",
+"`<div>`"
+],
+"pq": "`<article>` es el contenido independiente y reutilizable; `<section>` solo agrupa por tema.",
+"id": "html-section-05caa35d"
+},
+{
+"k": "elige",
+"en": "Un recuadro lateral con «Enlaces relacionados» con el artículo es un:",
+"ok": "`<aside>`",
+"dis": [
+"`<nav>`",
+"`<section>`",
+"`<footer>`"
+],
+"pq": "`<aside>` es la información tangencial, relacionada con la sección o el artículo.",
+"id": "html-section-564a1255"
+},
+{
+"k": "elige",
+"en": "Sobre las etiquetas semánticas de HTML5, es correcto que:",
+"ok": "No tienen representación visual",
+"dis": [
+"Se muestran en negrita por defecto",
+"Solo son válidas dentro de `<body>` si llevan `role`",
+"Sustituyen a CSS en la maquetación"
+],
+"pq": "Las etiquetas semánticas no tienen representación visual: ayudan a la estructura, al SEO y a la accesibilidad.",
+"id": "html-section-d981c544"
+}
+],
+"cz": [
+"{{c1::<article>}} es contenido independiente (reutilizable por sí solo); {{c2::<section>}} es una agrupación temática."
+]
+},
+{
+"id": "html-strong",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "b · strong · i · em",
+"ex": "",
+"rows": [
+{
+"e": "`<b>` / `<i>`",
+"d": "Solo cambian la **presentación**: negrita / cursiva",
+"c": "<b> e <i> solo cambian la presentación"
+},
+{
+"e": "`<strong>`",
+"d": "Añade significado: el texto es **importante** en su contexto",
+"c": "indica que ese texto es importante dentro del contexto"
+},
+{
+"e": "`<em>`",
+"d": "Añade significado: **énfasis**",
+"c": "además de cursiva, enfatiza el texto"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué etiqueta marca un texto como importante de manera semántica?",
+"ok": "`<strong>`",
+"dis": [
+"`<b>`",
+"`<i>`",
+"`<mark>`"
+],
+"pq": "`<b>` solo pone negrita; `<strong>` además indica que es importante.",
+"id": "html-strong-dc7e2148"
+},
+{
+"k": "hueco",
+"en": "Para dar énfasis semántico (y no solo cursiva) se usa `<___>`",
+"a": [
+"em"
+],
+"pq": "`<i>` es solo cursiva; `<em>` enfatiza.",
+"id": "html-strong-3a6e6160"
+}
+],
+"cz": [
+"{{c1::<b>}} e {{c2::<i>}} solo cambian la presentación; <strong> y <em> añaden significado."
+]
+},
+{
+"id": "html-tabla",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "th · td · tr · caption",
+"ex": "2019 LI supuesto 1",
+"rows": [
+{
+"e": "`<th>`",
+"d": "Celda de **encabezado** (sale en negrita y centrada)",
+"c": "tabla, con cabecera <th>, filas <tr>, elementos <td> y pie <tfoot>"
+},
+{
+"e": "`<td>`",
+"d": "Celda de datos",
+"c": "elementos <td>"
+},
+{
+"e": "`<tr>`",
+"d": "Fila",
+"c": "filas <tr>"
+},
+{
+"e": "`<thead>`, `<tbody>`, `<tfoot>`, `<caption>`",
+"d": "Agrupan la cabecera, el cuerpo y el pie; `<caption>` es el título de la tabla. `<theader>` y `<tableheader>` no existen",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En una tabla de notas, ¿qué fila pone «Nombre» y «Nota» como celdas de cabecera?",
+"ok": "`<tr><th>Nombre</th><th>Nota</th></tr>`",
+"dis": [
+"`<tr><td>Nombre</td><td>Nota</td></tr>`",
+"`<tr><caption>Nombre</caption><caption>Nota</caption></tr>`",
+"`<th><tr>Nombre</tr><tr>Nota</tr></th>`"
+],
+"pq": "La fila es `<tr>` y, dentro, cada celda de cabecera es `<th>`. `<caption>` es el título de toda la tabla.",
+"id": "html-tabla-fdf45c36"
+},
+{
+"k": "escribe",
+"en": "Escribe una tabla con una fila de cabecera (Nombre, Nota) y una fila de datos (Ana, 8).",
+"chk": [
+[
+"hay una tabla",
+"<table\\b"
+],
+[
+"celdas de cabecera",
+"<th\\b[^>]*>\\s*Nombre"
+],
+[
+"celda de datos",
+"<td\\b[^>]*>\\s*Ana"
+],
+[
+"filas",
+"<tr\\b"
+]
+],
+"sol": "<table>\n  <tr><th>Nombre</th><th>Nota</th></tr>\n  <tr><td>Ana</td><td>8</td></tr>\n</table>",
+"pq": "Cada fila es un `<tr>`; dentro, `<th>` para la cabecera y `<td>` para los datos.",
+"id": "html-tabla-d584f5ee"
+}
+],
+"cz": [
+"En una tabla HTML, la celda de encabezado es {{c1::<th>}} y la de datos {{c2::<td>}}."
+]
+},
+{
+"id": "html-xhtml",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "HTML · XHTML",
+"ex": "2022 PI 30 · 2024 LI 48",
+"rows": [
+{
+"e": "XHTML",
+"d": "HTML con las reglas de XML: tiene que estar **bien formado**",
+"c": "xhtml (w3c, 2000) es html 4 reescrito con las reglas de xml"
+},
+{
+"e": "Cierre",
+"d": "En XHTML **todo se cierra**, también los vacíos (`<br />`); en HTML, `<br>` vale",
+"c": "todos los elementos se cierran, también los vacíos"
+},
+{
+"e": "Minúsculas y comillas",
+"d": "XHTML exige minúsculas y comillas en los atributos; HTML no",
+"c": "etiquetas y atributos en minúsculas"
+},
+{
+"e": "`<head>`",
+"d": "En XHTML es **obligatorio**; en HTML se puede omitir",
+"c": "en xhtml es obligatoria la presencia de <head>"
+},
+{
+"e": "Atributos",
+"d": "XHTML no deja minimizar: `checked=\"checked\"`; HTML admite `checked` a secas",
+"c": "sin minimizar atributos: checked=\"checked\""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué fragmento es válido en HTML5 pero NO en XHTML?",
+"ok": "`<input type=\"checkbox\" checked>`",
+"dis": [
+"`<br />`",
+"`<p class=\"aviso\">Hola</p>`",
+"`<img src=\"a.png\" alt=\"\" />`"
+],
+"pq": "XHTML no deja minimizar atributos (`checked=\"checked\"`) ni dejar un elemento vacío sin cerrar.",
+"id": "html-xhtml-8a3e0429"
+},
+{
+"k": "elige",
+"en": "En XHTML, ¿qué línea es correcta?",
+"ok": "`<img src=\"logo.png\" alt=\"Logo\" />`",
+"dis": [
+"`<IMG SRC=\"logo.png\" ALT=\"Logo\" />`",
+"`<img src=logo.png alt=Logo />`",
+"`<img src=\"logo.png\" alt=\"Logo\">`"
+],
+"pq": "XHTML exige minúsculas, comillas en los atributos y cerrar también los elementos vacíos.",
+"id": "html-xhtml-47222a2f"
+}
+],
+"cz": [
+"XHTML es HTML con las reglas de {{c1::XML}}: en él es obligatorio el elemento {{c2::<head>}} y se cierran también los elementos vacíos."
+]
+},
+{
+"id": "html-obsoletas",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "Obsoletas en HTML5 y su sustituta",
+"ex": "2018 PI 49",
+"rows": [
+{
+"e": "`<big>`",
+"d": "Eliminada: se usa `font-size` de CSS",
+"c": "<big> | bigger text | use css font-size"
+},
+{
+"e": "`<center>`",
+"d": "Eliminada: se usa `text-align` de CSS",
+"c": "<center> | center text | use css text-align"
+},
+{
+"e": "`<frame>`, `<frameset>`",
+"d": "Eliminadas: se usa `<iframe>`",
+"c": "<frame>, <frameset> | frames | <iframe>"
+},
+{
+"e": "`<acronym>`",
+"d": "Eliminada: se usa `<abbr>`",
+"c": "<acronym> | abbreviation | <abbr>"
+},
+{
+"e": "`<strike>`",
+"d": "Eliminada: se usa `<s>` o `<del>`",
+"c": "<strike> | strikethrough text | <s>, <del>"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Vas a modernizar una página antigua. ¿Qué etiqueta es obsoleta en HTML5 y hay que sustituir por CSS?",
+"ok": "`<center>`",
+"dis": [
+"`<section>`",
+"`<mark>`",
+"`<span>`"
+],
+"pq": "`<center>` es obsoleta: se usa `text-align`. `<section>` y `<mark>` son de HTML5.",
+"id": "html-obsoletas-e7054548"
+},
+{
+"k": "hueco",
+"en": "En HTML5, `<acronym>` se sustituye por `<___>`",
+"a": [
+"abbr"
+],
+"pq": "`<acronym>` es obsoleta; la abreviatura es `<abbr>`.",
+"id": "html-obsoletas-785779a3"
+},
+{
+"k": "elige",
+"en": "En HTML5, en lugar de `<frameset>` se usa:",
+"ok": "`<iframe>`",
+"dis": [
+"`<embed>`",
+"`<object>`",
+"`<section>`"
+],
+"pq": "Los marcos `<frame>`/`<frameset>` se sustituyen por `<iframe>`.",
+"id": "html-obsoletas-c5e41041"
+}
+],
+"cz": [
+"En HTML5 <big> se sustituye por la propiedad CSS {{c1::font-size}}, <center> por {{c2::text-align}} y <frame> por {{c3::<iframe>}}."
+]
+},
+{
+"id": "html-target",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "target: _blank · _self · _parent · _top",
+"ex": "",
+"rows": [
+{
+"e": "`_blank`",
+"d": "Una ventana o pestaña **nueva**",
+"c": "_blank | una nueva ventana o pestaña"
+},
+{
+"e": "`_self`",
+"d": "El mismo frame: es el valor **por defecto**",
+"c": "_self | el mismo frame donde se pinchó (por defecto)"
+},
+{
+"e": "`_parent`",
+"d": "El frame del padre",
+"c": "_parent | el frame del padre"
+},
+{
+"e": "`_top`",
+"d": "La ventana entera",
+"c": "_top | la ventana"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Si un enlace no lleva `target`, el documento se abre:",
+"ok": "En el mismo frame (`_self`)",
+"dis": [
+"En una pestaña nueva (`_blank`)",
+"En la ventana entera (`_top`)",
+"En el frame del padre (`_parent`)"
+],
+"pq": "El valor por defecto de `target` es `_self`.",
+"id": "html-target-fdf33472"
+},
+{
+"k": "hueco",
+"en": "Para que el enlace al BOE se abra en una pestaña nueva: `<a href=\"https://www.boe.es\" target=\"___\">`",
+"a": [
+"_blank"
+],
+"pq": "`_blank` abre una ventana o pestaña nueva.",
+"id": "html-target-ba8c5aa6"
+}
+],
+"cz": [
+"El valor por defecto de target es {{c1::_self}}; para abrir en una pestaña nueva se usa {{c2::_blank}}."
+]
+},
+{
+"id": "html-void",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "Void elements (sin cierre)",
+"ex": "",
+"rows": [
+{
+"e": "Void elements",
+"d": "No tienen contenido ni etiqueta de cierre: `br`, `hr`, `img`, `input`, `link`, `meta`, `source`, `track`, `wbr`…",
+"c": "area, base, br, col, command, embed, hr, img, input, link, keygen, meta, param, source, track, wbr"
+},
+{
+"e": "`<textarea>`, `<select>`, `<option>`",
+"d": "**No** son vacíos: tienen contenido y se cierran",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál de estos elementos NO es un void element?",
+"ok": "`<textarea>`",
+"dis": [
+"`<input>`",
+"`<meta>`",
+"`<source>`"
+],
+"pq": "`<textarea>` tiene contenido (el texto) y se cierra con `</textarea>`.",
+"id": "html-void-f09b9199"
+},
+{
+"k": "elige",
+"en": "¿Cuál es un void element?",
+"ok": "`<wbr>`",
+"dis": [
+"`<label>`",
+"`<option>`",
+"`<caption>`"
+],
+"pq": "`wbr` está en la lista de void elements; las otras tienen contenido.",
+"id": "html-void-02ec10cf"
+}
+],
+"cz": [
+"Los void elements, como <br>, <img>, <input> o <meta>, ya no llevan la {{c1::\"/\"}} de cierre final."
+]
+},
+{
+"id": "html-booleano",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "Atributos booleanos · hidden",
+"ex": "2019 PI reserva 5",
+"rows": [
+{
+"e": "Atributo booleano",
+"d": "**Presente = true**, ausente = false. No se le asigna `\"true\"` ni `\"false\"`",
+"c": "si está presente es true, si no false"
+},
+{
+"e": "Valores válidos",
+"d": "Cadena vacía o su propio nombre: `disabled`, `disabled=\"\"`, `disabled=\"disabled\"`",
+"c": "true es el valor cadena vacía o su propio nombre"
+},
+{
+"e": "`hidden`",
+"d": "Elemento oculto o no relevante",
+"c": "hidden | true/false. indica que es un elemento oculto o no relevante"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué hace el atributo de `<div hidden>Panel de administración</div>`?",
+"ok": "Indica que el elemento está oculto o no es relevante, y no se muestra",
+"dis": [
+"Muestra el panel solo al pasar el ratón por encima",
+"Lo oculta solo para los lectores de pantalla",
+"Lo deja visible, pero sin poder editarlo"
+],
+"pq": "`hidden` es un atributo booleano: si está, el elemento está oculto o no es relevante.",
+"id": "html-booleano-923fd67c"
+},
+{
+"k": "elige",
+"en": "Según la regla de los atributos booleanos, ¿qué forma NO es correcta?",
+"ok": "`disabled=\"false\"`",
+"dis": [
+"`disabled`",
+"`disabled=\"\"`",
+"`disabled=\"disabled\"`"
+],
+"pq": "A un atributo booleano no se le asigna «true» ni «false»: basta con que esté presente (de hecho, `disabled=\"false\"` deja el campo desactivado).",
+"id": "html-booleano-5307b95c"
+}
+],
+"cz": [
+"En un atributo booleano, si está {{c1::presente}} es true; no se le puede asignar {{c2::\"true\" o \"false\"}}."
+]
+},
+{
+"id": "html-anidada",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "Lista anidada · imagen con enlace · video con varios source",
+"ex": "2019 LI supuesto 2 · 2018 LI 64 · 2019 LI supuesto reserva 4",
+"rows": [
+{
+"e": "Lista anidada",
+"d": "La sublista va **dentro del `<li>`** de su padre. No existen `<li1>` ni `<li2>`",
+"c": "la sublista va dentro del <li> de su padre"
+},
+{
+"e": "Imagen con enlace",
+"d": "Muestra **la imagen** como enlace; el `alt` solo sale si no carga",
+"c": "muestra la imagen como hipervínculo"
+},
+{
+"e": "`<video>` con varios `<source>`",
+"d": "Usa **el primer formato que soporte**; el texto de dentro solo sale si no conoce `<video>`",
+"c": "el navegador usa el primer formato que soporte"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "La imagen `no-existe.png` no está en el servidor. ¿Qué se ve?",
+"code": "<a href=\"ayuda.html\"><img src=\"no-existe.png\" alt=\"Ayuda\"></a>",
+"ok": "El texto alternativo «Ayuda», que sigue siendo un enlace a ayuda.html",
+"dis": [
+"Nada, porque la imagen no carga",
+"El nombre «no-existe.png» como enlace",
+"Un error que impide cargar la página"
+],
+"pq": "El `alt` sale justo cuando la imagen no carga, y sigue dentro del enlace.",
+"id": "html-anidada-f4c143c7"
+},
+{
+"k": "predice",
+"en": "El navegador soporta WebM y MP4. ¿Qué reproduce?",
+"code": "<video controls>\n  <source src=\"clase.webm\" type=\"video/webm\">\n  <source src=\"clase.mp4\" type=\"video/mp4\">\n  Tu navegador no admite vídeo\n</video>",
+"ok": "`clase.webm`, el primer formato que soporta",
+"dis": [
+"`clase.mp4`, porque es el último",
+"Los dos vídeos, uno detrás de otro",
+"El texto «Tu navegador no admite vídeo»"
+],
+"pq": "Con varios `<source>`, el navegador usa el primero que soporte. El texto solo sale si no conoce `<video>`.",
+"id": "html-anidada-ce920549"
+},
+{
+"k": "escribe",
+"en": "Escribe una lista con «Bloque III» y, dentro, una sublista con «HTML» y «CSS».",
+"chk": [
+[
+"lista exterior",
+"<ul\\b"
+],
+[
+"la sublista está dentro del <li>",
+"<li>\\s*Bloque III\\s*<ul\\b"
+],
+[
+"dos elementos en la sublista",
+"<li>\\s*HTML\\s*</li>\\s*<li>\\s*CSS\\s*</li>"
+],
+[
+"se cierra el <li> después de la sublista",
+"</ul>\\s*</li>\\s*</ul>"
+]
+],
+"sol": "<ul>\n  <li>Bloque III\n    <ul>\n      <li>HTML</li>\n      <li>CSS</li>\n    </ul>\n  </li>\n</ul>",
+"pq": "La sublista va dentro del `<li>` y el `<li>` se cierra después de ella.",
+"id": "html-anidada-83249b2b"
+}
+],
+"cz": [
+"En una lista anidada, la sublista va {{c1::dentro del <li>}} de su elemento padre."
+]
+},
+{
+"id": "html-doctype",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "DOCTYPE y documento mínimo",
+"ex": "2025 LI 52 · 2025 PI 31 · 2025 LI supuesto 10",
+"rows": [
+{
+"e": "`<!DOCTYPE html>`",
+"d": "Es el inicio de la página: en la **primera línea**, antes de `<html>`",
+"c": "el inicio de la página es <!doctype html>"
+},
+{
+"e": "Documento mínimo",
+"d": "`<!DOCTYPE html><html><head><title>…</title></head><body>…</body></html>`",
+"c": "documento html5 mínimo válido"
+},
+{
+"e": "`<!HTML5>`, `version=\"5\"`, `<container>`",
+"d": "No existen",
+"c": "no existen <!html5>, version=\"5\" ni <container>"
+},
+{
+"e": "HTML5",
+"d": "**No** es un lenguaje SGML",
+"c": "html5 no es un lenguaje sgml"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un documento empieza así: `<html><!DOCTYPE html><head>…`. ¿Qué está mal?",
+"ok": "El DOCTYPE tiene que ir en la primera línea, antes de `<html>`",
+"dis": [
+"Nada: el DOCTYPE puede ir en cualquier sitio dentro de `<html>`",
+"Falta cerrar el DOCTYPE con `</!DOCTYPE>`",
+"El DOCTYPE tiene que ir dentro de `<head>`"
+],
+"pq": "`<!DOCTYPE html>` es el inicio de la página: primera línea, fuera de `<html>`.",
+"id": "html-doctype-96e8afa6"
+},
+{
+"k": "elige",
+"en": "¿Qué le falta a este documento para ser HTML5 válido? `<html><head><title>Portal</title></head><body><p>Hola</p></body></html>`",
+"ok": "La declaración `<!DOCTYPE html>` al principio",
+"dis": [
+"La declaración `<?xml version=\"1.0\"?>` al principio",
+"Un `<header>`, que es obligatorio en HTML5",
+"Nada: ya es HTML5 válido"
+],
+"pq": "El documento mínimo empieza por `<!DOCTYPE html>`; lo demás ya está.",
+"id": "html-doctype-bf0139e2"
+}
+],
+"cz": [
+"La declaración {{c1::<!DOCTYPE html>}} va en la primera línea, antes del elemento raíz {{c2::<html>}}."
+]
+},
+{
+"id": "html-dom",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "getElementById · querySelector · querySelectorAll",
+"ex": "",
+"rows": [
+{
+"e": "`getElementById`",
+"d": "Devuelve **1 elemento**",
+"c": "getelementbyid -> 1 elemento"
+},
+{
+"e": "`getElementsBy…` / `querySelectorAll`",
+"d": "Devuelven una **lista**",
+"c": "getelementsby.../queryselectorall -> lista"
+},
+{
+"e": "`querySelector`",
+"d": "Devuelve **un nodo**: el primero que cumpla el selector",
+"c": "queryselector -> un nodo (selectors api, no es dom)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué método devuelve todos los elementos que cumplan un selector CSS?",
+"ok": "`document.querySelectorAll()`",
+"dis": [
+"`document.querySelector()`",
+"`document.getElementById()`",
+"`document.getElement()`"
+],
+"pq": "`querySelector` devuelve solo el primero; `querySelectorAll`, la lista de nodos.",
+"id": "html-dom-30c1e734"
+},
+{
+"k": "hueco",
+"en": "`document.___(\".aviso\")` devuelve solo el primer elemento con la clase `aviso`",
+"a": [
+"querySelector"
+],
+"pq": "`querySelector` → un nodo, el primero. `querySelectorAll` → todos.",
+"id": "html-dom-91903dea"
+}
+],
+"cz": [
+"document.{{c1::querySelector}} devuelve el primer elemento que cumple el selector; document.{{c2::querySelectorAll}} devuelve la lista de nodos."
+]
+},
+{
+"id": "html-apis",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "WebSocket · SSE · Web Storage · Web Workers",
+"ex": "",
+"rows": [
+{
+"e": "WebSocket",
+"d": "Comunicación **bidireccional**",
+"c": "websocket (bidireccional) / sse (servidor -> cliente)"
+},
+{
+"e": "SSE",
+"d": "Solo del **servidor al cliente**",
+"c": "sse (servidor -> cliente)"
+},
+{
+"e": "Web Storage",
+"d": "Clave-valor en el navegador; `sessionStorage` se borra al cerrar",
+"c": "web storage (session se borra al cerrar; clave-valor"
+},
+{
+"e": "Web Workers",
+"d": "Ejecutan código en **segundo plano**",
+"c": "web workers (segundo plano)"
+},
+{
+"e": "Indexed DB",
+"d": "Base de datos NoSQL del navegador",
+"c": "indexed db (nosql)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Para un chat en el que servidor y navegador se mandan mensajes en los dos sentidos se usa:",
+"ok": "WebSocket",
+"dis": [
+"Server-Sent Events (SSE)",
+"Web Workers",
+"Web Storage"
+],
+"pq": "WebSocket es bidireccional; SSE solo va del servidor al cliente.",
+"id": "html-apis-39717846"
+},
+{
+"k": "elige",
+"en": "¿Qué API ejecuta un cálculo pesado en segundo plano sin bloquear la página?",
+"ok": "Web Workers",
+"dis": [
+"WebSocket",
+"Geolocation",
+"Indexed DB"
+],
+"pq": "Web Workers = segundo plano.",
+"id": "html-apis-a7dba316"
+}
+],
+"cz": [
+"{{c1::WebSocket}} es bidireccional; {{c2::SSE}} solo va del servidor al cliente."
+]
+},
+{
+"id": "html-defer",
+"g": "html",
+"t": "B3-T7.1",
+"tit": "script: async · defer",
+"ex": "",
+"rows": [
+{
+"e": "`defer`",
+"d": "Ejecuta **al terminar el análisis** del HTML y respeta el orden",
+"c": "defer ejecuta tras terminar el análisis y respeta el orden"
+},
+{
+"e": "`async`",
+"d": "Ejecuta **en cuanto se descarga**, sin orden garantizado",
+"c": "async ejecuta en cuanto el script se descarga, sin orden garantizado"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Tres scripts dependen unos de otros y no deben bloquear el análisis del HTML. ¿Qué atributo usas?",
+"ok": "`defer`",
+"dis": [
+"`async`",
+"`lazy`",
+"`nowait`"
+],
+"pq": "`defer` respeta el orden; `async` no lo garantiza. `lazy` y `nowait` no existen en `<script>`.",
+"id": "html-defer-bd3ae419"
+}
+],
+"cz": [
+"Un <script> con {{c1::defer}} se ejecuta al terminar el análisis y respeta el orden; con {{c2::async}}, en cuanto se descarga."
+]
+},
+{
+"id": "css-combinadores",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Combinadores: espacio · > · + · ~",
+"ex": "2019 LI supuesto 4",
+"rows": [
+{
+"e": "`a b` (espacio)",
+"d": "Descendiente en **cualquier nivel**",
+"c": "espacio = cualquier nivel"
+},
+{
+"e": "`a > b`",
+"d": "Solo **hijo directo** (no nieto)",
+"c": "> = solo hijo directo"
+},
+{
+"e": "`a + b`",
+"d": "El hermano **inmediatamente** siguiente",
+"c": "+ = el hermano inmediatamente siguiente"
+},
+{
+"e": "`a ~ b`",
+"d": "**Cualquier** hermano posterior",
+"c": "~ = cualquier hermano posterior"
+},
+{
+"e": "`a, b`",
+"d": "Agrupamiento: selectores independientes",
+"c": "agrupamiento: selectores independientes separados por ,"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué selector pone en negrita los `<span>` que son hijos directos de un `<p>`, pero no los nietos?",
+"ok": "`p > span`",
+"dis": [
+"`p span`",
+"`p + span`",
+"`p ~ span`"
+],
+"pq": "`>` = solo hijo directo; el espacio llega a cualquier nivel; `+` y `~` son hermanos.",
+"id": "css-combinadores-72026820"
+},
+{
+"k": "predice",
+"en": "¿Qué párrafos salen en rojo?",
+"code": "<style>h2 + p { color: red }</style>\n<h2>Título</h2>\n<p>Uno</p>\n<p>Dos</p>",
+"ok": "Solo «Uno»",
+"dis": [
+"«Uno» y «Dos»",
+"Ninguno",
+"Solo «Dos»"
+],
+"pq": "`+` es el hermano inmediatamente siguiente: solo el primer `<p>`. Con `~` serían los dos.",
+"id": "css-combinadores-09834672"
+},
+{
+"k": "hueco",
+"en": "Para los `<p>` que estén dentro de un `<article>` a cualquier nivel: `article___p` (pon el combinador; si es un espacio, escribe «espacio»)",
+"a": [
+"espacio",
+"un espacio"
+],
+"pq": "El espacio selecciona descendientes en cualquier nivel; `>` solo hijos directos.",
+"id": "css-combinadores-a22c37f1"
+}
+],
+"cz": [
+"En CSS, {{c1::>}} selecciona solo hijos directos y el espacio descendientes a cualquier nivel; {{c2::+}} es el hermano inmediato y {{c3::~}} cualquier hermano posterior."
+]
+},
+{
+"id": "css-pseudo",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Pseudo-clase (:) · pseudo-elemento (::)",
+"ex": "",
+"rows": [
+{
+"e": "Pseudo-clase",
+"d": "Un **estado**, con un `:` (`a:hover`, `:required`, `:first-child`)",
+"c": "pseudo-clase = estado = un :"
+},
+{
+"e": "Pseudo-elemento",
+"d": "Una **parte** del elemento, con `::` (`p::first-letter`, `::before`)",
+"c": "pseudo-elemento = trozo del elemento = dos ::"
+},
+{
+"e": "`:root`",
+"d": "Es `<html>`, pero con **más especificidad** que el selector `html`",
+"c": "es idéntico al selector html, pero su especificidad es mayor"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál es un pseudo-elemento bien escrito?",
+"ok": "`p::first-letter`",
+"dis": [
+"`p:first-letter:hover`",
+"`a::hover`",
+"`li:::first-child`"
+],
+"pq": "Pseudo-elemento (una parte) = `::`. `hover` es un estado: pseudo-clase, con un `:`.",
+"id": "css-pseudo-9ed74691"
+},
+{
+"k": "hueco",
+"en": "Para que el enlace cambie de color al pasar el ratón: `a___hover { color: red }`",
+"a": [
+":"
+],
+"pq": "`hover` es un estado: pseudo-clase, un solo `:`.",
+"id": "css-pseudo-84e7478d"
+}
+],
+"cz": [
+"Una pseudo-clase es un {{c1::estado}} y lleva un «:»; un pseudo-elemento es una {{c2::parte}} del elemento y lleva «::»."
+]
+},
+{
+"id": "css-ocultar",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "display: none · visibility: hidden",
+"ex": "",
+"rows": [
+{
+"e": "`display: none`",
+"d": "No se pinta **ni deja el hueco**",
+"c": "display: none no renderiza ni el hueco"
+},
+{
+"e": "`visibility: hidden`",
+"d": "Se oculta pero **sí deja el hueco**",
+"c": "visibility: hidden oculta el elemento pero sí deja el hueco"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué se ve?",
+"code": "<p>Uno</p>\n<p style=\"visibility:hidden\">Dos</p>\n<p>Tres</p>",
+"ok": "«Uno», un hueco en blanco y «Tres»",
+"dis": [
+"«Uno» y «Tres» seguidos, sin hueco",
+"Los tres párrafos",
+"Solo «Uno»"
+],
+"pq": "`visibility: hidden` oculta pero deja el hueco. Con `display: none` saldrían «Uno» y «Tres» pegados.",
+"id": "css-ocultar-182321e3"
+},
+{
+"k": "elige",
+"en": "Quieres quitar un aviso sin que quede un hueco donde estaba. ¿Qué propiedad usas?",
+"ok": "`display: none`",
+"dis": [
+"`visibility: hidden`",
+"`opacity: 0`",
+"`display: hidden`"
+],
+"pq": "`display: none` no deja hueco. `display: hidden` no existe.",
+"id": "css-ocultar-7e3e49c9"
+}
+],
+"cz": [
+"{{c1::display: none}} no deja hueco; {{c2::visibility: hidden}} sí deja el hueco."
+]
+},
+{
+"id": "css-unidades",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Unidades: em · rem · vw · vh · vmin · vmax · Q",
+"ex": "2024 LI reserva 4 · 2024 PI 21",
+"rows": [
+{
+"e": "`em`",
+"d": "Fuente del contenedor **padre**",
+"c": "em es relativo a la fuente del contenedor padre"
+},
+{
+"e": "`rem`",
+"d": "Fuente del **root** (`<html>`)",
+"c": "rem es relativo a la fuente del root"
+},
+{
+"e": "`vw` / `vh`",
+"d": "Centésima parte del **ancho** / del **alto** de la ventana",
+"c": "1vw = centésima parte del ancho de la ventana"
+},
+{
+"e": "`vmin` / `vmax`",
+"d": "Usa el lado **menor** / el **mayor** de la ventana",
+"c": "vmin = lado menor, vmax = lado mayor"
+},
+{
+"e": "`ex`, `ch`",
+"d": "Relativas: mitad de `em` / ancho del cero",
+"c": "ex = mitad de em, ch = ancho del cero"
+},
+{
+"e": "`Q`",
+"d": "**Absoluta**: un cuarto de milímetro",
+"c": "q | cuarto de mm"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál de estas unidades de CSS es absoluta?",
+"ok": "`pt`",
+"dis": [
+"`rem`",
+"`vmin`",
+"`ch`"
+],
+"pq": "Absolutas: `in`, `cm`, `pc`, `mm`, `pt`, `px` y `Q`. `rem`, `vmin` y `ch` son relativas.",
+"id": "css-unidades-10ff9dbd"
+},
+{
+"k": "predice",
+"en": "El `<html>` tiene 16px y el `<div>` 20px. ¿Cuánto mide el texto del `<span>`?",
+"code": "<div style=\"font-size:20px\">Hola <span style=\"font-size:2rem\">mundo</span></div>",
+"ok": "32px",
+"dis": [
+"40px",
+"20px",
+"2px"
+],
+"pq": "`rem` va con la fuente del root (16px × 2 = 32px). Con `2em` serían 40px, porque `em` va con el padre.",
+"id": "css-unidades-371e0857"
+},
+{
+"k": "hueco",
+"en": "Una unidad que es la centésima parte del alto de la ventana: `___`",
+"a": [
+"vh"
+],
+"pq": "`vh` = alto; `vw` = ancho.",
+"id": "css-unidades-e12378f2"
+}
+],
+"cz": [
+"{{c1::em}} es relativo a la fuente del contenedor padre y {{c2::rem}} a la del root (<html>)."
+]
+},
+{
+"id": "css-especificidad",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Especificidad (ids-clases-elementos)",
+"ex": "2024 LI supuesto reserva 1",
+"rows": [
+{
+"e": "En línea (`style=\"\"`)",
+"d": "Gana a todo lo demás (salvo `!important`)",
+"c": "(1) estilos en línea (inline styles)"
+},
+{
+"e": "IDs",
+"d": "Primera cifra",
+"c": "(2) ids"
+},
+{
+"e": "Clases, pseudo-clases y atributos",
+"d": "Segunda cifra",
+"c": "(3) clases, pseudo-clases y atributos"
+},
+{
+"e": "Elementos y pseudo-elementos",
+"d": "Tercera cifra",
+"c": "(4) elementos y pseudo-elementos"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál es la especificidad de `#alta input`?",
+"ok": "1-0-1",
+"dis": [
+"0-1-1",
+"1-1-0",
+"0-0-2"
+],
+"pq": "Un id (`#alta`) y un elemento (`input`): 1 id, 0 clases, 1 elemento.",
+"id": "css-especificidad-8677ccdb"
+},
+{
+"k": "hueco",
+"en": "Especificidad de `#menu .item a` (formato ids-clases-elementos): ___",
+"a": [
+"1-1-1",
+"1,1,1",
+"111",
+"(1,1,1)"
+],
+"pq": "Un id (`#menu`), una clase (`.item`) y un elemento (`a`).",
+"id": "css-especificidad-4ed76ce6"
+},
+{
+"k": "hueco",
+"en": "Especificidad de `ul li a[target]` (formato ids-clases-elementos): ___",
+"a": [
+"0-1-3",
+"0,1,3",
+"013",
+"(0,1,3)"
+],
+"pq": "El atributo `[target]` cuenta como clase; `ul`, `li` y `a` son tres elementos.",
+"id": "css-especificidad-2a2551ab"
+},
+{
+"k": "predice",
+"en": "¿De qué color sale el párrafo?",
+"code": "<style>#aviso { color: red } p.nota { color: blue }</style>\n<p id=\"aviso\" class=\"nota\">Texto</p>",
+"ok": "Rojo",
+"dis": [
+"Azul",
+"Negro",
+"Morado"
+],
+"pq": "`#aviso` (1-0-0) gana a `p.nota` (0-1-1): un id pesa más que cualquier número de clases.",
+"id": "css-especificidad-30486b03"
+}
+],
+"cz": [
+"En la especificidad cuentan, de más a menos: estilos en línea, {{c1::IDs}}, {{c2::clases, pseudo-clases y atributos}} y {{c3::elementos y pseudo-elementos}}."
+]
+},
+{
+"id": "css-cascada",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Cascada: importance · specificity · source order",
+"ex": "",
+"rows": [
+{
+"e": "1. Importance",
+"d": "Primero mira la importancia",
+"c": "importance > specificity > source order"
+},
+{
+"e": "Orden de importancia",
+"d": "`!important` del usuario > `!important` del autor > autor > usuario > navegador",
+"c": "(1) declaración !important del usuario, (2) declaración !important del autor, (3) declaración del autor, (4) declaración del usuario, (5) declaración por defecto del navegador"
+},
+{
+"e": "3. Source order",
+"d": "A igual especificidad, **gana la última**",
+"c": "la última declaración en el código sobrescribe a todas las demás"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿De qué color sale el título?",
+"code": "<style>h1 { color: red } h1 { color: blue }</style>\n<h1>Título</h1>",
+"ok": "Azul",
+"dis": [
+"Rojo",
+"Negro",
+"Morado"
+],
+"pq": "Misma importancia y misma especificidad: gana la última declaración.",
+"id": "css-cascada-4e4ebe1f"
+},
+{
+"k": "predice",
+"en": "¿De qué color sale el título?",
+"code": "<style>h1 { color: red !important }</style>\n<h1 style=\"color: blue\">Título</h1>",
+"ok": "Rojo",
+"dis": [
+"Azul",
+"Negro",
+"Depende del navegador"
+],
+"pq": "La importancia va antes que la especificidad: el `!important` gana incluso al estilo en línea.",
+"id": "css-cascada-fc5a7698"
+},
+{
+"k": "elige",
+"en": "Ordena de más a menos prioridad:",
+"ok": "`!important` del usuario > `!important` del autor > autor > usuario > navegador",
+"dis": [
+"`!important` del autor > `!important` del usuario > autor > usuario > navegador",
+"Autor > usuario > `!important` del autor > navegador",
+"Navegador > usuario > autor > `!important`"
+],
+"pq": "Con `!important` manda el usuario; sin él, el autor.",
+"id": "css-cascada-91f9e256"
+}
+],
+"cz": [
+"La cascada CSS decide por {{c1::importancia}}, después por {{c2::especificidad}} y, si empatan, por el {{c3::orden en el código}}."
+]
+},
+{
+"id": "css-position",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "position: static · relative · absolute · fixed · sticky",
+"ex": "",
+"rows": [
+{
+"e": "`static`",
+"d": "Por defecto: orden natural",
+"c": "static | valor por defecto. orden natural"
+},
+{
+"e": "`relative`",
+"d": "Se mueve respecto a **su propia posición** original",
+"c": "relative | movimiento referido desde su posición static"
+},
+{
+"e": "`absolute`",
+"d": "Se mueve respecto al **contenedor padre**",
+"c": "absolute | movimiento referido en base al contenedor padre"
+},
+{
+"e": "`fixed`",
+"d": "Fijo en la **ventana**: no se mueve con el scroll",
+"c": "permanece en el mismo sitio a pesar del scroll"
+},
+{
+"e": "`sticky`",
+"d": "Sube con el scroll hasta que **se pega** arriba, sin desaparecer",
+"c": "sticky (se pega arriba sin desaparecer)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un botón «Volver arriba» que se queda en la esquina aunque se haga scroll lleva:",
+"ok": "`position: fixed`",
+"dis": [
+"`position: sticky`",
+"`position: absolute`",
+"`position: relative`"
+],
+"pq": "`fixed` es respecto a la ventana y no se mueve con el scroll. `sticky` solo se pega al llegar arriba.",
+"id": "css-position-12dd4468"
+},
+{
+"k": "elige",
+"en": "La cabecera de una tabla larga que sube con la página y se queda pegada arriba al llegar al borde lleva:",
+"ok": "`position: sticky`",
+"dis": [
+"`position: fixed`",
+"`position: static`",
+"`position: absolute`"
+],
+"pq": "`sticky` se pega arriba sin desaparecer.",
+"id": "css-position-b68b7081"
+},
+{
+"k": "hueco",
+"en": "El valor por defecto de `position` es ___",
+"a": [
+"static"
+],
+"pq": "`static` = orden natural.",
+"id": "css-position-0c6bcac5"
+}
+],
+"cz": [
+"position: {{c1::relative}} se mueve desde su propia posición, {{c2::absolute}} respecto al contenedor padre y {{c3::fixed}} respecto a la ventana."
+]
+},
+{
+"id": "css-flex",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Flexbox: display:flex · justify-content · align-items",
+"ex": "2019 LI supuesto 5",
+"rows": [
+{
+"e": "`display: flex`",
+"d": "Activa Flexbox en el contenedor. `flexbox`, `flex-container` y `flexible` no existen",
+"c": "flex (nuevo modelo)"
+},
+{
+"e": "`justify-content`",
+"d": "Alinea en el **eje primario**",
+"c": "eje primario | justify-content"
+},
+{
+"e": "`align-items`",
+"d": "Alinea en el **eje secundario**",
+"c": "eje secundario | align-items"
+},
+{
+"e": "`flex-direction`",
+"d": "Orientación: `row`, `row-reverse`, `column`, `column-reverse`",
+"c": "flex-direction | row row-reverse column column-reverse"
+},
+{
+"e": "`flex-wrap`",
+"d": "Si los ítems saltan de línea: `nowrap`, `wrap`, `wrap-reverse`",
+"c": "flex-wrap | nowrap wrap wrap-reverse"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres que los hijos de `.menu` se coloquen en fila con Flexbox. ¿Qué regla es imprescindible?",
+"ok": "`.menu { display: flex; }`",
+"dis": [
+"`.menu { flex-direction: row; }`, sin nada más",
+"`.menu { float: flex; }`",
+"`.menu { display: inline-block; }`"
+],
+"pq": "Sin `display: flex` no hay contenedor flex, y `flex-direction` no hace nada.",
+"id": "css-flex-a7a441d7"
+},
+{
+"k": "predice",
+"en": "En una fila (`flex-direction: row`), ¿qué hace esta regla?",
+"code": "<div style=\"display:flex;justify-content:space-between;border:1px solid #999\"><b>A</b><b>B</b><b>C</b></div>",
+"ok": "Pone A a la izquierda, C a la derecha y B en medio, con el mismo espacio entre ellos",
+"dis": [
+"Los centra los tres juntos",
+"Los pone uno debajo de otro",
+"Los estira hasta ocupar todo el alto"
+],
+"pq": "`justify-content` actúa en el eje primario (en fila, el horizontal) y `space-between` reparte el espacio entre los ítems.",
+"id": "css-flex-d9d7081b"
+},
+{
+"k": "hueco",
+"en": "En Flexbox, para centrar en el eje secundario: `___: center`",
+"a": [
+"align-items"
+],
+"pq": "`justify-content` = eje primario; `align-items` = eje secundario.",
+"id": "css-flex-8c04185a"
+}
+],
+"cz": [
+"En Flexbox, {{c1::justify-content}} alinea en el eje primario y {{c2::align-items}} en el secundario."
+]
+},
+{
+"id": "css-margin",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "margin y padding con 1, 2, 3 o 4 valores · modelo de caja",
+"ex": "",
+"rows": [
+{
+"e": "4 valores",
+"d": "`top right bottom left` (sentido de las agujas del reloj)",
+"c": "top right bottom left"
+},
+{
+"e": "2 valores",
+"d": "Arriba y abajo · izquierda y derecha",
+"c": "top bottom left right"
+},
+{
+"e": "Modelo de caja",
+"d": "De fuera adentro: margin > border > padding > content",
+"c": "modelo caja: margin > border > padding > content"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué margen tiene cada lado?",
+"code": "<div style=\"margin: 10px 30px; border:1px solid #999\">Caja</div>",
+"ok": "10px arriba y abajo; 30px a izquierda y derecha",
+"dis": [
+"10px arriba y a la izquierda; 30px abajo y a la derecha",
+"10px arriba; 30px en los otros tres",
+"10px a izquierda y derecha; 30px arriba y abajo"
+],
+"pq": "Con dos valores: el primero, arriba y abajo; el segundo, izquierda y derecha.",
+"id": "css-margin-6dcc1ed3"
+},
+{
+"k": "elige",
+"en": "En el modelo de caja, de fuera hacia dentro el orden es:",
+"ok": "margin, border, padding, content",
+"dis": [
+"border, margin, padding, content",
+"padding, border, margin, content",
+"margin, padding, border, content"
+],
+"pq": "Margin > Border > Padding > Content.",
+"id": "css-margin-8fc4bfb6"
+}
+],
+"cz": [
+"Con cuatro valores, margin sigue el orden {{c1::top right bottom left}}."
+]
+},
+{
+"id": "css-sombra",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "border-radius · box-shadow · text-shadow",
+"ex": "2026 LI supuesto 3",
+"rows": [
+{
+"e": "`border-radius`",
+"d": "Redondea las **esquinas** de la caja",
+"c": "border-radius (abreviada) | cuatro formas (de 1 a 4 valores)"
+},
+{
+"e": "`box-shadow`",
+"d": "Sombra de la **caja**: `pos-x pos-y blur size color`, o `inset`",
+"c": "box-shadow | [pos-x] [pos-y] [blur] [size] [color]; none inset"
+},
+{
+"e": "`text-shadow`",
+"d": "Sombra del **texto**: `pos-x pos-y blur color`",
+"c": "text-shadow | [pos-x] [pos-y] [blur] [color]; none"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué se ve?",
+"code": "<p style=\"text-shadow:2px 2px 2px gray;border-radius:12px;background:#ffd;padding:8px\">Aviso</p>",
+"ok": "Las letras con sombra gris, sobre una caja amarilla con las esquinas redondeadas y sin sombra",
+"dis": [
+"La caja con sombra gris y las letras sin sombra",
+"Las letras con sombra, sobre una caja con las esquinas rectas",
+"Sombra gris en la caja y en las letras"
+],
+"pq": "`text-shadow` sombrea el texto, no la caja (eso es `box-shadow`); `border-radius` redondea las esquinas.",
+"id": "css-sombra-bb805e08"
+},
+{
+"k": "hueco",
+"en": "Para poner sombra a las letras y no a la caja: `___: 2px 2px 3px gray`",
+"a": [
+"text-shadow"
+],
+"pq": "`text-shadow` es para el texto; `box-shadow`, para la caja.",
+"id": "css-sombra-f8cd31c7"
+}
+],
+"cz": [
+"{{c1::box-shadow}} pone sombra a la caja y {{c2::text-shadow}} al texto."
+]
+},
+{
+"id": "css-atributos",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Selectores de atributo: ^= · $= · *= · ~=",
+"ex": "",
+"rows": [
+{
+"e": "`[atr^=\"x\"]`",
+"d": "Empieza por «x»",
+"c": "elementos cuyo atributo empieza por \"algo\""
+},
+{
+"e": "`[atr$=\"x\"]`",
+"d": "Termina en «x»",
+"c": "elementos cuyo atributo termina en \"algo\""
+},
+{
+"e": "`[atr*=\"x\"]`",
+"d": "Contiene «x»",
+"c": "elementos cuyo atributo contiene \"algo\""
+},
+{
+"e": "`[atr~=\"x\"]`",
+"d": "Es una de las palabras de una lista separada por espacios",
+"c": "elementos cuyo atributo es alguno de la lista de valores separados por espacio"
+},
+{
+"e": "`[atr]`",
+"d": "Tiene el atributo, con cualquier valor",
+"c": "elementos con el atributo definido"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Para dar estilo a los enlaces a PDF (`href` que acaba en «.pdf»):",
+"ok": "`a[href$=\".pdf\"]`",
+"dis": [
+"`a[href^=\".pdf\"]`",
+"`a[href*=\".pdf\"]`",
+"`a[href~=\".pdf\"]`"
+],
+"pq": "`$=` = termina en. `^=` = empieza por y `*=` = contiene.",
+"id": "css-atributos-2604f094"
+},
+{
+"k": "hueco",
+"en": "Los enlaces seguros, cuyo `href` empieza por «https»: `a[href___\"https\"]`",
+"a": [
+"^="
+],
+"pq": "`^=` = empieza por.",
+"id": "css-atributos-da196886"
+}
+],
+"cz": [
+"En CSS, [atr{{c1::^=}}\"x\"] empieza por x, [atr{{c2::$=}}\"x\"] termina en x y [atr{{c3::*=}}\"x\"] contiene x."
+]
+},
+{
+"id": "css-variables",
+"g": "css",
+"t": "B3-T7.2",
+"tit": "Variables: --nombre · var()",
+"ex": "",
+"rows": [
+{
+"e": "Definir",
+"d": "`--variable: valor;` (normalmente en `:root`)",
+"c": "--variable: valor;"
+},
+{
+"e": "Usar",
+"d": "`var(--variable)`",
+"c": "var(--variable)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Defines en `:root` la variable `--principal: navy;`. ¿Cómo la usas?",
+"ok": "`color: var(--principal);`",
+"dis": [
+"`color: --principal;`",
+"`color: $principal;`",
+"`color: @principal;`"
+],
+"pq": "Se usa con `var(--nombre)`. `$` y `@` son de SASS y LESS.",
+"id": "css-variables-f341c258"
+},
+{
+"k": "escribe",
+"en": "Define en `:root` la variable `--fondo` con el valor `beige` y úsala como fondo del `body`.",
+"chk": [
+[
+"se define en :root",
+":root\\s*\\{[^}]*--fondo\\s*:\\s*beige"
+],
+[
+"se usa con var()",
+"body\\s*\\{[^}]*background(-color)?\\s*:\\s*var\\(\\s*--fondo\\s*\\)"
+]
+],
+"sol": ":root { --fondo: beige; }\nbody { background-color: var(--fondo); }",
+"pq": "Se define con `--nombre: valor;` y se usa con `var(--nombre)`.",
+"id": "css-variables-d349d08a"
+}
+],
+"cz": [
+"Una variable CSS se define con {{c1::--nombre: valor;}} y se usa con {{c2::var(--nombre)}}."
+]
+},
+{
+"id": "java-extends",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "extends · implements",
+"ex": "2019 LI 41",
+"rows": [
+{
+"e": "Clase → clase",
+"d": "`extends`, y solo de **una** (herencia simple)",
+"c": "clase → clase: extends"
+},
+{
+"e": "Interfaz → interfaz",
+"d": "`extends`",
+"c": "interface → interface: extends"
+},
+{
+"e": "Clase → interfaz",
+"d": "`implements`, y de **varias**",
+"c": "clase → interface: implements"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué declaración es correcta para una clase `Informe` que cumple las interfaces `Imprimible` y `Exportable`?",
+"ok": "`class Informe implements Imprimible, Exportable {}`",
+"dis": [
+"`class Informe extends Imprimible, Exportable {}`",
+"`class Informe implements Imprimible implements Exportable {}`",
+"`class Informe interfaces Imprimible, Exportable {}`"
+],
+"pq": "Clase → interfaz: un solo `implements`, con las interfaces separadas por comas.",
+"id": "java-extends-03219b45"
+},
+{
+"k": "elige",
+"en": "¿Qué declaración es correcta en Java?",
+"ok": "`public interface Imprimible extends Guardable, Exportable {}`",
+"dis": [
+"`public interface Imprimible implements Guardable {}`",
+"`public class Informe extends Base, Plantilla {}`",
+"`public class Informe implements Base extends Guardable {}`"
+],
+"pq": "Entre interfaces es `extends` (y pueden ser varias). Una clase solo extiende una clase, y `extends` va antes que `implements`.",
+"id": "java-extends-51e67d71"
+},
+{
+"k": "escribe",
+"en": "Declara la clase pública `Ciudadano`, que hereda de `Persona` y cumple las interfaces `Guardable` y `Cloneable`.",
+"chk": [
+[
+"hereda con extends",
+"class\\s+Ciudadano\\s+extends\\s+Persona"
+],
+[
+"implements con las dos interfaces",
+"implements\\s+(Guardable\\s*,\\s*Cloneable|Cloneable\\s*,\\s*Guardable)"
+],
+[
+"extends va antes que implements",
+"extends\\s+Persona\\s+implements"
+]
+],
+"sol": "public class Ciudadano extends Persona implements Guardable, Cloneable {\n}",
+"pq": "Primero `extends` (una clase) y después `implements` (las interfaces, separadas por comas).",
+"id": "java-extends-4a14b62a"
+}
+],
+"cz": [
+"En Java, una clase hereda de otra con {{c1::extends}} y cumple una interfaz con {{c2::implements}}; entre interfaces se usa {{c3::extends}}."
+]
+},
+{
+"id": "java-equals",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "== · equals() · primitivos y wrappers",
+"ex": "2025 LI supuesto 6 · 2018 LI reserva 1",
+"rows": [
+{
+"e": "`==`",
+"d": "Compara **referencias**, no contenidos. Es un operador relacional",
+"c": "== compara referencias; equals compara contenido."
+},
+{
+"e": "`equals()`",
+"d": "Compara el **contenido**; viene de `Object`",
+"c": "para comparar contenido se sobrescribe el método equals de object"
+},
+{
+"e": "Primitivos (`int`…)",
+"d": "**No son objetos: no tienen métodos**. Se comparan con `==`",
+"c": "no son objetos: no tienen métodos"
+},
+{
+"e": "Wrappers (`Integer`…)",
+"d": "Clases envoltorio: sí tienen `equals()`",
+"c": "cada primitivo tiene su clase envoltorio"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "String s1 = new String(\"TAI\");\nString s2 = new String(\"TAI\");\nSystem.out.println(s1 == s2);\nSystem.out.println(s1.equals(s2));",
+"ok": "`false` y después `true`",
+"dis": [
+"`true` y `true`",
+"`true` y después `false`",
+"No compila"
+],
+"pq": "Son dos objetos distintos: `==` compara referencias (false) y `equals`, el contenido (true).",
+"id": "java-equals-6b198302"
+},
+{
+"k": "elige",
+"en": "Tienes `long total` (primitivo). ¿Cómo lo comparas con 5?",
+"ok": "`total == 5`",
+"dis": [
+"`total.equals(5)`",
+"`total.equals(5L)`",
+"`Long.same(total, 5)`"
+],
+"pq": "Los primitivos no son objetos ni tienen métodos: `total.equals(…)` no compila. Se comparan con `==`.",
+"id": "java-equals-33978762"
+},
+{
+"k": "elige",
+"en": "En Java, `!=` es un operador:",
+"ok": "Relacional",
+"dis": [
+"Lógico",
+"De asignación",
+"A nivel de bit"
+],
+"pq": "`==` y `!=` comparan: son relacionales. Los lógicos son `&&`, `||` y `!`.",
+"id": "java-equals-e4c6ddab"
+}
+],
+"cz": [
+"En Java, {{c1::==}} compara referencias y {{c2::equals()}} compara contenido; un int no tiene métodos."
+]
+},
+{
+"id": "java-visibilidad",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "public · protected · default · private",
+"ex": "2018 LI 57 · 2022 LI supuesto 2",
+"rows": [
+{
+"e": "`public`",
+"d": "Desde **cualquier sitio**",
+"c": "public = todo"
+},
+{
+"e": "`protected`",
+"d": "Mismo paquete **+ subclases** de otros paquetes",
+"c": "protected = mismo paquete + subclases de otro paquete"
+},
+{
+"e": "default (sin modificador)",
+"d": "Solo el **mismo paquete**",
+"c": "default = mismo paquete"
+},
+{
+"e": "`private`",
+"d": "Solo **la misma clase**",
+"c": "private = solo la clase"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "`Hija`, del paquete `b`, hereda de `Padre`, del paquete `a`. ¿Qué atributos de `Padre` puede usar directamente?",
+"ok": "Los `public` y los `protected`",
+"dis": [
+"Solo los `public`",
+"Los `public`, los `protected` y los que no llevan modificador",
+"Todos menos los `private`"
+],
+"pq": "Desde otro paquete, una subclase ve `public` y `protected`; los que no llevan modificador son solo de su paquete.",
+"id": "java-visibilidad-5f858d5a"
+},
+{
+"k": "elige",
+"en": "Si un atributo no lleva modificador de acceso, se puede usar:",
+"ok": "Solo desde las clases del mismo paquete",
+"dis": [
+"Desde cualquier clase",
+"Desde el mismo paquete y desde las subclases de otros paquetes",
+"Solo desde la propia clase"
+],
+"pq": "Sin modificador = default = visibilidad de paquete. La diferencia con `protected` son las subclases de otros paquetes.",
+"id": "java-visibilidad-ca30ade0"
+},
+{
+"k": "elige",
+"en": "Un atributo `private` de la clase `Factura`, ¿desde dónde se puede usar directamente?",
+"ok": "Solo desde la propia clase `Factura`",
+"dis": [
+"Desde las clases del mismo paquete",
+"Desde las subclases de `Factura`",
+"Desde cualquier clase que haga `import`"
+],
+"pq": "`private` = solo la misma clase. Los hijos lo heredan, pero acceden a través de los métodos.",
+"id": "java-visibilidad-2ea654fd"
+}
+],
+"cz": [
+"En Java, {{c1::protected}} da acceso al mismo paquete y a las subclases de otros paquetes; sin modificador ({{c2::default}}) solo al mismo paquete."
+]
+},
+{
+"id": "java-final",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "final · abstract · static",
+"ex": "2019 LI supuesto 12 · 2019 LI 40",
+"rows": [
+{
+"e": "`final`",
+"d": "Clase que **no se puede heredar**, atributo constante o método que no se sobrescribe",
+"c": "final | no permite heredar la clase, o el atributo no puede modificarse y actúa como constante, o no puede sobrescribirse un método"
+},
+{
+"e": "`abstract`",
+"d": "**No se puede instanciar**: es una base para heredar; puede tener métodos sin implementar",
+"c": "de una clase abstracta no se pueden crear objetos"
+},
+{
+"e": "`static`",
+"d": "Pertenece a la **clase**, no a cada objeto",
+"c": "los métodos de clase o estáticos no están asociados a ninguna instancia"
+},
+{
+"e": "`closed`, `immutable`, `sealed` (Java 17)",
+"d": "`closed` e `immutable` no existen. `sealed` existe desde Java 17, pero **limita** quién hereda (`permits`), no lo impide",
+"c": "clases sealed"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres que el método `calcularIVA()` no se pueda sobrescribir en las subclases. ¿Cómo lo declaras?",
+"ok": "`public final double calcularIVA()`",
+"dis": [
+"`public abstract double calcularIVA()`",
+"`public sealed double calcularIVA()`",
+"`public const double calcularIVA()`"
+],
+"pq": "`final` en un método = no se puede sobrescribir. `abstract` obliga justo a lo contrario.",
+"id": "java-final-8a1e7b54"
+},
+{
+"k": "elige",
+"en": "Con `public abstract class Figura {}`, ¿qué línea NO compila?",
+"ok": "`Figura f = new Figura();`",
+"dis": [
+"`class Circulo extends Figura {}`",
+"`Figura f = new Circulo();`",
+"`Figura[] figuras = new Figura[3];`"
+],
+"pq": "De una clase abstracta no se crean objetos; sí se hereda de ella y se usa como tipo.",
+"id": "java-final-1ed20525"
+},
+{
+"k": "predice",
+"en": "¿Qué pasa al compilar?",
+"code": "public final class Base {}\npublic class Hija extends Base {}",
+"ok": "Error de compilación: no se puede heredar de una clase `final`",
+"dis": [
+"Compila sin problemas",
+"Compila, pero lanza una excepción al crear un `Hija`",
+"Compila si `Hija` también es `final`"
+],
+"pq": "`final` en una clase = nadie puede heredar de ella.",
+"id": "java-final-29fa4bd2"
+}
+],
+"cz": [
+"En Java, una clase {{c1::final}} no se puede heredar y de una clase {{c2::abstract}} no se pueden crear objetos."
+]
+},
+{
+"id": "java-colecciones",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "List · Set · Map · Queue",
+"ex": "2022 LI supuesto 3",
+"rows": [
+{
+"e": "`List`",
+"d": "Ordenada por posición, **admite duplicados** (`ArrayList`, `LinkedList`)",
+"c": "list ◄── arraylist, linkedlist, vector (◄── stack)"
+},
+{
+"e": "`Set`",
+"d": "Conjunto: **no admite duplicados** (`HashSet`, `TreeSet`)",
+"c": ""
+},
+{
+"e": "`Map`",
+"d": "Pares clave → valor. **No hereda** de `Collection` ni de `Iterable`",
+"c": "map no hereda de collection ni iterable"
+},
+{
+"e": "`Queue` / `Deque`",
+"d": "Cola / doble cola (`ArrayDeque`, `LinkedList`)",
+"c": "queue → deque (cola)"
+},
+{
+"e": "Array / `ArrayList`",
+"d": "El array es **fijo**; `ArrayList` es **dinámico**",
+"c": "array es fijo; arraylist es dinámico"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres guardar los DNI de los inscritos sin que se repita ninguno. ¿Qué usas?",
+"ok": "`HashSet<String>`",
+"dis": [
+"`ArrayList<String>`",
+"`LinkedList<String>`",
+"`ArrayDeque<String>`"
+],
+"pq": "Un `Set` (como `HashSet`) no admite duplicados; las listas y las colas, sí.",
+"id": "java-colecciones-dbf2c03a"
+},
+{
+"k": "elige",
+"en": "¿Qué afirmación sobre `Map` es correcta?",
+"ok": "No hereda de `Collection` ni de `Iterable`",
+"dis": [
+"Hereda de `Collection`, como `List` y `Set`",
+"Es una subinterfaz de `Set`",
+"Solo admite claves de tipo `String`"
+],
+"pq": "`Map` es una colección, pero fuera de la jerarquía de `Collection`.",
+"id": "java-colecciones-3669275d"
+},
+{
+"k": "hueco",
+"en": "`___<String, Empleado> plantilla = new HashMap<>();`",
+"a": [
+"Map"
+],
+"pq": "Pares clave → valor = `Map`; `HashMap` es una implementación.",
+"id": "java-colecciones-e45738df"
+}
+],
+"cz": [
+"En Java, {{c1::Set}} no admite duplicados y {{c2::Map}} no hereda de Collection."
+]
+},
+{
+"id": "java-excepciones",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "Checked · unchecked · Error",
+"ex": "",
+"rows": [
+{
+"e": "Checked",
+"d": "Heredan de `Exception`: **obligan** a capturar o propagar (`throws`)",
+"c": "checked (hereda de exception, obligan a tratar/propagar)"
+},
+{
+"e": "Unchecked",
+"d": "Heredan de `RuntimeException`: no obligan",
+"c": "unchecked (hereda de runtimeexception)"
+},
+{
+"e": "`Error`",
+"d": "De un error **no se recupera**: no se captura",
+"c": "de un error no se recupera"
+},
+{
+"e": "`Throwable`",
+"d": "Superclase de `Error` y `Exception`",
+"c": "throwable = superclase de error y exception"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué excepción obliga al compilador a capturarla o declararla con `throws`?",
+"ok": "`IOException`",
+"dis": [
+"`NullPointerException`",
+"`ArithmeticException`",
+"`IllegalArgumentException`"
+],
+"pq": "`IOException` es checked (hereda de `Exception`); las otras heredan de `RuntimeException`.",
+"id": "java-excepciones-63e1d16d"
+},
+{
+"k": "hueco",
+"en": "Una excepción propia que no obligue a capturarla: `class ProyectoException extends ___ { }`",
+"a": [
+"RuntimeException"
+],
+"pq": "Unchecked = hereda de `RuntimeException`.",
+"id": "java-excepciones-258c3f71"
+}
+],
+"cz": [
+"Las excepciones checked heredan de {{c1::Exception}} y obligan a tratarlas; las unchecked heredan de {{c2::RuntimeException}}."
+]
+},
+{
+"id": "java-fechas",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "LocalDate · LocalTime · LocalDateTime · ZonedDateTime",
+"ex": "2024 LI supuesto 11",
+"rows": [
+{
+"e": "`LocalDate`",
+"d": "Solo **fecha**",
+"c": "localdate | solo fecha"
+},
+{
+"e": "`LocalTime`",
+"d": "Solo **hora**",
+"c": "localtime | solo hora"
+},
+{
+"e": "`LocalDateTime`",
+"d": "**Fecha y hora**, sin zona horaria",
+"c": "localdatetime | fecha y hora, sin zona horaria"
+},
+{
+"e": "`ZonedDateTime`",
+"d": "Fecha y hora **con zona** (`Europe/Madrid`)",
+"c": "zoneddatetime | fecha y hora con zona"
+},
+{
+"e": "`OffsetTime` / `OffsetDateTime`",
+"d": "Con desfase respecto a UTC (`+01:00`)",
+"c": "con desfase respecto a utc"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Para guardar solo la hora de apertura del registro (09:00), sin fecha, ¿qué clase usas?",
+"ok": "`LocalTime`",
+"dis": [
+"`LocalDate`",
+"`LocalDateTime`",
+"`Instant`"
+],
+"pq": "Solo hora = `LocalTime`; solo fecha = `LocalDate`; las dos = `LocalDateTime`.",
+"id": "java-fechas-77529eeb"
+},
+{
+"k": "hueco",
+"en": "Plazo con fecha, hora y zona horaria de Madrid: `___ fin = ZonedDateTime.now(ZoneId.of(\"Europe/Madrid\"));`",
+"a": [
+"ZonedDateTime"
+],
+"pq": "Con zona = `ZonedDateTime`.",
+"id": "java-fechas-09f8ec39"
+}
+],
+"cz": [
+"En java.time, {{c1::LocalDate}} es solo fecha, {{c2::LocalTime}} solo hora y {{c3::LocalDateTime}} fecha y hora sin zona."
+]
+},
+{
+"id": "java-streams",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "stream() · filter · map · count · collect",
+"ex": "2026 LI supuesto 7",
+"rows": [
+{
+"e": "`stream()`",
+"d": "Se pide a la colección: `lista.stream()`. `collection()`, `list()` y `set()` no existen",
+"c": "list<string> nombres = alumnos.stream()"
+},
+{
+"e": "Intermedias",
+"d": "`filter`, `map`, `sorted`… devuelven otro stream y son **perezosas**",
+"c": "operaciones intermedias (devuelven otro stream y son perezosas"
+},
+{
+"e": "Terminales",
+"d": "`count`, `collect`, `forEach`, `reduce`…",
+"c": "operaciones terminales: collect, foreach, count, reduce"
+},
+{
+"e": "`count()`",
+"d": "Devuelve un `long` con cuántos hay",
+"c": "long n = alumnos.stream().filter(a -> a.isactivo()).count();"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué línea suma los créditos de todas las matrículas?",
+"ok": "`matriculas.stream().mapToInt(Matricula::getCreditos).sum();`",
+"dis": [
+"`matriculas.stream().count(Matricula::getCreditos);`",
+"`matriculas.sum(Matricula::getCreditos);`",
+"`matriculas.list().mapToInt(Matricula::getCreditos).sum();`"
+],
+"pq": "Se empieza con `stream()`, se pasa a números con `mapToInt` y se suma. `count()` cuenta elementos y no recibe nada.",
+"id": "java-streams-9fdb04fc"
+},
+{
+"k": "hueco",
+"en": "Nombres de los mayores de edad: `alumnos.stream().filter(a -> a.getEdad() >= 18).___(Alumno::getNombre).toList();`",
+"a": [
+"map"
+],
+"pq": "`filter` se queda con algunos; `map` transforma cada uno (alumno → nombre).",
+"id": "java-streams-79de6bef"
+},
+{
+"k": "escribe",
+"en": "Con la lista `alumnos`, calcula cuántos están activos (`isActivo()`) con un stream.",
+"chk": [
+[
+"empieza con stream()",
+"alumnos\\s*\\.\\s*stream\\s*\\(\\s*\\)"
+],
+[
+"filtra con una lambda",
+"\\.filter\\s*\\(\\s*\\w+\\s*->\\s*\\w+\\s*\\.\\s*isActivo\\s*\\(\\s*\\)\\s*\\)|\\.filter\\s*\\(\\s*Alumno::isActivo\\s*\\)"
+],
+[
+"termina con count()",
+"\\.count\\s*\\(\\s*\\)"
+]
+],
+"sol": "long n = alumnos.stream().filter(a -> a.isActivo()).count();",
+"pq": "`stream()` → `filter` (intermedia) → `count()` (terminal, devuelve un `long`).",
+"id": "java-streams-e2ecb436"
+}
+],
+"cz": [
+"Para contar los elementos de una lista que cumplen algo: lista.{{c1::stream()}}.{{c2::filter}}(x -> …).{{c3::count()}}"
+]
+},
+{
+"id": "java-hilos",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "Hilos: Thread · Runnable · start() · run()",
+"ex": "",
+"rows": [
+{
+"e": "`extends Thread`",
+"d": "Forma 1: se hereda de `Thread` y se sobrescribe `run()`",
+"c": "class tareabackup extends thread"
+},
+{
+"e": "`implements Runnable`",
+"d": "Forma 2: se crea un `new Thread(new Tarea())`",
+"c": "class tareabackup implements runnable"
+},
+{
+"e": "`start()`",
+"d": "**Lanza** el hilo, que ejecuta `run()` en paralelo",
+"c": "se llama a start(), no a run()"
+},
+{
+"e": "`run()`",
+"d": "Es el cuerpo del hilo: si se llama a mano, se ejecuta en el hilo actual",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Tienes `class TareaBackup implements Runnable`. ¿Cómo la lanzas en un hilo nuevo?",
+"ok": "`new Thread(new TareaBackup()).start();`",
+"dis": [
+"`new TareaBackup().start();`",
+"`new TareaBackup().run();`",
+"`Thread.run(new TareaBackup());`"
+],
+"pq": "Un `Runnable` no tiene `start()`: se mete en un `Thread` y se llama a `start()`.",
+"id": "java-hilos-d8d8fa72"
+},
+{
+"k": "hueco",
+"en": "Para lanzar el hilo `t1` se llama a `t1.___();`",
+"a": [
+"start"
+],
+"pq": "`start()` lanza el hilo; llamar a `run()` lo ejecuta en el hilo actual.",
+"id": "java-hilos-53c09ea6"
+}
+],
+"cz": [
+"Un hilo se lanza con {{c1::start()}}, no con {{c2::run()}}."
+]
+},
+{
+"id": "java-modificadores",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "volatile · transient · synchronized · native",
+"ex": "",
+"rows": [
+{
+"e": "`volatile`",
+"d": "Lee la variable de la **memoria principal**, no de la caché del hilo",
+"c": "volatile (lee de memoria principal)"
+},
+{
+"e": "`transient`",
+"d": "El atributo **no se serializa**",
+"c": "transient (no serializar)"
+},
+{
+"e": "`synchronized`",
+"d": "**Un hilo a la vez** en ese método o bloque",
+"c": "synchronized (un hilo a la vez)"
+},
+{
+"e": "`native`",
+"d": "Método escrito en otro lenguaje, con **JNI**",
+"c": "native (jni)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un atributo con la contraseña no debe guardarse al serializar el objeto. ¿Qué modificador lleva?",
+"ok": "`transient`",
+"dis": [
+"`volatile`",
+"`synchronized`",
+"`static`"
+],
+"pq": "`transient` = no serializar.",
+"id": "java-modificadores-38246638"
+},
+{
+"k": "elige",
+"en": "¿Qué modificador hace que un método solo lo ejecute un hilo cada vez?",
+"ok": "`synchronized`",
+"dis": [
+"`volatile`",
+"`transient`",
+"`native`"
+],
+"pq": "`synchronized` bloquea al resto de hilos en una cola.",
+"id": "java-modificadores-d22b5a19"
+}
+],
+"cz": [
+"En Java, {{c1::volatile}} lee de memoria principal, {{c2::transient}} no se serializa y {{c3::synchronized}} deja pasar un hilo a la vez."
+]
+},
+{
+"id": "java-jdbc",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "executeQuery · executeUpdate · Statement · PreparedStatement",
+"ex": "2019 LI reserva 3",
+"rows": [
+{
+"e": "`executeQuery`",
+"d": "Para `SELECT`; devuelve un `ResultSet`",
+"c": "executequery(sql) | select | resultset"
+},
+{
+"e": "`executeUpdate`",
+"d": "`INSERT`, `UPDATE`, `DELETE` y DDL; devuelve un `int` (filas afectadas)",
+"c": "executeupdate(sql) | insert, update, delete y ddl | int (filas afectadas)"
+},
+{
+"e": "`PreparedStatement`",
+"d": "Con `?`: precompilada, **evita la inyección SQL** y se ejecuta muchas veces",
+"c": "siempre preparedstatement con ?: evita la inyección sql"
+},
+{
+"e": "`Statement`",
+"d": "Concatena el SQL: vulnerable",
+"c": "statement concatena y es vulnerable"
+},
+{
+"e": "Índices",
+"d": "`ps.setString(1, …)`: **empiezan en 1**",
+"c": "los índices empiezan en 1"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Para un `UPDATE` que devuelva cuántas filas ha cambiado se usa:",
+"ok": "`executeUpdate()`",
+"dis": [
+"`executeQuery()`",
+"`executeBatch()`",
+"`getResultSet()`"
+],
+"pq": "`executeQuery` es para `SELECT` (devuelve un `ResultSet`); `executeUpdate` devuelve el número de filas.",
+"id": "java-jdbc-1846ac7f"
+},
+{
+"k": "elige",
+"en": "¿Por qué se usa `PreparedStatement` con `?` en vez de concatenar los valores en un `Statement`?",
+"ok": "Evita la inyección SQL y la sentencia se precompila",
+"dis": [
+"Porque `Statement` no admite `SELECT`",
+"Porque devuelve un `int` en vez de un `ResultSet`",
+"Porque cierra la conexión sola al terminar"
+],
+"pq": "Con `?` los valores nunca se pegan a la SQL; además se precompila y se puede ejecutar muchas veces.",
+"id": "java-jdbc-bf45c657"
+},
+{
+"k": "hueco",
+"en": "`ps.setString(___, \"12345678Z\");` para el primer `?` de la sentencia",
+"a": [
+"1"
+],
+"pq": "Los índices de los parámetros empiezan en 1, no en 0.",
+"id": "java-jdbc-3f70bd2d"
+}
+],
+"cz": [
+"En JDBC, un SELECT se lanza con {{c1::executeQuery}} y un UPDATE con {{c2::executeUpdate}}; los índices de los ? empiezan en {{c3::1}}."
+]
+},
+{
+"id": "java-jdk",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "JDK · JRE · JVM · JIT · javac · javap",
+"ex": "2025 LI 47",
+"rows": [
+{
+"e": "JDK",
+"d": "Para **construir**: `javac`, `java`, `javadoc`, `jar`…",
+"c": "jdk (construir)"
+},
+{
+"e": "JRE",
+"d": "Para **ejecutar**: JVM + librerías base",
+"c": "jre (ejecutar) = jvm + librerías base"
+},
+{
+"e": "`javac` / `java` / `javap`",
+"d": "Compilador a bytecode / intérprete / desensamblador",
+"c": "javac (compilador a bytecode), java (intérprete)"
+},
+{
+"e": "JIT",
+"d": "Compila el bytecode a **código máquina al ejecutar**",
+"c": "jit (just in time compiler)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué hace el JIT de la JVM?",
+"ok": "Pasa el bytecode a código máquina mientras el programa se ejecuta",
+"dis": [
+"Compila el `.java` a bytecode",
+"Libera la memoria de los objetos que ya no se usan",
+"Carga las clases en memoria"
+],
+"pq": "Compilar el `.java` es cosa de `javac`; liberar memoria, del Garbage Collector; cargar clases, del Class Loader.",
+"id": "java-jdk-106e492b"
+},
+{
+"k": "hueco",
+"en": "La herramienta del JDK que compila el `.java` a bytecode es `___`",
+"a": [
+"javac"
+],
+"pq": "`javac` compila; `java` ejecuta; `javap` desensambla.",
+"id": "java-jdk-8987e7a9"
+}
+],
+"cz": [
+"El {{c1::JDK}} sirve para construir y el {{c2::JRE}} (JVM + librerías) para ejecutar; el {{c3::JIT}} pasa el bytecode a código máquina al ejecutar."
+]
+},
+{
+"id": "java-tipos",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "Tipos primitivos · identificadores",
+"ex": "2018 LI 46 · 2022 PI 26",
+"rows": [
+{
+"e": "Enteros",
+"d": "`byte`, `short`, `int`, `long`",
+"c": "numéricos enteros | byte, short, int, long"
+},
+{
+"e": "Decimales",
+"d": "`float`, `double`",
+"c": "numéricos en punto flotante | float, double"
+},
+{
+"e": "Booleano y carácter",
+"d": "`boolean` (no `bool`) y `char`",
+"c": "el tipo booleano primitivo se escribe boolean"
+},
+{
+"e": "`simple`, `bool`, `String`",
+"d": "`simple` no existe; `bool` es de C#; `String` es una **clase**, no un primitivo",
+"c": "cadenas de caracteres | string"
+},
+{
+"e": "Identificadores",
+"d": "Pueden llevar `$` y `_`; no pueden empezar por número ni ser palabra reservada (`static`)",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál de estos es un tipo primitivo de Java?",
+"ok": "`char`",
+"dis": [
+"`String`",
+"`Integer`",
+"`bool`"
+],
+"pq": "`String` e `Integer` son clases; `bool` es de C#. Los primitivos son `byte`, `short`, `int`, `long`, `float`, `double`, `boolean` y `char`.",
+"id": "java-tipos-2b0ff18f"
+},
+{
+"k": "elige",
+"en": "¿Qué nombre de variable NO es válido en Java?",
+"ok": "`2total`",
+"dis": [
+"`_total`",
+"`$total`",
+"`totalIVA`"
+],
+"pq": "Un nombre no puede empezar por un número; `$` y `_` sí están permitidos.",
+"id": "java-tipos-25eb4223"
+}
+],
+"cz": [
+"El booleano primitivo de Java se escribe {{c1::boolean}}; {{c2::bool}} es de C#."
+]
+},
+{
+"id": "java-junit",
+"g": "java",
+"t": "B3-T5.1",
+"tit": "assertEquals · assertThrows · assertTrue",
+"ex": "2025 LI supuesto (JUnit)",
+"rows": [
+{
+"e": "`assertEquals(esperado, real)`",
+"d": "Igualdad: **primero el esperado**",
+"c": "assertequals(esperado, real) | igualdad (primero el esperado)"
+},
+{
+"e": "`assertThrows(Tipo.class, () -> …)`",
+"d": "Que se **lanza** la excepción; el código va en una **lambda**",
+"c": "el código va en una lambda"
+},
+{
+"e": "`assertTrue(cond)`",
+"d": "Una condición booleana: `assertTrue(3)` no compila",
+"c": "assertTrue(3) no compila"
+},
+{
+"e": "JUnit 5 / JUnit 4",
+"d": "`@BeforeEach` / `@Before`; `@Disabled` / `@Ignore`",
+"c": "@beforeeach / @aftereach | @before / @after"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres comprobar que `calcularNota()` devuelve 7.5. ¿Qué aserción es correcta?",
+"ok": "`assertEquals(7.5, servicio.calcularNota());`",
+"dis": [
+"`assertEquals(servicio.calcularNota());`",
+"`assertTrue(7.5, servicio.calcularNota());`",
+"`assertThrows(7.5, servicio.calcularNota());`"
+],
+"pq": "`assertEquals(esperado, real)`: primero el valor esperado. `assertTrue` solo recibe una condición y `assertThrows` es para excepciones.",
+"id": "java-junit-ae228e55"
+},
+{
+"k": "hueco",
+"en": "En JUnit 5, el método que se ejecuta antes de cada prueba lleva `@___`",
+"a": [
+"BeforeEach"
+],
+"pq": "JUnit 5: `@BeforeEach`; en JUnit 4 era `@Before`.",
+"id": "java-junit-afc871d3"
+}
+],
+"cz": [
+"En JUnit, assertEquals lleva primero el valor {{c1::esperado}}; para comprobar una excepción se usa {{c2::assertThrows}} con una lambda."
+]
+},
+{
+"id": "jee-specs",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "JPA · JDBC · JAX-RS · JAX-WS · JAXB · JTA · JMS",
+"ex": "2018 PI 30 · 2025 PI 27 · 2024 LI supuesto 9 · 2026 LI 46",
+"rows": [
+{
+"e": "JPA (Jakarta Persistence)",
+"d": "Persistencia de **alto nivel**: ORM",
+"c": "jpa (alto nivel, orm)"
+},
+{
+"e": "JDBC",
+"d": "Persistencia de **bajo nivel**: SQL a mano",
+"c": "jdbc (bajo nivel)"
+},
+{
+"e": "JAX-RS (Jakarta RESTful Web Services)",
+"d": "Servicios **REST**",
+"c": "jax-rs (rest)"
+},
+{
+"e": "JAX-WS",
+"d": "Servicios **SOAP**",
+"c": "jax-ws (soap)"
+},
+{
+"e": "JAXB",
+"d": "Mapea **XML ↔ clases** Java",
+"c": ""
+},
+{
+"e": "JTA / JMS",
+"d": "Transacciones (two-phase commit) / colas de mensajes",
+"c": "jta (two-phase commit"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Tienes que implementar un servicio SOAP con su WSDL. ¿Qué API de Java usas?",
+"ok": "JAX-WS",
+"dis": [
+"JAX-RS",
+"JPA",
+"JMS"
+],
+"pq": "JAX-**WS** = SOAP; JAX-**RS** = REST.",
+"id": "jee-specs-91269042"
+},
+{
+"k": "elige",
+"en": "Quieres trabajar con objetos y que la SQL la genere el framework. ¿Qué especificación de Jakarta EE usas?",
+"ok": "Jakarta Persistence (JPA)",
+"dis": [
+"JDBC",
+"Jakarta Transactions (JTA)",
+"Jakarta Messaging (JMS)"
+],
+"pq": "JPA es el ORM (alto nivel); JDBC es SQL a mano (bajo nivel).",
+"id": "jee-specs-8c60cc3f"
+},
+{
+"k": "elige",
+"en": "Recibes un XML de otro organismo y quieres convertirlo en objetos Java. ¿Qué usas?",
+"ok": "JAXB",
+"dis": [
+"JDBC",
+"JNDI",
+"JTA"
+],
+"pq": "JAXB pasa XML ↔ objetos. JDBC es para la BD, JNDI para buscar recursos y JTA para transacciones.",
+"id": "jee-specs-323d42f8"
+}
+],
+"cz": [
+"En Jakarta EE, {{c1::JAX-RS}} es para servicios REST, {{c2::JAX-WS}} para SOAP y {{c3::JPA}} para la persistencia (ORM)."
+]
+},
+{
+"id": "jee-spring",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "@Controller · @RestController · @GetMapping · @Service · @Repository",
+"ex": "2025 LI supuesto 4",
+"rows": [
+{
+"e": "`@RestController`",
+"d": "= `@Controller` + `@ResponseBody`: devuelve **datos (JSON)**",
+"c": "@restcontroller (= controller + responsebody, json)"
+},
+{
+"e": "`@Controller`",
+"d": "Devuelve **vistas** (HTML)",
+"c": "@controller (vistas)"
+},
+{
+"e": "`@GetMapping(\"/x\")`",
+"d": "Ruta para GET (también `@PostMapping`, `@PutMapping`, `@DeleteMapping`)",
+"c": "@getmapping/@postmapping/@putmapping/@deletemapping"
+},
+{
+"e": "`@Service` / `@Repository`",
+"d": "Bean de negocio / de acceso a datos",
+"c": "@service | bean de la capa de negocio"
+},
+{
+"e": "`@Rest`, `@WebController`, `@Get`",
+"d": "No existen en Spring (`@Get` es de otros frameworks)",
+"c": "inventadas que salen como distractor: @rest, @webcontroller, @get(\"/x\")"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué le falta para que `GET /alumnos` devuelva la lista en JSON?",
+"code": "@Controller\npublic class AlumnoController {\n  @GetMapping(\"/alumnos\")\n  public List<Alumno> todos() { return repo.findAll(); }\n}",
+"ok": "Cambiar `@Controller` por `@RestController` (o añadir `@ResponseBody`)",
+"dis": [
+"Cambiar `@GetMapping` por `@Get`",
+"Añadir `@Service` encima de la clase",
+"Nada: ya devuelve JSON"
+],
+"pq": "`@Controller` devuelve vistas; `@RestController` = `@Controller` + `@ResponseBody`, que devuelve datos.",
+"id": "jee-spring-8587e758"
+},
+{
+"k": "hueco",
+"en": "Un bean de Spring con la lógica de negocio se anota con `@___`",
+"a": [
+"Service"
+],
+"pq": "`@Service` = negocio; `@Repository` = acceso a datos; `@Controller` = vistas.",
+"id": "jee-spring-9d1d040f"
+}
+],
+"cz": [
+"En Spring, {{c1::@RestController}} devuelve JSON (= @Controller + @ResponseBody) y {{c2::@Controller}} devuelve vistas."
+]
+},
+{
+"id": "jee-params",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "@PathVariable · @RequestParam · @RequestBody",
+"ex": "",
+"rows": [
+{
+"e": "`@PathVariable`",
+"d": "Parte de la **URL**: `/alumnos/{id}`",
+"c": "@pathvariable | parte de la url: /alumnos/{id}"
+},
+{
+"e": "`@RequestParam`",
+"d": "Parámetro de la **query string**: `/alumnos?curso=2`",
+"c": "@requestparam | parámetro de query string: /alumnos?curso=2"
+},
+{
+"e": "`@RequestBody`",
+"d": "Convierte el **cuerpo JSON** en un objeto",
+"c": "@requestbody | convierte el cuerpo json de la petición en un objeto"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En `GET /alumnos?curso=2`, el 2 se recoge con:",
+"ok": "`@RequestParam`",
+"dis": [
+"`@PathVariable`",
+"`@RequestBody`",
+"`@RequestHeader`"
+],
+"pq": "Lo que va detrás de `?` es la query string: `@RequestParam`.",
+"id": "jee-params-0fa7d5cd"
+},
+{
+"k": "hueco",
+"en": "`@GetMapping(\"/{id}\") public Alumno uno(@___ Long id)`",
+"a": [
+"PathVariable"
+],
+"pq": "`{id}` es parte de la ruta: `@PathVariable`.",
+"id": "jee-params-2fa6166c"
+}
+],
+"cz": [
+"En Spring, {{c1::@PathVariable}} toma una parte de la URL, {{c2::@RequestParam}} un parámetro de la query string y {{c3::@RequestBody}} el cuerpo JSON."
+]
+},
+{
+"id": "jee-data",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "Spring Data: findAll · findById · save · findBy… · @Query",
+"ex": "2025 LI supuesto 4 (findAll en el controlador)",
+"rows": [
+{
+"e": "`extends JpaRepository<Alumno, Long>`",
+"d": "Interfaz **sin implementar**: Spring crea la clase. El segundo tipo es el de la **clave primaria**",
+"c": "public interface alumnorepository extends jparepository<alumno, long>"
+},
+{
+"e": "`findAll()` / `findById(id)`",
+"d": "Todos (lista) / uno, envuelto en **`Optional`** (puede no existir)",
+"c": "findbyid(id) (devuelve optional)"
+},
+{
+"e": "`save(obj)`",
+"d": "**Inserta o actualiza**: no hay `insert()` ni `update()`",
+"c": "save(obj) (inserta o actualiza)"
+},
+{
+"e": "`findByDni`, `countBy…`, `existsBy…`",
+"d": "**Consulta derivada**: Spring lee el nombre del método y genera la JPQL",
+"c": "spring traduce el nombre del método a jpql"
+},
+{
+"e": "`@Query(\"SELECT a FROM Alumno a WHERE …\")`",
+"d": "Cuando el nombre no basta: JPQL escrita a mano (con `nativeQuery=true`, SQL nativa)",
+"c": "si hace falta, @query("
+},
+{
+"e": "`@GeneratedValue(strategy = GenerationType.IDENTITY)`",
+"d": "La PK la genera la base de datos (autoincremento)",
+"c": "la bd genera la pk (autoincremento o columna identity)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En `interface PlazaRepository extends JpaRepository<Plaza, Integer>`, ¿qué es `Integer`?",
+"ok": "El tipo de la clave primaria de `Plaza`",
+"dis": [
+"El número máximo de plazas que devuelve `findAll()`",
+"El tipo de lo que devuelve `count()`",
+"El número de la versión de la entidad"
+],
+"pq": "`JpaRepository<Entidad, TipoDeLaClave>`: el segundo tipo es el del `@Id`.",
+"id": "jee-data-081743b1"
+},
+{
+"k": "elige",
+"en": "¿Qué devuelve `repository.findById(7)` en Spring Data?",
+"ok": "Un `Optional<Alumno>`, que puede estar vacío",
+"dis": [
+"Un `Alumno`, o `null` si no existe",
+"Una `List<Alumno>` con un elemento",
+"Lanza una excepción si no existe"
+],
+"pq": "`findById` envuelve el resultado en `Optional`: después se usa `orElse`, `orElseThrow` o `map`.",
+"id": "jee-data-6b326abd"
+},
+{
+"k": "elige",
+"en": "Quieres actualizar el teléfono de un alumno que ya existe. ¿Qué método del repositorio usas?",
+"ok": "`save(alumno)`",
+"dis": [
+"`update(alumno)`",
+"`merge(alumno)`",
+"`persist(alumno)`"
+],
+"pq": "En Spring Data `save` inserta o actualiza. `merge` y `persist` son del `EntityManager` de JPA.",
+"id": "jee-data-caf7d30a"
+},
+{
+"k": "elige",
+"en": "¿Qué método puedes declarar en el repositorio, sin implementarlo, para buscar por el campo `email`?",
+"ok": "`Optional<Alumno> findByEmail(String email);`",
+"dis": [
+"`Optional<Alumno> searchEmail(String email);`",
+"`Optional<Alumno> getWhereEmail(String email);`",
+"`Optional<Alumno> selectEmail(String email);`"
+],
+"pq": "Consulta derivada: `findBy` + nombre del campo. Spring genera la consulta a partir del nombre.",
+"id": "jee-data-7ab9568c"
+},
+{
+"k": "predice",
+"en": "¿Qué responde `GET /alumnos/99` si el alumno 99 no existe?",
+"code": "@GetMapping(\"/alumnos/{id}\")\npublic ResponseEntity<Alumno> uno(@PathVariable Long id) {\n  return repo.findById(id)\n    .map(ResponseEntity::ok)\n    .orElse(ResponseEntity.notFound().build());\n}",
+"ok": "404 Not Found",
+"dis": [
+"200 con el cuerpo vacío",
+"500, por un NullPointerException",
+"204 No Content"
+],
+"pq": "`findById` da un `Optional` vacío, y `orElse` devuelve `notFound()`, que es 404.",
+"id": "jee-data-4ea76f5d"
+},
+{
+"k": "hueco",
+"en": "Contar los alumnos de un curso sin escribir la consulta: `long ___(String curso);`",
+"a": [
+"countByCurso"
+],
+"pq": "`countBy` + el campo: consulta derivada que devuelve el número.",
+"id": "jee-data-26198826"
+}
+],
+"cz": [
+"En Spring Data, {{c1::findById}} devuelve un {{c2::Optional}} y {{c3::save}} inserta o actualiza."
+]
+},
+{
+"id": "jee-security",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "Spring Security: 401 · 403 · permitAll · hasRole · BCrypt",
+"ex": "aún no ha caído (el programa dice «seguridad»)",
+"rows": [
+{
+"e": "**401**",
+"d": "Falla la **autenticación**: no sabe quién eres",
+"c": "autenticación = quién eres (falla → 401)"
+},
+{
+"e": "**403**",
+"d": "Falla la **autorización**: sabe quién eres, pero no puedes hacer eso",
+"c": "autorización = qué puedes hacer (falla → 403)"
+},
+{
+"e": "`SecurityFilterChain`",
+"d": "El *bean* donde se dice qué URL exige qué; sustituye a `WebSecurityConfigurerAdapter`",
+"c": "desde spring security 6 sustituye a websecurityconfigureradapter"
+},
+{
+"e": "`permitAll()` / `authenticated()` / `hasRole(\"ADMIN\")`",
+"d": "Todos / cualquier usuario autenticado / solo los que tienen el rol",
+"c": ".anyrequest().authenticated())"
+},
+{
+"e": "`hasRole('ADMIN')` frente a `hasAuthority('X')`",
+"d": "`hasRole` añade el prefijo **`ROLE_`**; `hasAuthority` compara el nombre exacto",
+"c": "comprueba la autoridad role_admin (spring añade el prefijo role_)"
+},
+{
+"e": "`BCryptPasswordEncoder`",
+"d": "Las contraseñas se guardan con un *hash* lento y con sal; nunca en claro, ni con MD5 o SHA-1",
+"c": "se usa bcrypt, argon2 o pbkdf2, que son lentos y llevan sal"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un usuario que ha iniciado sesión con rol `USER` entra en `/admin/informes`, que exige `ADMIN`. ¿Qué código HTTP recibe?",
+"ok": "403 Forbidden",
+"dis": [
+"401 Unauthorized",
+"404 Not Found",
+"400 Bad Request"
+],
+"pq": "Sabe quién es (autenticado), pero no tiene permiso: es autorización, 403.",
+"id": "jee-security-e1273103"
+},
+{
+"k": "elige",
+"en": "Una petición a `/api/notas` llega sin token cuando se exige autenticación. ¿Qué código HTTP recibe?",
+"ok": "401 Unauthorized",
+"dis": [
+"403 Forbidden",
+"404 Not Found",
+"405 Method Not Allowed"
+],
+"pq": "No se sabe quién es: falla la autenticación, 401.",
+"id": "jee-security-0028b744"
+},
+{
+"k": "elige",
+"en": "¿Qué regla deja entrar en `/publico/**` sin iniciar sesión?",
+"ok": "`.requestMatchers(\"/publico/**\").permitAll()`",
+"dis": [
+"`.requestMatchers(\"/publico/**\").authenticated()`",
+"`.requestMatchers(\"/publico/**\").hasRole(\"PUBLIC\")`",
+"`.requestMatchers(\"/publico/**\").denyAll()`"
+],
+"pq": "`permitAll` = todo el mundo; `authenticated` exige iniciar sesión, y `denyAll`, nadie.",
+"id": "jee-security-b9fa009d"
+},
+{
+"k": "elige",
+"en": "Con `hasRole(\"ADMIN\")`, ¿qué autoridad tiene que tener el usuario?",
+"ok": "`ROLE_ADMIN`",
+"dis": [
+"`ADMIN`, exactamente",
+"`ADMIN_ROLE`",
+"Cualquiera que contenga «ADMIN»"
+],
+"pq": "`hasRole` añade el prefijo `ROLE_`; para el nombre exacto se usa `hasAuthority`.",
+"id": "jee-security-d62d7640"
+},
+{
+"k": "elige",
+"en": "¿Cómo se deben guardar las contraseñas de los usuarios?",
+"ok": "Con `BCryptPasswordEncoder`, que aplica un hash lento con sal",
+"dis": [
+"Con MD5, porque es rápido",
+"Cifradas con AES, para poder recuperarlas",
+"En claro, porque la base de datos ya está protegida"
+],
+"pq": "Un hash rápido (MD5, SHA-1) se rompe por fuerza bruta. BCrypt, Argon2 o PBKDF2 son lentos y llevan sal.",
+"id": "jee-security-71ae7fed"
+},
+{
+"k": "hueco",
+"en": "En Spring Security 6, la configuración de qué URL exige qué se hace en un bean `___`",
+"a": [
+"SecurityFilterChain"
+],
+"pq": "Sustituye a `WebSecurityConfigurerAdapter`, que ya no se usa.",
+"id": "jee-security-21057aad"
+}
+],
+"cz": [
+"Si falla la autenticación, Spring Security responde {{c1::401}}; si falla la autorización, {{c2::403}}. hasRole('ADMIN') busca la autoridad {{c3::ROLE_ADMIN}}."
+]
+},
+{
+"id": "jee-maven",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "mvn spring-boot:run · fases · scopes",
+"ex": "2025 LI supuesto 7",
+"rows": [
+{
+"e": "`mvn spring-boot:run`",
+"d": "Arranca la aplicación Spring Boot: es un **goal** de plugin (`plugin:goal`)",
+"c": "arrancar: mvn spring-boot:run"
+},
+{
+"e": "Fases",
+"d": "`validate → compile → test → package → verify → install → deploy`; al pedir una, se hacen **todas las anteriores**",
+"c": "al pedir una fase se ejecutan todas las anteriores",
+"ct": "B3-T5.1"
+},
+{
+"e": "`install` / `deploy`",
+"d": "Copia al repositorio **local** (`~/.m2`) / sube al **remoto**",
+"c": "install (copia al repositorio local ~/.m2)",
+"ct": "B3-T5.1"
+},
+{
+"e": "Scope `provided`",
+"d": "Para compilar, pero **la pone el servidor**; no se empaqueta",
+"c": "para compilar, pero la pone el servidor",
+"ct": "B3-T5.1"
+},
+{
+"e": "Scope `test` / `runtime`",
+"d": "Solo en las pruebas / solo al ejecutar (ej. el driver JDBC)",
+"c": "solo al ejecutar (ej. el driver jdbc)",
+"ct": "B3-T5.1"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué comando de Maven genera el `.jar` en `target/` sin pasar las pruebas?",
+"ok": "`mvn package -DskipTests`",
+"dis": [
+"`mvn spring-boot:run`",
+"`mvn install -DnoTests`",
+"`mvn deploy`"
+],
+"pq": "`package` empaqueta y `-DskipTests` se salta las pruebas. `spring-boot:run` arranca la aplicación.",
+"id": "jee-maven-81e10e59"
+},
+{
+"k": "elige",
+"en": "La API de Servlet la pone Tomcat. ¿Con qué scope se declara la dependencia?",
+"ok": "`provided`",
+"dis": [
+"`compile`",
+"`runtime`",
+"`system`"
+],
+"pq": "`provided` = se usa para compilar, pero la pone el servidor y no se empaqueta.",
+"id": "jee-maven-daf6917a"
+},
+{
+"k": "hueco",
+"en": "Para arrancar la aplicación Spring Boot con Maven: `mvn spring-boot:___`",
+"a": [
+"run"
+],
+"pq": "Es el goal `run` del plugin `spring-boot` (`plugin:goal`).",
+"id": "jee-maven-c67d80b3"
+},
+{
+"k": "hueco",
+"en": "`mvn ___` compila, pasa las pruebas y deja el `.jar` en `target/`",
+"a": [
+"package"
+],
+"pq": "`package` ejecuta antes `validate`, `compile` y `test`.",
+"id": "jee-maven-e8d2080b"
+}
+],
+"cz": [
+"Spring Boot se arranca con {{c1::mvn spring-boot:run}}; mvn {{c2::install}} copia el artefacto al repositorio local ~/.m2."
+]
+},
+{
+"id": "jee-servlet",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "Servlet: init · service · destroy · @WebServlet",
+"ex": "",
+"rows": [
+{
+"e": "`init()`",
+"d": "**Una vez**, al cargar el servlet",
+"c": "init() una vez"
+},
+{
+"e": "`service()`",
+"d": "**En cada petición**: reparte a `doGet`, `doPost`…",
+"c": "service() por petición"
+},
+{
+"e": "`destroy()`",
+"d": "Al **apagar**",
+"c": "destroy() al apagar"
+},
+{
+"e": "`@WebServlet(\"url\")`",
+"d": "Configura el servlet sin `web.xml`. `@WebServer` no existe",
+"c": "con @webservlet(\"url\") (no @webserver)"
+},
+{
+"e": "`HttpServlet`",
+"d": "Se **hereda** de `HttpServlet`; no se implementa `Servlet`",
+"c": "se hereda httpservlet, no se implementa servlet"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué método del servlet se ejecuta en cada petición?",
+"ok": "`service()`",
+"dis": [
+"`init()`",
+"`destroy()`",
+"`main()`"
+],
+"pq": "`init()` una vez, `service()` por petición y `destroy()` al apagar.",
+"id": "jee-servlet-70a02ec5"
+},
+{
+"k": "hueco",
+"en": "Para mapear un servlet a `/alta` sin `web.xml`: `@___(\"/alta\")`",
+"a": [
+"WebServlet"
+],
+"pq": "Es `@WebServlet`; `@WebServer` no existe.",
+"id": "jee-servlet-3227119a"
+}
+],
+"cz": [
+"El ciclo de vida de un servlet es {{c1::init()}} una vez, {{c2::service()}} en cada petición y {{c3::destroy()}} al apagar."
+]
+},
+{
+"id": "jee-jms",
+"g": "jee",
+"t": "B3-T5.2",
+"tit": "JMS Queue · Topic · EAGER · LAZY",
+"ex": "",
+"rows": [
+{
+"e": "Queue",
+"d": "**1:1**: un solo consumidor",
+"c": "queue 1:1 (un solo consumidor)"
+},
+{
+"e": "Topic",
+"d": "**1:N**: multidifusión",
+"c": "topic 1:n (multidifusión)"
+},
+{
+"e": "EAGER",
+"d": "Trae todo lo relacionado de golpe (peligroso)",
+"c": "eager (trae todo, peligroso)"
+},
+{
+"e": "LAZY",
+"d": "Solo lo pedido",
+"c": "lazy (solo lo pedido"
+},
+{
+"e": "JPQL / NativeQuery",
+"d": "Consulta sobre **clases** / SQL puro",
+"c": "jpql usa clases en vez de tablas; nativequery = sql puro"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Cada aviso debe llegar a todos los servicios suscritos. ¿Qué destino JMS usas?",
+"ok": "Topic",
+"dis": [
+"Queue",
+"DataSource",
+"JNDI"
+],
+"pq": "Topic = 1:N (multidifusión); Queue = 1:1.",
+"id": "jee-jms-d655a9b0"
+},
+{
+"k": "elige",
+"en": "En JPA, ¿qué consulta se escribe sobre las clases y no sobre las tablas?",
+"ok": "JPQL",
+"dis": [
+"NativeQuery",
+"JDBC",
+"DDL"
+],
+"pq": "JPQL usa clases; NativeQuery es SQL puro.",
+"id": "jee-jms-ad0c045c"
+}
+],
+"cz": [
+"En JMS, una {{c1::Queue}} es 1:1 y un {{c2::Topic}} es 1:N."
+]
+},
+{
+"id": "net-clr",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "CLR · CIL · CLI · CTS · CLS · VES",
+"ex": "2025 LI 48 · 2025 PI 26 · 2018 PI 29",
+"rows": [
+{
+"e": "CLR",
+"d": "Motor de ejecución (≈ JRE): hilos, **excepciones**, **recolección de basura**, compila CIL a nativo",
+"c": "es el motor de ejecución de .net: gestión de hilos, gestión de excepciones, recolección de basura"
+},
+{
+"e": "CIL (antes MSIL)",
+"d": "Código intermedio (≈ bytecode)",
+"c": "antes llamado msil. ≈ bytecode"
+},
+{
+"e": "CLI",
+"d": "**Todo el estándar** .NET",
+"c": "cli | common language infrastructure | todo el estándar .net"
+},
+{
+"e": "CTS / CLS",
+"d": "Qué **tipos** son compatibles / qué **características** debe cumplir un lenguaje",
+"c": "cts = qué tipos existen y son compatibles; cls = qué características mínimas debe cumplir un lenguaje para ser compatible"
+},
+{
+"e": "VES",
+"d": "Un runtime de la CLI: el CLR es su implementación",
+"c": "clr = implementación de ves"
+},
+{
+"e": "MSBuild, Kestrel, NuGet",
+"d": "Compilación / servidor web / paquetes (no ejecutan el código)",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué hace el CLR de .NET?",
+"ok": "Ejecuta el CIL: hilos, excepciones, recolección de basura y paso a código nativo",
+"dis": [
+"Compila el proyecto y empaqueta los ensamblados",
+"Sirve las aplicaciones web en Linux",
+"Descarga los paquetes del repositorio"
+],
+"pq": "Compilar es cosa de MSBuild, servir la web de Kestrel y los paquetes, de NuGet.",
+"id": "net-clr-37654800"
+},
+{
+"k": "elige",
+"en": "¿Qué define qué características debe cumplir un lenguaje para ser compatible con .NET?",
+"ok": "CLS",
+"dis": [
+"CTS",
+"CLI",
+"CIL"
+],
+"pq": "CTS = tipos compatibles; CLS = características de los lenguajes compatibles.",
+"id": "net-clr-45dc3799"
+},
+{
+"k": "hueco",
+"en": "El código intermedio de .NET se llama CIL; antes se llamaba ___",
+"a": [
+"MSIL"
+],
+"pq": "CIL (antes MSIL) ≈ bytecode de Java.",
+"id": "net-clr-faefbecb"
+}
+],
+"cz": [
+"En .NET, el {{c1::CLR}} ejecuta el código {{c2::CIL}} (antes MSIL) y gestiona excepciones y recolección de basura."
+]
+},
+{
+"id": "net-jit",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "JIT · AOT · NGen",
+"ex": "",
+"rows": [
+{
+"e": "JIT",
+"d": "Compila **durante la ejecución**, a petición",
+"c": "durante la ejecución, a petición"
+},
+{
+"e": "AOT",
+"d": "Compila **antes** de ejecutar, al publicar",
+"c": "antes de ejecutar (al publicar)"
+},
+{
+"e": "NGen",
+"d": "Compila **al instalar**: un «JIT persistente»",
+"c": "al instalar: es como un «jit persistente»"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Publicar una aplicación ya compilada a código nativo, que no necesita JIT en el equipo de destino, es:",
+"ok": "AOT (Ahead-Of-Time)",
+"dis": [
+"JIT (Just-In-Time)",
+"NGen",
+"CIL"
+],
+"pq": "AOT compila antes, al publicar. NGen compila al instalar y JIT al ejecutar.",
+"id": "net-jit-eb58e777"
+}
+],
+"cz": [
+"{{c1::JIT}} compila al ejecutar, {{c2::AOT}} antes de ejecutar (al publicar) y {{c3::NGen}} al instalar."
+]
+},
+{
+"id": "net-ado",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "ADO.NET · Entity Framework · LINQ · DataSet · DataReader",
+"ex": "2022 PI 25 · 2018 LI 56",
+"rows": [
+{
+"e": "ADO.NET",
+"d": "BD de **bajo nivel** (≈ JDBC): el programador escribe la SQL",
+"c": "api de bbdd de bajo nivel (≈ jdbc). el programador escribe las sql."
+},
+{
+"e": "Entity Framework",
+"d": "**ORM** de alto nivel (≈ JPA): sin SQL a mano",
+"c": "ef = orm, sin sql escrita por el programador"
+},
+{
+"e": "LINQ",
+"d": "La **misma consulta** sobre memoria, BD o XML",
+"c": "linq = consulta uniforme sobre cualquier fuente (memoria, bd, xml)"
+},
+{
+"e": "DataSet",
+"d": "Modo **desconectado**: se rellena con un `DataAdapter`",
+"c": "dataset: conjunto desconectado de datos que tiene que rellenarse usando un xxdataadapter"
+},
+{
+"e": "DataReader",
+"d": "Modo **conectado** (≈ `ResultSet`)",
+"c": "datareader (≈ resultset de java)"
+},
+{
+"e": "`Connection`, `Command`",
+"d": "Conexión / sentencia. El objeto `Operation` **no existe**",
+"c": "xxconnection, xxcommand (select, update)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres escribir tú la SQL y leer las filas una a una con un `DataReader`. ¿Qué usas en .NET?",
+"ok": "ADO.NET",
+"dis": [
+"Entity Framework",
+"LINQ",
+"Razor"
+],
+"pq": "ADO.NET = bajo nivel, SQL a mano (≈ JDBC). Entity Framework es el ORM, sin SQL a mano.",
+"id": "net-ado-7aea5b57"
+},
+{
+"k": "elige",
+"en": "En ADO.NET, ¿qué objeto lanza una sentencia SQL contra la base de datos?",
+"ok": "`Command`",
+"dis": [
+"`Query`",
+"`DataSet`",
+"`DataTable`"
+],
+"pq": "`Connection` conecta y `Command` ejecuta; `DataSet`/`DataTable` guardan datos desconectados.",
+"id": "net-ado-5ef272c7"
+}
+],
+"cz": [
+"En .NET, {{c1::ADO.NET}} es el acceso de bajo nivel (≈ JDBC) y {{c2::Entity Framework}} el ORM (≈ JPA)."
+]
+},
+{
+"id": "net-dotnet",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "dotnet add package · new · build · run · NuGet",
+"ex": "2024 LI supuesto 16 · 2026 LI supuesto 5 · 2019 LI 47",
+"rows": [
+{
+"e": "`dotnet add package X`",
+"d": "Añade un paquete **NuGet** al proyecto. `dotnet install` no existe",
+"c": "dotnet add package itext"
+},
+{
+"e": "`dotnet package add X`",
+"d": "Forma nueva («sustantivo primero») de .NET 10; la antigua sigue valiendo. En 2026 el INAP dio esta por buena",
+"c": ""
+},
+{
+"e": "`dotnet new` / `build` / `run`",
+"d": "Crear proyecto / compilar / compilar y ejecutar",
+"c": "run | compila y ejecuta"
+},
+{
+"e": "NuGet",
+"d": "**Administrador de paquetes** (≈ dependencias de Maven)",
+"c": "nuget: equivalente a la gestión de dependencias"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres añadir el paquete NuGet `Serilog` al proyecto. ¿Qué comando usas?",
+"ok": "`dotnet add package Serilog`",
+"dis": [
+"`dotnet new Serilog`",
+"`dotnet build Serilog`",
+"`dotnet restore Serilog`"
+],
+"pq": "Un paquete NuGet se añade con `dotnet add package`. `new` crea proyectos y `build` compila.",
+"id": "net-dotnet-19312831"
+},
+{
+"k": "elige",
+"en": "¿Qué es nuget.org?",
+"ok": "El repositorio central de los paquetes NuGet (≈ el repositorio central de Maven)",
+"dis": [
+"La web de descarga del SDK de .NET",
+"El servidor web de ASP.NET Core",
+"Un compilador de C# en línea"
+],
+"pq": "NuGet gestiona las dependencias y nuget.org guarda las librerías, como el repositorio central de Maven.",
+"id": "net-dotnet-aa6c52ee"
+},
+{
+"k": "hueco",
+"en": "`dotnet ___ console` crea un proyecto de consola nuevo",
+"a": [
+"new"
+],
+"pq": "`new` crea el proyecto desde una plantilla; `run` lo compila y lo ejecuta.",
+"id": "net-dotnet-6f765c22"
+}
+],
+"cz": [
+"En .NET, un paquete NuGet se añade con {{c1::dotnet add package}} (en .NET 10 también dotnet package add); dotnet install no existe."
+]
+},
+{
+"id": "net-async",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "async Task · async Task<int> · async void · await",
+"ex": "2025 LI supuesto 9",
+"rows": [
+{
+"e": "`async Task Metodo()`",
+"d": "Asíncrono **sin valor** de retorno",
+"c": "async task metodo() | método asíncrono sin valor de retorno"
+},
+{
+"e": "`async Task<int> Metodo()`",
+"d": "Asíncrono que **devuelve un `int`**",
+"c": "async task<int> metodo() | asíncrono que devuelve un int"
+},
+{
+"e": "`async void`",
+"d": "Solo para **manejadores de eventos**",
+"c": "solo para manejadores de eventos"
+},
+{
+"e": "`await`",
+"d": "Va **dentro**, delante de la llamada; nunca en la firma",
+"c": "async va en la firma; await va dentro"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "El método asíncrono `ObtenerNotaAsync` tiene que devolver un `double`. ¿Qué firma es correcta?",
+"ok": "`async Task<double> ObtenerNotaAsync()`",
+"dis": [
+"`async double ObtenerNotaAsync()`",
+"`await Task<double> ObtenerNotaAsync()`",
+"`Task async<double> ObtenerNotaAsync()`"
+],
+"pq": "`async Task<T>` en la firma para devolver un valor; `await` va dentro del cuerpo.",
+"id": "net-async-bf8ecf8b"
+},
+{
+"k": "escribe",
+"en": "Escribe la firma y el cuerpo de un método `ContarAsync` asíncrono que devuelva un `int`: espera a `repo.TotalAsync()` y devuelve el resultado.",
+"chk": [
+[
+"async Task<int> en la firma",
+"async\\s+Task\\s*<\\s*int\\s*>\\s+ContarAsync\\s*\\("
+],
+[
+"await dentro",
+"await\\s+repo\\s*\\.\\s*TotalAsync\\s*\\("
+],
+[
+"devuelve el resultado",
+"return\\b"
+]
+],
+"sol": "public async Task<int> ContarAsync()\n{\n    int total = await repo.TotalAsync();\n    return total;\n}",
+"pq": "`async Task<int>` en la firma y `await` dentro, delante de la llamada.",
+"id": "net-async-9c60a955"
+}
+],
+"cz": [
+"Un método asíncrono de C# que devuelve un int se declara {{c1::async Task<int>}}; {{c2::await}} va dentro, nunca en la firma."
+]
+},
+{
+"id": "net-nulos",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "int? · ?? · ??= · ?.",
+"ex": "2024 LI supuesto 20",
+"rows": [
+{
+"e": "`int?`",
+"d": "Tipo de valor **anulable** (= `Nullable<int>`)",
+"c": "tipo de valor anulable (= nullable<int>)"
+},
+{
+"e": "`a ?? b`",
+"d": "Fusión de nulos: `a` si no es nulo; si lo es, `b`",
+"c": "fusión de nulos"
+},
+{
+"e": "`a ??= b`",
+"d": "Asigna `b` solo si `a` es nulo",
+"c": "asigna b a a solo si a es nulo"
+},
+{
+"e": "`obj?.Prop`",
+"d": "Acceso condicional: `null` en vez de excepción",
+"c": "acceso condicional"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Cuánto vale `n`?",
+"code": "int? plazas = null;\nint n = plazas ?? 0;",
+"ok": "0",
+"dis": [
+"null",
+"Da error de compilación",
+"Lanza una NullReferenceException"
+],
+"pq": "`int?` admite `null`, y `??` da el valor de la derecha cuando el de la izquierda es nulo.",
+"id": "net-nulos-f1c91b36"
+},
+{
+"k": "hueco",
+"en": "Si `nombre` es nulo, usar «Anónimo»: `var n = nombre ___ \"Anónimo\";`",
+"a": [
+"??"
+],
+"pq": "`??` devuelve el de la izquierda si no es nulo y, si lo es, el de la derecha.",
+"id": "net-nulos-51488063"
+}
+],
+"cz": [
+"En C#, {{c1::int?}} es un int que admite null y {{c2::??}} da un valor alternativo si algo es nulo."
+]
+},
+{
+"id": "net-logger",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "ILogger: LogInformation · LogWarning · LogError",
+"ex": "2025 LI supuesto 8",
+"rows": [
+{
+"e": "`LogTrace` < `LogDebug` < `LogInformation`",
+"d": "Los tres niveles más bajos",
+"c": "logtrace < logdebug < loginformation < logwarning < logerror < logcritical"
+},
+{
+"e": "`LogWarning` / `LogError` / `LogCritical`",
+"d": "Aviso / error / crítico",
+"c": "logwarning"
+},
+{
+"e": "`Log(…)`",
+"d": "Exige el nivel: `logger.Log(LogLevel.Information, \"…\")`",
+"c": "log(loglevel.x, …)"
+},
+{
+"e": "`LogWarn`, `LogInfo`, `Error`",
+"d": "**No existen** en `ILogger` (son de log4j o NLog)",
+"c": "logwarn/loginfo no existen"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Quieres registrar con `ILogger` un error al conectar con la base de datos. ¿Qué línea es correcta?",
+"ok": "`logger.LogError(\"No se pudo conectar con la BD\");`",
+"dis": [
+"`logger.LogErr(\"No se pudo conectar con la BD\");`",
+"`logger.Log(\"No se pudo conectar con la BD\");`",
+"`logger.LogFail(\"No se pudo conectar con la BD\");`"
+],
+"pq": "Hay un método por nivel: `LogError` para errores. `Log(…)` exige además el `LogLevel`.",
+"id": "net-logger-1fbdc231"
+},
+{
+"k": "hueco",
+"en": "Un aviso (nivel Warning) con ILogger: `logger.___(\"Plazo a punto de vencer\");`",
+"a": [
+"LogWarning"
+],
+"pq": "Es `LogWarning`; `LogWarn` no existe.",
+"id": "net-logger-9854c5aa"
+}
+],
+"cz": [
+"En ILogger de .NET el método informativo es {{c1::LogInformation}} y el de aviso {{c2::LogWarning}}; LogWarn y LogInfo no existen."
+]
+},
+{
+"id": "net-arrays",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "Arrays en C#: int[] x · new[] · .Length · .Count",
+"ex": "2019 LI supuesto 14",
+"rows": [
+{
+"e": "Corchetes",
+"d": "Van con el **tipo**: `int[] x`. `int x[]` es de C/Java, no de C#",
+"c": "los corchetes van con el tipo (int[] x), nunca con el nombre"
+},
+{
+"e": "`new[] {1, 2, 3}`",
+"d": "Tipo inferido",
+"c": "int[] c = new[] {1, 2, 3}; // tipo inferido"
+},
+{
+"e": "`new {1, 2, 3}`",
+"d": "No vale: eso es la sintaxis de un tipo anónimo",
+"c": ""
+},
+{
+"e": "`.Length` / `.Count`",
+"d": "Longitud de un array / de una lista",
+"c": "longitud: .length en arrays y .count en listas"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué línea de C# NO compila?",
+"ok": "`string nombres[] = {\"Ana\", \"Luis\"};`",
+"dis": [
+"`string[] nombres = {\"Ana\", \"Luis\"};`",
+"`string[] nombres = new[] {\"Ana\", \"Luis\"};`",
+"`string[] nombres = new string[2];`"
+],
+"pq": "En C# los corchetes van con el tipo, nunca detrás del nombre.",
+"id": "net-arrays-17e74098"
+},
+{
+"k": "hueco",
+"en": "Número de elementos de un `int[] notas`: `notas.___`",
+"a": [
+"Length"
+],
+"pq": "Array → `.Length`; `List<T>` → `.Count`.",
+"id": "net-arrays-59782f04"
+}
+],
+"cz": [
+"En C# los corchetes van con el {{c1::tipo}} (int[] x); la longitud de un array es {{c2::.Length}} y la de una lista {{c3::.Count}}."
+]
+},
+{
+"id": "net-using",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "using · IDisposable · Dispose()",
+"ex": "2019 LI supuesto 13",
+"rows": [
+{
+"e": "`using (…) { }`",
+"d": "Libera el recurso al salir del bloque: llama a `Dispose()`",
+"c": "using (var conn = new sqlconnection(cadena)) // llama a dispose() al salir"
+},
+{
+"e": "`IDisposable`",
+"d": "El recurso tiene que implementarla para que `using` funcione",
+"c": "los objetos/recursos deben tener implementado idisposable para que using funcione"
+},
+{
+"e": "Equivalente en Java",
+"d": "try-with-resources",
+"c": "using + idisposable | try-with-resources"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué pasa al salir de este bloque?",
+"code": "using (var lector = new StreamReader(\"datos.txt\"))\n{\n    Console.WriteLine(lector.ReadLine());\n}",
+"ok": "Se llama solo a `lector.Dispose()` y el fichero queda liberado",
+"dis": [
+"Nada: hay que cerrarlo a mano con `Close()`",
+"Se borra el fichero",
+"No compila: `using` solo sirve para importar namespaces"
+],
+"pq": "El bloque `using` llama a `Dispose()` al salir; el objeto tiene que implementar `IDisposable`.",
+"id": "net-using-33fdaee5"
+}
+],
+"cz": [
+"En C#, el bloque {{c1::using}} llama a Dispose() al salir; el objeto debe implementar {{c2::IDisposable}}."
+]
+},
+{
+"id": "net-ui",
+"g": "net",
+"t": "B3-T5.3",
+"tit": ".NET MAUI · Blazor · WPF · Windows Forms · Xamarin",
+"ex": "2024 LI 43 · 2022 LI supuesto 9 · 2018 PI 32",
+"rows": [
+{
+"e": ".NET MAUI",
+"d": "Apps **nativas móviles y de escritorio** con C# y XAML; sucesor de Xamarin.Forms",
+"c": ".net maui (multi-platform app ui, 2022): sucesor de xamarin.forms"
+},
+{
+"e": "Blazor",
+"d": "Interfaces **web** con C# en lugar de JavaScript",
+"c": "blazor: interfaces web con c# en lugar de javascript"
+},
+{
+"e": "WPF / Windows Forms",
+"d": "Escritorio, **solo Windows**",
+"c": "escritorio, solo windows"
+},
+{
+"e": "Xamarin",
+"d": "Multiplataforma de Microsoft, antecesor de MAUI (sin soporte desde mayo de 2024)",
+"c": "era la base de xamarin (sin soporte desde mayo de 2024)"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Hay que hacer una app nativa para Android, iOS y Windows con un único código en C#. ¿Qué usas?",
+"ok": ".NET MAUI",
+"dis": [
+"WPF",
+"Windows Forms",
+"Blazor"
+],
+"pq": "MAUI = apps nativas móviles y de escritorio con C# y XAML. WPF y WinForms son solo para Windows, y Blazor es web.",
+"id": "net-ui-22708e70"
+},
+{
+"k": "elige",
+"en": "Quieres hacer la interfaz web en C# en vez de JavaScript. ¿Qué usas?",
+"ok": "Blazor",
+"dis": [
+".NET MAUI",
+"WPF",
+"Windows Forms"
+],
+"pq": "Blazor = web con C#. MAUI es móvil y escritorio, y WPF y WinForms, escritorio Windows.",
+"id": "net-ui-1bef1493"
+}
+],
+"cz": [
+"{{c1::.NET MAUI}} hace apps nativas móviles y de escritorio con C# y XAML; {{c2::Blazor}} hace interfaces web con C#."
+]
+},
+{
+"id": "net-poco",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "POCO · ensamblado · GAC",
+"ex": "2022 LI 49 · 2025 LI 49",
+"rows": [
+{
+"e": "POCO",
+"d": "Plain Old CLR Object: **solo propiedades o campos públicos**; sin métodos, eventos ni delegados",
+"c": "poco (plain old clr object): estructura con solo propiedades o campos públicos"
+},
+{
+"e": "Ensamblado",
+"d": "`.dll` o `.exe` con el CIL; se carga **solo si se necesita**",
+"c": "se cargan en memoria solo cuando se necesitan"
+},
+{
+"e": "GAC",
+"d": "**Global Assembly Cache**: compartir ensamblados en .NET Framework (no «GAP»)",
+"c": "global assembly cache, no «gap»"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál de estas clases es un POCO?",
+"ok": "`public class AlumnoDto { public int Id { get; set; } public string Nombre { get; set; } }`",
+"dis": [
+"`public class Alumno : Persona { public int Id { get; set; } }`",
+"`public class Alumno { public event EventHandler Cambio; }`",
+"`public class Alumno { public void Matricular() { } }`"
+],
+"pq": "Un POCO solo tiene propiedades o campos públicos: no hereda ni tiene métodos, eventos ni delegados.",
+"id": "net-poco-1230c5ff"
+},
+{
+"k": "elige",
+"en": "En .NET Framework, ¿dónde se ponen los ensamblados para compartirlos entre aplicaciones?",
+"ok": "En la GAC (Global Assembly Cache)",
+"dis": [
+"En nuget.org",
+"En el `web.config`",
+"En el CLR"
+],
+"pq": "La GAC es la caché global de ensamblados (≈ classpath).",
+"id": "net-poco-fc978c49"
+}
+],
+"cz": [
+"Un {{c1::POCO}} solo tiene propiedades o campos públicos; los ensamblados se comparten en la {{c2::GAC}} (Global Assembly Cache)."
+]
+},
+{
+"id": "net-linq",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "LINQ y EF Core: Where · Contains · ToListAsync",
+"ex": "2026 LI supuesto 6",
+"rows": [
+{
+"e": "`Where(u => …)`",
+"d": "Filtra: se aplica al `DbSet` (`context.Usuarios.Where(…)`)",
+"c": "var mayores = alumnos.where(a => a.edad >= 18)"
+},
+{
+"e": "`x.Nombre.Contains(\"a\")`",
+"d": "Se traduce a `LIKE '%a%'`. `.Like()` no existe en C#",
+"c": "se traduce a like '%a%'"
+},
+{
+"e": "`lista.Contains(x.Id)`",
+"d": "Se traduce a `IN (…)`",
+"c": "se traduce a in (…)"
+},
+{
+"e": "`await ToListAsync()`",
+"d": "Ejecuta la consulta sin bloquear; hasta entonces no se ejecuta",
+"c": "ejecuta la consulta sin bloquear el hilo"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Alumnos cuyo `Email` contiene «@educa», con EF Core:",
+"ok": "`await context.Alumnos.Where(a => a.Email.Contains(\"@educa\")).ToListAsync();`",
+"dis": [
+"`await context.Alumnos.Where(a => a.Email == \"%@educa%\").ToListAsync();`",
+"`await context.Alumnos.Select(a => a.Email.Contains(\"@educa\")).ToListAsync();`",
+"`await context.Alumnos.Filter(a => a.Email.Contains(\"@educa\")).ToListAsync();`"
+],
+"pq": "`Where` filtra y `Contains` se traduce a `LIKE '%…%'`. `Select` devolvería una lista de `true`/`false`, y `Filter` no existe.",
+"id": "net-linq-d3af64ad"
+},
+{
+"k": "escribe",
+"en": "Con EF Core, obtén de forma asíncrona la lista de alumnos (`context.Alumnos`) con `Edad` mayor o igual que 18.",
+"chk": [
+[
+"filtra con Where",
+"context\\s*\\.\\s*Alumnos\\s*\\.\\s*Where\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\s*\\.\\s*Edad\\s*>=\\s*18\\s*\\)"
+],
+[
+"asíncrono con ToListAsync",
+"\\.ToListAsync\\s*\\(\\s*\\)"
+],
+[
+"con await",
+"await\\s+context"
+]
+],
+"sol": "var mayores = await context.Alumnos.Where(a => a.Edad >= 18).ToListAsync();",
+"pq": "`Where` con una lambda y `await … ToListAsync()` para ejecutarla.",
+"id": "net-linq-d11684e8"
+}
+],
+"cz": [
+"En EF Core, u.Apellido.{{c1::Contains}}(texto) se traduce a LIKE '%texto%' y la consulta se ejecuta con await {{c2::ToListAsync()}}."
+]
+},
+{
+"id": "net-herencia",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "virtual · override · sealed · abstract (C# y VB.NET)",
+"ex": "",
+"rows": [
+{
+"e": "`virtual` / `Overridable`",
+"d": "El método **sí puede** sobrescribirse (con `override`)",
+"c": "el método sí puede ser sobrescrito"
+},
+{
+"e": "`sealed` / `NotInheritable`",
+"d": "**No puede** sobrescribirse, o la clase no se puede heredar (≈ `final`)",
+"c": "una clase abstracta no puede ser sealed"
+},
+{
+"e": "`abstract` / `MustOverride` / `MustInherit`",
+"d": "Los hijos **tienen que** implementarlo",
+"c": "mustoverride: método que se debe sobrescribir en los hijos"
+},
+{
+"e": "VB.NET",
+"d": "`Inherits` (clase o interfaz) e `Implements` (clase → interfaz)",
+"c": "inherits: entre clases y entre interfaces"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En C#, para que un método de la clase base se pueda sobrescribir en las hijas, se declara:",
+"ok": "`virtual`",
+"dis": [
+"`sealed`",
+"`static`",
+"`override`"
+],
+"pq": "En C# hay que declararlo: `virtual` en la base y `override` en la hija.",
+"id": "net-herencia-9454f1a2"
+},
+{
+"k": "elige",
+"en": "En VB.NET, una clase de la que nadie puede heredar se declara:",
+"ok": "`NotInheritable`",
+"dis": [
+"`MustInherit`",
+"`Overridable`",
+"`Shadows`"
+],
+"pq": "`NotInheritable` ≈ `final`; `MustInherit` es justo lo contrario (hay que heredarla).",
+"id": "net-herencia-611a7785"
+}
+],
+"cz": [
+"En C#, un método {{c1::virtual}} se puede sobrescribir con {{c2::override}}; una clase {{c3::sealed}} no se puede heredar."
+]
+},
+{
+"id": "net-valor",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "Paso por valor y por referencia en .NET",
+"ex": "",
+"rows": [
+{
+"e": "Por valor",
+"d": "**Primitivos y estructuras**",
+"c": "valor: primitivos y estructuras."
+},
+{
+"e": "Por referencia",
+"d": "**Strings, arrays, clases y delegados**",
+"c": "referencia: strings, arrays, clases y delegados."
+},
+{
+"e": "Estructuras (`Structure`)",
+"d": "Sin herencia, pero con `Implements`; miembros públicos por defecto",
+"c": "no permiten herencia (inherits), pero sí implements"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "En .NET, ¿qué se pasa por valor?",
+"ok": "Los tipos primitivos y las estructuras",
+"dis": [
+"Los strings y los arrays",
+"Las clases y los delegados",
+"Todo, como en Java"
+],
+"pq": "Por valor: primitivos y estructuras. Por referencia: strings, arrays, clases y delegados.",
+"id": "net-valor-e7e3ac9e"
+}
+],
+"cz": [
+"En .NET se pasan por valor los {{c1::primitivos y las estructuras}}, y por referencia strings, arrays, clases y delegados."
+]
+},
+{
+"id": "net-tests",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "NUnit · xUnit · MSTest · Moq",
+"ex": "",
+"rows": [
+{
+"e": "NUnit",
+"d": "`[TestFixture]` en la clase y `[Test]` en el método",
+"c": "nunit = [testfixture]/[test]"
+},
+{
+"e": "xUnit",
+"d": "`[Fact]` y `[Theory]` (con datos)",
+"c": "xunit = [fact]/[theory]"
+},
+{
+"e": "MSTest",
+"d": "`[TestClass]` y `[TestMethod]`",
+"c": "mstest = [testclass]/[testmethod]"
+},
+{
+"e": "Moq",
+"d": "Objetos simulados (*mocks*)",
+"c": "moq = simulados"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿En qué framework de pruebas de .NET el método de prueba lleva `[Fact]`?",
+"ok": "xUnit",
+"dis": [
+"NUnit",
+"MSTest",
+"Moq"
+],
+"pq": "xUnit = `[Fact]`/`[Theory]`; NUnit = `[Test]`; MSTest = `[TestMethod]`.",
+"id": "net-tests-2e97b073"
+}
+],
+"cz": [
+"Atributos de prueba en .NET: NUnit {{c1::[Test]}}, xUnit {{c2::[Fact]}} y MSTest {{c3::[TestMethod]}}."
+]
+},
+{
+"id": "net-versiones",
+"g": "net",
+"t": "B3-T5.3",
+"tit": "Versiones LTS de .NET y lenguajes",
+"ex": "2024 PI 17 · 2026 LI 45 · 2022 LI 48",
+"rows": [
+{
+"e": "LTS",
+"d": "Las versiones **pares**: .NET 8 (2023) y .NET 10 (2025, con C# 14)",
+"c": "las versiones pares son lts"
+},
+{
+"e": "STS",
+"d": ".NET 9 (2024)",
+"c": ".net 9 (sts, 2024)"
+},
+{
+"e": "Lenguajes",
+"d": "**C#, F# y Visual Basic** (no Java)",
+"c": "soporta varios lenguajes (c#, f#, vb.net, etc.)"
+},
+{
+"e": "Licencia",
+"d": ".NET es de **código abierto**",
+"c": ""
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál de estos lenguajes NO es de .NET?",
+"ok": "Kotlin",
+"dis": [
+"C#",
+"F#",
+"Visual Basic"
+],
+"pq": "Los lenguajes de .NET son C#, F# y Visual Basic (VB.NET).",
+"id": "net-versiones-038aad77"
+},
+{
+"k": "elige",
+"en": "¿Cuál de estas versiones de .NET es LTS?",
+"ok": ".NET 10",
+"dis": [
+".NET 9",
+".NET 7",
+".NET 5"
+],
+"pq": "Las versiones pares son LTS: la 8 y la 10. Las impares son de soporte corto.",
+"id": "net-versiones-56c9a982"
+}
+],
+"cz": [
+"En .NET, las versiones {{c1::pares}} son LTS: .NET 8 y .NET {{c2::10}}."
+]
+},
+{
+"id": "jc-plataforma",
+"g": "jc",
+"t": "B3-T5.3",
+"tit": "Java ↔ .NET: la plataforma",
+"ex": "",
+"rows": [
+{
+"e": "JDK ↔ .NET Framework",
+"d": "La plataforma",
+"c": ".net framework | jdk"
+},
+{
+"e": "JRE ↔ CLR",
+"d": "El que ejecuta",
+"c": "clr | jre"
+},
+{
+"e": "Bytecode ↔ CIL (MSIL)",
+"d": "El código intermedio",
+"c": "cil (msil) | bytecode"
+},
+{
+"e": "`.jar` ↔ Assembly (`.dll` / `.exe`)",
+"d": "El empaquetado",
+"c": "assembly (.dll / .exe) | .jar"
+},
+{
+"e": "`javap` ↔ `ildasm.exe`",
+"d": "El desensamblador",
+"c": "ildasm.exe | javap"
+},
+{
+"e": "classpath ↔ GAC",
+"d": "Dónde se buscan las librerías",
+"c": "gac | classpath"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "El equivalente en .NET del `.jar` de Java es:",
+"ok": "El assembly (`.dll` o `.exe`)",
+"dis": [
+"El CIL",
+"La GAC",
+"El CLR"
+],
+"pq": "Assembly ≈ `.jar`; CIL ≈ bytecode; GAC ≈ classpath; CLR ≈ JRE.",
+"id": "jc-plataforma-3f5213cf"
+},
+{
+"k": "elige",
+"en": "El equivalente en .NET del bytecode de Java es:",
+"ok": "CIL (antes MSIL)",
+"dis": [
+"CLR",
+"CLS",
+"El assembly"
+],
+"pq": "CIL ≈ bytecode. El CLR es el que lo ejecuta (≈ JRE).",
+"id": "jc-plataforma-19ea8297"
+}
+],
+"cz": [
+"Java ↔ .NET: el bytecode equivale al {{c1::CIL}}, el JRE al {{c2::CLR}} y el .jar al {{c3::assembly}}."
+]
+},
+{
+"id": "jc-lenguaje",
+"g": "jc",
+"t": "B3-T5.3",
+"tit": "Java ↔ C#: el lenguaje",
+"ex": "",
+"rows": [
+{
+"e": "`final` ↔ `sealed` (C#) / `NotInheritable` (VB)",
+"d": "Clase que no se puede heredar",
+"c": "notinheritable / notoverridable / sealed | final"
+},
+{
+"e": "Anotaciones ↔ Atributos",
+"d": "`@Override` en Java; `[Atributo]` en .NET",
+"c": "atributos | anotaciones"
+},
+{
+"e": "`package` / `import` ↔ `namespace` / `using`",
+"d": "Agrupar clases y usarlas",
+"c": "namespace (imports / using) | package"
+},
+{
+"e": "`this` / `super` ↔ `Me` / `MyBase` (VB)",
+"d": "Instancia actual / clase base",
+"c": "me / mybase | this / super"
+},
+{
+"e": "try-with-resources ↔ `using` + `IDisposable`",
+"d": "Liberar recursos solos",
+"c": "using + idisposable | try-with-resources"
+},
+{
+"e": "`boolean` ↔ `bool`",
+"d": "El booleano: en Java `boolean`, en C# `bool`",
+"c": "el tipo booleano primitivo se escribe boolean (no bool",
+"ct": "B3-T5.1"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Cuál es el equivalente en C# del `final` de una clase Java?",
+"ok": "`sealed`",
+"dis": [
+"`static`",
+"`readonly`",
+"`abstract`"
+],
+"pq": "`sealed` = no se puede heredar (en VB.NET, `NotInheritable`).",
+"id": "jc-lenguaje-d6ffcdf2"
+},
+{
+"k": "elige",
+"en": "En .NET, lo equivalente a las anotaciones de Java son:",
+"ok": "Los atributos",
+"dis": [
+"Los delegados",
+"Los namespaces",
+"Las propiedades"
+],
+"pq": "Atributos ≈ anotaciones. Namespace ≈ package; delegate ≈ puntero a función.",
+"id": "jc-lenguaje-f61671b2"
+},
+{
+"k": "hueco",
+"en": "El equivalente en C# del `import` de Java es `___`",
+"a": [
+"using"
+],
+"pq": "En C#, `using`; en VB.NET, `Imports`.",
+"id": "jc-lenguaje-a30a4e30"
+}
+],
+"cz": [
+"Java ↔ C#: final equivale a {{c1::sealed}}, import a {{c2::using}} y las anotaciones a los {{c3::atributos}}."
+]
+},
+{
+"id": "jc-datos",
+"g": "jc",
+"t": "B3-T5.3",
+"tit": "Java ↔ .NET: datos, herramientas y servicios",
+"ex": "2024 LI supuesto 2 · 2019 LI 33",
+"rows": [
+{
+"e": "JDBC ↔ ADO.NET",
+"d": "Bajo nivel, SQL a mano",
+"c": "ado.net | jdbc"
+},
+{
+"e": "`ResultSet` ↔ `DataReader`",
+"d": "Recorrer el resultado",
+"c": "datareader | resultset"
+},
+{
+"e": "JPA ↔ Entity Framework",
+"d": "ORM",
+"c": "entity framework | jpa"
+},
+{
+"e": "Hibernate ↔ NHibernate",
+"d": "ORM concreto",
+"c": "nhibernate | hibernate"
+},
+{
+"e": "Maven ↔ `dotnet` / NuGet / MSBuild",
+"d": "Construir / dependencias / plugins",
+"c": "herramienta dotnet | maven"
+},
+{
+"e": "JAX-RS ↔ Web API · JAX-WS ↔ `.asmx`",
+"d": "REST · SOAP",
+"c": "servicios rest web api | jax-rs"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Un equipo de .NET quiere un ORM. ¿Cuál de estos es de .NET?",
+"ok": "NHibernate",
+"dis": [
+"Hibernate",
+"JPA",
+"Spring Data"
+],
+"pq": "NHibernate es Hibernate llevado a .NET; los otros tres son de Java.",
+"id": "jc-datos-6de4cea6"
+},
+{
+"k": "elige",
+"en": "¿Qué pareja Java ↔ .NET está MAL?",
+"ok": "JDBC ↔ Entity Framework",
+"dis": [
+"JPA ↔ Entity Framework",
+"Hibernate ↔ NHibernate",
+"ResultSet ↔ DataReader"
+],
+"pq": "JDBC ↔ ADO.NET (bajo nivel); Entity Framework es el equivalente de JPA.",
+"id": "jc-datos-38718c3b"
+},
+{
+"k": "hueco",
+"en": "El equivalente en .NET del `ResultSet` de JDBC es el `___`",
+"a": [
+"DataReader"
+],
+"pq": "ADO.NET ≈ JDBC y `DataReader` ≈ `ResultSet`.",
+"id": "jc-datos-e17b19a4"
+}
+],
+"cz": [
+"Java ↔ .NET: JDBC equivale a {{c1::ADO.NET}}, JPA a {{c2::Entity Framework}} y Maven a la herramienta {{c3::dotnet}}."
+]
+},
+{
+"id": "jc-codigo",
+"g": "jc",
+"t": "B3-T5.3",
+"tit": "Java ↔ C#: el mismo código en los dos",
+"ex": "",
+"rows": [
+{
+"e": "Arrays",
+"d": "Java admite `int[] a` e `int a[]`; C# solo `int[] a`",
+"c": "int x[] es c/java, no c#"
+},
+{
+"e": "Contar con una condición",
+"d": "Java: `lista.stream().filter(…).count()`; C#: `lista.Where(…).Count()` o `lista.Count(…)`",
+"c": ""
+},
+{
+"e": "Longitud",
+"d": "Java: `array.length` y `lista.size()`; C#: `.Length` y `.Count`",
+"c": ".length en arrays y .count en listas"
+},
+{
+"e": "Valor que puede faltar",
+"d": "Java: `Optional<T>`; C#: `int?` y `??`",
+"c": "optional<t>: un contenedor que puede estar vacío",
+"ct": "B3-T5.1"
+},
+{
+"e": "Asíncrono",
+"d": "Java no tiene `async`: lo más parecido es `CompletableFuture`; C#: `async Task`",
+"c": "java no tiene la palabra clave async; lo más parecido es completablefuture"
+},
+{
+"e": "Pruebas y mocks",
+"d": "JUnit + Mockito ↔ NUnit/xUnit/MSTest + Moq",
+"c": "moq: biblioteca para crear objetos simulados"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué línea es válida en Java pero NO en C#?",
+"ok": "`int notas[] = {5, 7, 9};`",
+"dis": [
+"`int[] notas = {5, 7, 9};`",
+"`int[] notas = new int[3];`",
+"Las tres valen en los dos"
+],
+"pq": "Java admite los corchetes detrás del nombre; C# solo con el tipo.",
+"id": "jc-codigo-6d0c06f1"
+},
+{
+"k": "elige",
+"en": "¿Qué expresión es de C# y no de Java?",
+"ok": "`alumnos.Where(a => a.Activo).Count()`",
+"dis": [
+"`alumnos.stream().filter(a -> a.isActivo()).count()`",
+"`alumnos.size()`",
+"`new Thread(tarea).start()`"
+],
+"pq": "En C# la lambda es `=>` y LINQ usa `Where`; en Java, `->` y `stream().filter()`.",
+"id": "jc-codigo-4db7dae6"
+},
+{
+"k": "hueco",
+"en": "La lambda de Java usa `->`; la de C# usa `___`",
+"a": [
+"=>"
+],
+"pq": "Java: `x -> x * 2`. C#: `x => x * 2`.",
+"id": "jc-codigo-70e62170"
+}
+],
+"cz": [
+"La flecha de las lambdas es {{c1::->}} en Java y {{c2::=>}} en C#."
+]
+}
+]
+}

@@ -202,6 +202,8 @@ pregunta (`res` dentro de `preguntas` del documento de `dificiles`),
 «Volver a intentarlo» la deja en blanco, y si aciertas todas sale
 «¿ya lo dominas?». Pendiente: exportar a Anki.
 
+**«Explícamelo» (web v102, 21-12-2026):** el botón que antes era «Trabajar con socrático» ahora **explica** en vez de preguntar (el usuario dijo que el socrático le liaba). Claude (con la nota del tema) da, en unas 250 palabras, la idea en una frase, los datos de la nota en una lista, un ejemplo o una analogía y con qué se confunde. Después contesta dudas explicando y no termina con preguntas. Debajo están «Más sencillo, con otro ejemplo», «Pregúntame 3 datos» (de dato, nunca de «por qué»; si fallas, te da la respuesta) y «Resumen para el examen». El prompt sigue en la constante `SOCRATICO`, para no tocar el resto del código. El comando `/socratico` de Claude Code no cambia.
+
 ### Claude en cualquier parte (plataforma web)
 
 En toda la web, al seleccionar un texto aparece la burbuja «✨ Explicar con Claude»: abre un panel lateral derecho con una explicación breve y sencilla (Sonnet 5.5) apoyada en las notas del tema —la web tiene una copia de todas las notas en la colección `notas`; hay que volver a sincronizarla si se editan— y un chat de seguimiento. También se abre con el botón flotante «✨ Claude» o con Ctrl+K (chat libre); seleccionar texto dentro del panel añade la pregunta al mismo hilo. Prioriza las notas, cita de cuál sale y marca lo externo como conocimiento general. El tema de la consulta (que hereda «⚑ Me cuesta») sale del tema abierto, del código `B4-T9` del texto o, si no, de la nota que cita la respuesta (web v69); se puede cambiar en el desplegable del panel. Cada consulta es un hilo en la colección `consultas`, con historial y buscador en el propio panel; desde el hilo: «⚑ Me cuesta», «＋ Anki» y «Guardar como nota». Se vuelcan a `Boveda - Bloque 2/_consultas.md` (lo consultado varias veces primero) y a notas `Consulta - …` en `notas/` con `.claude/scripts/opos_consultas.mjs` (ver «Consultas a Claude» en `.claude/commands/opos.md`).
@@ -235,7 +237,27 @@ Además hay **48 tests importados aparte** (TAI 0 y 47 tests de Daypo), cada uno
 Pestaña junto a Test Daypo con las **1.258 preguntas** utilizables de los 11 exámenes oficiales de TAI (2018–2026, LI y PI; `2026LI` es el llamamiento extraordinario de julio de 2026). Las respuestas salen de las plantillas definitivas del INAP (`examenes/_banco/plantillas_oficiales.json`); las 15 anuladas no se usan. Están en la colección `examenes_q`, generada con `examenes/_banco/clasificacion/banco_web.py`.
 
 - **Practicar:** se filtra por año, LI/PI, 1ª parte o supuestos, bloque y tema. Los supuestos traen el texto del enunciado, pero no las figuras. Se corrige con A − E/3; tiene «Repasar mis fallos y blancos», dudosas, «＋ Anki» y resultados en `examenes_res`.
-- **Derivadas:** el objetivo es llegar a unas 2.500 preguntas. Por lotes y por tema, Claude (Sonnet 5.5) escribe 2 preguntas por cada pregunta real: una con el mismo dato preguntado de otra forma y otra con un dato vecino o una mezcla de ambos. Sale de la nota, con su cita verificada por código; si la nota no lo trae, se usa conocimiento general y aparece el aviso «falta en tu nota». Se pueden reanudar y se guardan en `derivadas`.
+  - **Reparto «Como en el examen»** (web v105, 22-12-2026, pedido por el usuario; es la opción por defecto). Se aplica con todos los bloques, todos los temas y la 1ª parte:
+    - **por bloques**, las N preguntas salen como la media de la 1ª parte de los exámenes de acceso libre de 80 preguntas (hoy, con 80: 21 · 14 · 24 · 21);
+    - **dentro de cada bloque**, por temas, según lo que ha caído de cada uno en todas las 1ª partes (`pesosExamen` y `repartoExamen`);
+    - lo que un tema o un bloque no puede dar pasa a los demás.
+    - «Al azar» baraja sin más. Antes era la única forma, y con derivadas salía mucho B3 y poco B4.
+  - **Carga** (web v105c): `examenes_q`, `derivadas` y `examenes_res` se leen con `window.leerCol`:
+    - en trozos de unos 400 KB como mucho (`TROZOS`: las derivadas por tema y los exámenes por año);
+    - como mucho 3 lecturas a la vez;
+    - con reintentos si la base de datos responde «unavailable».
+    - Si una colección crece, se añade un corte. Origen: el 22-12, con 2,7 MB de derivadas, la pestaña dejó de cargar.
+- **Derivadas:** por lotes y por tema, Claude (Sonnet 5.5) escribe preguntas nuevas a partir de cada pregunta real: primero una con el mismo dato preguntado de otra forma y otra con un dato vecino o una mezcla de ambos. Sale de la nota, con su cita verificada por código; si la nota no lo trae, se usa conocimiento general y aparece el aviso «falta en tu nota». Se pueden reanudar y se guardan en `derivadas`.
+  - **Hasta 5 por pregunta (web v104, 22-12-2026, pedido por el usuario para practicar con derivadas y guardar las oficiales):**
+    - **Cuántas:** se eligen 2, 3 o 5 por pregunta (5 por defecto; `localStorage` `opos_der_n`).
+    - **Rondas:** cada tema hace sus rondas seguidas, con 2 en la primera y hasta 3 más en las siguientes. Como mucho 3 intentos por pregunta.
+    - **Qué preguntan las nuevas:** el prompt recibe las ya hechas («Ya hechas») y pide datos distintos de la nota. Como mucho 2 por pregunta repiten su dato.
+    - **Repetidas:** el código descarta las que se parecen a la oficial o a otra derivada de la misma oficial (`parecidoD`: Jaccard > 0,6, o misma respuesta con enunciado > 0,45).
+    - **Casi repetidas ya guardadas:** `repesDer` las oculta sin borrarlas, y no cuentan para el objetivo. Hay unas 170, de una doble pasada del 22-12 desde dos pestañas.
+    - **Botones y orden:** hay un botón por bloque, y dentro de cada bloque se sigue el orden del 📅 Calendario (`ORD_CAL`, copia de `T23`).
+    - **Candado:** `opos_meta/der_gen`, con un latido cada 30 s. No se genera desde dos pestañas a la vez, y lo guardado se vuelve a leer al empezar.
+    - **Lotes rotos:** un lote que sale mal dos veces se salta y se reintenta la próxima vez.
+    - **Reservados (2024–2026):** sus derivadas no se generan salvo con «Generar también de los reservados». En Practicar no salen ni esos exámenes ni sus derivadas hasta pulsar «🔒 2024–2026 reservados» (`E.f.res`).
 - **🕵️ ¿Real o IA?:** test a ciegas con 20 preguntas reales y 20 hechas por la IA, con el formato igualado. Mide si las preguntas generadas se distinguen de las oficiales. Se puede hacer con las preguntas antiguas de la web, con las nuevas (`estilo:2`) o con las derivadas, y se guarda en `ciegas`.
 
 **Estilo INAP en todas las preguntas generadas.** Los prompts del test por tema, del repaso de fallos, del simulacro web, de los mini-tests y de las variantes incluyen `GUIA_INAP` (moldes reales y lista de lo prohibido) y ejemplos reales del tema, sacados de la colección `estilo_inap`. Los distractores pueden ser términos reales que no estén en la nota; la respuesta correcta sale siempre de la nota. Cada lote pasa además por el filtro anti-adivinanza:
@@ -246,12 +268,33 @@ Pestaña junto a Test Daypo con las **1.258 preguntas** utilizables de los 11 ex
 
 Las preguntas nuevas del test por tema llevan `estilo:2`.
 
+**Listillo automático por código (web v100, 21-12-2026).** Viene del análisis de patrones de las 1.258 preguntas reales (`Especificaciones/Patrones de respuesta INAP - análisis.md`; scripts e informes en `examenes/_banco/patrones/`). El paso 1 del filtro son ahora las pistas de forma de `patrones/scripts/listillo.py`, portadas a JS como `pistasForma`. Con ellas, el listillo acierta el 29,8 % de las reales.
+
+- **Pistas duras**, que se reescriben siempre (y si no se arreglan, la pregunta se descarta):
+  - el eco del enunciado solo en la correcta;
+  - «todas/ninguna de las anteriores» o «A y C»;
+  - nombrar la nota;
+  - opciones iguales;
+  - la respuesta de una pregunta dentro del enunciado de otra.
+- **Pistas blandas:**
+  - cuáles son: la correcta central, en un par gemelo, la única con paréntesis o coletilla, la cifra en medio, la que tiene más comas o la más larga;
+  - funcionan con un **cupo con saldo** (`RATE_F`, guardado en el navegador en `opos_forma_cupo`): se deja la misma proporción que en el INAP y solo se reescribe el exceso, para no crear la pista contraria.
+- **Dónde se aplica:** el filtro, con el mismo motivo concreto en el prompt de reescritura, lo usan todos los generadores tipo test: tema, fallos, simulacro y sus supuestos, derivadas, supuesto del calendario, mini-tests, «Crear 5 preguntas», variantes e Imprescindibles.
+- **El código pone:**
+  - la letra (`letrasEq`, sin el sesgo de `i%4`);
+  - el orden de las cifras (`colocaOps`);
+  - el punto final como el INAP (`puntoFinal`).
+- **Prompts:** `GUIA_INAP` y `reglaLey` llevan las reglas del análisis: distractores verdaderos en otro sitio, piezas cruzadas en 2×2 y nunca en estrella, la mitad de los enunciados en «:» y entre un 12 y un 18 % de negativas.
+- **Reparar lo guardado:** el botón «🧹 Revisar la forma de lo guardado», en Derivadas, revisa el test por tema, las derivadas y Daypo (`daypo_banco/forma`).
+- **Fuera de la web:** `opos-simulacro`, `opos-examen` y `opos-memoriza` usan `.claude/scripts/simulacro.py forma` y `colocar`.
+- **Volver a medir:** con los mismos scripts (ver el README del banco).
+
 **Bloque I: desde la letra de la ley.** El test a ciegas del 24-11-2026 mostró que en el Bloque I las preguntas de la IA se notaban mucho: el INAP pregunta el texto de la norma y la IA preguntaba casos sacados de la nota. Por eso, en los temas B1 que tienen leyes asignadas:
 
 - la respuesta correcta sale del **texto consolidado vigente del BOE**;
 - la nota sirve para priorizar;
 - los enunciados siguen la fórmula «Según el artículo X de la Ley…»;
-- los distractores son el mismo artículo con una pieza cambiada;
+- los distractores suenan a ley: el artículo vecino, una norma hermana o piezas cambiadas cruzadas en 2×2, nunca tres variaciones de la correcta (web v100);
 - la explicación empieza con el artículo y la cita, comprobada por código, y avisa con «no está en tu nota» si la nota no lo trae.
 
 Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las derivadas y a `opos-simulacro`. Desde la web v89 también a las **explicaciones** de los temas B1: el panel ✨ y los cuatro pasos de 📖 Primera lectura («No lo entiendo», tu versión, preguntas y cierre) reciben los artículos del BOE más parecidos a lo consultado (`leyCtx`). La ley manda sobre la nota y sobre la memoria de Claude, que ya no puede afirmar de memoria reformas o derogaciones que contradigan el texto. Origen: el 14-12-2026, Claude dijo que el recurso previo «se suprimió en 2015», cuando en realidad la LO 12/2015 lo recuperó para los Estatutos.
@@ -261,6 +304,14 @@ Esto afecta al test por tema, al repaso de fallos, al simulacro web, a las deriv
 - **Fuera de este sistema:** B1-T4.3 (Agenda 2030) y B1-T6.2 (Agenda Digital) no son leyes y siguen saliendo de la nota. eIDAS (Reglamento 910/2014) no está: el BOE no tiene su texto consolidado.
 
 Esto es una excepción a la regla de oro, pedida por el usuario: en el Bloque I la ley es fuente primaria, igual que el PDF del tema. La guía está en `examenes/_banco/README.md`, en el apartado «Moldes y anti-adivinanza».
+
+**Regla obligatoria para toda pregunta tipo test (web v98, 18-12-2026), en la web, en los PDF y en los agentes:**
+
+1. **Nunca se cortan las opciones ni la respuesta.** Si hace falta un tope de seguridad, que sea de 600 caracteres o más, nunca uno de 60, 160 o 300. Y si una opción no cabe, la pregunta se descarta, nunca se acorta.
+2. **La posición de la correcta la decide el código, nunca Claude.** Se reparte de forma equilibrada con `colocarCheck` o `equilibrar` (desde la v100 con `letrasEq` y `colocaOps`), o se baraja con `shuffle` al crear la pregunta o al mostrarla. Claude tiende a poner la correcta la primera. En los agentes, con `simulacro.py pdf` o `colocar`.
+3. **Pasa el listillo automático** (`antiAdivina`, `formaMala` o `simulacro.py forma`), desde la v100.
+
+Lo que hay que comprobar en cualquier generador nuevo es exactamente esto. Origen: en ★★ A fondo, las opciones de `CREATE TABLE` salían cortadas en 160 caracteres y la correcta era casi siempre la A.
 
 ### Anki (plataforma web)
 
@@ -296,9 +347,11 @@ Desde la web v64 (03-12-2026) el menú va en **6 grupos**. Al pulsar un grupo se
 | 📅 Calendario | Calendario, Calendario del supuesto, Repasos de /opos |
 | 🔟 A fuego | — |
 | 🔥 Temas clave | — |
+| 🎯 B4 sí o sí | — |
+| 🔷 C# y .NET | — |
 | 📚 Estudiar | Temas y tests, Vídeos, Técnica de examen |
 | ✍️ Practicar | Simulacro, Exámenes reales, Test Daypo |
-| 🔁 Repasar | Anki, Al límite, Imprescindibles, Mis artículos, Lo que me cuesta, Dudosas, Cuaderno de errores |
+| 🔁 Repasar | Anki, ⚖️ Casi iguales, Al límite, Imprescindibles, Mis artículos, Lo que me cuesta, Dudosas, Cuaderno de errores |
 | 📊 Seguimiento | Cómo voy, Prioridades |
 
 Los grupos están en `MENU_G`. Si se añade una pestaña, hay que meterla en un grupo.
@@ -315,6 +368,76 @@ Cada tema muestra:
 - **Accesos directos:** Primera lectura, Al límite, Tests, Curso y fallos.
 
 La pestaña no guarda datos propios. Copia de la versión anterior: `respaldo-plataforma/web/tests-opos-tai_2026-12-03_antes-de-menu-agrupado.html`.
+
+### 🎯 B4 sí o sí (plataforma web)
+
+Desde la web v102 (21-12-2026), `#b4`, con entrada propia en el menú. Es el temario mínimo del Bloque IV, que el usuario casi no va a estudiar (B2 y B3 al 100 %, B1 al 75 %): solo los conceptos que el INAP pregunta siempre, no los temas enteros.
+
+- **Análisis:** se cruzaron las 237 preguntas del B4 de la 1ª parte de los 11 exámenes reales (2018–2026, LI y PI; 210 distintas) con 48 conceptos (`examenes/_banco/b4/conceptos.py` y `analisis.py` → `informe.md`).
+- **Las fichas:** son 37, en 3 niveles:
+  - **nivel 1** (19 fichas, cae en 4 o más de las 6 convocatorias): cubre 156 de las 237 preguntas, el 66 %;
+  - **hasta el nivel 2** (11 fichas más, 3 convocatorias o nuevo en 2026): 214, el 90 %;
+  - **nivel 3** (7 fichas, 1 o 2 convocatorias): el resto.
+- **Cada ficha trae:**
+  - **extractos literales de la nota** (apartado a apartado, con filtros por tabla, fila, callout o línea);
+  - qué ha preguntado el INAP, comprobado contra la pregunta real;
+  - lo que se estudia ya en otro bloque;
+  - lo que preguntó el INAP y la nota no trae, como complemento con la respuesta de la plantilla oficial;
+  - sus preguntas reales.
+- **Hueco detectado:** las topologías de red (estrella, anillo y bus) cayeron en 2022, 2024 y 2025, y ninguna nota del B4 las explica. Van como extra.
+- **En la web:**
+  - filtros por nivel, estado y búsqueda;
+  - «📄 Abrir en la nota» salta al apartado;
+  - «Marcar como estudiada» y «★ La domino»;
+  - test con las preguntas reales de la ficha o de todas las filtradas, con las opciones barajadas al mostrarlas, A − E/3 y «Repetir las que no acertaste»;
+  - ⚑ Me cuesta y ＋ Anki.
+- **Reservados:** 2024, 2025 y 2026 están ocultos por defecto, porque están guardados en el 🗓️ Calendario de tests. Se ven con «Ver también lo de 2024–2026».
+- **Archivos:**
+  - `examenes/_banco/b4/fichas.txt`, las fichas a mano;
+  - `construir.py` comprueba que cada extracto existe y genera `respaldo-plataforma/web/datos/b4.json` y la nota `Boveda - Bloque 4/notas/B4 - Lo que cae sí o sí.md`;
+  - el código de la pestaña está aparte, en `respaldo-plataforma/web/js/b4.js`.
+- **Cómo se actualiza:** `datos/b4.json` y `js/b4.js` se suben con `publish_files` sin tocar la página. Si cambia una nota del B4 o sale otro examen, hay que volver a ejecutar `construir.py` (y `analisis.py` si hay preguntas nuevas) y volver a subir `datos/b4.json`.
+- **Datos:** `plan_dia/b4`, con estos campos:
+  - `e`: el estado de cada ficha;
+  - `r`: el último resultado de cada pregunta real;
+  - `h`: los tests hechos;
+  - `res`: si se ven las reservadas.
+
+### 🔷 C# y .NET (plataforma web)
+
+Desde la web v103 (22-12-2026), `#cs`, con entrada propia en el menú. Al usuario le cuesta mucho más C# que Java. Esta pestaña le enseña C# partiendo de lo que ya sabe en Java, y para practicar con código de verdad tiene además el proyecto local `practicas-csharp/`.
+
+- **Fichas:** 19.
+  - 15 son de «C# desde Java», una por tema: clases, override, tipos, propiedades, colecciones, LINQ, nulos, excepciones, async, delegados, ADO.NET, EF Core, ASP.NET Core, NUnit e ILogger.
+  - 4 son de «La plataforma .NET», lo que se pregunta en la 1ª parte.
+  - Cada ficha tiene su tabla Java → C#, y cada fila lleva una cita de la nota B3-T5.3 comprobada por código.
+  - Para que esas citas existieran, la nota ganó el apartado «10. C# para quien sabe Java», en callouts `[!complemento]` de conocimiento general.
+- **Las preguntas reales:** las 33 de .NET de 2018 a 2026 están repartidas entre las fichas. Las de 2024–2026 están ocultas por defecto, porque están reservadas.
+- **Ronda diaria** (8, 12 o 20; tarea `cs` de 10 min de lunes a viernes en el 💻 Calendario del supuesto), con 84 ejercicios de cuatro tipos:
+  - **pásalo a C#:** código Java que se escribe en C#; se corrige pieza a pieza con regex, y hay comprobaciones que no pueden aparecer, como `super` o `getX()`;
+  - **elige la buena;**
+  - **¿qué pasa?:** cada respuesta está comprobada ejecutándola con `dotnet`;
+  - **completa:** las mayúsculas cuentan, y hay «Mi respuesta valía».
+  - Ninguno es una pregunta real: el constructor los compara con las reales y con los de ⚖️ Casi iguales.
+  - Espaciado a los 2, 5, 10, 21 y 30 días; un ejercicio está grabado cuando se acierta en 4 días distintos.
+- **Supuesto de C#:** 8 preguntas nuevas con `promptSimSup`, centradas en una ficha o mezcladas. Pasan el filtro anti-adivinanza y una segunda resolución sin ver la clave. Se contestan en el motor de Exámenes reales (`cal: 'cs-…'`), no cuentan en 📊 Cómo voy, y se guardan en `plan_dia/csq_…` (sus preguntas se suman a `S.exr.extra` junto a las del calendario del supuesto).
+- **En tu PC:** `practicas-csharp/` es un proyecto NUnit de .NET 8 con 15 katas:
+  - en cada una, la versión Java va en comentarios y el esqueleto en C# en `Ejercicios/`, con las soluciones en `Soluciones/`;
+  - `dotnet test` da 70 pruebas en rojo hasta hacerlas, y `dotnet test -p:Soluciones=true` las 74 en verde;
+  - E11 y E12 usan SQLite en memoria y E13 ASP.NET Core;
+  - la web lista las katas y el usuario marca las que tiene en verde.
+- **Archivos:**
+  - `examenes/_banco/csharp/banco.txt`, el banco a mano;
+  - `construir.py`, que comprueba las citas, los encabezados, las regex (la solución las pasa y el Java no), ejecuta los «¿qué pasa?» con dotnet (caché en `verificados.json`) y genera `respaldo-plataforma/web/datos/csharp.json`;
+  - el código de la pestaña, en `respaldo-plataforma/web/js/cs.js`.
+- **Cómo se actualiza:** `datos/csharp.json` y `js/cs.js` se suben con `publish_files` sin tocar la página. El `id` de cada ejercicio sale de su enunciado: si se cambia, se pierde su progreso.
+- **Datos:** `plan_dia/cs`, con estos campos:
+  - `e`: el estado de cada ejercicio;
+  - `n`: los ejercicios por ronda;
+  - `h`: las rondas hechas;
+  - `r`: las preguntas reales;
+  - `res`: si se ven las reservadas;
+  - `kat`: las katas en verde.
 
 ### 📄 Nota (plataforma web)
 
@@ -373,7 +496,7 @@ Cada error queda en el campo `errores` del documento de `afondo`. Los siguientes
 
 **Variedad y dificultad (web v72):** el nivel sigue a la racha: racha 0 → nivel 1 (fácil), 1 → nivel 2 (medio), 2 o más → nivel 3 (difícil), y fallar vuelve al nivel 1. El código elige un escenario (`ESCENARIOS`, sin repetir los últimos 12) y 2 enfoques (`ENFOQUES`, distintos de los de los 3 últimos), y Claude recibe el resumen de los supuestos anteriores. Si el nuevo se parece demasiado a uno de los 8 últimos (más de 0,5 de palabras en común), se rehace. El historial guarda `nivel`, `esc`, `enf` y `res`.
 
-**Opciones (web v98, 18-12-2026):** en el caso con preguntas, las opciones se barajan al generarlo y admiten hasta 600 caracteres. Antes se cortaban en 160, y la correcta solía salir la primera, porque se dejaba el orden en que Claude las escribía.
+**Opciones (web v98, 18-12-2026):** en el caso con preguntas, las opciones se barajan al generarlo y admiten hasta 600 caracteres. Antes se cortaban en 160, y la correcta solía salir la primera, porque se dejaba el orden en que Claude las escribía. Si Claude responde que la nota no trae lo necesario, se repite una vez con mucha más nota (hasta 45.000 caracteres en vez de unos 9.000) antes de rendirse, porque la elección de apartados por palabras clave puede dejar fuera el bueno.
 
 Los datos están en la colección `afondo` (y `afondo_prep` para el preparador).
 
@@ -397,7 +520,7 @@ Recoge las preguntas del Bloque I falladas o en blanco: tests por tema (última 
 2. Huecos generados por código (cifras, mayorías, plazos, «podrá/deberá») que se rellenan de memoria.
 3. Las preguntas falladas otra vez.
 
-Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 y 30 días (colección `art_rep`). Tiene «⚑ Me cuesta» y «＋ Anki» (tarjeta cloze con esos huecos). Las preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) salen aparte, «sin artículo localizado». Al terminar un artículo pasa también a **Al límite** (documento `limite_ap/art__<LEY>_<N>` con el texto del BOE) con la primera prueba en frío a los 3 días: se escribe entero de memoria y Claude lo corrige contra el texto del artículo.
+Después, «Lo tengo / Con dudas / No lo sé» programa el repaso a 1, 3, 7, 15 y 30 días (colección `art_rep`). Tiene «⚑ Me cuesta» y «＋ Anki» (tarjeta cloze con esos huecos). Las preguntas de temas sin ley en la web (Agenda 2030, Agenda Digital, eIDAS) salen aparte, «sin artículo localizado». Con el botón «🧠 Pasar a Al límite» (desde la web v99 ya no pasa solo) entra en **Al límite** (documento `limite_ap/art__<LEY>_<N>` con el texto del BOE) con la primera prueba en frío a los 3 días: se escribe entero de memoria y Claude lo corrige contra el texto del artículo.
 
 ### 💡 Técnica de examen (plataforma web)
 
@@ -423,10 +546,12 @@ Pestaña dentro de cada tema, para **empezar un tema nuevo**: se lee la nota apa
 
 1. **Antes de leer:** hasta 3 preguntas reales del INAP (`examenes_q`) asignadas por código al apartado que más se les parece, contestadas a ciegas. Las soluciones se ven después de leer. Si no hay ninguna, se salta.
 2. **Leer:** la nota limpia. Al seleccionar un trozo, «🤔 No lo entiendo» da una explicación de 4 a 8 líneas con cada frase etiquetada como *nota*, *interpretación* o *conocimiento general*. Desde ahí se puede pedir «más sencillo» o seguir en el panel ✨. Después se escribe **tu versión** con tus palabras y Claude la revisa en una frase. El código avisa de las frases copiadas casi literalmente de la nota (7 palabras seguidas o más).
-3. **Preguntas:** de 3 a 5 de comprensión, una a una. Su cita se verifica por código contra la nota. Si la respuesta falla, Claude no da la solución: indica qué parte de la nota mirar y deja reintentar; «Ver la respuesta» queda como última opción.
+3. **Preguntas:** de 3 a 5 para fijar los conceptos, una a una (desde el 20-12-2026, a petición del usuario: el examen es tipo test, así que se pregunta qué es cada cosa, el dato exacto, listas cerradas, clasificaciones y la pieza que distingue dos conceptos; nada de «por qué», «qué pasaría si» ni reflexión). Se corrige exigiendo el dato, no la redacción. Lo mismo en «Explícaselo al profesor» del Curso: las preguntas llevan `est:2` en `explicaTe` y las de antes, de reflexión, se vuelven a preparar al abrir ese paso. Su cita se verifica por código contra la nota. Si la respuesta falla, Claude no da la solución: indica qué parte de la nota mirar y deja reintentar; «Ver la respuesta» queda como última opción.
 4. **Cierre:** 3 frases de memoria. Claude marca como mucho 3 cosas (error, lo que falta o lo que no está en la nota), con la cita verificada, y el usuario decide si pasan a ⚑ Me cuesta, ＋ Anki o ★ Imprescindible.
 
-Al terminar, el apartado entra en **Al límite** (`limite_ap`, `desde:'lectura'`) con su primera prueba en frío a 1, 2 o 3 días, según lo que haya costado. Los apartados de menos de 300 caracteres no entran, igual que en Al límite.
+Al terminar, el apartado **no** entra solo en Al límite (web v99, decisión del usuario): hay un botón «🧠 Pasar a Al límite» en el cierre y en la lista de apartados, con la primera prueba en frío a 1, 2 o 3 días según lo que haya costado. Los apartados de menos de 300 caracteres no entran.
+
+**Casilla «Leído» (web v99):** en la lista de apartados se puede marcar uno como leído sin pasar por los 4 pasos (`lectura_ses` con `fin:true, manual:true`); cuenta como leído en el 📅 Calendario. Solo se puede desmarcar si se marcó a mano. En el **Curso**, la casilla «Hecha» (y el botón «✓ Marcar como hecha sin el mini-test» dentro de la lección) da la lección por superada (`progreso_curso` con `manual:true`): desbloquea la siguiente y no genera repasos de lección.
 
 Datos:
 
@@ -437,7 +562,7 @@ No escribe nada en la bóveda. Pendiente: usar también el PDF del temario; hoy,
 
 ### Al límite (plataforma web)
 
-Pestaña de recuerdo exigente basada en las *dificultades deseables* (Bjork; Roediger y Karpicke 2006): si recordar cuesta, se almacena mejor. Sesión de 15 a 20 minutos sobre **un apartado (`##`)** de la nota: estructura de memoria → escritura libre → huecos que detecta el propio usuario → segundo intento → corrección de Claude (Sonnet 5.5) contra la nota. La nota (% de puntos de la nota recordados, sin ponderar) solo cuenta puntos cuya cita se verifica por código como literal en la nota. La dificultad (niveles 0 a 3, por apartado) sube con dos notas seguidas por encima del 85 % y baja con menos del 30 %; las pruebas en frío siguen 1, 3, 7, 15, 30, 60 y 90 días. Los fallos se enseñan y el usuario decide qué va a «⚑ Me cuesta» y a Anki. Aviso al releer un tema sin volcado reciente (solo en temas 🔥🔥🔥) y meta diaria de un apartado. El selector de tema muestra solo los 🔥🔥🔥; «Otro tema…» abre la lista completa, y las pruebas en frío ya programadas de otros temas siguen saliendo. Datos en `limite_ap`, `limite_ses`. Especificación completa y decisiones en `Especificaciones/Al límite - especificación.md`. Pendiente: plan de hoy de /opos, volcado a la bóveda y tipo test en fase avanzada.
+Pestaña de recuerdo exigente basada en las *dificultades deseables* (Bjork; Roediger y Karpicke 2006): si recordar cuesta, se almacena mejor. Sesión de 15 a 20 minutos sobre **un apartado (`##`)** de la nota: estructura de memoria → escritura libre → huecos que detecta el propio usuario → segundo intento → corrección de Claude (Sonnet 5.5) contra la nota. La nota (% de puntos de la nota recordados, sin ponderar) solo cuenta puntos cuya cita se verifica por código como literal en la nota. La dificultad (niveles 0 a 3, por apartado) sube con dos notas seguidas por encima del 85 % y baja con menos del 30 %; las pruebas en frío siguen 1, 3, 7, 15, 30, 60 y 90 días. Los fallos se enseñan y el usuario decide qué va a «⚑ Me cuesta» y a Anki. Aviso al releer un tema sin volcado reciente (solo en temas 🔥🔥🔥) y meta diaria de un apartado. El selector de tema muestra solo los 🔥🔥🔥; «Otro tema…» abre la lista completa, y las pruebas en frío ya programadas de otros temas siguen saliendo. Datos en `limite_ap`, `limite_ses`. **Desde la web v99 solo entra lo que añade el usuario** (botones «🧠 Pasar a Al límite» o una sesión hecha desde la propia pestaña); el 19-12-2026 se borraron los 69 apartados y las 5 sesiones que había (copia en `respaldo-plataforma/al-limite-borrado_2026-12-19/`), y la tarea de Al límite del 📅 Calendario solo sale si hay apartados añadidos con prueba pendiente. Especificación completa y decisiones en `Especificaciones/Al límite - especificación.md`. Pendiente: plan de hoy de /opos, volcado a la bóveda y tipo test en fase avanzada.
 
 ### 📍 Cáceres: notas de corte y destinos (plataforma web)
 
@@ -466,6 +591,16 @@ Desde la web v95 (16-12-2026), `#sdia`: segundo calendario, complementario a �
 - **Repasos:** cada ejercicio vuelve a los 5, 14 y 30 días, o a los 2 si la nota es menor de 7. Sábados, supuesto mezclado 70/30 (10 preguntas; 20 desde febrero).
 - **Supuestos generados:** usan `promptSimSup`; una segunda pasada los resuelve sin ver la clave y se descartan las preguntas que no coinciden. Se contestan con el motor de Exámenes reales (`cal: 'sx-…'` en `examenes_res`), no cuentan en 📊 Cómo voy. Los supuestos oficiales siguen en el calendario principal y los de 2024–2026, reservados.
 - **Datos:** `plan_dia/supuesto` (`m` marcas, `ej` notas de los ejercicios, `min` minutos) y `plan_dia/supq_…` (supuestos generados).
+- **C# (web v103):** de lunes a viernes, 10 min de la ronda de 🔷 C# y .NET (tarea `cs`, que se marca sola al terminar la ronda), dentro de los minutos del día.
+
+### ⚖️ Casi iguales (plataforma web)
+
+Desde la web v99 (19-12-2026), `#casi`, en 🔁 Repasar: pares confundibles de HTML, CSS, Java, Java EE (con Spring Boot, Spring Data y Spring Security), .NET y Java ↔ C#, que es como pregunta el INAP (la sintaxis buena junto a tres que se le parecen). **Ninguna pregunta es una real** (decisión del usuario, para no memorizar las del examen): preguntan lo mismo con otro caso, código y opciones, y `construir.py` rechaza las que se parecen demasiado a una de `estilo/*.json` (palabras del enunciado o 2-3 opciones iguales). Hay 69 fichas, cada una con su **tabla de diferencias** (cita literal de la nota comprobada por código, o el aviso «conocimiento general · no está en tu nota»), ejercicios y tarjetas cloze.
+
+- **Ronda diaria** (8, 12 o 20; tarea `casi` de 10 min de lunes a sábado en el 📅 Calendario): mezcla los grupos sin dos seguidos iguales. Tipos: elegir (opciones barajadas por código), predecir qué pasa (HTML/CSS «▶ Verlo en vivo» en un iframe sin scripts; Java/C#, copiar al IDE), hueco escrito y escribir código de memoria (comprobado con regex; en HTML/CSS se ve tu resultado junto a la solución). Espaciado 2, 5, 10, 21 y 30 días; grabado = 4 días distintos. Primero entra lo que ha caído en examen.
+- **Las tablas** (buscador, «＋ Anki» por ficha o todas: cloze en el mazo del tema) y **Lo que cae** (preguntas reales por tema y patrones del INAP).
+- **Banco:** `examenes/_banco/pares/banco.txt` → `construir.py` (comprueba citas, opciones ≤ 600 y que la solución pase sus regex) → `respaldo-plataforma/web/datos/pares.json`, que se publica como `datos/pares.json` sin tocar la página. El `id` del ejercicio sale del enunciado: si se cambia, se pierde su progreso.
+- **Datos:** `plan_dia/casi` (`e` estado por ejercicio, `n`, `h`, `off` grupos apagados).
 
 ### 🔟 A fuego (plataforma web)
 

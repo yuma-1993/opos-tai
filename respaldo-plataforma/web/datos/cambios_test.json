@@ -1,29 +1,326 @@
 [
-{"ley":"LINC","q":"Según el artículo 4.1 de la Ley 53/1984, de Incompatibilidades, en su redacción vigente, podrá autorizarse la compatibilidad para el desempeño de un puesto de trabajo en la esfera docente como:","op":["Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial.","Profesor universitario asociado, en régimen de dedicación no superior a la de tiempo parcial y con duración determinada.","Profesor universitario asociado o titular, en régimen de dedicación a tiempo completo.","Profesor universitario sustituto, con una dedicación máxima de treinta horas semanales."],"ok":0,"ex":"Art. 4.1 Ley 53/1984 tras el RDL 40/2026: «Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial». La opción B es la redacción anterior."},
-{"ley":"LINC","q":"Según el artículo 19.b) de la Ley 53/1984, para el personal investigador de los Organismos Públicos de Investigación, la excepción del régimen de incompatibilidades para impartir cursos en centros no oficiales tiene un límite de:","op":["75 horas al año.","100 horas al año.","150 horas.","200 horas."],"ok":2,"ex":"Art. 19 b), párrafo añadido por el RDL 40/2026: «con el límite de 150 horas». Las 75 horas al año son la regla general."},
-{"ley":"LINC","q":"Según el artículo 19.b) de la Ley 53/1984, con carácter general quedan exceptuados del régimen de incompatibilidades los cursos o conferencias en centros oficiales de formación de funcionarios o profesorado cuando no tengan carácter permanente o habitual ni supongan más de:","op":["Cincuenta horas al año.","Setenta y cinco horas al año.","Cien horas al año.","Ciento cincuenta horas al año."],"ok":1,"ex":"Art. 19 b): «ni supongan más de setenta y cinco horas al año»."},
-{"ley":"LINC","q":"Según el artículo 4.3 de la Ley 53/1984, la dedicación del profesorado universitario será en todo caso compatible con la realización de los trabajos a que se refiere:","op":["El artículo 11 de la Ley de Reforma Universitaria.","El artículo 83 de la Ley Orgánica 6/2001, de Universidades.","El artículo 60 de la Ley Orgánica 2/2023, del Sistema Universitario.","El artículo 6 de la Ley 14/2011, de la Ciencia, la Tecnología y la Innovación."],"ok":2,"ex":"Art. 4.3 tras el RDL 40/2026: «el artículo 60 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario». Antes citaba el art. 11 de la Ley de Reforma Universitaria."},
-{"ley":"TREBEP","q":"Según el artículo 48.a bis) del TREBEP, en la redacción del Real Decreto-ley 42/2026, el permiso por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad será de:","op":["Tres días hábiles en la misma localidad y cinco en distinta localidad.","Cinco días hábiles.","Diez días hábiles.","Quince días naturales."],"ok":2,"ex":"Art. 48 a bis): «diez días hábiles». La opción A es la redacción anterior."},
-{"ley":"TREBEP","q":"Según el artículo 48.a bis) del TREBEP, el permiso por fallecimiento podrá iniciarse a voluntad del personal funcionario en cualquier momento dentro de:","op":["Las dos semanas posteriores a la fecha del fallecimiento.","Las cuatro semanas posteriores a la fecha del fallecimiento.","El mes natural siguiente al fallecimiento.","Los diez días hábiles siguientes al fallecimiento."],"ok":1,"ex":"Art. 48 a bis): «en cualquier momento dentro de las cuatro semanas posteriores a la fecha del fallecimiento»; también de forma discontinua."},
-{"ley":"TREBEP","q":"Según el artículo 49.1.a) del TREBEP, en la redacción del Real Decreto-ley 42/2026, la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso por nacimiento de:","op":["Dieciséis semanas.","Diecinueve semanas.","Veinte semanas.","Veintidós semanas."],"ok":2,"ex":"Art. 49.1 a): «tendrán derecho cada uno a un permiso de veinte semanas». Antes, diecinueve."},
-{"ley":"TREBEP","q":"Según el artículo 49.1.a) del TREBEP, en el supuesto de monoparentalidad el permiso por nacimiento será de:","op":["Treinta y dos semanas.","Treinta y cuatro semanas.","Treinta y seis semanas.","Cuarenta semanas."],"ok":1,"ex":"Art. 49.1 a) tras el RDL 42/2026: «treinta y cuatro semanas» (antes, treinta y dos)."},
-{"ley":"TREBEP","q":"Según el artículo 49.1.a) del TREBEP, dentro del permiso por nacimiento, el periodo de «cuidado del menor» es de:","op":["Dos semanas, cuatro en monoparentalidad, hasta que el hijo o la hija cumpla ocho años.","Tres semanas, seis en monoparentalidad, hasta que el hijo o la hija cumpla ocho años.","Tres semanas, seis en monoparentalidad, hasta que el hijo o la hija cumpla doce meses.","Once semanas, veintidós en monoparentalidad, hasta que el hijo o la hija cumpla doce meses."],"ok":1,"ex":"Art. 49.1 a) 3.º: «Cuidado del menor: tres semanas, seis en el caso de monoparentalidad… hasta que el hijo o la hija cumpla los ocho años». La D son las semanas de descanso acumulado o interrumpido (2.º)."},
-{"ley":"TREBEP","q":"Según el artículo 48.n) del TREBEP, añadido por el Real Decreto-ley 42/2026, la persona funcionaria tiene permiso:","op":["Por el tiempo indispensable para la realización de exámenes prenatales.","El día en el que se practique o autoadministre la prestación de ayuda para morir, siempre que haya sido designada por esta para acompañarla en dicho momento.","Por el tiempo indispensable para el cumplimiento de un deber inexcusable de carácter público.","El día de la celebración del matrimonio de un familiar de primer grado."],"ok":1,"ex":"Art. 48 n): «El día en el que se practique o autoadministre la prestación de ayuda para morir en los términos establecidos en la Ley Orgánica 3/2021… siempre que la persona funcionaria haya sido designada por esta para acompañarla en dicho momento»."},
-{"ley":"LDEP","q":"Según el artículo 15.1 de la Ley 39/2006, tras la Ley 4/2026, ¿cuál de los siguientes NO forma parte del Catálogo de servicios?","op":["Servicio de cuidados y apoyos en viviendas.","Servicio de provisión de productos de apoyo para la autonomía personal.","Servicio de asistencia personal.","Servicio de orientación jurídica y defensa de derechos."],"ok":3,"ex":"Art. 15.1: prevención, promoción de la autonomía personal, teleasistencia, ayuda a domicilio, asistencia personal, centro de día y de noche, cuidados y apoyos en viviendas, atención residencial y provisión de productos de apoyo (9 servicios)."},
-{"ley":"LDEP","q":"Según el artículo 14.4 de la Ley 39/2006, la prioridad en el acceso a los servicios vendrá determinada por:","op":["El grado de dependencia y, a igual grado, por la capacidad económica del solicitante.","El grado de dependencia y, a igual grado, por el tiempo de espera transcurrido desde la fecha de solicitud y, a igual grado y tiempo de espera, por la capacidad económica.","La capacidad económica y, a igual capacidad, por el grado de dependencia.","El orden de presentación de la solicitud y, en su caso, por el grado de dependencia."],"ok":1,"ex":"Art. 14.4 tras la Ley 4/2026: grado → tiempo de espera → capacidad económica. La A es la redacción anterior."},
-{"ley":"LDEP","q":"Según el artículo 28.1 de la Ley 39/2006, el procedimiento para el reconocimiento de la situación de dependencia se iniciará a instancia de la persona interesada o de quien ostente su representación, estableciéndose un plazo máximo para su resolución de:","op":["Un mes.","Tres meses.","Seis meses.","Un año."],"ok":1,"ex":"Art. 28.1: «estableciéndose un plazo máximo de 3 meses para su resolución». La disp. final 1.ª, cambiada por el RDL 36/2026, también pasa de seis a tres meses."},
-{"ley":"LDEP","q":"Según el artículo 5.1.b) de la Ley 39/2006, tras la Ley 4/2026, se estará a lo dispuesto en la disposición adicional decimotercera para las niñas y niños menores de:","op":["Tres años.","Cinco años.","Seis años.","Doce años."],"ok":2,"ex":"Art. 5.1 b): «Para las niñas y niños menores de 6 años». Antes, menores de 3 años."},
-{"ley":"LDEP","q":"Según el artículo 2.6 de la Ley 39/2006, es persona cuidadora principal:","op":["La persona con la que conviva la persona en situación de dependencia, sea o no familiar.","El familiar más próximo en grado de parentesco que preste cuidados no profesionales.","De entre las personas que proveen cuidados no profesionales, aquella que dedica más tiempo a los cuidados y apoyos prestados y se identifica como tal en el Plan Individual de Atención.","El profesional de referencia designado por los servicios sociales de la comunidad autónoma."],"ok":2,"ex":"Art. 2.6, definición añadida por la Ley 4/2026."},
-{"ley":"LDEP","q":"Según el artículo 14.1 de la Ley 39/2006, tras la Ley 4/2026, la percepción de una prestación económica o de servicios:","op":["Será incompatible con la realización de cualquier trabajo retribuido.","Será compatible con la realización de un trabajo por cuenta ajena o de una actividad por cuenta propia, sin perjuicio del cómputo de los ingresos.","Será compatible solo con el trabajo a tiempo parcial.","Será compatible con el trabajo solo para las personas valoradas en grado I."],"ok":1,"ex":"Art. 14.1, párrafo segundo, añadido por la Ley 4/2026."},
-{"ley":"LDEP","q":"Según el artículo 32.2 de la Ley 39/2006, la Administración General del Estado garantizará, en todo caso, una financiación equivalente al:","op":["Treinta y tres por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente.","Cincuenta por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, sin incluir la aportación de las personas beneficiarias.","Cincuenta por ciento del gasto total, incluida la aportación de las personas beneficiarias.","Setenta por ciento del nivel mínimo de protección."],"ok":1,"ex":"Art. 32.2 tras la Ley 4/2026: «una financiación equivalente al cincuenta por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, en el que no se incluirá la aportación de las personas beneficiarias»."},
-{"ley":"LGDPD","q":"Según el artículo 43 del Real Decreto Legislativo 1/2013, tras la Ley 4/2026, las entidades cuyo objetivo principal es realizar una actividad productiva y cuya plantilla está constituida en todo caso por un 70 por ciento de personas trabajadoras con discapacidad se denominan:","op":["Centros especiales de empleo.","Empresas de inserción social.","Empresas para la inclusión laboral de las personas con discapacidad (EIDIS).","Enclaves laborales."],"ok":2,"ex":"Art. 43.1: «Las empresas para la inclusión laboral de las personas con discapacidad (EIDIS)». «Centros especiales de empleo» es la denominación anterior."},
-{"ley":"LGDPD","q":"Según el artículo 4.2 del Real Decreto Legislativo 1/2013, a las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado II y III se les considera una discapacidad del:","op":["33 por ciento.","50 por ciento.","65 por ciento.","75 por ciento."],"ok":2,"ex":"Art. 4.2: grado I = 33 por ciento; grados II y III = 65 por ciento."},
-{"ley":"LGDPD","q":"Según el artículo 4.2 del Real Decreto Legislativo 1/2013, la asimilación de la situación de dependencia a un grado de discapacidad NO será de aplicación en el ámbito:","op":["Laboral.","Tributario.","Educativo.","De los servicios sociales."],"ok":1,"ex":"Art. 4.2: «no siendo de aplicación en el ámbito tributario»."},
-{"ley":"LGDPD","q":"Según el artículo 81 del Real Decreto Legislativo 1/2013, la exposición pública de una persona en atención a su discapacidad en espectáculos, ferias, locales abiertos al público o entornos digitales, para suscitar la burla, la mofa o la irrisión del público, cuando no constituya infracción penal, es una infracción:","op":["Leve.","Grave.","Muy grave.","No está tipificada como infracción administrativa."],"ok":1,"ex":"Art. 81.3 e), añadida por la Ley 4/2026 entre las infracciones graves."},
-{"ley":"LGDPD","q":"Según el artículo 101.2 del Real Decreto Legislativo 1/2013, la resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de:","op":["Tres meses desde la fecha en que se dicte el acuerdo de iniciación.","Seis meses desde la fecha en que se dicte el acuerdo de iniciación.","Un año desde la fecha en que se dicte el acuerdo de iniciación.","Dos años desde la comisión de la infracción."],"ok":2,"ex":"Art. 101.2, añadido por la Ley 4/2026."},
-{"ley":"LGDPD","q":"¿Cuál de los siguientes conceptos se ha añadido a las definiciones del artículo 2 del Real Decreto Legislativo 1/2013 por la Ley 4/2026?","op":["Diálogo civil.","Discriminación por asociación.","Capacitismo.","Accesibilidad universal."],"ok":2,"ex":"Art. 2: nuevas p) capacitismo, q) desinstitucionalización, r) interseccionalidad, s) urgencia vital y t) sordoceguera. Las otras tres ya estaban."},
-{"ley":"LGDPD","q":"Según el artículo 78 del Real Decreto Legislativo 1/2013, el régimen de infracciones y sanciones que se establece en su título III:","op":["Es común en todo el territorio del Estado y será objeto de tipificación por el legislador autonómico.","Tiene carácter básico, y mientras las comunidades autónomas no dispongan de régimen legal propio se aplicará supletoriamente el común del Estado.","Solo es aplicable en el ámbito de competencias de la Administración General del Estado.","Es de aplicación directa y excluye cualquier tipificación autonómica."],"ok":1,"ex":"Art. 78 tras la Ley 4/2026. La A es la redacción anterior."},
-{"ley":"RIA","q":"Según el artículo 4 del Reglamento (UE) 2024/1689, en la redacción dada por el Reglamento (UE) 2026/1744, los proveedores y responsables del despliegue de sistemas de IA:","op":["Garantizarán que su personal tenga un nivel suficiente de alfabetización en materia de IA.","Adoptarán medidas para apoyar la promoción de la alfabetización en materia de IA de su personal, sin que se les exija garantizar un nivel específico.","Deberán acreditar ante la Oficina de IA la formación de todo su personal.","Solo tienen obligaciones de alfabetización si el sistema es de alto riesgo."],"ok":1,"ex":"Art. 4 en la redacción del Ómnibus (art. 1, punto 5). La A es la redacción original de 2024."},
-{"ley":"RIA","q":"Según el artículo 113 del Reglamento de IA, modificado por el Reglamento (UE) 2026/1744, las obligaciones de los sistemas de alto riesgo del anexo III serán aplicables a partir del:","op":["2 de agosto de 2026.","2 de diciembre de 2026.","2 de diciembre de 2027.","2 de agosto de 2028."],"ok":2,"ex":"Art. 113 tras el Ómnibus: anexo III, 2-12-2027 (antes, 2-08-2026); anexo I, 2-08-2028."},
-{"ley":"RIA","q":"Según el artículo 5.1 del Reglamento de IA, tras el Reglamento (UE) 2026/1744, está prohibido:","op":["Todo sistema de IA que genere imágenes, vídeos o audios realistas.","Generar o manipular imágenes, vídeos o audios realistas de las partes íntimas de una persona identificable, o de esa persona en actividades sexualmente explícitas, sin su consentimiento.","El uso de sistemas de reconocimiento de emociones en cualquier ámbito.","El uso de sistemas de IA generativa por las Administraciones públicas."],"ok":1,"ex":"Art. 5.1 b bis), añadida por el Ómnibus (art. 1, punto 7); aplicable desde el 2-12-2026."}
+ {
+  "ley": "LINC",
+  "q": "Según el artículo 4.1 de la Ley 53/1984, de Incompatibilidades, en su redacción vigente, podrá autorizarse la compatibilidad para el desempeño de un puesto de trabajo en la esfera docente como:",
+  "op": [
+   "Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial.",
+   "Profesor universitario asociado, en régimen de dedicación no superior a la de tiempo parcial y con duración determinada.",
+   "Profesor universitario asociado o titular, en régimen de dedicación a tiempo completo.",
+   "Profesor universitario sustituto, con una dedicación máxima de treinta horas semanales."
+  ],
+  "ok": 0,
+  "ex": "Art. 4.1 Ley 53/1984 tras el RDL 40/2026: «Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial». La opción B es la redacción anterior."
+ },
+ {
+  "ley": "LINC",
+  "q": "Según el artículo 19.b) de la Ley 53/1984, para el personal investigador de los Organismos Públicos de Investigación, la excepción del régimen de incompatibilidades para impartir cursos en centros no oficiales tiene un límite de:",
+  "op": [
+   "75 horas.",
+   "100 horas.",
+   "120 horas.",
+   "150 horas."
+  ],
+  "ok": 3,
+  "ex": "Art. 19 b), párrafo añadido por el RDL 40/2026: «con el límite de 150 horas». Las 75 horas al año son la regla general."
+ },
+ {
+  "ley": "LINC",
+  "q": "Según el artículo 19.b) de la Ley 53/1984, con carácter general quedan exceptuados del régimen de incompatibilidades los cursos o conferencias en centros oficiales de formación de funcionarios o profesorado cuando no tengan carácter permanente o habitual ni supongan más de:",
+  "op": [
+   "Cincuenta horas al año.",
+   "Setenta y cinco horas al año.",
+   "Cien horas al año.",
+   "Ciento cincuenta horas al año."
+  ],
+  "ok": 1,
+  "ex": "Art. 19 b): «ni supongan más de setenta y cinco horas al año»."
+ },
+ {
+  "ley": "LINC",
+  "q": "Según el artículo 4.3 de la Ley 53/1984, la dedicación del profesorado universitario será en todo caso compatible con la realización de los trabajos a que se refiere:",
+  "op": [
+   "El artículo 11 de la Ley de Reforma Universitaria.",
+   "El artículo 83 de la Ley Orgánica 6/2001, de Universidades.",
+   "El artículo 60 de la Ley Orgánica 2/2023, del Sistema Universitario.",
+   "El artículo 6 de la Ley 14/2011, de la Ciencia, la Tecnología y la Innovación."
+  ],
+  "ok": 2,
+  "ex": "Art. 4.3 tras el RDL 40/2026: «el artículo 60 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario». Antes citaba el art. 11 de la Ley de Reforma Universitaria."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 48.a bis) del TREBEP, en la redacción del Real Decreto-ley 42/2026, el permiso por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad será de:",
+  "op": [
+   "Tres días hábiles en la misma localidad y cinco en distinta localidad.",
+   "Diez días hábiles, con independencia de la localidad.",
+   "Cinco días hábiles en la misma localidad y diez en distinta localidad.",
+   "Quince días naturales, con independencia de la localidad."
+  ],
+  "ok": 1,
+  "ex": "Art. 48 a bis): «…dentro del primer grado de consanguinidad, diez días hábiles». Tres días en la misma localidad y cinco en distinta era la redacción anterior; hoy es el permiso para el primer grado de afinidad y el segundo grado."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 48.a bis) del TREBEP, el permiso por fallecimiento podrá iniciarse a voluntad del personal funcionario en cualquier momento dentro de:",
+  "op": [
+   "Las dos semanas posteriores a la fecha del fallecimiento.",
+   "Las cuatro semanas posteriores a la fecha del fallecimiento.",
+   "Los diez días hábiles posteriores a la fecha del fallecimiento.",
+   "Los quince días naturales posteriores a la fecha del fallecimiento."
+  ],
+  "ok": 1,
+  "ex": "Art. 48 a bis): «en cualquier momento dentro de las cuatro semanas posteriores a la fecha del fallecimiento»; también de forma discontinua."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 49.1.a) del TREBEP, en la redacción del Real Decreto-ley 42/2026, la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso por nacimiento de:",
+  "op": [
+   "Dieciséis semanas.",
+   "Diecinueve semanas.",
+   "Veinte semanas.",
+   "Veintidós semanas."
+  ],
+  "ok": 2,
+  "ex": "Art. 49.1 a): «tendrán derecho cada uno a un permiso de veinte semanas». Antes, diecinueve."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 49.1.a) del TREBEP, en el supuesto de monoparentalidad el permiso por nacimiento será de:",
+  "op": [
+   "Treinta y dos semanas.",
+   "Treinta y cuatro semanas.",
+   "Treinta y seis semanas.",
+   "Cuarenta semanas."
+  ],
+  "ok": 1,
+  "ex": "Art. 49.1 a) tras el RDL 42/2026: «treinta y cuatro semanas» (antes, treinta y dos)."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 49.1.a) del TREBEP, dentro del permiso por nacimiento, el periodo de «cuidado del menor» es de:",
+  "op": [
+   "Dos semanas, cuatro en monoparentalidad, hasta que el hijo o la hija cumpla ocho años.",
+   "Tres semanas, seis en monoparentalidad, hasta que el hijo o la hija cumpla ocho años.",
+   "Tres semanas, seis en monoparentalidad, hasta que el hijo o la hija cumpla doce meses.",
+   "Once semanas, veintidós en monoparentalidad, hasta que el hijo o la hija cumpla doce meses."
+  ],
+  "ok": 1,
+  "ex": "Art. 49.1 a) 3.º: «Cuidado del menor: tres semanas, seis en el caso de monoparentalidad… hasta que el hijo o la hija cumpla los ocho años». La D son las semanas de descanso acumulado o interrumpido (2.º)."
+ },
+ {
+  "ley": "TREBEP",
+  "q": "Según el artículo 48.n) del TREBEP, añadido por el Real Decreto-ley 42/2026, la persona funcionaria tiene permiso:",
+  "op": [
+   "Por el tiempo indispensable para la realización de exámenes prenatales y técnicas de preparación al parto por las funcionarias embarazadas, siempre que deban realizarse dentro de la jornada de trabajo.",
+   "El día en el que se practique o autoadministre la prestación de ayuda para morir, siempre que haya sido designada por esta para acompañarla en dicho momento.",
+   "Por tiempo indispensable para el cumplimiento de un deber inexcusable de carácter público o personal y por deberes relacionados con la conciliación de la vida familiar y laboral.",
+   "El día de la celebración del matrimonio o de la inscripción como pareja de hecho de un familiar de primer grado, siempre que coincida con un día laborable."
+  ],
+  "ok": 1,
+  "ex": "Art. 48 n): «El día en el que se practique o autoadministre la prestación de ayuda para morir en los términos establecidos en la Ley Orgánica 3/2021… siempre que la persona funcionaria haya sido designada por esta para acompañarla en dicho momento». Los exámenes prenatales son el permiso de la letra e) y el deber inexcusable, el de la j); el del matrimonio de un familiar no está en el artículo 48."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 15.1 de la Ley 39/2006, tras la Ley 4/2026, ¿cuál de los siguientes NO forma parte del Catálogo de servicios?",
+  "op": [
+   "Servicio de cuidados y apoyos en viviendas.",
+   "Servicio de provisión de productos de apoyo para la autonomía personal.",
+   "Servicio de asistencia personal.",
+   "Servicio de orientación jurídica y defensa de derechos."
+  ],
+  "ok": 3,
+  "ex": "Art. 15.1: prevención, promoción de la autonomía personal, teleasistencia, ayuda a domicilio, asistencia personal, centro de día y de noche, cuidados y apoyos en viviendas, atención residencial y provisión de productos de apoyo (9 servicios)."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 14.4 de la Ley 39/2006, la prioridad en el acceso a los servicios vendrá determinada por:",
+  "op": [
+   "El grado de dependencia y, a igual grado, por la capacidad económica del solicitante y, a igual grado y capacidad económica, por el tiempo de espera transcurrido desde la fecha de solicitud.",
+   "El grado de dependencia y, a igual grado, por el tiempo de espera transcurrido desde la fecha de solicitud y, a igual grado y tiempo de espera, por la capacidad económica.",
+   "La capacidad económica del solicitante y, a igual capacidad, por el grado de dependencia y, a igual capacidad y grado, por el tiempo de espera transcurrido desde la fecha de solicitud.",
+   "El tiempo de espera transcurrido desde la fecha de solicitud y, a igual tiempo de espera, por el grado de dependencia y, a igual tiempo y grado, por la capacidad económica."
+  ],
+  "ok": 1,
+  "ex": "Art. 14.4 tras la Ley 4/2026: grado → tiempo de espera → capacidad económica. La redacción anterior era grado → capacidad económica, sin el tiempo de espera."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 28.1 de la Ley 39/2006, el procedimiento para el reconocimiento de la situación de dependencia se iniciará a instancia de la persona interesada o de quien ostente su representación, estableciéndose un plazo máximo para su resolución de:",
+  "op": [
+   "Un mes.",
+   "Tres meses.",
+   "Seis meses.",
+   "Un año."
+  ],
+  "ok": 1,
+  "ex": "Art. 28.1: «estableciéndose un plazo máximo de 3 meses para su resolución». La disp. final 1.ª, cambiada por el RDL 36/2026, también pasa de seis a tres meses."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 5.1.b) de la Ley 39/2006, tras la Ley 4/2026, se estará a lo dispuesto en la disposición adicional decimotercera para las niñas y niños menores de:",
+  "op": [
+   "Tres años.",
+   "Cinco años.",
+   "Seis años.",
+   "Doce años."
+  ],
+  "ok": 2,
+  "ex": "Art. 5.1 b): «Para las niñas y niños menores de 6 años». Antes, menores de 3 años."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 2.6 de la Ley 39/2006, es persona cuidadora principal:",
+  "op": [
+   "De entre las personas que conviven con la persona en situación de dependencia, aquella que mantiene con ella el vínculo familiar más próximo y así consta en la solicitud de reconocimiento.",
+   "De entre los familiares hasta el tercer grado que proveen cuidados no profesionales, aquel que acredita la convivencia y figura como tal en la resolución de reconocimiento del grado.",
+   "De entre las personas que proveen cuidados no profesionales, aquella que dedica más tiempo a los cuidados y apoyos prestados y se identifica como tal en el Plan Individual de Atención.",
+   "De entre los profesionales que prestan los servicios de atención y cuidado, aquel que designan los servicios sociales de la comunidad autónoma en el Programa Individual de Atención."
+  ],
+  "ok": 2,
+  "ex": "Art. 2.6, definición añadida por la Ley 4/2026: «…aquella que dedica más tiempo a los cuidados y apoyos prestados a la persona en situación de dependencia y se identifica como tal en el Plan Individual de Atención». No exige convivencia ni parentesco, y no es un profesional (esos son los «cuidados profesionales» del apartado 7)."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 14.1 de la Ley 39/2006, tras la Ley 4/2026, la percepción de una prestación económica o de servicios:",
+  "op": [
+   "Será incompatible con la realización de un trabajo por cuenta ajena o de una actividad por cuenta propia, salvo que los ingresos no superen el salario mínimo interprofesional.",
+   "Será compatible con la realización de un trabajo por cuenta ajena o de una actividad por cuenta propia, sin perjuicio del cómputo de los ingresos.",
+   "Será compatible con la realización de un trabajo por cuenta ajena a tiempo parcial, pero incompatible con el desempeño de una actividad por cuenta propia.",
+   "Será compatible con la realización de un trabajo por cuenta ajena o de una actividad por cuenta propia para las personas valoradas en grado I, de dependencia moderada."
+  ],
+  "ok": 1,
+  "ex": "Art. 14.1, párrafo segundo, añadido por la Ley 4/2026."
+ },
+ {
+  "ley": "LDEP",
+  "q": "Según el artículo 32.2 de la Ley 39/2006, la Administración General del Estado garantizará, en todo caso, una financiación equivalente al:",
+  "op": [
+   "Treinta y tres por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, sin incluir la aportación de las personas beneficiarias.",
+   "Cincuenta por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, sin incluir la aportación de las personas beneficiarias.",
+   "Cincuenta por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, incluida la aportación de las personas beneficiarias.",
+   "Treinta y tres por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, incluida la aportación de las personas beneficiarias."
+  ],
+  "ok": 1,
+  "ex": "Art. 32.2 tras la Ley 4/2026: «una financiación equivalente al cincuenta por ciento del gasto total certificado por cada comunidad autónoma en el ejercicio precedente, en el que no se incluirá la aportación de las personas beneficiarias»."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 43 del Real Decreto Legislativo 1/2013, tras la Ley 4/2026, las entidades cuyo objetivo principal es realizar una actividad productiva y cuya plantilla está constituida en todo caso por un 70 por ciento de personas trabajadoras con discapacidad se denominan:",
+  "op": [
+   "Centros especiales de empleo de las personas con discapacidad (CEE).",
+   "Empresas de inserción laboral de las personas con discapacidad (EILD).",
+   "Empresas para la inclusión laboral de las personas con discapacidad (EIDIS).",
+   "Centros ocupacionales para las personas con discapacidad (CO)."
+  ],
+  "ok": 2,
+  "ex": "Art. 43.1: «Las empresas para la inclusión laboral de las personas con discapacidad (EIDIS)». «Centros especiales de empleo» es la denominación anterior a la Ley 4/2026; los centros ocupacionales no realizan una actividad productiva."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 4.2 del Real Decreto Legislativo 1/2013, a las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado II y III se les considera una discapacidad del:",
+  "op": [
+   "33 por ciento.",
+   "50 por ciento.",
+   "65 por ciento.",
+   "75 por ciento."
+  ],
+  "ok": 2,
+  "ex": "Art. 4.2: grado I = 33 por ciento; grados II y III = 65 por ciento."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 4.2 del Real Decreto Legislativo 1/2013, la asimilación de la situación de dependencia a un grado de discapacidad NO será de aplicación en el ámbito:",
+  "op": [
+   "Laboral.",
+   "Tributario.",
+   "Educativo.",
+   "De los servicios sociales."
+  ],
+  "ok": 1,
+  "ex": "Art. 4.2: «no siendo de aplicación en el ámbito tributario»."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 81 del Real Decreto Legislativo 1/2013, la exposición pública de una persona en atención a su discapacidad en espectáculos, ferias, locales abiertos al público o entornos digitales, para suscitar la burla, la mofa o la irrisión del público, cuando no constituya infracción penal, es una infracción:",
+  "op": [
+   "Leve.",
+   "Grave.",
+   "Muy grave.",
+   "No está tipificada como infracción administrativa."
+  ],
+  "ok": 1,
+  "ex": "Art. 81.3 e), añadida por la Ley 4/2026 entre las infracciones graves."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 101.2 del Real Decreto Legislativo 1/2013, la resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de:",
+  "op": [
+   "Tres meses desde la fecha en que se dicte el acuerdo de iniciación.",
+   "Seis meses desde la fecha en que se dicte el acuerdo de iniciación.",
+   "Un año desde la fecha en que se dicte el acuerdo de iniciación.",
+   "Dos años desde la comisión de la infracción."
+  ],
+  "ok": 2,
+  "ex": "Art. 101.2, añadido por la Ley 4/2026."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "¿Cuál de los siguientes conceptos se ha añadido a las definiciones del artículo 2 del Real Decreto Legislativo 1/2013 por la Ley 4/2026?",
+  "op": [
+   "Diálogo civil.",
+   "Discriminación por asociación.",
+   "Capacitismo.",
+   "Accesibilidad universal."
+  ],
+  "ok": 2,
+  "ex": "Art. 2: nuevas p) capacitismo, q) desinstitucionalización, r) interseccionalidad, s) urgencia vital y t) sordoceguera. Las otras tres ya estaban."
+ },
+ {
+  "ley": "LGDPD",
+  "q": "Según el artículo 78 del Real Decreto Legislativo 1/2013, el régimen de infracciones y sanciones que se establece en su título III:",
+  "op": [
+   "Es común en todo el territorio del Estado y será objeto de tipificación por el legislador autonómico.",
+   "Tiene carácter básico, y mientras las comunidades autónomas no dispongan de régimen legal propio se aplicará supletoriamente el común del Estado.",
+   "Solo es aplicable en el ámbito de competencias de la Administración General del Estado.",
+   "Es de aplicación directa y excluye cualquier tipificación autonómica."
+  ],
+  "ok": 1,
+  "ex": "Art. 78 tras la Ley 4/2026. La A es la redacción anterior."
+ },
+ {
+  "ley": "RIA",
+  "q": "Según el artículo 4 del Reglamento (UE) 2024/1689, en la redacción dada por el Reglamento (UE) 2026/1744, los proveedores y responsables del despliegue de sistemas de IA:",
+  "op": [
+   "Garantizarán que su personal tenga un nivel suficiente de alfabetización en materia de IA.",
+   "Adoptarán medidas para apoyar la promoción de la alfabetización en materia de IA de su personal, sin que se les exija garantizar un nivel específico.",
+   "Deberán acreditar ante la Oficina de IA la formación de todo su personal.",
+   "Solo tienen obligaciones de alfabetización si el sistema es de alto riesgo."
+  ],
+  "ok": 1,
+  "ex": "Art. 4 en la redacción del Ómnibus (art. 1, punto 5). La A es la redacción original de 2024."
+ },
+ {
+  "ley": "RIA",
+  "q": "Según el artículo 113 del Reglamento de IA, modificado por el Reglamento (UE) 2026/1744, las obligaciones de los sistemas de alto riesgo del anexo III serán aplicables a partir del:",
+  "op": [
+   "2 de agosto de 2026.",
+   "2 de diciembre de 2026.",
+   "2 de diciembre de 2027.",
+   "2 de agosto de 2028."
+  ],
+  "ok": 2,
+  "ex": "Art. 113 tras el Ómnibus: anexo III, 2-12-2027 (antes, 2-08-2026); anexo I, 2-08-2028."
+ },
+ {
+  "ley": "RIA",
+  "q": "Según el artículo 5.1 del Reglamento de IA, tras el Reglamento (UE) 2026/1744, está prohibido:",
+  "op": [
+   "Generar o manipular imágenes, vídeos o audios realistas de una persona identificable, o de sus actividades, sin indicar de forma visible que el contenido ha sido generado artificialmente.",
+   "Generar o manipular imágenes, vídeos o audios realistas de las partes íntimas de una persona identificable, o de esa persona en actividades sexualmente explícitas, sin su consentimiento.",
+   "Utilizar sistemas de reconocimiento de emociones de una persona física en cualquier ámbito, incluidos los servicios sanitarios, salvo autorización judicial previa y expresa.",
+   "Generar o manipular textos, imágenes o audios realistas por parte de las Administraciones públicas, o de sus contratistas, sin una evaluación previa de impacto."
+  ],
+  "ok": 1,
+  "ex": "Art. 5.1 b bis), añadida por el Ómnibus (art. 1, punto 7); aplicable desde el 2-12-2026. Señalar que un contenido es artificial es una obligación de transparencia (art. 50), no una prohibición; el reconocimiento de emociones solo está prohibido en el trabajo y en la educación (art. 5.1.f), y la evaluación de impacto es una obligación de ciertos responsables del despliegue (art. 27)."
+ }
 ]

@@ -4,6 +4,9 @@ La cadena completa, de abajo arriba: discos físicos (posible [[RAID (Redundant 
 
 Se crea una tabla de mapeo entre los PE y los LE (comando `lvdisplay -m`). Para ampliar un LV: `lvextend` + `resize2fs` + `mkfs.ext4` + `mount`.
 
+> [!complemento] Ampliar un LV no lleva `mkfs` (conocimiento general de Claude: no viene del PDF; coincide con [[B2 - T4.3 LINUX]])
+> `mkfs.ext4` crea un sistema de archivos nuevo y vacío, así que después de ampliar borraría los datos. `mkfs` + `mount` es para **crear** un LV (`lvcreate` → `mkfs.ext4` → `mount`); para **ampliarlo** basta `lvextend` → `resize2fs`, en caliente (o `lvextend -r`, que hace las dos cosas). En XFS se usa `xfs_growfs`.
+
 **¿Por qué hace falta esto?**
 Un LV se puede ampliar en caliente (sin desmontar, sin reiniciar) siempre que el VG tenga espacio libre — algo que con particiones tradicionales no es tan directo. El precio es una capa extra de abstracción, y por tanto de complejidad para diagnosticar problemas.
 

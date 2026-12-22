@@ -163,6 +163,46 @@ ALTER TABLE nom_tabla DROP COLUMN nom_col
 ALTER TABLE nom_tabla ADD <restriccion>
 ```
 
+> [!complemento] Complemento · Conocimiento general (Claude): qué pasa con los hijos al borrar o cambiar el padre (18-12-2026)
+> La `FOREIGN KEY` puede decir qué hacer con las filas **hijas** cuando se borra (`ON DELETE`) o se cambia la clave (`ON UPDATE`) de la fila **padre**. La FK va siempre en la tabla **hija** (la del lado «muchos»).
+>
+> | Acción | Qué hace con las filas hijas |
+> |---|---|
+> | `CASCADE` | Las **borra** (o les cambia la clave) junto con el padre |
+> | `SET NULL` | Pone su FK a **NULL** (la columna tiene que admitir NULL) |
+> | `SET DEFAULT` | Pone su FK al valor por defecto de la columna |
+> | `RESTRICT` | **Rechaza** el borrado del padre si tiene hijos, en el momento |
+> | `NO ACTION` | También lo rechaza (comprueba al final de la sentencia). **Es lo que se aplica si no se pone nada** |
+>
+> ```sql
+> CREATE TABLE MOVIMIENTO (
+>   id_mov    VARCHAR(8) PRIMARY KEY,
+>   id_cuenta VARCHAR(5) NOT NULL,
+>   CONSTRAINT fk_mov_cuenta FOREIGN KEY (id_cuenta)
+>     REFERENCES CUENTA (id_cuenta)
+>     ON DELETE CASCADE        -- borrar la cuenta borra sus movimientos
+>     ON UPDATE CASCADE
+> );
+> -- añadirla o quitarla después:
+> ALTER TABLE MOVIMIENTO ADD CONSTRAINT fk_mov_cuenta
+>   FOREIGN KEY (id_cuenta) REFERENCES CUENTA (id_cuenta) ON DELETE SET NULL;
+> ALTER TABLE MOVIMIENTO DROP CONSTRAINT fk_mov_cuenta;
+> ```
+>
+> - Se escribe `ON DELETE CASCADE`, nunca «ON CASCADE DELETE».
+> - Si se omite la columna tras `REFERENCES CUENTA`, se toma la clave primaria de CUENTA.
+> - **Dialectos:** Oracle solo admite `ON DELETE CASCADE` y `ON DELETE SET NULL` (no tiene `ON UPDATE`). SQL Server admite `NO ACTION`, `CASCADE`, `SET NULL` y `SET DEFAULT`, pero no la palabra `RESTRICT`. En MySQL (InnoDB), `RESTRICT` y `NO ACTION` hacen lo mismo.
+>
+> **Índices** (amplía el `CREATE INDEX` de la Parte VIII):
+>
+> | Sentencia | Para qué |
+> |---|---|
+> | `CREATE INDEX idx_mov_cuenta ON MOVIMIENTO (id_cuenta);` | Agilizar búsquedas; **admite duplicados** |
+> | `CREATE UNIQUE INDEX idx_iban ON CUENTA (iban);` | Agilizar y además **impedir duplicados** |
+> | `DROP INDEX idx_mov_cuenta;` | Borrarlo en Oracle y PostgreSQL. En SQL Server y MySQL: `DROP INDEX idx_mov_cuenta ON MOVIMIENTO;` |
+>
+> El orden es `CREATE INDEX nombre ON tabla (columnas)`: el nombre del índice va antes de `ON`. La PK y `UNIQUE` ya crean su propio índice.
+
 ### 3. DML — Lenguaje de Manipulación de Datos
 
 Sentencias: **SELECT · UPDATE · INSERT · DELETE · MERGE** (mezcla registros de una tabla sobre otra).

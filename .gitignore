@@ -4,5 +4,7 @@ TEMARIO EN EL QUE BASAR LAS BOVEDAS/
 Temario complementario/
 # Varios locales
 Pruebas/
+# …salvo las pruebas NUnit de las katas de C#
+!practicas-csharp/Pruebas/
 /.obsidian/
 __pycache__/

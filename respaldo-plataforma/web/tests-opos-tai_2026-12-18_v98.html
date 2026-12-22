@@ -5845,7 +5845,7 @@ async function generarTest(f){
   for (let k = 0; k < 2; k++){
     try{
       const r = await S.sample.json(promptTest(f, nota, rel), {cache:false, ...MODELO});
-      const ops = arr(r && r.opciones,4).map(x=>sl(x,300)), c = +r.correcta;
+      const ops = arr(r && r.opciones,4).map(x=>sl(x,600)), c = +r.correcta;
       if (ops.length !== 4 || ops.some(x=>!x) || !(c >= 0 && c <= 3) || new Set(ops.map(nq)).size < 4 || !sl(r.enunciado,500)) continue;
       const orden = [0,1,2,3].sort(()=>Math.random()-.5);
       return {enunciado:sl(r.enunciado,500), ops:orden.map(i=>ops[i]), ok:orden.indexOf(c), expl:sl(r.explicacion,700), ev:sl(r.evidencia,400), evOk:!!sl(r.evidencia,400) && enNota(f.tema, r.evidencia)};
@@ -8629,7 +8629,8 @@ function aviso(txt, conBoton){
 /* ----- tema y material ----- */
 const RX_TEMA = /\bB([1-4])\s?-\s?T(\d+(?:\.\d+){0,2})\b/g;
 function temaEnTexto(s){ for (const m of String(s||'').matchAll(RX_TEMA)){ const id = `B${m[1]}-T${m[2]}`; if (TEMA[id]) return id; } return ''; }
-function material(tema, texto){
+function material(tema, texto, max){
+  max = max || 14000;
   const nota = (S.ia && S.ia.nc && S.ia.nc[tema]) || '';
   if (!nota) return '';
   const {ls, hs} = seccionesMd(nota);
@@ -8643,10 +8644,10 @@ function material(tema, texto){
   for (const c of cand){
     if (c.s <= 0) break;
     if (usados.some(u=>c.h.ini >= u.ini && c.h.fin <= u.fin)) continue;
-    if (out && out.length + c.tx.length > 14000) continue;
-    out += c.tx + '\n\n'; usados.push(c.h); if (out.length > 9000) break;
+    if (out && out.length + c.tx.length > max) continue;
+    out += c.tx + '\n\n'; usados.push(c.h); if (out.length > max * 0.65) break;
   }
-  return (out || nota).slice(0,14000);
+  return (out || nota).slice(0,max);
 }
 async function asegurarNota(tema){ if (!tema) return ''; try{ await S.ia.cargarNota(tema); }catch(e){} return (S.ia && S.ia.nc && S.ia.nc[tema]) || ''; }
 const busqueda = x => [x.titulo, x.foco, x.buscar, x.texto].filter(Boolean).join(' ');
@@ -8840,12 +8841,12 @@ function evalF(f, v){
 function normalizar(o, mat, errIds){
   const eid = e => errIds && errIds.has(String(e||'')) ? String(e) : '';
   if (!o || typeof o !== 'object') throw new Error('Claude no devolvió un supuesto.');
-  if (o.error) { const e = new Error('Claude dice que tu nota no trae lo necesario para practicar esto: ' + sl(o.error,300)); e.final = true; throw e; }
+  if (o.error) { const e = new Error('Claude dice que tu nota no trae lo necesario para practicar esto: ' + sl(o.error,1500)); e.falta = true; throw e; }
   const nm = nq(mat);
   const cOk = c => { const q = nq(c); return q.length >= 8 && nm.includes(q); };
   const s = {tipo:TIPOS[o.tipo] ? o.tipo : 'figura', titulo:sl(o.titulo,90) || 'Supuesto', enunciado:sl(o.enunciado,1200), cita:sl(o.cita,400)};
-  s.opciones = [...new Set(arr(o.opciones,24).map(x=>sl(x,60)).filter(Boolean))];
-  const conOp = r => { r = sl(r,60); if (r && !s.opciones.includes(r)) s.opciones.push(r); return r; };
+  s.opciones = [...new Set(arr(o.opciones,24).map(x=>sl(x,200)).filter(Boolean))];
+  const conOp = r => { r = sl(r,200); if (r && !s.opciones.includes(r)) s.opciones.push(r); return r; };
   s.dibujos = arr(o.dibujos,3).filter(d=>d && Array.isArray(d.nodos) && d.nodos.length).map(d=>{
     const nodos = [...new Set(arr(d.nodos,30).map(n=>sl(n && typeof n==='object' ? (n.id || n.texto) : n, 14)).filter(Boolean))], ns = new Set(nodos);
     return {titulo:sl(d.titulo,60), tipo:['arbol','grafo','lista'].includes(d.tipo) ? d.tipo : 'grafo', dirigido:!!d.dirigido, nodos,
@@ -8892,7 +8893,7 @@ async function generar(id){
     await asegurarNota(x.tema);
     let mat = material(x.tema, busqueda(x)) || x.material || '';
     if (!mat) throw Object.assign(new Error('No encuentro la nota de este tema en la web. Cambia el tema en la ficha o pide a Claude «sincroniza las notas».'), {final:true});
-    let sup = null, err = null, aviso2 = '';
+    let sup = null, err = null, aviso2 = '', ancho = false;
     const eids = new Set(errActivos(x).map(e=>e.id)), plan = planSup(x), prevRes = (x.historial||[]).slice(-8).map(h=>h.res || h.titulo || '');
     for (let k = 0; k < 3 && !sup; k++){
       try{
@@ -8908,7 +8909,10 @@ async function generar(id){
         } else if (rv) s1.revisado = [];
         if (s1.citasTot && s1.citasMal / s1.citasTot > 0.4 && k < 2){ aviso2 = 'Muchas citas no eran literales del material: cópialas letra por letra.'; continue; }
         sup = s1; sup.plan = plan;
-      }catch(e){ if (e.cancel) return; if (e.final) throw e; err = e; }
+      }catch(e){ if (e.cancel) return; if (e.final) throw e;
+        /* si Claude dice que falta algo, se repite con mucha más nota antes de rendirse */
+        if (e.falta){ if (ancho) throw Object.assign(e, {final:true}); ancho = true; mat = material(x.tema, busqueda(x), 45000) || mat; paso('Ampliando el material de tu nota…'); k--; continue; }
+        err = e; }
     }
     if (!sup) throw err || new Error('No se pudo crear un supuesto fiable. Inténtalo otra vez.');
     if (!A.cur || A.cur.tok !== tok) return;
@@ -9985,7 +9989,7 @@ if (S.vista==='dest') render();
 
 /* ---------- sincronización de notas y exámenes desde el fichero publicado con la página ---------- */
 (function(){
-const MARCA = 'sync-2026-12-17-b2t6';
+const MARCA = 'sync-2026-12-18-b3t3';
 let n = 0;
 async function ir(){
   if (S.dbOff || n++ > 40) return;

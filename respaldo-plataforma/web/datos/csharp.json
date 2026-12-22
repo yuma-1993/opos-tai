@@ -1,0 +1,2962 @@
+{
+"v": 1,
+"fecha": "2026-12-22",
+"cae": [
+{
+"anio": 2018,
+"p1": 1,
+"sup": 5
+},
+{
+"anio": 2019,
+"p1": 2,
+"sup": 2
+},
+{
+"anio": 2022,
+"p1": 2,
+"sup": 1
+},
+{
+"anio": 2024,
+"p1": 2,
+"sup": 3
+},
+{
+"anio": 2025,
+"p1": 2,
+"sup": 2
+},
+{
+"anio": 2026,
+"p1": 2,
+"sup": 3
+}
+],
+"katas": [
+{
+"id": "E01",
+"tit": "Herencia: los dos puntos, base y override",
+"ficha": "clases",
+"archivo": "E01_Herencia.cs"
+},
+{
+"id": "E02",
+"tit": "abstract, virtual, override y sealed",
+"ficha": "override",
+"archivo": "E02_Abstractas.cs"
+},
+{
+"id": "E03",
+"tit": "string, ==, PascalCase, TryParse y const",
+"ficha": "tipos",
+"archivo": "E03_Cadenas.cs"
+},
+{
+"id": "E04",
+"tit": "Propiedades: get, private set, init y =>",
+"ficha": "propiedades",
+"archivo": "E04_Propiedades.cs"
+},
+{
+"id": "E05",
+"tit": "List, Dictionary, TryGetValue y foreach",
+"ficha": "colecciones",
+"archivo": "E05_Colecciones.cs"
+},
+{
+"id": "E06",
+"tit": "De los Streams de Java a LINQ",
+"ficha": "linq",
+"archivo": "E06_Linq.cs"
+},
+{
+"id": "E07",
+"tit": "int?, ??, ??= y ?.",
+"ficha": "nulos",
+"archivo": "E07_Nulos.cs"
+},
+{
+"id": "E08",
+"tit": "using, IDisposable, throw; y las excepciones de C#",
+"ficha": "excepciones",
+"archivo": "E08_Excepciones.cs"
+},
+{
+"id": "E09",
+"tit": "async, await y Task",
+"ficha": "async",
+"archivo": "E09_Async.cs"
+},
+{
+"id": "E10",
+"tit": "Func, Action, lambdas y eventos",
+"ficha": "delegados",
+"archivo": "E10_Delegados.cs"
+},
+{
+"id": "E11",
+"tit": "De JDBC a ADO.NET",
+"ficha": "ado",
+"archivo": "E11_AdoNet.cs"
+},
+{
+"id": "E12",
+"tit": "Entity Framework Core frente a JPA",
+"ficha": "ef",
+"archivo": "E12_EntityFramework.cs"
+},
+{
+"id": "E13",
+"tit": "De Spring Boot a ASP.NET Core (Web API)",
+"ficha": "web",
+"archivo": "E13_WebApi.cs"
+},
+{
+"id": "E14",
+"tit": "De JUnit a NUnit: escribe tú las pruebas",
+"ficha": "tests",
+"archivo": "E14_NUnit.cs"
+},
+{
+"id": "E15",
+"tit": "Trazas con ILogger",
+"ficha": "logger",
+"archivo": "E15_ILogger.cs"
+}
+],
+"fichas": [
+{
+"id": "clases",
+"tipo": "lenguaje",
+"tit": "Clases, herencia e interfaces: los dos puntos y base",
+"nota": [
+"10.1 Clases, herencia e interfaces",
+"Otras construcciones y equivalencias con Java"
+],
+"rows": [
+{
+"j": "`extends` y `implements`",
+"c": "`:` para las dos cosas, con la clase base la primera",
+"cita": "los dos puntos sirven para heredar y para implementar, y la clase base va la primera"
+},
+{
+"j": "`super(nombre);` dentro del constructor",
+"c": "`: base(nombre)` detrás de la firma",
+"cita": "la llamada a base va detrás de la firma"
+},
+{
+"j": "`super.metodo()`",
+"c": "`base.Metodo()`",
+"cita": "base.metodo()"
+},
+{
+"j": "`package` e `import`",
+"c": "`namespace` y `using`",
+"cita": "para usar elementos de otro namespace: imports en vb y using en c#"
+},
+{
+"j": "`interface Guardable`",
+"c": "`interface IGuardable`",
+"cita": "por convención, las interfaces empiezan por i"
+},
+{
+"j": "`instanceof` y el cast",
+"c": "`is` y `as` (que devuelve null si no puede convertir)",
+"cita": "devuelve null si no se puede convertir, en vez de lanzar una excepción"
+},
+{
+"j": "`main(String[] args)`",
+"c": "`Main(string[] args)` o instrucciones de nivel superior en `Program.cs`",
+"cita": "puede tener instrucciones de nivel superior, sin clase ni main"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Escribe en C# la cabecera de esta clase (solo la primera línea, con la llave).",
+"java": "public class Alumno extends Persona implements Comparable<Alumno> {",
+"chk": [
+[
+"hereda con dos puntos",
+"class\\s+Alumno\\s*:\\s*Persona\\b"
+],
+[
+"implementa IComparable<Alumno>",
+",\\s*IComparable\\s*<\\s*Alumno\\s*>"
+],
+[
+"!sin extends ni implements",
+"\\b(extends|implements)\\b"
+]
+],
+"sol": "public class Alumno : Persona, IComparable<Alumno> {",
+"pq": "En C# los dos puntos sirven para heredar y para implementar: primero la clase base y después las interfaces, que por convención empiezan por I.",
+"id": "clases-bbb34bf5"
+},
+{
+"k": "traduce",
+"en": "Pasa a C# este constructor.",
+"java": "public Alumno(String nombre, int curso) {\n    super(nombre);\n    this.curso = curso;\n}",
+"chk": [
+[
+"base detrás de la firma",
+"\\)\\s*:\\s*base\\s*\\(\\s*nombre\\s*\\)"
+],
+[
+"string en minúscula",
+"\\bstring\\s+nombre"
+],
+[
+"!sin super",
+"\\bsuper\\b"
+]
+],
+"sol": "public Alumno(string nombre, int curso) : base(nombre)\n{\n    this.curso = curso;\n}",
+"pq": "En C#, la llamada al constructor del padre no va dentro del cuerpo: se escribe `: base(…)` detrás de la firma.",
+"id": "clases-36d09d8d"
+},
+{
+"k": "elige",
+"en": "Una clase de C# tiene que heredar de `Persona` e implementar `IGuardable` e `IDisposable`. ¿Qué cabecera compila?",
+"ok": "`class Empleado : Persona, IGuardable, IDisposable`",
+"dis": [
+"`class Empleado : IGuardable, IDisposable, Persona`",
+"`class Empleado extends Persona : IGuardable, IDisposable`",
+"`class Empleado : Persona implements IGuardable, IDisposable`"
+],
+"pq": "Todo va detrás de los dos puntos, y la clase base tiene que ser la primera de la lista.",
+"id": "clases-28418598"
+},
+{
+"k": "elige",
+"en": "En C#, ¿qué hace `var a = p as Alumno;` si el objeto `p` no es un `Alumno`?",
+"ok": "Deja `a` con el valor `null`",
+"dis": [
+"Lanza una `InvalidCastException`",
+"No compila: `as` solo vale para tipos por valor",
+"Crea un `Alumno` nuevo con los datos de `p`"
+],
+"pq": "`as` devuelve null si no se puede convertir. El que lanza `InvalidCastException` es el cast `(Alumno)p`.",
+"id": "clases-411a1c35"
+},
+{
+"k": "hueco",
+"en": "En C#, para llamar al método `Saludar()` de la clase padre desde la hija se escribe `___.Saludar()`",
+"a": [
+"base"
+],
+"pq": "`base` es el `super` de Java (en VB.NET, `MyBase`).",
+"id": "clases-d54f586d"
+}
+],
+"cz": [
+"En C#, class A extends B se escribe {{c1::class A : B}}, y la llamada super(x) del constructor pasa a ser {{c2::base(x)}}, detrás de la firma."
+],
+"reales": [
+{
+"id": "2018LI|S1|24",
+"en": "Le preguntan que indique la utilidad de los namespaces (espacios de nombres) en.Net:",
+"op": [
+"Es un mecanismo para proteger las clases, garantizando el encapsulamiento de las mismas.",
+"Es un mecanismo para reflejar las propiedades de acceso de cada clase.",
+"No existe tal concepto.",
+"Es un mecanismo para organizar clases."
+],
+"ok": 3,
+"refs": [
+"2018 LI · supuesto I, nº 24"
+],
+"anio": 2018,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En la Agencia de Formación en la que usted acaba de entrar a trabajar, se quiere mejorar un sistema de información que permite realizar al menos las siguientes gestiones: - Gestión de acciones formativas. - Gestión de alumnos/as y profesores/as. - Gestión de aulas. - Gestión de la selección. Para ello, y aprovechando la experiencia del equipo existente en tecnologías de software libre, se optará por un desarrollo basado en PHP, utilizando el framework Laravel v.6, y como gestor de base de datos MySQL v.8. Adicionalmente se reaprovechará algún módulo existente.NET. y en Java. El formulario que permite la inscripción a las acciones formativas está basado en HTML5, Javascript y jQuery. Se cuenta con el siguiente fragmento de código del mismo: <form action=\"\" method=\"get\"> <label for=\"nif\">NIF </label><input id=\"nif\" type=\"text\" size=\"25\" maxlength=\"9\" placeholder=\"123456789-Letra\"><br> <label for=\"nombre\">Nombre </label><input id=\"nombre\" type=\"text\" size=\"40\" maxlength=\"40\" placeholder=\"Introduzca su nombre\"><br> <label for=\"apellidos\">Apellidos </label><input id=\"apellidos\" type=\"text\" size=\"73\" maxlength=\"80\" placeholder=\"Introduzca sus apellidos\"><br> <label for=\"email\">Correo Electrónico </label><input type=\"email\" size=\"65\" maxlength=\"10\" placeholder=\"hola@dominio.com\"><br> <label for=\"password\">Contraseña </label><input type=\"password\" size=\"30\" maxlength=\"10\" placeholder=\"Contraseña\"><br> <input type=\"submit\" value=\"Validar Datos\"> </form> A continuación se muestra un modelo Entidad Relación extendido inacabado de una parte del sistema: [DIAGRAMA E/R descrito en texto] Entidad Ciudadano (NIF, identificador) — relación (rombo sin nombre) — Entidad AccionFormativa (idAccionFormativa identificador; denominacion; numAlumnos) — relación (rombo sin nombre) — Entidad Aula (idAula identificador; nomAula; numplazas). AccionFormativa tiene una jerarquía (triángulo) con subtipos Curso (horasTeoricas, horasPracticas) y Taller (especialidad, material). Como técnico se le va a solicitar que colabore en el proyecto para ofrecer las mejoras que le soliciten. Salvo que el enunciado diga lo contrario se va a suponer que aquellas preguntas que tengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías, variables.. que no aparezcan directamente. Como metodología de base el organismo aplica Métrica v3."
+}
+],
+"anios": [
+2018
+]
+},
+{
+"id": "override",
+"tipo": "lenguaje",
+"tit": "virtual, override, sealed y abstract",
+"nota": [
+"10.1 Clases, herencia e interfaces",
+"Herencia y sobrescritura (modificadores)"
+],
+"rows": [
+{
+"j": "Todos los métodos se pueden sobrescribir",
+"c": "Los métodos no son virtuales por defecto: `virtual` en el padre",
+"cita": "los métodos no son virtuales por defecto"
+},
+{
+"j": "`@Override`, opcional",
+"c": "`override`, obligatorio",
+"cita": "en c# override es palabra reservada obligatoria"
+},
+{
+"j": "`final class` y método `final`",
+"c": "`sealed class` y `sealed override`",
+"cita": "sealed class · sealed override"
+},
+{
+"j": "`abstract`",
+"c": "`abstract`: los hijos tienen que implementarlo",
+"cita": "no codificas el método y haces que lo implementen los hijos mediante herencia"
+},
+{
+"j": "—",
+"c": "una clase abstracta no puede ser `sealed`",
+"cita": "una clase abstracta no puede ser sealed"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# las dos clases: `Calcular()` tiene que poder sobrescribirse en la hija.",
+"java": "class Nomina {\n    double calcular() { return 1000; }\n}\nclass NominaExtra extends Nomina {\n    @Override\n    double calcular() { return super.calcular() + 200; }\n}",
+"chk": [
+[
+"el padre la marca virtual",
+"virtual\\s+(public\\s+)?double\\s+Calcular\\s*\\(|public\\s+virtual\\s+double\\s+Calcular\\s*\\("
+],
+[
+"la hija lleva override",
+"override\\s+double\\s+Calcular\\s*\\("
+],
+[
+"hereda con dos puntos",
+"NominaExtra\\s*:\\s*Nomina\\b"
+],
+[
+"llama al padre con base",
+"base\\.Calcular\\s*\\(\\s*\\)"
+],
+[
+"!sin @Override ni super",
+"@Override|\\bsuper\\b"
+]
+],
+"sol": "class Nomina\n{\n    public virtual double Calcular() { return 1000; }\n}\nclass NominaExtra : Nomina\n{\n    public override double Calcular() { return base.Calcular() + 200; }\n}",
+"pq": "En C#, un método solo se puede sobrescribir si el padre lo marca `virtual` (o `abstract`), y el hijo tiene que poner `override`. El `super` de Java es `base`.",
+"id": "override-630df43d"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime este código C#?",
+"code": "class A { public void Hola() => Console.Write(\"A\"); }\nclass B : A { public new void Hola() => Console.Write(\"B\"); }\n\nA x = new B();\nx.Hola();",
+"ok": "`A`",
+"dis": [
+"`B`",
+"`AB`",
+"No compila: falta `override`"
+],
+"pq": "`Hola` no es `virtual`: el `new` de B solo oculta el método, y como la variable es de tipo `A`, se llama al de `A`. En Java imprimiría B, porque allí todos los métodos son virtuales.",
+"id": "override-ca1fde3e",
+"dotnet": "salida: A"
+},
+{
+"k": "elige",
+"en": "¿Qué declaración de C# NO compila?",
+"ok": "`abstract sealed class Figura { }`",
+"dis": [
+"`abstract class Figura { public abstract double Area(); }`",
+"`sealed class Circulo : Figura { public override double Area() => 3.14; }`",
+"`class Cuadrado : Figura { public sealed override double Area() => 4; }`"
+],
+"pq": "Una clase abstracta no puede ser `sealed`: la primera existe para que se herede de ella y la segunda lo prohíbe.",
+"id": "override-c872d4b7"
+},
+{
+"k": "hueco",
+"en": "El `final` de Java en un método que sobrescribe a otro se escribe en C# `___ override`",
+"a": [
+"sealed"
+],
+"pq": "`sealed override` impide que las clases nietas lo vuelvan a sobrescribir. En una clase, `sealed class` equivale a `final class`.",
+"id": "override-43a5bc1c"
+}
+],
+"cz": [
+"En C#, para sobrescribir un método el padre lo marca {{c1::virtual}} (o abstract) y el hijo pone {{c2::override}}; el final de Java es {{c3::sealed}}."
+],
+"reales": [],
+"anios": []
+},
+{
+"id": "tipos",
+"tipo": "lenguaje",
+"tit": "Tipos, cadenas y nombres en PascalCase",
+"nota": [
+"10.2 Tipos, constantes y cadenas",
+"10.1 Clases, herencia e interfaces"
+],
+"rows": [
+{
+"j": "`String` y `boolean`",
+"c": "`string` y `bool`",
+"cita": "string (alias de system.string)"
+},
+{
+"j": "`s1.equals(s2)`",
+"c": "`s1 == s2`, que compara el contenido",
+"cita": "en c#, == entre cadenas compara el contenido"
+},
+{
+"j": "`s.length()`",
+"c": "`s.Length`, sin paréntesis",
+"cita": "es una propiedad, sin paréntesis"
+},
+{
+"j": "`toUpperCase()` y `substring()`",
+"c": "`ToUpper()` y `Substring()`: los métodos van en PascalCase",
+"cita": "en c# van en pascalcase las clases, los métodos, las propiedades y los namespaces"
+},
+{
+"j": "`static final`",
+"c": "`const` (de compilación) o `readonly` (se asigna una vez)",
+"cita": "se asigna una sola vez, en la declaración o en el constructor"
+},
+{
+"j": "`String.format(\"%s\", n)`",
+"c": "`$\"{n}\"`",
+"cita": "$\"{n} tiene {e}\""
+},
+{
+"j": "`Integer.parseInt(s)`",
+"c": "`int.Parse(s)` o `int.TryParse(s, out int n)`",
+"cita": "int.tryparse(s, out int n) (devuelve bool)"
+},
+{
+"j": "`\"C:\\\\datos\"`",
+"c": "`@\"C:\\datos\"`",
+"cita": "cadena literal, sin secuencias de escape"
+},
+{
+"j": "`byte` de -128 a 127",
+"c": "`byte` de 0 a 255 (el de -128 a 127 es `sbyte`)",
+"cita": "byte va de 0 a 255"
+}
+],
+"qs": [
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "string a = \"hola\";\nstring b = new string(\"hola\".ToCharArray());\nConsole.WriteLine(a == b);",
+"ok": "`True`",
+"dis": [
+"`False`",
+"No compila: hay que usar `Equals`",
+"Depende de si las cadenas están internadas"
+],
+"pq": "En C#, `==` entre dos `string` compara el contenido. En Java, `==` compara las referencias y aquí daría false.",
+"id": "tipos-c491fdce",
+"dotnet": "salida: True"
+},
+{
+"k": "traduce",
+"en": "Pasa a C# estas tres líneas (`Nombre` es una propiedad de `Alumno`).",
+"java": "String nombre = alumno.getNombre().toUpperCase();\nint n = nombre.length();\nSystem.out.println(String.format(\"%s tiene %d letras\", nombre, n));",
+"chk": [
+[
+"string en minúscula",
+"\\bstring\\s+nombre\\b"
+],
+[
+"propiedad Nombre y ToUpper",
+"alumno\\.Nombre\\.ToUpper\\s*\\(\\s*\\)"
+],
+[
+"Length sin paréntesis",
+"nombre\\.Length\\s*"
+],
+[
+"Console.WriteLine",
+"Console\\.WriteLine\\s*\\("
+],
+[
+"!nada de Java",
+"getNombre|toUpperCase|\\.length\\s*\\(|System\\.out|\"%s"
+]
+],
+"sol": "string nombre = alumno.Nombre.ToUpper();\nint n = nombre.Length;\nConsole.WriteLine($\"{nombre} tiene {n} letras\");",
+"pq": "En C#: `string`, propiedades en vez de getters, métodos en PascalCase (`ToUpper`), `Length` sin paréntesis y `Console.WriteLine` con interpolación `$\"…\"`.",
+"id": "tipos-335e6a69"
+},
+{
+"k": "elige",
+"en": "Un programa en C# necesita el tipo de IVA como una constante de compilación, que nunca cambia. ¿Qué declaración es correcta?",
+"ok": "`const decimal Iva = 0.21m;`",
+"dis": [
+"`static final decimal Iva = 0.21m;`",
+"`final decimal Iva = 0.21m;`",
+"`readonly const decimal Iva = 0.21m;`"
+],
+"pq": "`const` es la constante de compilación. `final` no existe en C#, y `readonly` (que se asigna una vez, al ejecutar) no se puede combinar con `const`.",
+"id": "tipos-a1b7c5d7"
+},
+{
+"k": "elige",
+"en": "¿Qué línea de C# convierte el texto en un `int` y, si no es un número, deja `ok` a `false` sin lanzar una excepción?",
+"ok": "`bool ok = int.TryParse(texto, out int n);`",
+"dis": [
+"`bool ok = Integer.parseInt(texto, out int n);`",
+"`bool ok = int.Parse(texto, out n);`",
+"`bool ok = Convert.TryToInt32(texto, n);`"
+],
+"pq": "`TryParse` devuelve un `bool` y deja el número en el parámetro `out`. `int.Parse` lanzaría una excepción, e `Integer.parseInt` es Java.",
+"id": "tipos-08479862"
+},
+{
+"k": "hueco",
+"en": "En C#, la ruta `C:\\temp\\log.txt` se escribe sin duplicar las barras así: `___\"C:\\temp\\log.txt\"`",
+"a": [
+"@"
+],
+"pq": "Con `@` delante la cadena es literal, y `\\t` no se toma como un tabulador.",
+"id": "tipos-34bf9168"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "byte b = 255;\nb++;\nConsole.WriteLine(b);",
+"ok": "`0`",
+"dis": [
+"`256`",
+"`-128`",
+"No compila: 255 no cabe en un byte"
+],
+"pq": "En C#, `byte` va de 0 a 255 y, por defecto, al pasarse da la vuelta a 0. En Java, `byte` va de -128 a 127.",
+"id": "tipos-b3b13acf",
+"dotnet": "salida: 0"
+}
+],
+"cz": [
+"En C#, el s.length() de Java es {{c1::s.Length}}, sin paréntesis, y s1.equals(s2) se puede escribir {{c2::s1 == s2}}."
+],
+"reales": [
+{
+"id": "2018LI|S1|25",
+"en": "Le piden convertir un valor de tipo string a tipo fecha. Indique con qué método de C# lo realizaría:",
+"op": [
+"Parse",
+"To_date",
+"String2Date",
+"ToDate"
+],
+"ok": 0,
+"refs": [
+"2018 LI · supuesto I, nº 25"
+],
+"anio": 2018,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En la Agencia de Formación en la que usted acaba de entrar a trabajar, se quiere mejorar un sistema de información que permite realizar al menos las siguientes gestiones: - Gestión de acciones formativas. - Gestión de alumnos/as y profesores/as. - Gestión de aulas. - Gestión de la selección. Para ello, y aprovechando la experiencia del equipo existente en tecnologías de software libre, se optará por un desarrollo basado en PHP, utilizando el framework Laravel v.6, y como gestor de base de datos MySQL v.8. Adicionalmente se reaprovechará algún módulo existente.NET. y en Java. El formulario que permite la inscripción a las acciones formativas está basado en HTML5, Javascript y jQuery. Se cuenta con el siguiente fragmento de código del mismo: <form action=\"\" method=\"get\"> <label for=\"nif\">NIF </label><input id=\"nif\" type=\"text\" size=\"25\" maxlength=\"9\" placeholder=\"123456789-Letra\"><br> <label for=\"nombre\">Nombre </label><input id=\"nombre\" type=\"text\" size=\"40\" maxlength=\"40\" placeholder=\"Introduzca su nombre\"><br> <label for=\"apellidos\">Apellidos </label><input id=\"apellidos\" type=\"text\" size=\"73\" maxlength=\"80\" placeholder=\"Introduzca sus apellidos\"><br> <label for=\"email\">Correo Electrónico </label><input type=\"email\" size=\"65\" maxlength=\"10\" placeholder=\"hola@dominio.com\"><br> <label for=\"password\">Contraseña </label><input type=\"password\" size=\"30\" maxlength=\"10\" placeholder=\"Contraseña\"><br> <input type=\"submit\" value=\"Validar Datos\"> </form> A continuación se muestra un modelo Entidad Relación extendido inacabado de una parte del sistema: [DIAGRAMA E/R descrito en texto] Entidad Ciudadano (NIF, identificador) — relación (rombo sin nombre) — Entidad AccionFormativa (idAccionFormativa identificador; denominacion; numAlumnos) — relación (rombo sin nombre) — Entidad Aula (idAula identificador; nomAula; numplazas). AccionFormativa tiene una jerarquía (triángulo) con subtipos Curso (horasTeoricas, horasPracticas) y Taller (especialidad, material). Como técnico se le va a solicitar que colabore en el proyecto para ofrecer las mejoras que le soliciten. Salvo que el enunciado diga lo contrario se va a suponer que aquellas preguntas que tengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías, variables.. que no aparezcan directamente. Como metodología de base el organismo aplica Métrica v3."
+}
+],
+"anios": [
+2018
+]
+},
+{
+"id": "propiedades",
+"tipo": "lenguaje",
+"tit": "Propiedades en vez de getters y setters",
+"nota": [
+"10.3 Propiedades en vez de getters y setters",
+"Property"
+],
+"rows": [
+{
+"j": "un campo privado con `getNombre()` y `setNombre()`",
+"c": "`public string Nombre { get; set; }`",
+"cita": "public string nombre { get; set; }"
+},
+{
+"j": "solo se cambia desde dentro",
+"c": "`{ get; private set; }`",
+"cita": "se lee desde fuera; solo se cambia dentro"
+},
+{
+"j": "solo al crear el objeto",
+"c": "`{ get; init; }`",
+"cita": "solo se asigna al crear el objeto (c# 9)"
+},
+{
+"j": "un getter que calcula algo",
+"c": "`public bool EsMayor => Edad >= 18;`",
+"cita": "propiedad calculada, de solo lectura"
+},
+{
+"j": "`a.setNombre(\"Eva\")` y `a.getNombre()`",
+"c": "`a.Nombre = \"Eva\"` y `a.Nombre`",
+"cita": "desde fuera, una propiedad se usa como un campo"
+},
+{
+"j": "un constructor y varios setters",
+"c": "`new Alumno { Nombre = \"Ana\" }`",
+"cita": "inicializador de objeto"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# esta clase, con una propiedad automática.",
+"java": "public class Curso {\n    private String nombre;\n    public String getNombre() { return nombre; }\n    public void setNombre(String nombre) { this.nombre = nombre; }\n}",
+"chk": [
+[
+"propiedad automática Nombre",
+"public\\s+string\\s+Nombre\\s*\\{\\s*get;\\s*set;\\s*\\}"
+],
+[
+"!sin getNombre ni setNombre",
+"getNombre|setNombre"
+]
+],
+"sol": "public class Curso\n{\n    public string Nombre { get; set; }\n}",
+"pq": "Una propiedad automática sustituye al campo privado y a sus dos métodos. Desde fuera se usa como un campo: `c.Nombre = \"DAW\";`.",
+"id": "propiedades-b68c742f"
+},
+{
+"k": "elige",
+"en": "La propiedad `Saldo` de una clase `Cuenta` tiene que poder leerse desde cualquier parte, pero solo cambiarse desde los métodos de la propia clase. ¿Qué declaración lo consigue?",
+"ok": "`public decimal Saldo { get; private set; }`",
+"dis": [
+"`private decimal Saldo { get; public set; }`",
+"`public decimal Saldo { get; readonly set; }`",
+"`public decimal getSaldo() { get; }`"
+],
+"pq": "El modificador del `set` restringe solo la escritura. `readonly set` no existe, y un accesor no puede ser más visible que su propiedad.",
+"id": "propiedades-e1737b9b"
+},
+{
+"k": "predice",
+"en": "¿Qué pasa con la última línea?",
+"code": "public class Expediente\n{\n    public string Numero { get; init; }\n}\n\nvar e = new Expediente { Numero = \"EXP-1\" };\ne.Numero = \"EXP-2\";",
+"ok": "No compila: con `init` solo se asigna al crear el objeto",
+"dis": [
+"Cambia el número a EXP-2",
+"Lanza una `InvalidOperationException` al ejecutarse",
+"No compila: `Expediente` no tiene constructor"
+],
+"pq": "Con `init`, la propiedad se asigna en el inicializador `{ Numero = … }` y después queda de solo lectura (C# 9).",
+"id": "propiedades-6531531c",
+"dotnet": "nocompila: CS8852"
+},
+{
+"k": "hueco",
+"en": "Una propiedad calculada de solo lectura se puede escribir así: `public bool EsMayor ___ Edad >= 18;`",
+"a": [
+"=>"
+],
+"pq": "`=>` es el cuerpo de expresión: equivale a `get { return Edad >= 18; }`.",
+"id": "propiedades-4c033340"
+},
+{
+"k": "traduce",
+"en": "Crea este objeto en C# con un inicializador de objeto, en una sola instrucción.",
+"java": "Alumno a = new Alumno();\na.setNombre(\"Ana\");\na.setCurso(2);",
+"chk": [
+[
+"new Alumno con llaves",
+"new\\s+Alumno\\s*(\\(\\s*\\))?\\s*\\{"
+],
+[
+"asigna Nombre",
+"Nombre\\s*=\\s*\"Ana\""
+],
+[
+"asigna Curso",
+"Curso\\s*=\\s*2\\b"
+],
+[
+"!sin setters",
+"setNombre|setCurso"
+]
+],
+"sol": "var a = new Alumno { Nombre = \"Ana\", Curso = 2 };",
+"pq": "El inicializador de objeto asigna las propiedades al crearlo: `new Alumno { Nombre = \"Ana\", Curso = 2 }`.",
+"id": "propiedades-e4a2ada0"
+}
+],
+"cz": [
+"En C#, los getters y setters de Java se sustituyen por {{c1::propiedades}}, y con {{c2::init}} solo se pueden asignar al crear el objeto."
+],
+"reales": [],
+"anios": []
+},
+{
+"id": "colecciones",
+"tipo": "lenguaje",
+"tit": "Arrays, List, Dictionary, foreach y struct",
+"nota": [
+"10.4 Colecciones, bucles y estructuras",
+"9.4 Arrays, colecciones y LINQ"
+],
+"rows": [
+{
+"j": "`int notas[]`",
+"c": "solo `int[] notas`",
+"cita": "los corchetes van con el tipo (int[] x), nunca con el nombre"
+},
+{
+"j": "`array.length` y `lista.size()`",
+"c": "`array.Length` y `lista.Count`",
+"cita": "longitud: .length en arrays y .count en listas"
+},
+{
+"j": "`new ArrayList<>()`",
+"c": "`new List<string>()` o `new()`",
+"cita": "list<string> l = new();"
+},
+{
+"j": "`l.add(x)` y `l.get(0)`",
+"c": "`l.Add(x)` y `l[0]`",
+"cita": "l.add(x) · l[0] · l.count · l.remove(x)"
+},
+{
+"j": "`HashMap`, `put` y `get`",
+"c": "`Dictionary`, `m[k] = v` y `m[k]`",
+"cita": "m[k] = v o m.add(k, v)"
+},
+{
+"j": "`m.get(k)` devuelve null",
+"c": "`m[k]` lanza `KeyNotFoundException`; para probar, `TryGetValue`",
+"cita": "m[k] lanza keynotfoundexception si la clave no está"
+},
+{
+"j": "`for (String s : l)`",
+"c": "`foreach (var s in l)`",
+"cita": "foreach (var s in l)"
+},
+{
+"j": "—",
+"c": "`struct`: se copia entero al asignarlo",
+"cita": "se copia entero, como un int"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# este recorrido.",
+"java": "List<String> nombres = new ArrayList<>();\nnombres.add(\"Ana\");\nnombres.add(\"Luis\");\nfor (String n : nombres) {\n    System.out.println(n + \" de \" + nombres.size());\n}",
+"chk": [
+[
+"List de string",
+"List\\s*<\\s*string\\s*>"
+],
+[
+"Add con mayúscula",
+"nombres\\.Add\\s*\\(\\s*\"Ana\"\\s*\\)"
+],
+[
+"foreach con in",
+"foreach\\s*\\(\\s*(var|string)\\s+n\\s+in\\s+nombres\\s*\\)"
+],
+[
+"Count en vez de size",
+"nombres\\.Count\\b"
+],
+[
+"!nada de Java",
+"ArrayList|\\.add\\s*\\(|\\.size\\s*\\(|System\\.out|for\\s*\\(\\s*String"
+]
+],
+"sol": "List<string> nombres = new List<string>();\nnombres.Add(\"Ana\");\nnombres.Add(\"Luis\");\nforeach (var n in nombres)\n{\n    Console.WriteLine(n + \" de \" + nombres.Count);\n}",
+"pq": "`ArrayList` → `List<T>`, `add` → `Add`, `size()` → `Count`, que es una propiedad, y `for (… : …)` → `foreach (… in …)`.",
+"id": "colecciones-a0c82459"
+},
+{
+"k": "predice",
+"en": "¿Qué ocurre al ejecutar este código?",
+"code": "var notas = new Dictionary<string, int>();\nnotas[\"Ana\"] = 8;\nConsole.WriteLine(notas[\"Luis\"]);",
+"ok": "Lanza una `KeyNotFoundException`",
+"dis": [
+"Imprime `0`",
+"Imprime una línea vacía, porque el valor es null",
+"No compila: hay que usar `put` y `get`"
+],
+"pq": "En C#, leer con el indexador una clave que no existe lanza `KeyNotFoundException`. En Java, `get` devolvería null. Para probar sin excepción, `TryGetValue`.",
+"id": "colecciones-9d06dc67",
+"dotnet": "excepcion: System.Collections.Generic.KeyNotFoundException"
+},
+{
+"k": "elige",
+"en": "¿Qué línea de C# declara bien un array con las notas 5, 7 y 9?",
+"ok": "`int[] notas = new int[] { 5, 7, 9 };`",
+"dis": [
+"`int notas[] = new int[] { 5, 7, 9 };`",
+"`int[] notas = new int[3] { 5, 7 };`",
+"`int[3] notas = { 5, 7, 9 };`"
+],
+"pq": "Los corchetes van con el tipo y, en la declaración, sin tamaño. Si se da el tamaño, tiene que coincidir con el número de valores.",
+"id": "colecciones-b080c2be"
+},
+{
+"k": "traduce",
+"en": "Pasa a C# esta lectura de un mapa, sin que salte una excepción si la clave no está.",
+"java": "Integer plazas = cursos.get(\"DAW\");\nif (plazas != null) {\n    System.out.println(plazas);\n}",
+"chk": [
+[
+"TryGetValue con out",
+"cursos\\.TryGetValue\\s*\\(\\s*\"DAW\"\\s*,\\s*out\\s+(var|int)\\s+plazas\\s*\\)"
+],
+[
+"Console.WriteLine",
+"Console\\.WriteLine\\s*\\(\\s*plazas\\s*\\)"
+],
+[
+"!sin get de Java",
+"cursos\\.get\\s*\\(|Integer"
+]
+],
+"sol": "if (cursos.TryGetValue(\"DAW\", out int plazas))\n{\n    Console.WriteLine(plazas);\n}",
+"pq": "`TryGetValue` devuelve `true` si la clave existe y deja el valor en el parámetro `out`. Con `cursos[\"DAW\"]` saltaría una `KeyNotFoundException` si no está.",
+"id": "colecciones-c748089e"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "struct Punto { public int X; }\n\nvar a = new Punto { X = 1 };\nvar b = a;\nb.X = 5;\nConsole.WriteLine(a.X);",
+"ok": "`1`",
+"dis": [
+"`5`",
+"`0`",
+"No compila: un struct no se puede copiar"
+],
+"pq": "Un `struct` es un tipo por valor: `b = a` copia el struct entero, así que cambiar `b` no toca `a`. Con una `class` imprimiría 5.",
+"id": "colecciones-437f1e56",
+"dotnet": "salida: 1"
+}
+],
+"cz": [
+"En C#, los corchetes del array van con el {{c1::tipo}}; la longitud de un array es {{c2::.Length}} y la de una List, {{c3::.Count}}."
+],
+"reales": [
+{
+"id": "2019LI|S1|14",
+"en": "Para cumplir el cometido que le ha sido asignado v a a tener que definir arrays. ¿Cuál es la forma correcta de definir un array de enteros en C#?",
+"op": [
+"int[] arrayEnteros = new {1, 2, 3};",
+"int arrayEnteros[] = new() {1, 2, 3};",
+"int[] arrayEnteros = new[] {1, 2, 3};",
+"int arrayEnteros[] = new {1, 2, 3};"
+],
+"ok": 2,
+"refs": [
+"2019 LI · supuesto I, nº 14"
+],
+"anio": 2019,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convo catorias de oposiciones de la Administración General del Estado. El sistema incluirá, entre otras, las siguientes funcionalidades: - Gestión de solicitudes de inscripción de aspirantes al proceso selectivo. - Gestión de colaboradores. - Generación de listados, estadísticas y cuadros de mando. - Generación de certificados para aspirantes y colaboradores. Dada la envergadura del proyecto, y para aprovechar las aplicaciones ya implantadas en la Subdirección y la experiencia profesional del personal, van a convivir diferentes lenguajes de programación, entre otros, Java, C# o Python, así como distintos gestores de Bases de Datos. Como repositorio de código se utiliza Git. A continuación se muestra un diagrama simplificado de clases que describe parte del sistema: Solicitud Opositor +IdSolicitud Presentada por +IdOpositor +IdOpositor 1..N 1 +NIF +IdProceso 1..N Pertenece a 1 Proceso Ejercicio +IdProceso Consta +IdEjercicio +IdFormaAcceso 1 1..N +IdProceso +Duracion Salvo que el enunciado diga lo contrario, se asume que aquellas preguntas que contengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías y variables que no aparezcan explícitamente. Del mismo modo sí se trata de lenguaje HTML, se da por supuesto que éste será HTML5 y será ejecutado en navegadores que soporten dicha versión. Las sentencias SQL que aparecen se encuentran dentro del estándar ANSI SQL. Como metodología de base el organismo aplica Métrica v3."
+}
+],
+"anios": [
+2019
+]
+},
+{
+"id": "linq",
+"tipo": "lenguaje",
+"tit": "De los Streams de Java a LINQ",
+"nota": [
+"10.5 De los Streams de Java a LINQ",
+"LINQ",
+"9.4 Arrays, colecciones y LINQ"
+],
+"rows": [
+{
+"j": "`filter`",
+"c": "`Where`",
+"cita": "l.where(a => a.edad >= 18)"
+},
+{
+"j": "`map`",
+"c": "`Select`",
+"cita": ".select(a => a.nombre)"
+},
+{
+"j": "`sorted(Comparator.comparing(…))`",
+"c": "`OrderBy(…)`, `OrderByDescending`, `ThenBy`",
+"cita": ".orderby(a => a.nombre) (y .orderbydescending, .thenby)"
+},
+{
+"j": "`anyMatch` y `allMatch`",
+"c": "`Any` y `All`",
+"cita": ".any(…) · .all(…)"
+},
+{
+"j": "`findFirst()`",
+"c": "`First()` o `FirstOrDefault()`",
+"cita": ".firstordefault() (devuelve null o 0 si no hay ninguno)"
+},
+{
+"j": "`limit(n)` y `skip(n)`",
+"c": "`Take(n)` y `Skip(n)`",
+"cita": ".take(n) · .skip(n)"
+},
+{
+"j": "la flecha `->`",
+"c": "la flecha `=>`",
+"cita": "la flecha =>"
+},
+{
+"j": "—",
+"c": "en EF Core, `x.Nombre.Contains(\"a\")` es `LIKE '%a%'`",
+"cita": "se traduce a like '%a%'"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# con LINQ (sintaxis de métodos).",
+"java": "List<String> aprobados = alumnos.stream()\n    .filter(a -> a.getNota() >= 5)\n    .sorted(Comparator.comparing(Alumno::getNombre))\n    .map(a -> a.getNombre())\n    .collect(Collectors.toList());",
+"chk": [
+[
+"Where con la flecha",
+"\\.Where\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\.Nota\\s*>=\\s*5\\s*\\)"
+],
+[
+"OrderBy por Nombre",
+"\\.OrderBy\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\.Nombre\\s*\\)"
+],
+[
+"Select del Nombre",
+"\\.Select\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\.Nombre\\s*\\)"
+],
+[
+"ToList",
+"\\.ToList\\s*\\(\\s*\\)\\s*"
+],
+[
+"!sin stream ni flecha de Java",
+"stream\\s*\\(|->|Collectors|getNombre|getNota"
+]
+],
+"sol": "List<string> aprobados = alumnos\n    .Where(a => a.Nota >= 5)\n    .OrderBy(a => a.Nombre)\n    .Select(a => a.Nombre)\n    .ToList();",
+"pq": "En LINQ no hace falta `stream()`: `filter` → `Where`, `sorted` → `OrderBy`, `map` → `Select` y `collect(toList())` → `ToList()`. La flecha es `=>`.",
+"id": "linq-5a4a3faf"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "var nums = new List<int> { 4, 8, 15, 16, 23 };\nvar r = nums.Where(n => n % 2 == 0).Select(n => n / 4).Sum();\nConsole.WriteLine(r);",
+"ok": "`7`",
+"dis": [
+"`28`",
+"`3`",
+"`66`"
+],
+"pq": "Los pares son 4, 8 y 16; divididos entre 4 dan 1, 2 y 4, que suman 7.",
+"id": "linq-e50a2f3e",
+"dotnet": "salida: 7"
+},
+{
+"k": "elige",
+"en": "Se quiere saber si algún expediente de la lista está caducado. ¿Qué expresión de C# lo hace?",
+"ok": "`expedientes.Any(e => e.Caducado)`",
+"dis": [
+"`expedientes.anyMatch(e -> e.Caducado)`",
+"`expedientes.Exists(e => e.Caducado).Count()`",
+"`expedientes.Where(e => e.Caducado).First() != 0`"
+],
+"pq": "`Any` devuelve `true` si al menos uno cumple la condición. `anyMatch` y `->` son de los Streams de Java.",
+"id": "linq-62383147"
+},
+{
+"k": "elige",
+"en": "Con EF Core, ¿qué instrucción obtiene los alumnos cuyo correo termina en `@educa.es` sin bloquear el hilo?",
+"ok": "`await db.Alumnos.Where(a => a.Email.EndsWith(\"@educa.es\")).ToListAsync();`",
+"dis": [
+"`await db.Alumnos.Where(a => a.Email.endsWith(\"@educa.es\")).ToListAsync();`",
+"`await db.Alumnos(a => a.Email.EndsWith(\"@educa.es\")).ToListAsync();`",
+"`await db.Alumnos.Filter(a => a.Email.EndsWith(\"@educa.es\")).ToList();`"
+],
+"pq": "El `DbSet` se filtra con `Where`, los métodos van en PascalCase (`EndsWith`) y `ToListAsync` ejecuta la consulta sin bloquear. `Filter` no existe en LINQ.",
+"id": "linq-7dd17da2"
+},
+{
+"k": "hueco",
+"en": "El `findFirst()` de Java que no falla cuando no hay ningún elemento se escribe en LINQ `___()`, que devuelve null o 0 si no hay ninguno",
+"a": [
+"FirstOrDefault"
+],
+"pq": "`First()` lanza una excepción si no hay ninguno; `FirstOrDefault()` devuelve el valor por defecto.",
+"id": "linq-603efea0"
+},
+{
+"k": "traduce",
+"en": "Escribe con LINQ (métodos) cuántos alumnos son del curso `\"DAW\"`.",
+"java": "long n = alumnos.stream().filter(a -> a.getCurso().equals(\"DAW\")).count();",
+"chk": [
+[
+"Count con la condición, o Where y Count",
+"\\.Count\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\.Curso\\s*==\\s*\"DAW\"\\s*\\)|\\.Where\\s*\\(\\s*(\\w+)\\s*=>\\s*\\2\\.Curso\\s*==\\s*\"DAW\"\\s*\\)\\s*\\.Count\\s*\\(\\s*\\)"
+],
+[
+"!sin stream, flecha de Java ni equals",
+"stream|->|\\.equals\\s*\\("
+]
+],
+"sol": "int n = alumnos.Count(a => a.Curso == \"DAW\");",
+"pq": "`Count` admite la condición directamente (o `Where(…).Count()`), y en C# las cadenas se comparan con `==`.",
+"id": "linq-e22a5d52"
+}
+],
+"cz": [
+"De Stream a LINQ: filter es {{c1::Where}}, map es {{c2::Select}} y sorted es {{c3::OrderBy}}."
+],
+"reales": [
+{
+"id": "2026LI|S1|6",
+"en": "Se va a desarrollar una nueva consulta en la API de.NET para obtener todos los usuarios cuyo primer apellido contenga una cadena de texto almacenada en una variable llamada “texto”. ¿Cuál sería la forma correcta de hacerlo?",
+"op": [
+"await context.Usuarios.Where(u => u.Apellido1.Contains(texto)).ToListAsync();",
+"await context.Usuarios.Where(u => u.Apellido1.Like(texto)).ToListAsync();",
+"await context.Usuarios(u => u.Apellido1.Where(texto)).ToListAsync();",
+"await context.Usuarios(u => u.Apellido1.Contains(texto)).ToListAsync();"
+],
+"ok": 0,
+"refs": [
+"2026 LI · supuesto I, nº 6"
+],
+"anio": 2026,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "Usted forma parte de un grupo de funcionarios de nuevo ingreso que se acaban de incorporar a una Subdirección General de Tecnologías de la Información y Comunicaciones de un ministerio y una de las primeras tareas que se les encomienda es continuar el desarrollo de una aplicación que empezó un funcionario que ya no está en la subdirección. La aplicación se compone de un frontend desarrollado con Angular 21 que se comunica con dos APIs: • API de persistencia: Desarrollada en ASP.NET 10 con C# 14, expone servicios REST para realizar operaciones de consulta, escritura y borrado en una base de datos SQL Server 2025. Además, utiliza Nunit 3.0 para pruebas. • API de integración con servicios de la Agencia Estatal de Administración Digital (AEAD): Desarrollada en Java SE Development Kit (JDK) 8, expone servicios SOAP que están integrados con los servicios de GEISER. Se utiliza Git 2.43 como herramienta de control de versiones y las dos APIs están documentadas haciendo uso del estándar OpenAPI/Swagger 3.1.0. Usted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a las cuestiones que se le plantean a continuación. Para responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se especifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programació n utilizado."
+}
+],
+"anios": [
+2026
+]
+},
+{
+"id": "nulos",
+"tipo": "lenguaje",
+"tit": "Valores que pueden faltar: int?, ?? y ?.",
+"nota": [
+"9.2 Tipos anulables y operadores de nulos",
+"10.2 Tipos, constantes y cadenas"
+],
+"rows": [
+{
+"j": "`Integer`, que puede ser null",
+"c": "`int?`, que es `Nullable<int>`",
+"cita": "tipo de valor anulable (= nullable<int>)"
+},
+{
+"j": "`x != null ? x : 0`",
+"c": "`x ?? 0`",
+"cita": "fusión de nulos: a si no es nulo; si lo es, b"
+},
+{
+"j": "`if (x == null) x = 0;`",
+"c": "`x ??= 0;`",
+"cita": "asigna b a a solo si a es nulo"
+},
+{
+"j": "`o != null ? o.getNombre() : null`",
+"c": "`o?.Nombre`",
+"cita": "si obj es nulo, devuelve null en vez de lanzar nullreferenceexception"
+},
+{
+"j": "`Optional<T>`",
+"c": "`int?` y `??`",
+"cita": "optional<t>: un contenedor que puede estar vacío",
+"ct": "B3-T5.1"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# en una sola línea, con los operadores de nulos.",
+"java": "String ciudad = (alumno != null && alumno.getDireccion() != null)\n    ? alumno.getDireccion().getCiudad()\n    : \"Desconocida\";",
+"chk": [
+[
+"acceso condicional encadenado",
+"alumno\\?\\.Direccion\\?\\.Ciudad\\b"
+],
+[
+"fusión de nulos",
+"\\?\\?\\s*\"Desconocida\""
+],
+[
+"!sin getters",
+"getDireccion|getCiudad"
+]
+],
+"sol": "string ciudad = alumno?.Direccion?.Ciudad ?? \"Desconocida\";",
+"pq": "`?.` devuelve null en vez de lanzar `NullReferenceException`, y `??` pone el valor por defecto si el resultado es null.",
+"id": "nulos-e5f358e5"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "int? a = null;\nint b = a ?? 3;\na ??= 10;\nConsole.WriteLine($\"{a} {b}\");",
+"ok": "`10 3`",
+"dis": [
+"`3 3`",
+"`10 10`",
+"No compila: un `int` no puede ser null"
+],
+"pq": "`a ?? 3` da 3 porque `a` es null. Después, `a ??= 10` le asigna 10, porque seguía siendo null.",
+"id": "nulos-98d01ffa",
+"dotnet": "salida: 10 3"
+},
+{
+"k": "elige",
+"en": "La fecha de baja de un empleado puede no existir. ¿Qué declaración de C# permite dejarla vacía?",
+"ok": "`DateTime? FechaBaja { get; set; }`",
+"dis": [
+"`DateTime FechaBaja = null;`",
+"`Optional<DateTime> FechaBaja { get; set; }`",
+"`nullable DateTime FechaBaja { get; set; }`"
+],
+"pq": "`DateTime` es un tipo por valor: para que admita null hace falta `DateTime?`, que es `Nullable<DateTime>`. `Optional` es de Java.",
+"id": "nulos-be175179"
+},
+{
+"k": "hueco",
+"en": "Si la variable `int? n` tiene valor, `n.___` devuelve `true`",
+"a": [
+"HasValue"
+],
+"pq": "`HasValue` dice si hay valor, y `Value` lo devuelve (o lanza una excepción si no lo hay).",
+"id": "nulos-77c18069"
+}
+],
+"cz": [
+"En C#, un int que admite null se declara {{c1::int?}}, y a ?? b devuelve {{c2::b}} si a es null."
+],
+"reales": [
+{
+"id": "2024LI|S1|20",
+"en": "Tras estudiar varias opciones se ha decidido utilizar.NET con C# para desarrollar el backend, ¿c ómo puede indicar la opcionalidad de un tipo de dato?",
+"op": [
+"int? Telefono",
+"int|null Telefono",
+"int:null Telefono",
+"int?? Telefono"
+],
+"ok": 0,
+"refs": [
+"2024 LI · supuesto I, nº 20"
+],
+"anio": 2024,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y, por tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión de las becas. A continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los señalados en cursiva, claves foráneas: El sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los interesados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados públicos del organismo que tramita estas becas. Por otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde una aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así como la publicación de los listados mencionados anteriormente. Para el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el bac kend podrá desarrollarse con.NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo. También se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de cont rol de versiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma conjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo. Adicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los interesados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse."
+}
+],
+"anios": [
+2024
+]
+},
+{
+"id": "excepciones",
+"tipo": "lenguaje",
+"tit": "using, IDisposable y excepciones",
+"nota": [
+"10.6 Excepciones y recursos",
+"Otras construcciones y equivalencias con Java",
+"9.5 using, conexión a BD y CLI dotnet"
+],
+"rows": [
+{
+"j": "`try (…) { }` con `AutoCloseable`",
+"c": "`using (…) { }` con `IDisposable`",
+"cita": "los objetos/recursos deben tener implementado idisposable para que using funcione"
+},
+{
+"j": "`close()`",
+"c": "`Dispose()`, que `using` llama al salir",
+"cita": "llama a dispose() al salir"
+},
+{
+"j": "`throws IOException` en la firma",
+"c": "no existe: no hay excepciones comprobadas",
+"cita": "c# no tiene excepciones comprobadas ni cláusula throws"
+},
+{
+"j": "`throw e;` para relanzar",
+"c": "`throw;`, que conserva la traza",
+"cita": "relanza la misma excepción y conserva la traza"
+},
+{
+"j": "`catch (A | B e)`",
+"c": "un filtro `when`",
+"cita": "filtro de excepción con when"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# este bloque, de forma que el fichero se cierre solo.",
+"java": "try (BufferedReader br = new BufferedReader(new FileReader(\"datos.txt\"))) {\n    System.out.println(br.readLine());\n}",
+"chk": [
+[
+"bloque using con StreamReader",
+"using\\s*(\\(\\s*)?(var|StreamReader)\\s+\\w+\\s*=\\s*new\\s+StreamReader\\s*\\(\\s*\"datos\\.txt\"\\s*\\)"
+],
+[
+"ReadLine en PascalCase",
+"\\.ReadLine\\s*\\(\\s*\\)"
+],
+[
+"!sin try-with-resources",
+"try\\s*\\(|BufferedReader|readLine"
+]
+],
+"sol": "using (var sr = new StreamReader(\"datos.txt\"))\n{\n    Console.WriteLine(sr.ReadLine());\n}",
+"pq": "El try-with-resources de Java es `using` en C#: al salir del bloque llama a `Dispose()`, que cierra el fichero. El lector de texto es `StreamReader`.",
+"id": "excepciones-e3f6490b"
+},
+{
+"k": "elige",
+"en": "Dentro de un `catch`, se quiere registrar el error y volver a lanzar la misma excepción sin perder la traza original. ¿Qué instrucción de C# se usa?",
+"ok": "`throw;`",
+"dis": [
+"`throw ex;`",
+"`rethrow ex;`",
+"`throws ex;`"
+],
+"pq": "`throw;` relanza la excepción que se está tratando y conserva la traza; `throw ex;` la reinicia en esa línea. `throws` es de Java.",
+"id": "excepciones-da8388a2"
+},
+{
+"k": "elige",
+"en": "Un método de C# lee un fichero y puede lanzar una `IOException`. ¿Qué tiene que hacer el código que lo llama?",
+"ok": "Nada obligatorio: en C# no hay excepciones comprobadas",
+"dis": [
+"Capturarla con `try` y `catch`, o no compila",
+"Declarar `throws IOException` en su firma",
+"Envolver la llamada en un bloque `using`"
+],
+"pq": "C# no tiene excepciones *checked* ni cláusula `throws`: capturarla es recomendable, pero el compilador no lo exige.",
+"id": "excepciones-48842703"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "class Recurso : IDisposable\n{\n    public void Dispose() => Console.Write(\"D\");\n}\n\nusing (var r = new Recurso())\n{\n    Console.Write(\"A\");\n}\nConsole.Write(\"B\");",
+"ok": "`ADB`",
+"dis": [
+"`AB`",
+"`ABD`",
+"`DAB`"
+],
+"pq": "Al salir del bloque `using` se llama a `Dispose()`, que imprime D, antes de seguir con la línea siguiente.",
+"id": "excepciones-9deb9b22",
+"dotnet": "salida: ADB"
+},
+{
+"k": "hueco",
+"en": "Para usar un objeto en un bloque `using`, su clase tiene que implementar la interfaz `___`",
+"a": [
+"IDisposable"
+],
+"pq": "`using` llama a `Dispose()` al salir. En Java, el equivalente es `AutoCloseable` con `close()`.",
+"id": "excepciones-7375310d"
+}
+],
+"cz": [
+"El try-with-resources de Java es {{c1::using}} en C#, y el recurso tiene que implementar {{c2::IDisposable}}."
+],
+"reales": [
+{
+"id": "2019LI|S1|13",
+"en": "En C# debe crear un objeto de tipo SqlConnection y que se llame al método Dispose, para así liberar recursos al final del bloque de código que aparece entre llaves. ¿Qué instrucción debemos utilizar?",
+"op": [
+"using (SqlConnection conn = new SqlConnection(connStri ng)) {conn.Open();}",
+"scope (SqlConnection conn = new SqlConnection(connStrin g)) {conn.Open();}",
+"dispose (SqlConnection conn = new SqlConnection(connStr ing)) {conn.Open();}",
+"internal (SqlConnection conn = new SqlConnection(conn String)) {conn.Open();}"
+],
+"ok": 0,
+"refs": [
+"2019 LI · supuesto I, nº 13"
+],
+"anio": 2019,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convo catorias de oposiciones de la Administración General del Estado. El sistema incluirá, entre otras, las siguientes funcionalidades: - Gestión de solicitudes de inscripción de aspirantes al proceso selectivo. - Gestión de colaboradores. - Generación de listados, estadísticas y cuadros de mando. - Generación de certificados para aspirantes y colaboradores. Dada la envergadura del proyecto, y para aprovechar las aplicaciones ya implantadas en la Subdirección y la experiencia profesional del personal, van a convivir diferentes lenguajes de programación, entre otros, Java, C# o Python, así como distintos gestores de Bases de Datos. Como repositorio de código se utiliza Git. A continuación se muestra un diagrama simplificado de clases que describe parte del sistema: Solicitud Opositor +IdSolicitud Presentada por +IdOpositor +IdOpositor 1..N 1 +NIF +IdProceso 1..N Pertenece a 1 Proceso Ejercicio +IdProceso Consta +IdEjercicio +IdFormaAcceso 1 1..N +IdProceso +Duracion Salvo que el enunciado diga lo contrario, se asume que aquellas preguntas que contengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías y variables que no aparezcan explícitamente. Del mismo modo sí se trata de lenguaje HTML, se da por supuesto que éste será HTML5 y será ejecutado en navegadores que soporten dicha versión. Las sentencias SQL que aparecen se encuentran dentro del estándar ANSI SQL. Como metodología de base el organismo aplica Métrica v3."
+}
+],
+"anios": [
+2019
+]
+},
+{
+"id": "async",
+"tipo": "lenguaje",
+"tit": "Programación asíncrona: async, await y Task",
+"nota": [
+"9.1 Programación asíncrona: async / await / Task"
+],
+"rows": [
+{
+"j": "`CompletableFuture<Void>`",
+"c": "`async Task`",
+"cita": "método asíncrono sin valor de retorno"
+},
+{
+"j": "`CompletableFuture<Integer>`",
+"c": "`async Task<int>`",
+"cita": "asíncrono que devuelve un int (al hacer await)"
+},
+{
+"j": "`future.join()`",
+"c": "`await`, dentro del método",
+"cita": "async va en la firma; await va dentro, delante de la llamada que se espera"
+},
+{
+"j": "—",
+"c": "`async void`, solo para eventos",
+"cita": "solo para manejadores de eventos"
+},
+{
+"j": "—",
+"c": "el nombre acaba en `Async`",
+"cita": "por convención, el nombre acaba en async"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Escribe en C# la firma de un método asíncrono `ContarAlumnosAsync` que devuelve un entero, y su llamada desde otro método asíncrono guardando el resultado en `n`.",
+"java": "public CompletableFuture<Integer> contarAlumnos() { … }\n\nint n = contarAlumnos().join();",
+"chk": [
+[
+"firma async Task de int",
+"async\\s+Task\\s*<\\s*int\\s*>\\s+ContarAlumnosAsync\\s*\\(\\s*\\)"
+],
+[
+"la llamada con await",
+"(int|var)\\s+n\\s*=\\s*await\\s+ContarAlumnosAsync\\s*\\(\\s*\\)"
+],
+[
+"!sin CompletableFuture, join ni Result",
+"CompletableFuture|\\.join\\s*\\(|\\.Result\\b"
+]
+],
+"sol": "public async Task<int> ContarAlumnosAsync() { … }\n\nint n = await ContarAlumnosAsync();",
+"pq": "`async` va en la firma y el tipo es `Task<int>`. Al llamarlo, `await` espera sin bloquear el hilo y da el `int`. `.Result` también da el valor, pero bloquea.",
+"id": "async-127b17fa"
+},
+{
+"k": "elige",
+"en": "El manejador del evento `Click` de un botón tiene que esperar a que termine `GuardarAsync()`. ¿Qué firma es la adecuada?",
+"ok": "`private async void Boton_Click(object sender, EventArgs e)`",
+"dis": [
+"`private async Task<void> Boton_Click(object sender, EventArgs e)`",
+"`private await void Boton_Click(object sender, EventArgs e)`",
+"`private void async Boton_Click(object sender, EventArgs e)`"
+],
+"pq": "`async void` solo se usa en los manejadores de eventos, que tienen que devolver `void`. `Task<void>` no existe y `await` no va en la firma.",
+"id": "async-f3a562a8"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "async Task<int> DobleAsync(int x)\n{\n    await Task.Delay(10);\n    return x * 2;\n}\n\nvar t = DobleAsync(4);\nConsole.Write(\"A\");\nConsole.Write(await t);",
+"ok": "`A8`",
+"dis": [
+"`8A`",
+"`A4`",
+"No compila: falta `.Result`"
+],
+"pq": "`DobleAsync` empieza y, al llegar al `await Task.Delay`, devuelve el control: se imprime A, y al esperar `t` llega el 8.",
+"id": "async-c8ad091f",
+"dotnet": "salida: A8"
+},
+{
+"k": "hueco",
+"en": "Un método `async` que no devuelve nada (y que no es un manejador de eventos) se declara `async ___ GuardarAsync()`",
+"a": [
+"Task"
+],
+"pq": "`async Task` se puede esperar con `await`; `async void` es solo para eventos.",
+"id": "async-1b721157"
+}
+],
+"cz": [
+"Un método asíncrono que devuelve un int se declara {{c1::async Task<int>}} y se espera con {{c2::await}} desde otro método async."
+],
+"reales": [
+{
+"id": "2025LI|S1|9",
+"en": "El equipo técnico ha decidido modificar la aplicación desarrollada en C# y.NET con métodos que empleen programación asíncrona. ¿Cuál sería la forma correcta de definir un método \"DevolverDato\"?",
+"op": [
+"Thread int DevolverDato()",
+"async Task DevolverDato()",
+"async Thread<int> DevolverDato()",
+"await int DevolverDato()"
+],
+"ok": 1,
+"refs": [
+"2025 LI · supuesto I, nº 9"
+],
+"anio": 2025,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA -DATA 2030, cuyo objetivo es diseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre lo s diferentes programas educativos. El sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas for mativos y alumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y procesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition. El desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de aplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se realizará con Git 2.43 y la integración continua mediante Jenkins 2.426. Asimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python 3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar. Además, la aplicación se integrará con una aplicación desarrollada en C# 14 y.NET 10 para obtener otros indicadores relevant es para el sistema. Una propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente: Usted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a las cuestiones que se le plantean a continuación. Para responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se especifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado."
+}
+],
+"anios": [
+2025
+]
+},
+{
+"id": "delegados",
+"tipo": "lenguaje",
+"tit": "Lambdas, Func, Action y eventos",
+"nota": [
+"10.7 Lambdas, delegados y eventos",
+"Delegate"
+],
+"rows": [
+{
+"j": "`Function<Integer, Integer>`",
+"c": "`Func<int, int>`: el último tipo es el que devuelve",
+"cita": "el último tipo es el que devuelve"
+},
+{
+"j": "`Consumer<String>`",
+"c": "`Action<string>`, que no devuelve nada",
+"cita": "action<string> (no devuelve nada)"
+},
+{
+"j": "`Supplier<T>`",
+"c": "`Func<T>`",
+"cita": "supplier<t> | func<t>"
+},
+{
+"j": "una interfaz funcional propia",
+"c": "un `delegate`",
+"cita": "similar al concepto de puntero a función"
+},
+{
+"j": "`addActionListener(…)`",
+"c": "`+=` para suscribirse y `-=` para quitarse",
+"cita": "boton.click += manejador;"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# estas dos variables.",
+"java": "Function<Integer, Integer> doble = x -> x * 2;\nConsumer<String> saluda = s -> System.out.println(\"Hola \" + s);",
+"chk": [
+[
+"Func de int a int",
+"Func\\s*<\\s*int\\s*,\\s*int\\s*>\\s+doble\\s*=\\s*(\\w+)\\s*=>\\s*\\1\\s*\\*\\s*2"
+],
+[
+"Action de string",
+"Action\\s*<\\s*string\\s*>\\s+saluda\\s*=\\s*(\\w+)\\s*=>\\s*Console\\.WriteLine\\s*\\("
+],
+[
+"!sin tipos de Java ni su flecha",
+"Function\\s*<|Consumer\\s*<|->|Integer"
+]
+],
+"sol": "Func<int, int> doble = x => x * 2;\nAction<string> saluda = s => Console.WriteLine(\"Hola \" + s);",
+"pq": "`Function` → `Func` (el último tipo es el que devuelve), `Consumer` → `Action` (no devuelve nada) y `->` → `=>`.",
+"id": "delegados-d3ba1fb6"
+},
+{
+"k": "elige",
+"en": "¿Qué tipo de C# corresponde a una función que recibe un `Alumno` y un `int` y devuelve un `bool`?",
+"ok": "`Func<Alumno, int, bool>`",
+"dis": [
+"`Func<bool, Alumno, int>`",
+"`Action<Alumno, int, bool>`",
+"`BiFunction<Alumno, int, bool>`"
+],
+"pq": "En `Func`, el último tipo es el que devuelve. `Action` no devuelve nada y `BiFunction` es de Java.",
+"id": "delegados-25ba1a4f"
+},
+{
+"k": "predice",
+"en": "¿Qué imprime?",
+"code": "Action aviso = () => Console.Write(\"1\");\nAction dos = () => Console.Write(\"2\");\naviso += dos;\naviso();\naviso -= dos;\naviso();",
+"ok": "`121`",
+"dis": [
+"`1212`",
+"`12`",
+"No compila: `Action` no admite `+=`"
+],
+"pq": "`+=` añade otro método al delegado y `-=` lo quita: la primera llamada imprime 12 y la segunda, 1.",
+"id": "delegados-a49b2e8f",
+"dotnet": "salida: 121"
+},
+{
+"k": "hueco",
+"en": "En C#, para suscribir el método `Guardar` al evento `Click` de un botón se escribe `boton.Click ___ Guardar;`",
+"a": [
+"+="
+],
+"pq": "`+=` suscribe el método y `-=` lo quita.",
+"id": "delegados-7495d71b"
+}
+],
+"cz": [
+"El Function<T, R> de Java es {{c1::Func<T, R>}} en C#, y el Consumer<T> es {{c2::Action<T>}}."
+],
+"reales": [],
+"anios": []
+},
+{
+"id": "ado",
+"tipo": "lenguaje",
+"tit": "De JDBC a ADO.NET",
+"nota": [
+"10.9 JDBC → ADO.NET y JUnit → NUnit",
+"9.5 using, conexión a BD y CLI dotnet",
+"ADO.NET"
+],
+"rows": [
+{
+"j": "`prepareStatement(\"… = ?\")` y `setInt(1, 7)`",
+"c": "`new SqlCommand(\"… = @id\", conn)` y `Parameters.AddWithValue(\"@id\", 7)`",
+"cita": "cmd.parameters.addwithvalue(\"@id\", 7)"
+},
+{
+"j": "`executeQuery()`, que da un `ResultSet`",
+"c": "`ExecuteReader()`, que da un `SqlDataReader`",
+"cita": "executereader() → sqldatareader"
+},
+{
+"j": "`rs.next()` y `rs.getString(\"nombre\")`",
+"c": "`reader.Read()` y `reader[\"Nombre\"]`",
+"cita": "while (reader.read()) · reader[\"nombre\"] o reader.getstring(0)"
+},
+{
+"j": "`executeUpdate()`",
+"c": "`ExecuteNonQuery()`, que devuelve las filas afectadas",
+"cita": "executenonquery(), que devuelve las filas afectadas"
+},
+{
+"j": "—",
+"c": "`ExecuteScalar()`: un solo valor",
+"cita": "el primer valor de la primera fila"
+},
+{
+"j": "`ResultSet`",
+"c": "`DataReader`",
+"cita": "datareader (≈ resultset de java)"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# con ADO.NET (la `SqlConnection` ya está abierta en `conn`).",
+"java": "PreparedStatement ps = conn.prepareStatement(\n    \"SELECT nombre FROM alumno WHERE curso = ?\");\nps.setString(1, curso);\nResultSet rs = ps.executeQuery();\nwhile (rs.next()) {\n    System.out.println(rs.getString(\"nombre\"));\n}",
+"chk": [
+[
+"SqlCommand con un parámetro @",
+"new\\s+SqlCommand\\s*\\(\\s*\"[^\"]*@\\w+[^\"]*\"\\s*,\\s*conn\\s*\\)"
+],
+[
+"Parameters.AddWithValue",
+"\\.Parameters\\.AddWithValue\\s*\\(\\s*\"@\\w+\"\\s*,\\s*curso\\s*\\)"
+],
+[
+"ExecuteReader",
+"\\.ExecuteReader\\s*\\(\\s*\\)"
+],
+[
+"while con Read",
+"while\\s*\\(\\s*\\w+\\.Read\\s*\\(\\s*\\)\\s*\\)"
+],
+[
+"!sin JDBC",
+"prepareStatement|ResultSet|executeQuery|\\.next\\s*\\(|getString\\s*\\("
+]
+],
+"sol": "using var cmd = new SqlCommand(\"SELECT nombre FROM alumno WHERE curso = @curso\", conn);\ncmd.Parameters.AddWithValue(\"@curso\", curso);\nusing var reader = cmd.ExecuteReader();\nwhile (reader.Read())\n{\n    Console.WriteLine(reader[\"nombre\"]);\n}",
+"pq": "El `?` de JDBC pasa a ser un parámetro con nombre (`@curso`), que se rellena con `Parameters.AddWithValue`. `executeQuery` → `ExecuteReader` y `rs.next()` → `reader.Read()`.",
+"id": "ado-eda8b4f1"
+},
+{
+"k": "elige",
+"en": "Hay que ejecutar `SELECT COUNT(*) FROM expediente` y quedarse solo con el número. ¿Qué método de `SqlCommand` es el adecuado?",
+"ok": "`ExecuteScalar()`",
+"dis": [
+"`ExecuteNonQuery()`",
+"`ExecuteReader()`",
+"`executeQuery()`"
+],
+"pq": "`ExecuteScalar` devuelve el primer valor de la primera fila. `ExecuteNonQuery` es para INSERT, UPDATE y DELETE, y `executeQuery` es de JDBC.",
+"id": "ado-2e4d012f"
+},
+{
+"k": "elige",
+"en": "Tras ejecutar un `UPDATE` con `ExecuteNonQuery()`, ¿qué devuelve el método?",
+"ok": "El número de filas afectadas",
+"dis": [
+"Un `SqlDataReader` con las filas cambiadas",
+"`true` si se actualizó alguna fila",
+"Nada, porque es `void`"
+],
+"pq": "`ExecuteNonQuery` devuelve un `int` con el número de filas afectadas.",
+"id": "ado-ac9f50e9"
+},
+{
+"k": "hueco",
+"en": "En ADO.NET, el bucle `while (rs.next())` de JDBC se escribe `while (reader.___())`",
+"a": [
+"Read"
+],
+"pq": "`Read()` avanza a la fila siguiente y devuelve `false` cuando no quedan más.",
+"id": "ado-8437fc83"
+}
+],
+"cz": [
+"De JDBC a ADO.NET: executeQuery es {{c1::ExecuteReader}}, executeUpdate es {{c2::ExecuteNonQuery}} y el ? de la SQL es un parámetro con {{c3::@}} delante."
+],
+"reales": [
+{
+"id": "2018LI|S1|23",
+"en": "Considerando el siguiente fragmento de código en el lenguaje C# en.Net y, asumiendo que la cadena de conexión (cadena) está declarada y es correcta y que se han importado las clases necesarias, ¿cuál sería la instrucción en el código que le permitirá posteriormente ejecutar la consulta almacenada en la variable query? MySqlConnection conn = new MySqlConnection(cadena); string query = \"Select * from Inscripcion\"; conn.Open();",
+"op": [
+"$resultado = mysqli_query( $conn, $query);",
+"MySqlCommand resultado = new MySqlCommand (query, conn);",
+"resultado = stm.executeQuery(query);",
+"resultado = conn.query(query);"
+],
+"ok": 1,
+"refs": [
+"2018 LI · supuesto I, nº 23"
+],
+"anio": 2018,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En la Agencia de Formación en la que usted acaba de entrar a trabajar, se quiere mejorar un sistema de información que permite realizar al menos las siguientes gestiones: - Gestión de acciones formativas. - Gestión de alumnos/as y profesores/as. - Gestión de aulas. - Gestión de la selección. Para ello, y aprovechando la experiencia del equipo existente en tecnologías de software libre, se optará por un desarrollo basado en PHP, utilizando el framework Laravel v.6, y como gestor de base de datos MySQL v.8. Adicionalmente se reaprovechará algún módulo existente.NET. y en Java. El formulario que permite la inscripción a las acciones formativas está basado en HTML5, Javascript y jQuery. Se cuenta con el siguiente fragmento de código del mismo: <form action=\"\" method=\"get\"> <label for=\"nif\">NIF </label><input id=\"nif\" type=\"text\" size=\"25\" maxlength=\"9\" placeholder=\"123456789-Letra\"><br> <label for=\"nombre\">Nombre </label><input id=\"nombre\" type=\"text\" size=\"40\" maxlength=\"40\" placeholder=\"Introduzca su nombre\"><br> <label for=\"apellidos\">Apellidos </label><input id=\"apellidos\" type=\"text\" size=\"73\" maxlength=\"80\" placeholder=\"Introduzca sus apellidos\"><br> <label for=\"email\">Correo Electrónico </label><input type=\"email\" size=\"65\" maxlength=\"10\" placeholder=\"hola@dominio.com\"><br> <label for=\"password\">Contraseña </label><input type=\"password\" size=\"30\" maxlength=\"10\" placeholder=\"Contraseña\"><br> <input type=\"submit\" value=\"Validar Datos\"> </form> A continuación se muestra un modelo Entidad Relación extendido inacabado de una parte del sistema: [DIAGRAMA E/R descrito en texto] Entidad Ciudadano (NIF, identificador) — relación (rombo sin nombre) — Entidad AccionFormativa (idAccionFormativa identificador; denominacion; numAlumnos) — relación (rombo sin nombre) — Entidad Aula (idAula identificador; nomAula; numplazas). AccionFormativa tiene una jerarquía (triángulo) con subtipos Curso (horasTeoricas, horasPracticas) y Taller (especialidad, material). Como técnico se le va a solicitar que colabore en el proyecto para ofrecer las mejoras que le soliciten. Salvo que el enunciado diga lo contrario se va a suponer que aquellas preguntas que tengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías, variables.. que no aparezcan directamente. Como metodología de base el organismo aplica Métrica v3."
+}
+],
+"anios": [
+2018
+]
+},
+{
+"id": "ef",
+"tipo": "lenguaje",
+"tit": "Entity Framework Core frente a JPA",
+"nota": [
+"Entity Framework (EF)",
+"9.5 using, conexión a BD y CLI dotnet",
+"🧩 Ampliación (10-12-2026)"
+],
+"rows": [
+{
+"j": "JPA",
+"c": "Entity Framework",
+"cita": "es un orm. alto nivel. ≈ jpa"
+},
+{
+"j": "Hibernate",
+"c": "NHibernate",
+"cita": "nhibernate es la conversión de hibernate de lenguaje java a c# para .net"
+},
+{
+"j": "`@Entity` y `JpaRepository`",
+"c": "una clase POCO y un `DbSet<T>` dentro de un `DbContext`",
+"cita": "una clase poco + un dbset<t> dentro de un dbcontext"
+},
+{
+"j": "`persist()` y `commit()`",
+"c": "`SaveChanges()` o `SaveChangesAsync()`",
+"cita": "guardar con db.savechanges() o savechangesasync()"
+},
+{
+"j": "—",
+"c": "la consulta no se ejecuta hasta `ToListAsync()`",
+"cita": "hasta entonces la consulta no se ejecuta (ejecución diferida)"
+},
+{
+"j": "—",
+"c": "migraciones con `dotnet ef migrations add`",
+"cita": "migraciones: dotnet ef migrations add inicial y dotnet ef database update"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Escribe en C# con EF Core: añade el alumno `nuevo` y guarda los cambios sin bloquear el hilo (`db` es el `DbContext`, con un `DbSet` llamado `Alumnos`).",
+"java": "entityManager.persist(nuevo);\ntx.commit();",
+"chk": [
+[
+"Add en el DbSet",
+"db\\.Alumnos\\.Add\\s*\\(\\s*nuevo\\s*\\);|db\\.Add\\s*\\(\\s*nuevo\\s*\\);|db\\.Alumnos\\.AddAsync\\s*\\(\\s*nuevo\\s*\\)"
+],
+[
+"await SaveChangesAsync",
+"await\\s+db\\.SaveChangesAsync\\s*\\(\\s*\\)"
+],
+[
+"!sin JPA",
+"persist|commit"
+]
+],
+"sol": "db.Alumnos.Add(nuevo);\nawait db.SaveChangesAsync();",
+"pq": "En EF Core se añade al `DbSet`, y `SaveChanges` (o `SaveChangesAsync`) manda el INSERT. No hace falta abrir una transacción a mano.",
+"id": "ef-a44ddc6c"
+},
+{
+"k": "elige",
+"en": "¿Qué clase de EF Core representa la sesión con la base de datos y contiene un `DbSet` por entidad?",
+"ok": "Una clase que hereda de `DbContext`",
+"dis": [
+"Una clase anotada con `@Entity`",
+"Una clase que hereda de `EntityManager`",
+"Un `DataSet` con sus `DataTable`"
+],
+"pq": "En EF Core se hereda de `DbContext` y se declara un `DbSet<T>` por entidad. `@Entity` y `EntityManager` son de JPA, y el `DataSet` es de ADO.NET.",
+"id": "ef-d6cf7a96"
+},
+{
+"k": "elige",
+"en": "En EF Core, ¿cuándo se ejecuta en la base de datos la consulta `var q = db.Alumnos.Where(a => a.Curso == \"DAW\");`?",
+"ok": "Cuando se recorre o se materializa, por ejemplo con `ToListAsync()`",
+"dis": [
+"En esa misma línea, al llamar a `Where`",
+"Al llamar a `SaveChanges()`",
+"Nunca: LINQ solo consulta datos en memoria"
+],
+"pq": "Ejecución diferida: `Where` solo construye la consulta, que se manda a la base de datos al materializarla (`ToList`, `ToListAsync`, `foreach`, `Count`…).",
+"id": "ef-d46ce574"
+},
+{
+"k": "hueco",
+"en": "Para crear una migración de EF Core desde la línea de comandos se escribe `dotnet ef migrations ___ Inicial`",
+"a": [
+"add"
+],
+"pq": "`dotnet ef migrations add Inicial` crea la migración y `dotnet ef database update` la aplica.",
+"id": "ef-8a92ab0e"
+}
+],
+"cz": [
+"Entity Framework es el {{c1::JPA}} de .NET, y los cambios se guardan con {{c2::SaveChanges}}."
+],
+"reales": [
+{
+"id": "2019LI|P1|33",
+"en": "¿Cuál de los siguientes NO es un ORM (Mapeador Obj eto-Relacional)?",
+"op": [
+"ADO.NET Entity Framework",
+"Ruby Hibernation",
+"NHibernate",
+"Hibernate"
+],
+"ok": 1,
+"refs": [
+"2019 LI · nº 33"
+],
+"anio": 2019,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2024LI|S1|2",
+"en": "¿Qué ORM podría utilizar, en función de la solución de backend escogida?",
+"op": [
+"JPA en.NET e Hibernate en Java.",
+"Hibernate en.NET y Entity Framework en Java.",
+"Entity Framework en.NET e Hibernate en Java.",
+"Spring Data en.NET e Hibernate en Java."
+],
+"ok": 2,
+"refs": [
+"2024 LI · supuesto I, nº 2",
+"2024 PI · supuesto II, nº 3"
+],
+"anio": 2024,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y, por tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión de las becas. A continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los señalados en cursiva, claves foráneas: El sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los interesados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados públicos del organismo que tramita estas becas. Por otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde una aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así como la publicación de los listados mencionados anteriormente. Para el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el bac kend podrá desarrollarse con.NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo. También se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de cont rol de versiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma conjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo. Adicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los interesados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse."
+},
+{
+"id": "2026LI|P1|46",
+"en": "¿Qué especificación de la Arquitectura Jakarta EE es la homóloga funcional a 'Entity Framework Core' en la plataforma.NET para la gestión de la persistencia?",
+"op": [
+"Jakarta JDBC.",
+"Jakarta Transactions.",
+"Jakarta Persistence.",
+"Jakarta Validation."
+],
+"ok": 2,
+"refs": [
+"2026 LI · nº 46"
+],
+"anio": 2026,
+"res": true,
+"sup": false,
+"anu": false
+}
+],
+"anios": [
+2019,
+2024,
+2026
+]
+},
+{
+"id": "web",
+"tipo": "lenguaje",
+"tit": "De Spring Boot a ASP.NET Core (Web API)",
+"nota": [
+"10.8 Spring Boot → ASP.NET Core",
+"Servicios web en .NET"
+],
+"rows": [
+{
+"j": "`@RestController`",
+"c": "`[ApiController]` en una clase que hereda de `ControllerBase`",
+"cita": "[apicontroller] en una clase que hereda de controllerbase"
+},
+{
+"j": "`@RequestMapping(\"/api/alumnos\")`",
+"c": "`[Route(\"api/[controller]\")]`",
+"cita": "[controller] se sustituye por el nombre de la clase sin «controller»"
+},
+{
+"j": "`@GetMapping(\"/{id}\")`",
+"c": "`[HttpGet(\"{id}\")]`",
+"cita": "[httpget(\"{id}\")]"
+},
+{
+"j": "`@RequestBody`",
+"c": "`[FromBody]`",
+"cita": "[frombody]"
+},
+{
+"j": "`ResponseEntity.ok(x)`",
+"c": "`Ok(x)` y `NotFound()`",
+"cita": "ok(x) · notfound()"
+},
+{
+"j": "`@Autowired` y `@Service`",
+"c": "inyección por constructor, registrada con `AddScoped`",
+"cita": "builder.services.addscoped<ialumnoservice, alumnoservice>();"
+},
+{
+"j": "anotaciones",
+"c": "atributos entre corchetes",
+"cita": "≈ anotaciones de java"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a ASP.NET Core este controlador.",
+"java": "@RestController\n@RequestMapping(\"/api/alumnos\")\npublic class AlumnosController {\n    @GetMapping(\"/{id}\")\n    public ResponseEntity<Alumno> buscar(@PathVariable int id) {\n        Alumno a = servicio.buscar(id);\n        if (a == null) return ResponseEntity.notFound().build();\n        return ResponseEntity.ok(a);\n    }\n}",
+"chk": [
+[
+"el atributo ApiController",
+"\\[ApiController\\]"
+],
+[
+"la ruta con Route",
+"\\[Route\\s*\\(\\s*\"api/(\\[controller\\]|alumnos)\"\\s*\\)\\]"
+],
+[
+"hereda de ControllerBase",
+"class\\s+AlumnosController\\s*:\\s*ControllerBase\\b"
+],
+[
+"HttpGet con el id",
+"\\[HttpGet\\s*\\(\\s*\"\\{id\\}\"\\s*\\)\\]"
+],
+[
+"devuelve NotFound",
+"\\bNotFound\\s*\\(\\s*\\)"
+],
+[
+"devuelve Ok",
+"\\bOk\\s*\\(\\s*\\w+\\s*\\)"
+],
+[
+"!sin anotaciones de Spring",
+"@RestController|@GetMapping|ResponseEntity|@PathVariable"
+]
+],
+"sol": "[ApiController]\n[Route(\"api/[controller]\")]\npublic class AlumnosController : ControllerBase\n{\n    [HttpGet(\"{id}\")]\n    public ActionResult<Alumno> Buscar(int id)\n    {\n        var a = _servicio.Buscar(id);\n        if (a == null) return NotFound();\n        return Ok(a);\n    }\n}",
+"pq": "Las anotaciones de Spring pasan a ser atributos entre corchetes. El controlador hereda de `ControllerBase` y devuelve `Ok(…)` o `NotFound()`. El `id` de la ruta se enlaza solo.",
+"id": "web-e689c633"
+},
+{
+"k": "elige",
+"en": "En ASP.NET Core, ¿qué ciclo de vida se usa normalmente al registrar un `DbContext`, para que haya una instancia por cada petición HTTP?",
+"ok": "`AddScoped`",
+"dis": [
+"`AddSingleton`",
+"`AddTransient`",
+"`AddPerRequest`"
+],
+"pq": "Scoped = una instancia por petición; Singleton = una para toda la aplicación; Transient = una nueva cada vez que se pide. `AddPerRequest` no existe.",
+"id": "web-fc14460f"
+},
+{
+"k": "elige",
+"en": "¿Qué atributo de ASP.NET Core indica que un parámetro de la acción se lee del cuerpo JSON de la petición?",
+"ok": "`[FromBody]`",
+"dis": [
+"`@RequestBody`",
+"`[FromQuery]`",
+"`[Body]`"
+],
+"pq": "`[FromBody]` es el `@RequestBody` de Spring. `[FromQuery]` lee la cadena de consulta (`?x=1`) y `[Body]` no existe.",
+"id": "web-0bfbd129"
+},
+{
+"k": "hueco",
+"en": "Con `[Route(\"api/[controller]\")]` en la clase `ExpedientesController`, la ruta base queda `api/___`",
+"a": [
+"Expedientes",
+"expedientes"
+],
+"pq": "`[controller]` se sustituye por el nombre de la clase sin «Controller».",
+"id": "web-9778a375"
+}
+],
+"cz": [
+"En ASP.NET Core, el @RestController de Spring es {{c1::[ApiController]}} y el @GetMapping es {{c2::[HttpGet]}}."
+],
+"reales": [],
+"anios": []
+},
+{
+"id": "tests",
+"tipo": "lenguaje",
+"tit": "De JUnit a NUnit (y xUnit y MSTest)",
+"nota": [
+"10.9 JDBC → ADO.NET y JUnit → NUnit",
+"🧩 Ampliación (10-12-2026)"
+],
+"rows": [
+{
+"j": "la clase de pruebas, sin anotación",
+"c": "`[TestFixture]` en NUnit",
+"cita": "nunit | [testfixture] | [test]"
+},
+{
+"j": "`@Test`",
+"c": "`[Test]` en NUnit, `[Fact]` en xUnit y `[TestMethod]` en MSTest",
+"cita": "[test] (nunit) · [fact] (xunit) · [testmethod] (mstest)"
+},
+{
+"j": "`@BeforeEach`",
+"c": "`[SetUp]`",
+"cita": "[setup] (nunit)"
+},
+{
+"j": "`assertEquals(esperado, real)`",
+"c": "`Assert.That(real, Is.EqualTo(esperado))`",
+"cita": "assert.that(real, is.equalto(esperado)) (nunit)"
+},
+{
+"j": "`assertThrows(X.class, …)`",
+"c": "`Assert.Throws<X>(…)`",
+"cita": "assert.throws<x>(() => …)"
+},
+{
+"j": "`@ParameterizedTest`",
+"c": "`[TestCase(2, 4)]`",
+"cita": "[testcase(2, 4)] (nunit)"
+},
+{
+"j": "Mockito",
+"c": "Moq",
+"cita": "moq: biblioteca para crear objetos simulados"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa esta prueba de JUnit 5 a NUnit, con la clase.",
+"java": "class CalculadoraTest {\n    @Test\n    void sumaDosNumeros() {\n        assertEquals(5, new Calculadora().sumar(2, 3));\n    }\n}",
+"chk": [
+[
+"TestFixture en la clase",
+"\\[TestFixture\\]\\s*(public\\s+)?class\\s+CalculadoraTest\\b"
+],
+[
+"Test en un método público",
+"\\[Test\\]\\s*public\\s+void\\s+\\w+\\s*\\(\\s*\\)"
+],
+[
+"el Assert de NUnit",
+"Assert\\.That\\s*\\(\\s*new\\s+Calculadora\\s*\\(\\s*\\)\\.Sumar\\s*\\(\\s*2\\s*,\\s*3\\s*\\)\\s*,\\s*Is\\.EqualTo\\s*\\(\\s*5\\s*\\)\\s*\\)|Assert\\.AreEqual\\s*\\(\\s*5\\s*,\\s*new\\s+Calculadora\\s*\\(\\s*\\)\\.Sumar\\s*\\(\\s*2\\s*,\\s*3\\s*\\)\\s*\\)"
+],
+[
+"!sin JUnit",
+"@Test|assertEquals"
+]
+],
+"sol": "[TestFixture]\npublic class CalculadoraTest\n{\n    [Test]\n    public void SumaDosNumeros()\n    {\n        Assert.That(new Calculadora().Sumar(2, 3), Is.EqualTo(5));\n    }\n}",
+"pq": "`@Test` → `[Test]`, la clase lleva `[TestFixture]` y el método tiene que ser público. En NUnit: `Assert.That(real, Is.EqualTo(esperado))`.",
+"id": "tests-9880771e"
+},
+{
+"k": "elige",
+"en": "Una prueba de NUnit tiene que repetirse con los pares (2, 4), (3, 6) y (5, 10). ¿Qué se usa?",
+"ok": "`[TestCase(2, 4)]`, uno por cada par",
+"dis": [
+"`[Theory]` con `[InlineData(2, 4)]`",
+"`@ParameterizedTest` con `@CsvSource`",
+"`[TestMethod]` con `[DataRow(2, 4)]`"
+],
+"pq": "En NUnit, `[TestCase(…)]`. `[Theory]` con `[InlineData]` es de xUnit, `[DataRow]` de MSTest y `@ParameterizedTest` de JUnit.",
+"id": "tests-b808909a"
+},
+{
+"k": "elige",
+"en": "¿Qué pareja de atributos marca una clase y un método de prueba en MSTest?",
+"ok": "`[TestClass]` y `[TestMethod]`",
+"dis": [
+"`[TestFixture]` y `[Test]`",
+"`[TestClass]` y `[Fact]`",
+"`[Fixture]` y `[TestCase]`"
+],
+"pq": "MSTest usa `[TestClass]` y `[TestMethod]`; NUnit, `[TestFixture]` y `[Test]`; xUnit, `[Fact]` sin atributo de clase.",
+"id": "tests-37b4cab5"
+},
+{
+"k": "hueco",
+"en": "En NUnit, `[___]` marca el método que prepara los datos de cada `[Test]` (lo que en JUnit 5 hace `@BeforeEach`)",
+"a": [
+"SetUp"
+],
+"pq": "`[SetUp]` en NUnit, `[TestInitialize]` en MSTest y el constructor de la clase en xUnit.",
+"id": "tests-face72c8"
+},
+{
+"k": "traduce",
+"en": "Pasa a Moq: el repositorio simulado devuelve `alumno` cuando se le pide el 7.",
+"java": "Repo repo = mock(Repo.class);\nwhen(repo.buscar(7)).thenReturn(alumno);",
+"chk": [
+[
+"new Mock de IRepo",
+"new\\s+Mock\\s*<\\s*I?Repo\\s*>\\s*\\(\\s*\\)"
+],
+[
+"Setup y Returns",
+"\\.Setup\\s*\\(\\s*(\\w+)\\s*=>\\s*\\1\\.Buscar\\s*\\(\\s*7\\s*\\)\\s*\\)\\s*\\.Returns\\s*\\(\\s*alumno\\s*\\)"
+],
+[
+"!sin Mockito",
+"\\bmock\\s*\\(|\\bwhen\\s*\\(|thenReturn"
+]
+],
+"sol": "var repo = new Mock<IRepo>();\nrepo.Setup(r => r.Buscar(7)).Returns(alumno);",
+"pq": "En Moq se crea un `new Mock<IRepo>()` y se programa con `Setup(…).Returns(…)`. El objeto simulado que se pasa al código es `repo.Object`.",
+"id": "tests-80892c74"
+}
+],
+"cz": [
+"En NUnit, la clase de pruebas lleva {{c1::[TestFixture]}} y cada prueba {{c2::[Test]}}; en xUnit, la prueba lleva {{c3::[Fact]}}."
+],
+"reales": [
+{
+"id": "2026LI|S1|16",
+"en": "Se va a proceder a realizar pruebas unitarias en la API de persistencia con la herramienta Nunit 3.0. ¿Cuál de las siguientes opciones es una definición correcta de una clase de pruebas?",
+"op": [
+"[TestFixture] public sealed class Tests { [Test] public void Test() {} }",
+"[TestFixture] public sealed class Tests { [TestSample] public void Test() {} }",
+"[TestGroup] public sealed class Tests { [TestCase] public void Test() {} }",
+"[TestCaseSource] public sealed class Tests { [TestCase] public void Test() {} }"
+],
+"ok": 0,
+"refs": [
+"2026 LI · supuesto I, nº 16"
+],
+"anio": 2026,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "Usted forma parte de un grupo de funcionarios de nuevo ingreso que se acaban de incorporar a una Subdirección General de Tecnologías de la Información y Comunicaciones de un ministerio y una de las primeras tareas que se les encomienda es continuar el desarrollo de una aplicación que empezó un funcionario que ya no está en la subdirección. La aplicación se compone de un frontend desarrollado con Angular 21 que se comunica con dos APIs: • API de persistencia: Desarrollada en ASP.NET 10 con C# 14, expone servicios REST para realizar operaciones de consulta, escritura y borrado en una base de datos SQL Server 2025. Además, utiliza Nunit 3.0 para pruebas. • API de integración con servicios de la Agencia Estatal de Administración Digital (AEAD): Desarrollada en Java SE Development Kit (JDK) 8, expone servicios SOAP que están integrados con los servicios de GEISER. Se utiliza Git 2.43 como herramienta de control de versiones y las dos APIs están documentadas haciendo uso del estándar OpenAPI/Swagger 3.1.0. Usted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a las cuestiones que se le plantean a continuación. Para responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se especifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programació n utilizado."
+}
+],
+"anios": [
+2026
+]
+},
+{
+"id": "logger",
+"tipo": "lenguaje",
+"tit": "Trazas con ILogger",
+"nota": [
+"9.3 Logging con ILogger",
+"10.9 JDBC → ADO.NET y JUnit → NUnit"
+],
+"rows": [
+{
+"j": "SLF4J: `log.info`, `log.warn`, `log.error`, `log.debug`",
+"c": "`LogInformation`, `LogWarning`, `LogError`, `LogDebug`",
+"cita": "slf4j: log.info · log.warn · log.error · log.debug"
+},
+{
+"j": "—",
+"c": "`Log(LogLevel.Information, …)`: hay que dar el nivel",
+"cita": "exige indicar el loglevel"
+},
+{
+"j": "`LoggerFactory.getLogger(X.class)`",
+"c": "un `ILogger<X>` inyectado por el constructor",
+"cita": "se inyecta un ilogger<miclase> por constructor"
+},
+{
+"j": "—",
+"c": "de menos a más grave: Trace, Debug, Information, Warning, Error y Critical",
+"cita": "hay un método por nivel, de menos a más grave"
+},
+{
+"j": "`warn` e `info` (log4j)",
+"c": "no existen en `ILogger`: `LogWarn` e `LogInfo` no compilan",
+"cita": "nombres que no existen (distractores de 2025): logwarn, loginfo, error(…)"
+}
+],
+"qs": [
+{
+"k": "traduce",
+"en": "Pasa a C# con `ILogger` (el campo se llama `_logger`).",
+"java": "log.warn(\"Expediente {} sin firmar\", id);\nlog.error(\"Fallo al guardar\", ex);",
+"chk": [
+[
+"LogWarning con plantilla",
+"_logger\\.LogWarning\\s*\\(\\s*\"Expediente\\s*\\{\\w+\\}\\s*sin firmar\"\\s*,\\s*id\\s*\\)"
+],
+[
+"LogError con la excepción primero",
+"_logger\\.LogError\\s*\\(\\s*ex\\s*,\\s*\"Fallo al guardar\"\\s*\\)"
+],
+[
+"!sin nombres de log4j",
+"\\.warn\\s*\\(|\\.error\\s*\\(|LogWarn\\s*\\(|\\.Error\\s*\\("
+]
+],
+"sol": "_logger.LogWarning(\"Expediente {Id} sin firmar\", id);\n_logger.LogError(ex, \"Fallo al guardar\");",
+"pq": "`warn` → `LogWarning` y `error` → `LogError`. En las plantillas de `ILogger`, los huecos llevan nombre (`{Id}`) y, si se registra una excepción, va la primera.",
+"id": "logger-cfa527c5"
+},
+{
+"k": "elige",
+"en": "¿Qué método de `ILogger` registra un mensaje de nivel *Debug*?",
+"ok": "`LogDebug`",
+"dis": [
+"`Debug`",
+"`LogDbg`",
+"`Log(\"Debug\", …)`"
+],
+"pq": "Hay un método por nivel, con el prefijo `Log`: `LogTrace`, `LogDebug`, `LogInformation`, `LogWarning`, `LogError` y `LogCritical`.",
+"id": "logger-73774f8c"
+},
+{
+"k": "elige",
+"en": "¿Cuál es el orden de los niveles de `ILogger`, de menos a más grave?",
+"ok": "Trace, Debug, Information, Warning, Error, Critical",
+"dis": [
+"Debug, Trace, Information, Warning, Critical, Error",
+"Trace, Debug, Warning, Information, Error, Critical",
+"Information, Debug, Trace, Warning, Error, Fatal"
+],
+"pq": "Van del 0 al 5: Trace, Debug, Information, Warning, Error y Critical. `Fatal` es de log4j y NLog.",
+"id": "logger-ad0e5e73"
+},
+{
+"k": "hueco",
+"en": "Con el método genérico, una traza informativa se escribe `logger.Log(LogLevel.___, \"Inicio\")`",
+"a": [
+"Information"
+],
+"pq": "`Log` exige el `LogLevel`; lo normal es usar directamente `LogInformation(\"Inicio\")`.",
+"id": "logger-42c3f2ee"
+}
+],
+"cz": [
+"En ILogger, el log.warn de Java es {{c1::LogWarning}} y el log.info es {{c2::LogInformation}}."
+],
+"reales": [
+{
+"id": "2025LI|S1|8",
+"en": "En una primera fase de pruebas se detecta un comportamiento erróneo en la aplicación de.NET y se toma la decisión de incluir trazas en ella. ¿Cuál de las siguientes opciones sería la forma correcta de hacerlo?",
+"op": [
+"logger.Log(“Ejecución del método finalizada”);",
+"logger.LogWarn(“Ejecución del método finalizada con errores”);",
+"logger.LogInformation(“Ejecución del método finalizada correctamente.”);",
+"logger.Error(“Ejecución del método incorrecta”);"
+],
+"ok": 2,
+"refs": [
+"2025 LI · supuesto I, nº 8"
+],
+"anio": 2025,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA -DATA 2030, cuyo objetivo es diseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre lo s diferentes programas educativos. El sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas for mativos y alumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y procesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition. El desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de aplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se realizará con Git 2.43 y la integración continua mediante Jenkins 2.426. Asimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python 3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar. Además, la aplicación se integrará con una aplicación desarrollada en C# 14 y.NET 10 para obtener otros indicadores relevant es para el sistema. Una propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente: Usted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a las cuestiones que se le plantean a continuación. Para responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se especifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado."
+}
+],
+"anios": [
+2025
+]
+},
+{
+"id": "plataforma",
+"tipo": "plataforma",
+"tit": "La plataforma: CLR, CIL, ensamblados, lenguajes y versiones",
+"nota": [
+"1. Componentes de la plataforma",
+"Definiciones",
+"2. Historia"
+],
+"rows": [
+{
+"j": "la JVM (el JRE)",
+"c": "el CLR: hilos, excepciones, recolección de basura y JIT",
+"cita": "gestión de hilos, gestión de excepciones, recolección de basura"
+},
+{
+"j": "el bytecode",
+"c": "el CIL, antes MSIL",
+"cita": "antes llamado msil"
+},
+{
+"j": "el `.jar`",
+"c": "el ensamblado (`.dll` o `.exe`), que se carga solo si se necesita",
+"cita": "se cargan en memoria solo cuando se necesitan"
+},
+{
+"j": "el classpath",
+"c": "la GAC",
+"cita": "gac | global assembly caché"
+},
+{
+"j": "Java",
+"c": "C#, F# y VB.NET",
+"cita": "soporta varios lenguajes (c#, f#, vb.net, etc.)"
+},
+{
+"j": "—",
+"c": "las versiones pares son LTS: .NET 8 y .NET 10",
+"cita": "las versiones pares son lts"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué componente de .NET equivale a la máquina virtual de Java: el que ejecuta el código intermedio y libera la memoria que ya no se usa?",
+"ok": "El CLR",
+"dis": [
+"El CIL",
+"La BCL",
+"MSBuild"
+],
+"pq": "El CLR es el motor de ejecución: gestiona hilos y excepciones, recoge la basura y compila con JIT. El CIL es el código que ejecuta y la BCL, las bibliotecas `System.*`.",
+"id": "plataforma-5611ff23"
+},
+{
+"k": "elige",
+"en": "¿Cuál de estas afirmaciones sobre los ensamblados de .NET es FALSA?",
+"ok": "Son archivos `.jar` que se ejecutan en el CLR",
+"dis": [
+"Pueden ser archivos `.dll` o `.exe`",
+"Llevan un manifiesto con la versión y las referencias",
+"En .NET Framework se pueden compartir poniéndolos en la GAC"
+],
+"pq": "El ensamblado es el equivalente del `.jar`, pero su formato es `.dll` o `.exe`.",
+"id": "plataforma-87c50247"
+},
+{
+"k": "hueco",
+"en": "En .NET Framework, los ensamblados que comparten varias aplicaciones se instalan en la ___ (Global Assembly Cache), el equivalente del classpath",
+"a": [
+"GAC"
+],
+"pq": "GAC = Global Assembly Cache, en `C:\\Windows\\Microsoft.NET\\assembly`. No es «GAP».",
+"id": "plataforma-c72adb13"
+},
+{
+"k": "elige",
+"en": "¿Cuál de estas versiones de .NET tiene soporte a largo plazo (LTS)?",
+"ok": ".NET 10",
+"dis": [
+".NET 9",
+".NET 7",
+".NET Core 3.0"
+],
+"pq": "Las versiones pares son LTS: .NET 8 (2023) y .NET 10 (noviembre de 2025). .NET 9 y .NET 7 son STS.",
+"id": "plataforma-b6022872"
+}
+],
+"cz": [
+"El CLR equivale al {{c1::JRE}} de Java y el CIL, al {{c2::bytecode}}."
+],
+"reales": [
+{
+"id": "2018LI|S1R|3",
+"en": "Si quisiera utilizar un lenguaje multiparadigma en.Net, ¿cuál de los siguientes utilizaría?",
+"op": [
+"C#",
+"G#",
+"Cloos",
+"F#"
+],
+"ok": 3,
+"refs": [
+"2018 LI · supuesto I, reserva 3"
+],
+"anio": 2018,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En la Agencia de Formación en la que usted acaba de entrar a trabajar, se quiere mejorar un sistema de información que permite realizar al menos las siguientes gestiones: - Gestión de acciones formativas. - Gestión de alumnos/as y profesores/as. - Gestión de aulas. - Gestión de la selección. Para ello, y aprovechando la experiencia del equipo existente en tecnologías de software libre, se optará por un desarrollo basado en PHP, utilizando el framework Laravel v.6, y como gestor de base de datos MySQL v.8. Adicionalmente se reaprovechará algún módulo existente.NET. y en Java. El formulario que permite la inscripción a las acciones formativas está basado en HTML5, Javascript y jQuery. Se cuenta con el siguiente fragmento de código del mismo: <form action=\"\" method=\"get\"> <label for=\"nif\">NIF </label><input id=\"nif\" type=\"text\" size=\"25\" maxlength=\"9\" placeholder=\"123456789-Letra\"><br> <label for=\"nombre\">Nombre </label><input id=\"nombre\" type=\"text\" size=\"40\" maxlength=\"40\" placeholder=\"Introduzca su nombre\"><br> <label for=\"apellidos\">Apellidos </label><input id=\"apellidos\" type=\"text\" size=\"73\" maxlength=\"80\" placeholder=\"Introduzca sus apellidos\"><br> <label for=\"email\">Correo Electrónico </label><input type=\"email\" size=\"65\" maxlength=\"10\" placeholder=\"hola@dominio.com\"><br> <label for=\"password\">Contraseña </label><input type=\"password\" size=\"30\" maxlength=\"10\" placeholder=\"Contraseña\"><br> <input type=\"submit\" value=\"Validar Datos\"> </form> A continuación se muestra un modelo Entidad Relación extendido inacabado de una parte del sistema: [DIAGRAMA E/R descrito en texto] Entidad Ciudadano (NIF, identificador) — relación (rombo sin nombre) — Entidad AccionFormativa (idAccionFormativa identificador; denominacion; numAlumnos) — relación (rombo sin nombre) — Entidad Aula (idAula identificador; nomAula; numplazas). AccionFormativa tiene una jerarquía (triángulo) con subtipos Curso (horasTeoricas, horasPracticas) y Taller (especialidad, material). Como técnico se le va a solicitar que colabore en el proyecto para ofrecer las mejoras que le soliciten. Salvo que el enunciado diga lo contrario se va a suponer que aquellas preguntas que tengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías, variables.. que no aparezcan directamente. Como metodología de base el organismo aplica Métrica v3."
+},
+{
+"id": "2018LI|S1|27",
+"en": "Le piden que indique un framework para aplicar programación orientada a aspectos (POA) en.Net. ¿Cuál de los siguientes sería una opción?",
+"op": [
+"Spring Framework",
+"Aspyct",
+"PostSharp",
+"AspectJ"
+],
+"ok": 2,
+"refs": [
+"2018 LI · supuesto I, nº 27"
+],
+"anio": 2018,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En la Agencia de Formación en la que usted acaba de entrar a trabajar, se quiere mejorar un sistema de información que permite realizar al menos las siguientes gestiones: - Gestión de acciones formativas. - Gestión de alumnos/as y profesores/as. - Gestión de aulas. - Gestión de la selección. Para ello, y aprovechando la experiencia del equipo existente en tecnologías de software libre, se optará por un desarrollo basado en PHP, utilizando el framework Laravel v.6, y como gestor de base de datos MySQL v.8. Adicionalmente se reaprovechará algún módulo existente.NET. y en Java. El formulario que permite la inscripción a las acciones formativas está basado en HTML5, Javascript y jQuery. Se cuenta con el siguiente fragmento de código del mismo: <form action=\"\" method=\"get\"> <label for=\"nif\">NIF </label><input id=\"nif\" type=\"text\" size=\"25\" maxlength=\"9\" placeholder=\"123456789-Letra\"><br> <label for=\"nombre\">Nombre </label><input id=\"nombre\" type=\"text\" size=\"40\" maxlength=\"40\" placeholder=\"Introduzca su nombre\"><br> <label for=\"apellidos\">Apellidos </label><input id=\"apellidos\" type=\"text\" size=\"73\" maxlength=\"80\" placeholder=\"Introduzca sus apellidos\"><br> <label for=\"email\">Correo Electrónico </label><input type=\"email\" size=\"65\" maxlength=\"10\" placeholder=\"hola@dominio.com\"><br> <label for=\"password\">Contraseña </label><input type=\"password\" size=\"30\" maxlength=\"10\" placeholder=\"Contraseña\"><br> <input type=\"submit\" value=\"Validar Datos\"> </form> A continuación se muestra un modelo Entidad Relación extendido inacabado de una parte del sistema: [DIAGRAMA E/R descrito en texto] Entidad Ciudadano (NIF, identificador) — relación (rombo sin nombre) — Entidad AccionFormativa (idAccionFormativa identificador; denominacion; numAlumnos) — relación (rombo sin nombre) — Entidad Aula (idAula identificador; nomAula; numplazas). AccionFormativa tiene una jerarquía (triángulo) con subtipos Curso (horasTeoricas, horasPracticas) y Taller (especialidad, material). Como técnico se le va a solicitar que colabore en el proyecto para ofrecer las mejoras que le soliciten. Salvo que el enunciado diga lo contrario se va a suponer que aquellas preguntas que tengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías, variables.. que no aparezcan directamente. Como metodología de base el organismo aplica Métrica v3."
+},
+{
+"id": "2018PI|P1|29",
+"en": "En la plataforma.NET, ¿cuál es la unidad mínima de ejecución en el CLR?",
+"op": [
+"Assembly",
+"MSIL",
+"Manifest",
+"Entity"
+],
+"ok": 0,
+"refs": [
+"2018 PI · nº 29"
+],
+"anio": 2018,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2022LI|P1|48",
+"en": "Seleccione la respuesta correcta sobre.NET:",
+"op": [
+".NET es un marco multiplataforma gratuito de Google para compilar aplicaciones y servicios en la nube.",
+".NET es un proyecto de código abierto.",
+".NET sirve exclusivamente para desarrollar aplicaciones móviles.",
+".NET admite un amplio rango de lenguajes de programación, a excepción de C#"
+],
+"ok": 1,
+"refs": [
+"2022 LI · nº 48"
+],
+"anio": 2022,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2022PI|S1|8",
+"en": "Seleccione la opción correcta aplicable a.NET:",
+"op": [
+"No se puede ejecutar en entornos Linux.",
+"Es una plataforma para desarrolladores creada por Microsoft para generar distintos tipos de aplicaciones.",
+"Se puede usar PHP para programar en el marco de trabajo.NET",
+"No es compatible con microservicios en contenedores Docker."
+],
+"ok": 1,
+"refs": [
+"2022 PI · supuesto I, nº 8"
+],
+"anio": 2022,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos: • Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede otorgar la representación. • Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los consentimientos producidos. • Un módulo de gestión para el personal funcionario de atención al público. Cuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que será enviado por notificación PUSH al representante. En el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil Cl@ve PIN para obtener un PIN válido. El funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante, permitiendo el trámite si estos coinciden. Un interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número cualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener permisos en cualquier número de trámites."
+},
+{
+"id": "2024PI|P1|17",
+"en": "¿Cuál es la última versión de.NET con soporte a largo plazo?",
+"op": [
+".NET 4.5",
+".NET 3.1",
+".NET 8.0",
+".NET 2000"
+],
+"ok": 2,
+"refs": [
+"2024 PI · nº 17"
+],
+"anio": 2024,
+"res": true,
+"sup": false,
+"anu": false
+},
+{
+"id": "2025LI|P1|48",
+"en": "Dentro de la plataforma.NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?",
+"op": [
+"MSBuild.",
+"Kestrel.",
+"CLR (Common Language Runtime).",
+"NuGet."
+],
+"ok": 2,
+"refs": [
+"2025 LI · nº 48",
+"2025 PI · nº 26"
+],
+"anio": 2025,
+"res": true,
+"sup": false,
+"anu": false
+},
+{
+"id": "2025LI|P1|49",
+"en": "Los ensamblados son, entre otras cosas, las unidades fundamentales de implementación para aplicaciones basadas en la plataforma.NET. Señale cuál es una de sus características:",
+"op": [
+"Se implementan como archivos que tienen \".jpx\" o \".dtl\" como extensión.",
+"En el caso de las bibliotecas que tienen como destino.NET Framework, pueden compartir ensamblados entre aplicaciones si los coloca en la caché global de aplicaciones (GAP).",
+"Proporcionan a Internet Information Services la información necesaria para conocer las versiones de los archivos.",
+"Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan."
+],
+"ok": 3,
+"refs": [
+"2025 LI · nº 49"
+],
+"anio": 2025,
+"res": true,
+"sup": false,
+"anu": false
+},
+{
+"id": "2026LI|P1|45",
+"en": "Las aplicaciones de.NET 10 se pueden escribir en los siguientes lenguajes de programación:",
+"op": [
+"C#, F# y Visual Basic.",
+"C#, Java y Visual Basic.",
+"C#, F#, Java, R y Visual Basic.",
+"Java, PHP y Visual Basic."
+],
+"ok": 0,
+"refs": [
+"2026 LI · nº 45"
+],
+"anio": 2026,
+"res": true,
+"sup": false,
+"anu": false
+}
+],
+"anios": [
+2018,
+2022,
+2024,
+2025,
+2026
+]
+},
+{
+"id": "interfaces",
+"tipo": "plataforma",
+"tit": "Interfaces y web: MAUI, WPF, Blazor, Razor y Kestrel",
+"nota": [
+"5. Aplicaciones web",
+"MVC (Modelo Vista Controlador)",
+"6. Entorno de ejecución web"
+],
+"rows": [
+{
+"j": "JavaFX o Swing",
+"c": "WPF y Windows Forms",
+"cita": "escritorio, solo windows"
+},
+{
+"j": "Android e iOS a la vez",
+"c": ".NET MAUI, sucesor de Xamarin",
+"cita": "sucesor de xamarin.forms"
+},
+{
+"j": "JavaScript en el navegador",
+"c": "Blazor: la web con C#",
+"cita": "interfaces web con c# en lugar de javascript"
+},
+{
+"j": "JSP o Thymeleaf",
+"c": "Razor: las vistas como plantillas",
+"cita": "implementar las vistas como si fueran plantillas"
+},
+{
+"j": "Tomcat",
+"c": "IIS en Windows y Kestrel, multiplataforma",
+"cita": "kestrel web server | equivalente del iis"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "Una consejería quiere una sola aplicación nativa, escrita en C# y XAML, para Android, iOS, macOS y Windows. ¿Qué tecnología de .NET usaría?",
+"ok": ".NET MAUI",
+"dis": [
+"WPF",
+"Blazor Server",
+"ASP.NET Web Forms"
+],
+"pq": ".NET MAUI hace aplicaciones nativas móviles y de escritorio con C# y XAML. WPF es solo para escritorio Windows, y Blazor Server y Web Forms son web.",
+"id": "interfaces-7f897001"
+},
+{
+"k": "elige",
+"en": "En una vista Razor, ¿qué símbolo da paso del HTML al código C#?",
+"ok": "`@`",
+"dis": [
+"`#`",
+"`<%= %>`",
+"`${ }`"
+],
+"pq": "En Razor, `@` introduce código C# dentro del HTML (`@Model.Nombre`). `<%= %>` es de Web Forms y JSP, y `${ }`, de las expresiones de JSP.",
+"id": "interfaces-bba0f636"
+},
+{
+"k": "elige",
+"en": "¿Con qué servidor se ejecuta una aplicación ASP.NET Core en Linux, sin IIS?",
+"ok": "Kestrel",
+"dis": [
+"Tomcat",
+"IIS Express",
+"WebLogic"
+],
+"pq": "Kestrel es el servidor web multiplataforma que lleva dentro ASP.NET Core. IIS (también IIS Express) es de Windows, y Tomcat y WebLogic son de Java.",
+"id": "interfaces-d7e3c34e"
+},
+{
+"k": "hueco",
+"en": "Blazor permite hacer interfaces web con ___ en lugar de JavaScript",
+"a": [
+"C#",
+"c#"
+],
+"pq": "Blazor (Server o WebAssembly): componentes web escritos en C#.",
+"id": "interfaces-3eb46781"
+}
+],
+"cz": [
+".NET MAUI es el sucesor de {{c1::Xamarin}} y hace aplicaciones nativas con C# y {{c2::XAML}}."
+],
+"reales": [
+{
+"id": "2018PI|P1|32",
+"en": "Señale cuál de las siguientes es una plataforma para el desarrollo de apps multiplataforma de Microsoft:",
+"op": [
+"Xamarin",
+"PhoneGap",
+"Titanium",
+"Ionic"
+],
+"ok": 0,
+"refs": [
+"2018 PI · nº 32"
+],
+"anio": 2018,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2022LI|S1|9",
+"en": "¿Qué framework se puede usar para aplicaciones de escritorio nativas.NET?",
+"op": [
+".NET MAUI",
+"Blazor Hybrid",
+"JavaFX",
+"WebView"
+],
+"ok": 0,
+"refs": [
+"2022 LI · supuesto I, nº 9"
+],
+"anio": 2022,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos: • Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede otorgar la representación. • Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los consentimientos producidos. • Un módulo de gestión para el personal funcionario de atención al público. Cuando el interesado pulse el botón Otorgar repre sentación en un trámite, el sistema generará un enlace único con caducidad, que será enviado por notificación PUSH al representante. En el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil Cl@ve PIN para obtener un PIN válido. El funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante, permitiendo el trámite si estos coinciden. Un interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número cualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener permisos en cualquier número de trámites."
+},
+{
+"id": "2024LI|P1|43",
+"en": "¿Qué es.NET MAUI?",
+"op": [
+".NET MAUI es un marco multiplataforma para crear aplicaciones móviles y de escritorio nativas con C# y XAML.",
+"Es una plataforma para desarrollar aplicaciones en Java.",
+"Es una herramienta de pruebas automatizadas.",
+"Es una plataforma para desarrollar aplicaciones móviles que se puede ejecutar en sistema Android solamente."
+],
+"ok": 0,
+"refs": [
+"2024 LI · nº 43"
+],
+"anio": 2024,
+"res": true,
+"sup": false,
+"anu": false
+},
+{
+"id": "2024LI|P1|44",
+"en": "En el ámbito de ASP.NET Core, señale la respuesta correcta respecto a Razor:",
+"op": [
+"Razor es la sintaxis de plantillas utilizada en ASP.NET Core para crear vistas dinámicas en aplicaciones web.",
+"Es uno de los lenguajes de programación que se utilizan con ASP.NET Core.",
+"Razor se ejecuta directamente en el navegador del cliente.",
+"Razor utiliza el @símbolo para realizar la transición de C# a HTML."
+],
+"ok": 0,
+"refs": [
+"2024 LI · nº 44",
+"2024 PI · nº 22"
+],
+"anio": 2024,
+"res": true,
+"sup": false,
+"anu": false
+}
+],
+"anios": [
+2018,
+2022,
+2024
+]
+},
+{
+"id": "datos",
+"tipo": "plataforma",
+"tit": "ADO.NET, DataSet y POCO",
+"nota": [
+"4. Persistencia",
+"ADO.NET",
+"1. Componentes de la plataforma"
+],
+"rows": [
+{
+"j": "JDBC",
+"c": "ADO.NET: de bajo nivel, con la SQL a mano",
+"cita": "api de bbdd de bajo nivel (≈ jdbc)"
+},
+{
+"j": "—",
+"c": "`DataSet`: desconectado, con `DataTable` y XML por dentro",
+"cita": "dataset: conjunto desconectado de datos"
+},
+{
+"j": "`Connection` y `PreparedStatement`",
+"c": "`Connection`, `Command`, `DataAdapter` y `DataReader`",
+"cita": "connection (con transaction), command (con parameters), dataadapter"
+},
+{
+"j": "un DTO o POJO",
+"c": "un POCO: solo propiedades, sin métodos ni eventos",
+"cita": "no tiene métodos, eventos ni delegados"
+}
+],
+"qs": [
+{
+"k": "elige",
+"en": "¿Qué objeto de ADO.NET rellena un `DataSet` a partir de la base de datos y lleva a ella sus cambios?",
+"ok": "El `DataAdapter`",
+"dis": [
+"El `DataReader`",
+"El `DbContext`",
+"El `Connection`"
+],
+"pq": "El `DataAdapter`, con sus `SelectCommand`, `InsertCommand`…, conecta la base de datos con el `DataSet` desconectado. El `DataReader` solo lee hacia delante.",
+"id": "datos-89eb9a50"
+},
+{
+"k": "elige",
+"en": "¿Qué afirmación sobre un objeto POCO de .NET es correcta?",
+"ok": "Solo tiene propiedades o campos públicos, y se usa como DTO",
+"dis": [
+"Tiene que heredar de `DbContext`",
+"Implementa `IDisposable` para liberar su conexión",
+"Contiene los eventos y delegados de la entidad"
+],
+"pq": "POCO (Plain Old CLR Object): solo propiedades o campos públicos, sin métodos, eventos ni delegados, y sin herencia.",
+"id": "datos-40545c8b"
+},
+{
+"k": "hueco",
+"en": "En ADO.NET, el conjunto de datos desconectado, que puede tener varias tablas y es XML por dentro, es el ___",
+"a": [
+"DataSet"
+],
+"pq": "`DataSet` es el modo offline, con sus `DataTable`; el modo online usa `DataReader`.",
+"id": "datos-441af09d"
+}
+],
+"cz": [
+"ADO.NET es el {{c1::JDBC}} de .NET, y su conjunto de datos desconectado es el {{c2::DataSet}}."
+],
+"reales": [
+{
+"id": "2018LI|P1|56",
+"en": "¿Cuál de las siguientes opciones sobre ADO.NET y los proveedores de datos del framework.NET es FALSA?",
+"op": [
+"ADO.NET permite acceder a datos alojados en XML.",
+"El objeto Connection es el que proporciona conectividad con las distintas fuentes de datos.",
+"El objeto Operation permite invocar peticiones para recuperación y/o modificación de información sobre la fuente de datos.",
+"Los objetos de tipo DataSet están formados por una colección de objetos de tipo DataTable."
+],
+"ok": 2,
+"refs": [
+"2018 LI · nº 56"
+],
+"anio": 2018,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2022LI|P1|49",
+"en": "Señale la respuesta INCORRECTA referente al objeto POCO en.NET:",
+"op": [
+"Es una estructura de datos de.NET que solo contiene propiedades o campos públicos.",
+"Es el acrónimo de Plain Old CLR Object.",
+"No hereda de otra clase o implementa una interfaz.",
+"Podrá contener miembros como: métodos. eventos y delegados."
+],
+"ok": 3,
+"refs": [
+"2022 LI · nº 49"
+],
+"anio": 2022,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2022PI|P1|25",
+"en": "¿Qué es ADO.NET?",
+"op": [
+"La web oficial de la Asociación de Deportes Olímpicos.",
+"Un componente de Java para omitir la arquitectura nativa (Architecture Denial and Overthrow) de aplicaci ones.NET y poder utilizarlas como nativas en la arquitectura Jackarta EE.",
+"Un componente del framework.NET para comunicación con bases de datos.",
+"La versión para C# del entorno gráfico de desarrollo ADO Py, originalmente creado para Python."
+],
+"ok": 2,
+"refs": [
+"2022 PI · nº 25"
+],
+"anio": 2022,
+"res": false,
+"sup": false,
+"anu": false
+}
+],
+"anios": [
+2018,
+2022
+]
+},
+{
+"id": "cli",
+"tipo": "plataforma",
+"tit": "NuGet y la herramienta dotnet",
+"nota": [
+"7. Herramienta dotnet",
+"8. Herramientas de automatización del desarrollo",
+"9.5 using, conexión a BD y CLI dotnet",
+"10.10 La CLI dotnet desde .NET 10"
+],
+"rows": [
+{
+"j": "Maven",
+"c": "la herramienta `dotnet`",
+"cita": "herramienta de línea de comando que genera aplicaciones"
+},
+{
+"j": "Maven Central",
+"c": "nuget.org",
+"cita": "nuget.org tiene las librerías para descargar el assembly"
+},
+{
+"j": "`<dependency>` en el `pom.xml`",
+"c": "`<PackageReference>` en el `.csproj`",
+"cita": "packagereference include=\"itextsharp\""
+},
+{
+"j": "`mvn archetype:generate`",
+"c": "`dotnet new console` (o `webapi`, `mvc`…)",
+"cita": "dotnet new console / webapi / mvc / classlib"
+},
+{
+"j": "`mvn test` y `mvn package`",
+"c": "`dotnet test` y `dotnet publish`",
+"cita": "lanzar pruebas (xunit, nunit, mstest)"
+},
+{
+"j": "añadir una dependencia",
+"c": "`dotnet add package X` (desde .NET 10, también `dotnet package add X`)",
+"cita": "también el orden nombre + verbo"
+}
+],
+"qs": [
+{
+"k": "hueco",
+"en": "Para añadir el paquete NuGet `Serilog` desde la línea de comandos se escribe `dotnet ___ Serilog`",
+"a": [
+"add package",
+"package add"
+],
+"pq": "`dotnet add package Serilog`; desde .NET 10 vale también `dotnet package add Serilog`. `dotnet install` no existe.",
+"id": "cli-9eb6c333"
+},
+{
+"k": "elige",
+"en": "¿Qué comando crea un proyecto nuevo de API web en .NET?",
+"ok": "`dotnet new webapi`",
+"dis": [
+"`dotnet create webapi`",
+"`dotnet init webapi`",
+"`mvn archetype:generate webapi`"
+],
+"pq": "`dotnet new` con la plantilla: `console`, `webapi`, `mvc`, `classlib`, `nunit`…",
+"id": "cli-d61d5e11"
+},
+{
+"k": "elige",
+"en": "¿Qué comando compila y ejecuta las pruebas (NUnit, xUnit o MSTest) de un proyecto .NET?",
+"ok": "`dotnet test`",
+"dis": [
+"`dotnet run --tests`",
+"`dotnet nunit`",
+"`mvn test`"
+],
+"pq": "`dotnet test` compila el proyecto y lanza sus pruebas.",
+"id": "cli-e4c9c758"
+},
+{
+"k": "elige",
+"en": "¿Dónde declara un proyecto .NET sus paquetes NuGet?",
+"ok": "En el `.csproj`, con `<PackageReference>`",
+"dis": [
+"En el `pom.xml`, con `<dependency>`",
+"En el `appsettings.json`, dentro de `\"Packages\"`",
+"En el `web.config`, con `<add assembly>`"
+],
+"pq": "`<PackageReference Include=\"…\" Version=\"…\" />` va dentro del `.csproj`. El `pom.xml` es de Maven.",
+"id": "cli-46c06026"
+}
+],
+"cz": [
+"NuGet es el gestor de {{c1::paquetes}} de .NET, y un paquete se añade con {{c2::dotnet add package}}."
+],
+"reales": [
+{
+"id": "2019LI|P1|47",
+"en": "En el entorno de programación.Net, indique que es un NuGet:",
+"op": [
+"Una biblioteca de clases base.",
+"Un administrador de paquetes.",
+"Una implementación de.Net.",
+"Un entorno de ejecución."
+],
+"ok": 1,
+"refs": [
+"2019 LI · nº 47"
+],
+"anio": 2019,
+"res": false,
+"sup": false,
+"anu": false
+},
+{
+"id": "2019PI|S1R|3",
+"en": "Para el desarrollo de sus funciones, tiene que usa r un gestor de paquetes de código desarrollado por Microsoft para.NET. ¿Cuál utilizaría?",
+"op": [
+"Pip",
+"Maven",
+"Npm",
+"NuGet"
+],
+"ok": 3,
+"refs": [
+"2019 PI · supuesto I, reserva 3"
+],
+"anio": 2019,
+"res": false,
+"sup": true,
+"anu": false,
+"ctx": "En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convo catorias de oposiciones de la Administración General del Estado. El sistema incluirá, entre otras, las siguientes funcionalidades: - Gestión de solicitudes de inscripción de aspirantes al proceso selectivo. - Gestión de colaboradores. - Generación de listados, estadísticas y cuadros de mando. - Generación de certificados para aspirantes y colaboradores. Dada la envergadura del proyecto, y para aprovechar las aplicaciones ya implantadas en la Subdirección y la experiencia profesional del personal, van a convivir diferentes lenguajes de programación, entre otros, Java, C# o Python, así como distintos gestores de Bases de Datos. Como repositorio de código se utiliza Git. A continuación se muestra un diagrama simplificado de clases que describe parte del sistema: Solicitud Opositor +IdSolicitud Presentada por +IdOpositor +IdOpositor 1..N 1 +NIF +IdProceso 1..N Pertenece a 1 Proceso Ejercicio +IdProceso Consta +IdEjercicio +IdFormaAcceso 1 1..N +IdProceso +Duracion Salvo que el enunciado diga lo contrario, se asume que aquellas preguntas que contengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías y variables que no aparezcan explícitamente. Del mismo modo sí se trata de lenguaje HTML, se da por supuesto que éste será HTML5 y será ejecutado en navegadores que soporten dicha versión. Las sentencias SQL que aparecen se encuentran dentro del estándar ANSI SQL.Como metodología de base el organismo aplica Métrica v3."
+},
+{
+"id": "2024LI|S1|16",
+"en": "Se quiere utilizar la librería iText de.NET para generar un documento PDF que sirva como justificante de presentación al interesado. ¿Con qué comando instalaría el paquete NuGet?",
+"op": [
+"dotnet add package iText.",
+"dotnet install package iText.",
+"dotnet add iText.",
+"dotnet install iText."
+],
+"ok": 0,
+"refs": [
+"2024 LI · supuesto I, nº 16"
+],
+"anio": 2024,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y, por tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión de las becas. A continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los señalados en cursiva, claves foráneas: El sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los interesados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados públicos del organismo que tramita estas becas. Por otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde una aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así como la publicación de los listados mencionados anteriormente. Para el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el bac kend podrá desarrollarse con.NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo. También se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de cont rol de versiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma conjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo. Adicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los interesados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse."
+},
+{
+"id": "2026LI|S1|5",
+"en": "Necesita instalar Entity Framework en la API de.NET. ¿Con qué comando se puede hacer?",
+"op": [
+"dotnet package add Microsoft.EntityFrameworkCore",
+"dotnet add package Microsoft.EntityFrameworkCore",
+"dotnet add Microsoft.EntityFrameworkCore",
+"dotnet package Microsoft.EntityFrameworkCore"
+],
+"ok": 0,
+"refs": [
+"2026 LI · supuesto I, nº 5"
+],
+"anio": 2026,
+"res": true,
+"sup": true,
+"anu": false,
+"ctx": "Usted forma parte de un grupo de funcionarios de nuevo ingreso que se acaban de incorporar a una Subdirección General de Tecnologías de la Información y Comunicaciones de un ministerio y una de las primeras tareas que se les encomienda es continuar el desarrollo de una aplicación que empezó un funcionario que ya no está en la subdirección. La aplicación se compone de un frontend desarrollado con Angular 21 que se comunica con dos APIs: • API de persistencia: Desarrollada en ASP.NET 10 con C# 14, expone servicios REST para realizar operaciones de consulta, escritura y borrado en una base de datos SQL Server 2025. Además, utiliza Nunit 3.0 para pruebas. • API de integración con servicios de la Agencia Estatal de Administración Digital (AEAD): Desarrollada en Java SE Development Kit (JDK) 8, expone servicios SOAP que están integrados con los servicios de GEISER. Se utiliza Git 2.43 como herramienta de control de versiones y las dos APIs están documentadas haciendo uso del estándar OpenAPI/Swagger 3.1.0. Usted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a las cuestiones que se le plantean a continuación. Para responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se especifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programació n utilizado."
+}
+],
+"anios": [
+2019,
+2024,
+2026
+]
+}
+]
+}

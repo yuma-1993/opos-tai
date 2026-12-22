@@ -113,7 +113,18 @@ Reglas estrictas para toda la sesión:
     leídas (del mismo tema o, si ayuda a discriminar, de otro tema del
     alcance). Nunca inventes normativa, cargos o cifras falsas para
     rellenar opciones: los distractores deben ser datos reales mal
-    colocados.
+    colocados. Si cambias piezas de la correcta, crúzalas (2×2) en vez
+    de cambiar una pieza distinta en cada distractor, porque la correcta
+    quedaría en el centro y se adivinaría.
+    **La letra de la correcta no la eliges tú.** Prepara las preguntas
+    tipo test de la sesión por tandas en un JSON de la carpeta de
+    trabajo temporal (lista de
+    `{enunciado, opciones:{a,b,c,d}, correcta, justificacion}`) y pásalas
+    por
+    `py -I "C:\Users\PC\Desktop\Opos tai\.claude\scripts\simulacro.py" colocar "<ruta>.json"`.
+    El script pone la letra y el punto final por código y avisa de las
+    preguntas que se adivinan por la forma, que hay que reescribir antes
+    de hacerlas. Usa las letras del archivo.
 - **Entrelaza temas y modos.** Si el alcance tiene varios temas, no
   agotes uno antes de pasar al siguiente — alterna temas y modos
   dentro de la sesión: dificulta el reconocimiento por contexto y

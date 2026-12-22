@@ -103,6 +103,14 @@ Antes de generar ninguna pregunta:
   - Evita el patrón "una opción claramente absurda + una claramente
     correcta + dos plausibles": las 4 opciones deben poder confundir a
     alguien que solo domina el tema a medias.
+  - **Como el INAP** (`Especificaciones/Patrones de respuesta INAP -
+    análisis.md`, §6): al menos la mitad de los distractores son verdad
+    en otro sitio de la propia nota (el concepto vecino, otro apartado,
+    otra fila de la tabla). Si cambias piezas de la correcta, crúzalas
+    (2×2), nunca en estrella: tres distractores que son la correcta con
+    una pieza distinta cada uno dejan la correcta en el centro y se
+    adivina. Si una opción lleva paréntesis o coletilla («, que…»), la
+    llevan todas o ninguna.
   - **Que no se pueda adivinar por la forma** (auditoría del banco: la
     correcta era la más larga en el 30 % de las preguntas, y en el
     ~50 % en algunos temas):
@@ -110,7 +118,20 @@ Antes de generar ninguna pregunta:
       correcta necesita un matiz, dáselo también a los distractores.
     - Ninguna opción con palabras que delaten (siempre, nunca, solo) si
       las otras no las tienen; ni la correcta como la "más completa".
-    - Posición de la correcta aleatoria y repartida (no siempre b/c).
+    - **La letra de la correcta la decide el código, nunca tú.** Antes
+      de empezar, guarda las 50 preguntas en un JSON de la carpeta de
+      trabajo temporal (lista de
+      `{enunciado, opciones:{a,b,c,d}, correcta, justificacion}`) y
+      ejecuta
+      `py -I "C:\Users\PC\Desktop\Opos tai\.claude\scripts\simulacro.py" colocar "<ruta>.json"`.
+      Recoloca la correcta de forma equilibrada, ordena las cifras y
+      pone el punto final como el INAP, reescribe el archivo y lista las
+      preguntas que se adivinan por la forma («listillo automático»).
+      Reescribe esas (mismo dato correcto, otros distractores) y vuelve
+      a ejecutarlo hasta que salga limpio, como mucho tres vueltas.
+      Presenta las preguntas con las letras del archivo, sin tocarlas.
+    - Cada opción se escribe entera, nunca cortada ni con «…», aunque
+      sea una sentencia de código larga.
     - Antes de entregar, comprueba que la correcta no sea la más larga
       en más de ~1 de cada 4 preguntas del examen.
 - Varía el tipo de pregunta: definición, diferencia entre dos conceptos
